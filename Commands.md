@@ -1432,6 +1432,9 @@
 
 ## SetTimeFactor
 
+`SetTimeFactor <time factor>`
+
+0 < time factor <= 1 float
 
 ## SetWorldToSplit
 
