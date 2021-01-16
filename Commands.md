@@ -195,6 +195,7 @@
 
 ## AddPilotLivery
 
+`AddPilotLivery category index nameID <"ALWAYS"|"NONE"|"race identifier"> bonusCode`
 
 ## AddPilotLiveryColor
 
