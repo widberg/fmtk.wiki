@@ -746,6 +746,7 @@
 ## ForceDayTime
 
 `ForceDayTime beginning`
+`ForceDayTime xx.yy` [00.00, 24.00)
 
 ## ForceDestroyVehicle
 
