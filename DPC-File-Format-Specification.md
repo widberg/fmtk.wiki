@@ -1,1 +1,1 @@
-.
+In the future this page will contain a 010 Hex Editor Template file or similar format to describe the DPC file format specification. For the time being I have very little idea how the DPC files are formatted and so the included projects `dpc` and `dpcinfo` are being used to research the format.
