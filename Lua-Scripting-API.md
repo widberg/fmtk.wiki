@@ -41,6 +41,8 @@ eventID may be one of the following global constants:
 
 Runs the given string through the console interpreter.
 
+A complete list of commands is available on the [Commands](https://github.com/widberg/fmtk/wiki/Commands) page of this wiki.
+
 ```lua
 fmtk.run_command('CommandName arg0 arg1 arg...')
 ```
