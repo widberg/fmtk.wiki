@@ -1,3 +1,7 @@
+# Environment
+
+When the game loads it will recursively check each subdirectory of the `mods` directory , located in the same directory as the FUEL.exe executable, for a file named `autorun.lua`. If found it will run the file. Directories starting with the character `_` will not be searched and neither will their subdirectories, this provides a way to disable mods without deleting them. You can rename individual mods to begin with the character `_` or move them to a directory named something like `_disabled`.
+
 # Functions
 
 All of the following functions are located in the global `fmtk` table.
