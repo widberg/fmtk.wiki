@@ -4,6 +4,8 @@ To access the console in game make sure you have debug tools enabled. This is mo
 
 Only the capital letters in each command name are required. However, I recommend using the full command name in scripts. The in-game console can be accessed by pressing the `y` key in the game world. The game is paused while the console is open so you have to close it for your commands to take effect. Use the `wasd` keys to navigate the console keyboard. Use `r` to insert a space character and `x` to delete the last character. Pressing `y` while the console is open will close the console.
 
+Due to the excessive number of commands, I will add details to the commands as I see fit. If there is a command that you would like me to add details to, open an issue with the command name and I will get to it when I have a chance.
+
 # Commands
 ## 1ST
 
