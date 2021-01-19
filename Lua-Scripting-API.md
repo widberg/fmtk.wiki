@@ -1,1 +1,56 @@
-.
+# Functions
+
+All of the following functions are located in the global `fmtk` table.
+
+## alias
+
+Reroutes filesystem lookups for one path to another. Useful for replacing shader files.
+
+At script load the constant `FMTK_CURRENT_DIR` is the path to the directory containing the running script with no trailing backslash. This variable is only defined when the script loads so it will not be able to be used in functions unless it it copied to a local variable on script load.
+
+```lua
+fmtk.alias('old/path/relative/to/fuel.exe', 'new/path/relative/to/fuel.exe')
+```
+
+## hook
+
+Gives FMTK a function to run when a specific event is encountered.
+
+```lua
+fmtk.hook(eventID, function()
+	-- code
+end)
+```
+
+eventID may be one of the following global constants:
+
+* FMTK_EVENT_ENTRY
+* FMTK_EVENT_EXIT
+* FMTK_EVENT_TICK
+* FMTK_EVENT_DEATH
+* FMTK_EVENT_COMMAND_INIT
+* FMTK_EVENT_LOAD
+* FMTK_EVENT_LOAD_DATA
+* FMTK_EVENT_LOAD_SHADERS
+
+## run_command
+
+Runs the given string through the console interpreter.
+
+```lua
+fmtk.run_command('CommandName arg0 arg1 arg...')
+```
+
+## get_current_file_path
+
+not implemented
+
+## register_command
+
+Register a command to be called from the console
+
+```lua
+fmtk.register_command('MyCommandName', function(argc, argv)
+	-- code
+end)
+```
