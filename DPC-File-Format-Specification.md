@@ -57,6 +57,34 @@ struct PrimaryHeader
 };
 ```
 
+# Unit Description
+
+```c
+struct UnitDescriptor
+{
+    std::uint32_t unitType;
+        // Values used in FUEL:
+        //   * 0
+        //   * 144
+        //   * 146
+        //   * 211
+        //   * 249
+        //   * 252
+        //   * 253
+    std::uint32_t subUnits;
+        // Possibly number of sub units or resources in the unit
+    std::uint32_t paddedSize;
+        // Size of the unit data including padding
+    std::uint32_t dataSize;
+        // Size of the unit data excluding padding
+    std::uint32_t unknown0;
+        // Always divisible by 2048
+        // Possibly related to size or offset in a file
+    std::uint32_t crc32;
+        // CRC32 hash of the unit name string
+};
+```
+
 # Unit Header
 
 ```c
