@@ -4,6 +4,33 @@ In the future this page will contain a 010 Hex Editor Template file or similar f
 
 All references in this specification to the CRC32 hashing function refer to the [custom crc32 implementation defined in the appendix](https://github.com/widberg/fmtk/wiki/Appendix#custom-crc32). Similarly, all references in this specification to the LZ compression algorithm refer to the [custom LZ implementation defined in the appendix](https://github.com/widberg/fmtk/wiki/Appendix#custom-lz-compression).
 
+# DPC File
+
+```cpp
+struct DPCFile
+{
+    PrimaryHeader primaryHeader;
+    struct Unit
+    {
+        UnitHeader unitHeader;
+        std::uint8_t data[];
+        std::uint8_t padding[];
+    } units[primaryHeader.unitCount];
+    struct Tail
+    {
+        TailHeader tailHeader;
+        std::uint8_t data[];
+        std::uint8_t padding[];
+    } tail;
+    struct Resource
+    {
+        ResourceHeader resourceHeader;
+        std::uint8_t data[];
+        std::uint8_t padding[];
+    } resources[];
+};
+```
+
 # Primary Header
 
 ```cpp
@@ -104,6 +131,8 @@ struct UnitHeader
         // Sometimes equivalent to crc32
 };
 ```
+
+Units can contain resources. The FONTES.DPC file has the atlas in the first unit and does not have a tail/resource section.
 
 # Tail Header
 
