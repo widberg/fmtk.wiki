@@ -13,9 +13,9 @@ struct DPCFile
     struct Unit
     {
         UnitHeader unitHeader;
-        std::uint8_t data[];
-        std::uint8_t padding[];
-    } units[primaryHeader.unitCount];
+        std::uint8_t data[dataSize];
+        std::uint8_t padding[paddedSize - dataSize];
+    } units[unitCount];
 // The following fields are not required but may not exist individually
     struct Tail
     {
