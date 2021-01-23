@@ -8,16 +8,41 @@ All references in this specification to the CRC32 hashing function refer to the 
 struct PrimaryHeader
 {
     char versionString[256];
+        // Human readable version information
+        // Values used in FUEL:
+        //   * "v1.381.67.09 - Asobo Studio - Internal Cross Technology"
+        //   * "v1.381.66.09 - Asobo Studio - Internal Cross Technology"
+        //   * "v1.381.65.09 - Asobo Studio - Internal Cross Technology"
+        //   * "v1.381.64.09 - Asobo Studio - Internal Cross Technology"
+        //   * "v1.379.60.09 - Asobo Studio - Internal Cross Technology"
+        //   * "v1.325.50.07 - Asobo Studio - Internal Cross Technology"
+        //   * "v1.220.50.07 - Asobo Studio - Internal Cross Technology"
     std::uint32_t isNotRTC;
+        // 1 if the DPC file is not located in the RTC directory
+        // 0 if the DPC file is located in the RTC directory
     std::uint32_t unitCount;
+        // Number of units in the DPC file
     std::uint32_t unknown0;
+        // Always divisible by 2048
+        // Possibly related to size or offset in a file
     std::uint32_t unknown1;
+        // Always divisible by 2048
+        // Possibly related to size or offset in a file
+        // Frequently 0
     std::uint32_t paddedSize;
+        // Sum of padded sizes specified in the unit descriptions
     std::uint32_t versionPatch;
+        // Corresponds to the patch version in the version string
     std::uint32_t versionMinor;
+        // Corresponds to the minor version in the version string
     UnitDescription unitDescriptions[64];
+        // Array of UnitDescriptions
+        // Only the first unitCount number of unit descriptions contain information
+        // The remaining descriptions are filled with null bytes
     std::uint32_t tailCountUnknown0;
+        // Related to the size of the tail data
     std::uint32_t tailCountUnknown1;
+        // Related to the size of the tail data
     std::uint32_t incrediBuilderUnknown0;
     std::uint32_t incrediBuilderUnknown1;
     std::uint32_t incrediBuilderUnknown2;
@@ -25,7 +50,10 @@ struct PrimaryHeader
     std::uint32_t incrediBuilderUnknown4;
     std::uint32_t incrediBuilderUnknown5;
     char incrediBuilderString[128];
+        // Irrelevant to decoding the DPC format
+        // All variables prefixed by incrediBuilder may safely be filled with null bytes
     std::uint8_t padding[64];
+        // 64 0xFF bytes
 };
 ```
 
