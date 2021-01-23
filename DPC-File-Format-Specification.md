@@ -138,7 +138,8 @@ struct ResourceHeader
         // Equal to 0 when data is not LZ compressed
     std::uint32_t resourceType;
         // Values used in FUEL:
-        //   * 
+        //   * 0x52B12EB5 - Texture
+        //   * 0x57B1F99E - Model
     std::uint32_t crc32;
         // CRC32 hash of the resource name string
 };
