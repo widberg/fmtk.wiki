@@ -96,7 +96,10 @@ struct UnitHeader
     std::uint32_t u3;
     std::uint32_t u4;
     std::uint32_t crc32;
+        // CRC32 hash of the unit name string
     std::uint32_t crc32Unknown0;
+        // Related to crc32
+        // Sometimes equivalent to crc32
 };
 ```
 
@@ -106,9 +109,15 @@ struct UnitHeader
 struct TailHeader
 {
     std::uint32_t unknown0;
+        // Always 524288
+        // Always divisible by 2048
+        // Possibly related to size or offset in a file
     std::uint32_t alignment;
+        // Always 2048
     std::uint32_t unknown1;
+        // No idea
     std::uint32_t unknown2;
+        // No idea
 };
 ```
 
@@ -118,10 +127,19 @@ struct TailHeader
 struct ResourceHeader
 {
     std::uint32_t dataSize;
+        // Size of the resource in the file excluding padding
     std::uint32_t unknown0;
+        // No idea
     std::uint32_t decompressedSize;
+        // Possibly the size of the resource data after decompression
     std::uint32_t compressedSize;
+        // Size of the compressed data
+        // Equal to dataSize when data is LZ compressed
+        // Equal to 0 when data is not LZ compressed
     std::uint32_t resourceType;
+        // Values used in FUEL:
+        //   * 
     std::uint32_t crc32;
+        // CRC32 hash of the resource name string
 };
 ```
