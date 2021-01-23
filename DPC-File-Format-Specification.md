@@ -1,3 +1,5 @@
+The Data PC files used in FUEL are asset archives that contain resources such as textures, models, animations, sounds, and configuration data for various game elements.
+
 In the future this page will contain a 010 Hex Editor Template file or similar format to describe the DPC file format specification. For the time being I have very little idea how the DPC files are formatted and so the included projects `dpc` and `dpcinfo` are being used to research the format.
 
 All references in this specification to the CRC32 hashing function refer to the [custom crc32 implementation defined in the appendix](https://github.com/widberg/fmtk/wiki/Appendix#custom-crc32). Similarly, all references in this specification to the LZ compression algorithm refer to the [custom LZ implementation defined in the appendix](https://github.com/widberg/fmtk/wiki/Appendix#custom-lz-compression).
