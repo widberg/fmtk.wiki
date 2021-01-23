@@ -16,7 +16,7 @@ struct DPCFile
         std::uint8_t data[dataSize];
         std::uint8_t padding[paddedSize - dataSize];
     } units[unitCount];
-// The following fields are not required but may not exist individually
+// The following fields do not exist in every file but may not exist individually
     struct Tail
     {
         TailHeader tailHeader;
