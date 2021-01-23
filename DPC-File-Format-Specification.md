@@ -26,8 +26,8 @@ struct DPCFile
     struct Resource
     {
         ResourceHeader resourceHeader;
-        std::uint8_t data[];
-        std::uint8_t padding[];
+        std::uint8_t data[dataSize];
+        std::uint8_t padding[((dataSize + 0x7ff) & 0xfffff800) - dataSize];
     } resources[];
 };
 ```
