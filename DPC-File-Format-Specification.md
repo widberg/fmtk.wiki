@@ -142,6 +142,7 @@ struct ResourceHeader
         // Values used in FUEL:
         //   * 0x57B1F99E - Texture
         //   * 0x52B12EB5 - Model
+        //   * ... - Many More
     std::uint32_t crc32;
         // CRC32 hash of the resource name string
 };
