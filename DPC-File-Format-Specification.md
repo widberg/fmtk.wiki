@@ -6,7 +6,7 @@ All references in this specification to the CRC32 hashing function refer to the 
 
 # Primary Header
 
-```c
+```cpp
 struct PrimaryHeader
 {
     char versionString[256];
@@ -61,7 +61,7 @@ struct PrimaryHeader
 
 # Unit Description
 
-```c
+```cpp
 struct UnitDescriptor
 {
     std::uint32_t unitType;
@@ -89,7 +89,7 @@ struct UnitDescriptor
 
 # Unit Header
 
-```c
+```cpp
 struct UnitHeader
 {
     std::uint32_t u0;
@@ -107,7 +107,7 @@ struct UnitHeader
 
 # Tail Header
 
-```c
+```cpp
 struct TailHeader
 {
     std::uint32_t unknown0;
@@ -125,7 +125,7 @@ struct TailHeader
 
 # Resource Header
 
-```c
+```cpp
 struct ResourceHeader
 {
     std::uint32_t dataSize;
@@ -147,3 +147,13 @@ struct ResourceHeader
         // CRC32 hash of the resource name string
 };
 ```
+
+# Resource Formats
+
+## Textures
+
+Texture resources are stored as DXT1 and DXT5 format dds files will full mip map usage.
+
+## Models
+
+Models are stored as TMESH files which can be viewed using the Model Researcher software. A more fleshed out description of this format will be added once the DPC files can be unpacked and retain structural information.
