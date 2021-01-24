@@ -174,6 +174,10 @@ struct UnitHeader
 
 Units can contain resources. The FONTES.DPC file has the atlas in the first unit and does not have a tail/resource section.
 
+The first unit contains crc32 hashes of strings used in Load* commands in the boot tsc scripts.
+
+The last unit contains references to resources located after the tail in cases where the tail exists.
+
 # Tail Header
 
 ```cpp
