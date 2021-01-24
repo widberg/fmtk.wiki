@@ -4,7 +4,7 @@ In the future this page will contain a 010 Hex Editor Template file or similar f
 
 All references in this specification to the CRC32 hashing function refer to the [custom crc32 implementation defined in the appendix](https://github.com/widberg/fmtk/wiki/Appendix#custom-crc32). Similarly, all references in this specification to the LZ compression algorithm refer to the [custom LZ implementation defined in the appendix](https://github.com/widberg/fmtk/wiki/Appendix#custom-lz-compression).
 
-All top level structures (PrimaryHeader, Unit, Tail, and Resource) are padded to a size that is a multiple of 2048. The functions to calculate the padded size of a section and the size of the padding are:
+All top level structures (PrimaryHeader, Unit, Tail, and Resource) are padded with either 0x00 or 0xFF to a size that is a multiple of 2048. Units are padded with 0x00 and all other top level structures are padded with 0xFF. The functions to calculate the padded size of a section and the size of the padding are:
 
 ```cpp
 std::uint32_t calculatePaddedSize(std::uint32_t unpaddedSize)
@@ -75,6 +75,7 @@ struct PrimaryHeader
         // Frequently 0
     std::uint32_t paddedSize;
         // Sum of padded sizes specified in the unit descriptions
+        // sizeof(PrimaryHeader) + paddedSize will be the starting address of the tail
     std::uint32_t versionPatch;
         // Corresponds to the patch version in the version string
         // versionPatch values and the corresponding versionString values:
