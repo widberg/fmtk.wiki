@@ -63,8 +63,31 @@ struct PrimaryHeader
         // Sum of padded sizes specified in the unit descriptions
     std::uint32_t versionPatch;
         // Corresponds to the patch version in the version string
+        // versionPatch values and the corresponding versionString values:
+        //   * 272
+        //      * "v1.381.67.09 - Asobo Studio - Internal Cross Technology"
+        //      * "v1.381.66.09 - Asobo Studio - Internal Cross Technology"
+        //   * 271
+        //      * "v1.381.65.09 - Asobo Studio - Internal Cross Technology"
+        //      * "v1.381.64.09 - Asobo Studio - Internal Cross Technology"
+        //   * 269
+        //      * "v1.379.60.09 - Asobo Studio - Internal Cross Technology"
+        //   * 262
+        //      * "v1.325.50.07 - Asobo Studio - Internal Cross Technology"
+        //      * "v1.220.50.07 - Asobo Studio - Internal Cross Technology"
     std::uint32_t versionMinor;
         // Corresponds to the minor version in the version string
+        // versionMinor values and the corresponding versionString values:
+        //   * 380
+        //      * "v1.381.67.09 - Asobo Studio - Internal Cross Technology"
+        //      * "v1.381.66.09 - Asobo Studio - Internal Cross Technology"
+        //      * "v1.381.65.09 - Asobo Studio - Internal Cross Technology"
+        //      * "v1.381.64.09 - Asobo Studio - Internal Cross Technology"
+        //      * "v1.379.60.09 - Asobo Studio - Internal Cross Technology"
+        //   * 326
+        //      * "v1.325.50.07 - Asobo Studio - Internal Cross Technology"
+        //   * 221
+        //      * "v1.220.50.07 - Asobo Studio - Internal Cross Technology"
     UnitDescription unitDescriptions[64];
         // Array of UnitDescriptions
         // Only the first unitCount number of unit descriptions contain information
