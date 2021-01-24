@@ -90,7 +90,7 @@ struct PrimaryHeader
         //      * "v1.220.50.07 - Asobo Studio - Internal Cross Technology"
     UnitDescription unitDescriptions[64];
         // Array of UnitDescriptions
-        // Only the first unitCount number of unit descriptions contain information
+        // Only the first unitCount number of unit descriptions are populated with information
         // The remaining descriptions are filled with null bytes
     std::uint32_t tailCountUnknown0;
         // Related to the size of the tail data
