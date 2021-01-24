@@ -33,7 +33,7 @@ struct DPCFile
     struct Unit
     {
         UnitHeader unitHeader;
-        std::uint8_t data[dataSize];
+        std::uint8_t data[dataSize - sizeof(UnitHeader)];
         std::uint8_t padding[paddedSize - dataSize];
     } units[unitCount];
 // The following fields do not exist in every file
