@@ -41,7 +41,7 @@ struct DPCFile
     struct Tail
     {
         TailHeader tailHeader;
-        std::uint8_t data[];
+        std::uint8_t data[/* no idea how it gets the tail size */];
         std::uint8_t padding[calculatePaddingSize(sizeof(TailHeader) + sizeof(data))];
     } tail;
     struct Resource
