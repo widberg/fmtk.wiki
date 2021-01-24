@@ -4,6 +4,15 @@ In the future this page will contain a 010 Hex Editor Template file or similar f
 
 All references in this specification to the CRC32 hashing function refer to the [custom crc32 implementation defined in the appendix](https://github.com/widberg/fmtk/wiki/Appendix#custom-crc32). Similarly, all references in this specification to the LZ compression algorithm refer to the [custom LZ implementation defined in the appendix](https://github.com/widberg/fmtk/wiki/Appendix#custom-lz-compression).
 
+All major structures (PrimaryHeader, Unit, Tail, and Resource) are padded to a size that is a multiple of 2048. The function to calculate the padded size of a section is:
+
+```cpp
+std::uint32_t calculatePaddedSize(std::uint32_t unpaddedSize)
+{
+    return (unpaddedSize + 0x7ff) & 0xfffff800;
+}
+```
+
 # DPC File
 
 ```cpp
