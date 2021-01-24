@@ -1,3 +1,5 @@
+# Overview
+
 The Data PC files used in FUEL are asset archives that contain resources such as textures, models, animations, sounds, and configuration data for various game elements.
 
 Previous versions of the DPC format are partially specified on the [XeNTaX Wiki](https://wiki.xentax.com/index.php/Asobo_Studio_DPC_DPS).
@@ -5,6 +7,8 @@ Previous versions of the DPC format are partially specified on the [XeNTaX Wiki]
 In the future this page will contain a 010 Hex Editor Template file or similar format to describe the DPC file format specification. For the time being I have very little idea how the DPC files are formatted and so the included projects `dpc` and `dpcinfo` are being used to research the format.
 
 All references in this specification to the CRC32 hashing function refer to the [custom crc32 implementation defined in the appendix](https://github.com/widberg/fmtk/wiki/Appendix#custom-crc32). Similarly, all references in this specification to the LZ compression algorithm refer to the [custom LZ implementation defined in the appendix](https://github.com/widberg/fmtk/wiki/Appendix#custom-lz-compression).
+
+Any variable with `unknown` in its name has an undetermined purpose. There may be information in the comment bellow it relating it to other variables or information about patterns observed in its value.
 
 All top level structures (PrimaryHeader, Unit, Tail, and Resource) are padded with either 0x00 or 0xFF to a size that is a multiple of 2048. Units are padded with 0x00 and all other top level structures are padded with 0xFF. The functions to calculate the padded size of a section and the size of the padding are:
 
@@ -161,11 +165,11 @@ struct UnitDescriptor
 ```cpp
 struct UnitHeader
 {
-    std::uint32_t u0;
-    std::uint32_t u1;
-    std::uint32_t u2;
-    std::uint32_t u3;
-    std::uint32_t u4;
+    std::uint32_t unknown0;
+    std::uint32_t unknown1;
+    std::uint32_t unknown2;
+    std::uint32_t unknown3;
+    std::uint32_t unknown4;
     std::uint32_t crc32;
         // CRC32 hash of the unit name string
     std::uint32_t crc32Unknown0;
