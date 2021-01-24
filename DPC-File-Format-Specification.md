@@ -35,13 +35,13 @@ struct DPCFile
     {
         TailHeader tailHeader;
         std::uint8_t data[];
-        std::uint8_t padding[];
+        std::uint8_t padding[calculatePaddingSize(sizeof(TailHeader) + sizeof(data))];
     } tail;
     struct Resource
     {
         ResourceHeader resourceHeader;
         std::uint8_t data[dataSize];
-        std::uint8_t padding[calculatePaddingSize(sizeof(ResourceHeader) + dataSize)];
+        std::uint8_t padding[calculatePaddingSize(sizeof(ResourceHeader) + sizeof(data))];
     } resources[];
 };
 ```
