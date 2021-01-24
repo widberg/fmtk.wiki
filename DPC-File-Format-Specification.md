@@ -30,7 +30,8 @@ struct DPCFile
         std::uint8_t data[dataSize];
         std::uint8_t padding[paddedSize - dataSize];
     } units[unitCount];
-// The following fields do not exist in every file but may not exist individually
+// The following fields do not exist in every file
+// A tail exists if and only if there is at least one resource bellow it
     struct Tail
     {
         TailHeader tailHeader;
