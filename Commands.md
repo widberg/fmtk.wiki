@@ -1590,6 +1590,9 @@ Due to the excessive number of commands, I will add details to the commands as I
 
 ## TeLePort
 
+`TeLePort|tlp x y z`
+
+x is east/west, y is north/south, and z is up/down
 
 ## TeleportToHub
 
