@@ -10,6 +10,8 @@ All references in this specification to the CRC32 hashing function refer to the 
 
 Any variable with `unknown` in its name has an undetermined purpose. There may be information in the comment bellow it relating it to other variables or information about patterns observed in its value.
 
+All fields are little-endian unless specified otherwise.
+
 All top level structures (PrimaryHeader, Unit, Tail, and Resource) are padded with either 0x00 or 0xFF to a size that is a multiple of 2048. Units are padded with 0x00 and all other top level structures are padded with 0xFF. The functions to calculate the padded size of a section and the size of the padding are:
 
 ```cpp
