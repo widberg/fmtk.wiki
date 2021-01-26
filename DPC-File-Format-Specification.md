@@ -80,11 +80,11 @@ struct PrimaryHeader
         // Always divisible by 2048
         // Possibly related to size or offset in a file
         // Never 0
-    std::uint32_t capacityUnknown1;
+    std::uint32_t capacityTailUnknown1;
         // Used as the capacity of an internal byte vector for BigFileLoader_Z
         // Always divisible by 2048
         // Possibly related to size or offset in a file
-        // Sometimes 0
+        // Equals 0 when both tailCountUnknown0 and tailCountUnknown1 are 0
     std::uint32_t paddedSize;
         // Sum of padded sizes specified in the unit descriptions
         // sizeof(PrimaryHeader) + paddedSize will be the starting address of the tail
