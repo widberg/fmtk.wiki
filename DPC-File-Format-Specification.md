@@ -125,12 +125,15 @@ struct PrimaryHeader
         // Related to the size of the tail data
     std::uint32_t tailCountUnknown1;
         // Related to the size of the tail data
+    std::uint32_t tailUnknown2;
+        // Can safely be 0
+    std::uint32_t tailUnknown3;
+        // Can safely be 0
+    std::uint32_t tailUnknown4;
+        // Can safely be 0
     std::uint32_t incrediBuilderUnknown0;
     std::uint32_t incrediBuilderUnknown1;
     std::uint32_t incrediBuilderUnknown2;
-    std::uint32_t incrediBuilderUnknown3;
-    std::uint32_t incrediBuilderUnknown4;
-    std::uint32_t incrediBuilderUnknown5;
     char incrediBuilderString[128];
         // Irrelevant to decoding the DPC format
         // All variables prefixed by incrediBuilder may safely be filled with null bytes
