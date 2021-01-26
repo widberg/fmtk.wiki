@@ -79,6 +79,7 @@ struct PrimaryHeader
         // Used as the capacity of an internal byte vector for BigFileLoader_Z
         // A heap allocated buffer of size unitWorkingBufferCapacity is used to load sections of unit files to be operated on as well as other temporary structures
         // This is effectively the size of the largest work object in any unit
+        // Equals 0 when there are no units
     std::uint32_t tailWorkingBufferCapacity;
         // Used as the capacity of an internal byte vector for BigFileLoader_Z
         // A heap allocated buffer of size tailWorkingBufferCapacity is used to load sections of tail files to be operated on as well as other temporary structures
