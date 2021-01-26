@@ -75,13 +75,16 @@ struct PrimaryHeader
         // 0 if the DPC file is located in the RTC directory
     std::uint32_t unitCount;
         // Number of units in the DPC file
-    std::uint32_t unknown0;
+    std::uint32_t capacityUnknown0;
+        // Used as the capacity of an internal byte vector for BigFileLoader_Z
         // Always divisible by 2048
         // Possibly related to size or offset in a file
-    std::uint32_t unknown1;
+        // Never 0
+    std::uint32_t capacityUnknown1;
+        // Used as the capacity of an internal byte vector for BigFileLoader_Z
         // Always divisible by 2048
         // Possibly related to size or offset in a file
-        // Frequently 0
+        // Sometimes 0
     std::uint32_t paddedSize;
         // Sum of padded sizes specified in the unit descriptions
         // sizeof(PrimaryHeader) + paddedSize will be the starting address of the tail
