@@ -125,12 +125,14 @@ struct PrimaryHeader
         // Related to the size of the tail data
     std::uint32_t tailCountUnknown1;
         // Related to the size of the tail data
-    std::uint32_t tailUnknown2;
+    std::uint32_t tailUnused0;
+        // Unused
         // Can safely be 0
-    std::uint32_t tailUnknown3;
+    std::uint32_t tailUnused1;
+        // Unused
         // Can safely be 0
-    std::uint32_t tailUnknown4;
-        // Can safely be 0
+    std::uint32_t tailCountUnknown2;
+        // If this value is larger than some unknown existing value some unknown internal buffer is resized to tailCountUnknown2 * 12 bytes
     std::uint32_t incrediBuilderUnknown0;
     std::uint32_t incrediBuilderUnknown1;
     std::uint32_t incrediBuilderUnknown2;
