@@ -10,6 +10,8 @@ All references in this specification to the CRC32 hashing function refer to the 
 
 Any variable with `unknown` in its name has an undetermined purpose. There may be information in the comment bellow it relating it to other variables or information about patterns observed in its value.
 
+Any variable with `unused` in its name is not used during the unpacking process. This limits the ability to determine what its value represents. There may be information in the comment bellow it relating it to other variables or information about patterns observed in its value. Think of these variables as unknowns that do not need to be known. Feel free to ignore them.
+
 All fields are little-endian unless specified otherwise.
 
 All top level structures (PrimaryHeader, Unit, Tail, and Resource) are padded with either 0x00 or 0xFF to a size that is a multiple of 2048. Units are padded with 0x00 and all other top level structures are padded with 0xFF. The functions to calculate the padded size of a section and the size of the padding are:
@@ -137,10 +139,14 @@ struct PrimaryHeader
         // If this value is larger than some unknown existing value some unknown internal buffer is resized to tailCountUnknown2 * 12 bytes
         // The internal buffer is never used
         // Can safely be 0
-    std::uint32_t incrediBuilderUnknown0;
-    std::uint32_t incrediBuilderUnknown1;
-    std::uint32_t incrediBuilderUnknown2;
+    std::uint32_t incrediBuilderUnused0;
+        // Unused
+    std::uint32_t incrediBuilderUnused1;
+        // Unused
+    std::uint32_t incrediBuilderUnused2;
+        // Unused
     char incrediBuilderString[128];
+        // Unused
         // Irrelevant to decoding the DPC format
         // All variables prefixed by incrediBuilder may safely be filled with null bytes
     std::uint8_t padding[64];
