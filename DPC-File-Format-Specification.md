@@ -236,7 +236,7 @@ struct ResourceHeader
 
 ## Textures
 
-Texture resources are stored as DXT1 and DXT5 format DDS files will full mip map usage. The standard DDS header is not included.
+Texture resources are stored as DXT1 and DXT5 format DDS files with full mipmap usage. The standard DDS header is not included.
 
 ## Models
 
