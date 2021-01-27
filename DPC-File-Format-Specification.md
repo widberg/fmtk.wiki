@@ -123,9 +123,9 @@ struct PrimaryHeader
         // Array of UnitDescriptions
         // Only the first unitCount number of unit descriptions are populated with information
         // The remaining descriptions are filled with null bytes
-    std::uint32_t tailCountUnknown0;
+    std::uint32_t tailUnknown0;
         // Related to the size of the tail data
-    std::uint32_t tailCountUnknown1;
+    std::uint32_t tailUnknown1;
         // Related to the size of the tail data
     std::uint32_t tailUnused0;
         // Unused
@@ -135,8 +135,8 @@ struct PrimaryHeader
         // Unused
         // Always equals tailUnused0
         // Can safely be 0
-    std::uint32_t tailCountUnused2;
-        // If this value is larger than some unknown existing value some unknown internal buffer is resized to tailCountUnknown2 * 12 bytes
+    std::uint32_t tailUnused2;
+        // If this value is larger than some unknown existing value some unknown internal buffer is resized to tailUnused2 << 12 bytes
         // The internal buffer is never used
         // Can safely be 0
     std::uint32_t incrediBuilderUnused0;
