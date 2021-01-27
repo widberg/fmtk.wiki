@@ -147,10 +147,13 @@ struct PrimaryHeader
         // Array of UnitDescriptions
         // Only the first unitCount number of unit descriptions are populated with information
         // The remaining descriptions are filled with null bytes
-    std::uint32_t tailUnknown0;
-        // tailUnknown0 << 12 is the size of some internal buffer
-    std::uint32_t tailUnknown1;
-        // Related to the size of the tail data
+    std::uint32_t tailPaddedSize;
+        // tailPaddedSize << 0xB is the size of the tail
+        // Equals 0 when there is no tail
+    std::uint32_t tailOffset;
+        // tailOffset << 0xB is the offset from the beginning of the file to the beginning of the tail
+        // Always equals primaryHeader.paddedSize + sizeof(PrimaryHeader)
+        // Equals 0 when there is no tail
     std::uint32_t tailUnused0;
         // Unused
         // Always equals tailUnused1
