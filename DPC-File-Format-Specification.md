@@ -26,7 +26,7 @@ All references in this specification to the CRC32 hashing function refer to the 
 
 Any variable with `unknown` in its name has an undetermined purpose. There may be information in the comment bellow it relating it to other variables or information about patterns observed in its value.
 
-Any variable with `unused` in its name is not used during the unpacking process. This limits the ability to determine what its value represents. There may be information in the comment bellow it relating it to other variables or information about patterns observed in its value. Think of these variables as unknowns that do not need to be known. Feel free to ignore them.
+Any variable with `unused` in its name is not used during the unpacking process. This limits the ability to determine what its value represents. There may be information in the comment bellow it relating it to other variables or information about patterns observed in its value. Think of these variables as unknowns that do not need to be known. Feel free to ignore them. Some variables without `unused` in the name are not used in the unpacking process but their purpose is known so they have a descriptive name.
 
 ## Research Tools
 
@@ -155,25 +155,16 @@ struct PrimaryHeader
         // Always equals primaryHeader.paddedSize + sizeof(PrimaryHeader) when there is a tail
         // Equals 0 when there is no tail
     std::uint32_t tailUnused0;
-        // Unused
         // Always equals tailUnused1
-        // Can safely be 0
     std::uint32_t tailUnused1;
-        // Unused
         // Always equals tailUnused0
-        // Can safely be 0
     std::uint32_t tailUnused2;
         // If this value is larger than some unknown existing value some unknown internal buffer is resized to tailUnused2 << 12 bytes
         // The internal buffer is never used
-        // Can safely be 0
     std::uint32_t incrediBuilderUnused0;
-        // Unused
     std::uint32_t incrediBuilderUnused1;
-        // Unused
     std::uint32_t incrediBuilderUnused2;
-        // Unused
     char incrediBuilderString[128];
-        // Unused
         // Irrelevant to decoding the DPC format
         // All variables prefixed by incrediBuilder may safely be filled with null bytes
     std::uint8_t padding[64];
