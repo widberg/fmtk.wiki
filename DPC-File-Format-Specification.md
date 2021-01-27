@@ -107,9 +107,9 @@ struct PrimaryHeader
         // This is effectively the padded size of the largest work object in any unit
         // Must be a multiple of 2048
         // Equals 0 when there are no units
-    std::uint32_t tailWorkingBufferCapacity;
+    std::uint32_t resourceWorkingBufferCapacity;
         // Used as the capacity of an internal byte vector for BigFileLoader_Z
-        // A heap allocated buffer of size tailWorkingBufferCapacity is used to load sections of tail files to be operated on as well as other temporary structures
+        // A heap allocated buffer of size resourceWorkingBufferCapacity is used to load resources to be operated on
         // This is effectively the padded size of the largest work object in the tail and resources
         // Must be a multiple of 2048
         // Equals 0 when there is no tail or resources
