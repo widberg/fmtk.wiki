@@ -1,18 +1,42 @@
 # Overview
 
-The Data PC files used in FUEL are asset archives that contain resources such as textures, models, animations, sounds, and configuration data for various game elements.
+## CAUTION
+
+Any information on this page is subject to change. Something that is labeled as unused may be important in a previously unreached situation and end up being important. Variable and structure names are completely arbitrary and may not properly represent the purpose of the element, read the comments under each element for a more complete understanding of what it does and what values are legal.
+
+## What Is A DPC File?
+
+The Data PC files used in FUEL are asset archives that contain resources such as textures, models, animations, sounds, particle systems, and configuration data for various game elements.
+
+## DPC File Versions
+
+This page only specifies DPC versions v1.220.50.07 to v1.381.67.09 inclusive.
 
 Previous versions of the DPC format are partially specified on the [XeNTaX Wiki](https://wiki.xentax.com/index.php/Asobo_Studio_DPC_DPS).
 
-In the future this page will contain a 010 Hex Editor Template file or similar format to describe the DPC file format specification. For the time being I have very little idea how the DPC files are formatted and so the included projects `dpc` and `dpcinfo` are being used to research the format.
+## DPC File Template
+
+In the future this page will contain a 010 Hex Editor Template file or similar format to describe the DPC file format specification.
+
+## Considerations For CRC32 And LZ
 
 All references in this specification to the CRC32 hashing function refer to the [custom crc32 implementation defined in the appendix](https://github.com/widberg/fmtk/wiki/Appendix#custom-crc32). Similarly, all references in this specification to the LZ compression algorithm refer to the [custom LZ implementation defined in the appendix](https://github.com/widberg/fmtk/wiki/Appendix#custom-lz-compression).
+
+## Unused And Unknowns
 
 Any variable with `unknown` in its name has an undetermined purpose. There may be information in the comment bellow it relating it to other variables or information about patterns observed in its value.
 
 Any variable with `unused` in its name is not used during the unpacking process. This limits the ability to determine what its value represents. There may be information in the comment bellow it relating it to other variables or information about patterns observed in its value. Think of these variables as unknowns that do not need to be known. Feel free to ignore them.
 
+## Research Tools
+
+For the time being I have very little idea how the DPC files are formatted so the included projects `dpc` and `dpcinfo` are being used to research the format.
+
+## Endianness
+
 All fields are little-endian unless specified otherwise.
+
+## Padding
 
 All top level structures (PrimaryHeader, Unit, Tail, and Resource) are padded with either 0x00 or 0xFF to a size that is a multiple of 2048. Units are padded with 0x00 and all other top level structures are padded with 0xFF. The functions to calculate the padded size of a section and the size of the padding are:
 
