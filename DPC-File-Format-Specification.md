@@ -148,7 +148,7 @@ struct PrimaryHeader
         // Only the first unitCount number of unit descriptions are populated with information
         // The remaining descriptions are filled with null bytes
     std::uint32_t tailUnknown0;
-        // Related to the size of the tail data
+        // tailUnknown0 << 12 is the size of some internal buffer
     std::uint32_t tailUnknown1;
         // Related to the size of the tail data
     std::uint32_t tailUnused0;
