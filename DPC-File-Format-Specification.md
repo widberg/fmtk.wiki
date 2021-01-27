@@ -112,7 +112,7 @@ struct PrimaryHeader
         // A heap allocated buffer of size resourceWorkingBufferCapacity is used to load resources to be operated on
         // This is effectively the padded size of the largest work object in the tail and resources
         // Must be a multiple of 2048
-        // Equals 0 when there is no tail or resources
+        // Equals 0 when there are no resources
     std::uint32_t paddedSize;
         // Sum of padded sizes specified in the unit descriptions
         // sizeof(PrimaryHeader) + paddedSize will be the starting address of the tail
