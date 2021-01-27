@@ -152,7 +152,7 @@ struct PrimaryHeader
         // Equals 0 when there is no tail
     std::uint32_t tailOffset;
         // tailOffset << 0xB is the offset from the beginning of the file to the beginning of the tail
-        // Always equals primaryHeader.paddedSize + sizeof(PrimaryHeader)
+        // Always equals primaryHeader.paddedSize + sizeof(PrimaryHeader) when there is a tail
         // Equals 0 when there is no tail
     std::uint32_t tailUnused0;
         // Unused
