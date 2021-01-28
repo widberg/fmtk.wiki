@@ -195,6 +195,7 @@ struct UnitDescriptor
     std::uint32_t unknown0;
         // Always divisible by 2048
         // Possibly related to size or offset in a file
+        // Added to values from the tail
     std::uint32_t crc32;
         // CRC32 hash of the unit name string
 };
