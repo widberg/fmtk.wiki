@@ -238,10 +238,42 @@ struct TailHeader
         // Could be related to the address of the first unit
     std::uint32_t unused2;
         // No idea
-    std::uint32_t initialCount;
-        // The number of std::uint32_t values in the array at the start of the tail data
-    std::uint32_t unused3;
-        // Always 0
+};
+```
+
+# Tail std::uint32_t Pascal Array
+
+```cpp
+struct TailU32PascalArray
+{
+    std::uint32_t count;
+        // The number of values in the array
+    std::uint32_t data[count];
+        // The array
+};
+```
+# Tail Unknown Struct
+
+```cpp
+struct TailUnknownStruct
+{
+    std::uint32_t unknown0;
+    std::uint32_t unknown1;
+    std::uint32_t unknown2;
+    std::uint32_t unknown3;
+    std::uint8_t padding[12]; // 0xFF
+};
+```
+
+# Tail Unknown Struct Pascal Array
+
+```cpp
+struct TailUnknownStructPascalArray
+{
+    std::uint32_t count;
+        // The number of values in the array
+    TailUnknownStruct data[count];
+        // The array
 };
 ```
 
