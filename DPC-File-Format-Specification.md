@@ -28,6 +28,10 @@ Any variable with `unknown` in its name has an undetermined purpose. There may b
 
 Any variable with `unused` in its name is not used during the unpacking process. This limits the ability to determine what its value represents. There may be information in the comment bellow it relating it to other variables or information about patterns observed in its value. Think of these variables as unknowns that do not need to be known. Feel free to ignore them. Some variables without `unused` in the name are not used in the unpacking process but their purpose is known so they have a descriptive name.
 
+## What Is A Pascal Array?
+
+A Pascal array is any contiguous array of data prefixed by its length. This terminology is a generalization of the commonly used Pascal string which serves an identical function although limits itself to arrays of characters. By prefixing the array with its length the application reading the file may allocate sufficient space for the array before reading it from the file making it more efficient than scanning for a sentinel and seeking back to the beginning of the data after calculating the length of the array using the difference in file pointers from the beginning and end of the array.
+
 ## Research Tools
 
 For the time being I have very little idea how the DPC files are formatted so the included projects `dpc` and `dpcinfo` are being used to research the format.
