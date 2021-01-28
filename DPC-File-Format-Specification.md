@@ -69,9 +69,13 @@ struct DPCFile
     struct Tail
     {
         TailHeader tailHeader;
-        TailU32PascalArray unknown0[/* ??? */];
-        TailUnknownStrcuturePascalArray unknown1;
-        std::uint8_t padding[/* padding */];
+        TailU32PascalArray unknown0;
+        TailU32PascalArray unknown1;
+        TailU32PascalArray unknown2;
+        TailU32PascalArray unknown3;
+        TailU32PascalArray unknown4;
+        TailUnknownStrcuturePascalArray unknown5;
+        std::uint8_t padding[tailPaddedSize - sizeof(/* other fields */)];
     } tail;
     struct Resource
     {
