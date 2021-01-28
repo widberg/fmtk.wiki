@@ -75,6 +75,7 @@ struct DPCFile
         TailU32PascalArray unknown3;
         TailU32PascalArray unknown4;
         TailUnknownStrcuturePascalArray unknown5;
+            // unknown[1-5] are all the same length which could indicate a SOA structure
         std::uint8_t padding[tailPaddedSize - sizeof(/* other fields */)];
     } tail;
     struct Resource
