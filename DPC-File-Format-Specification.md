@@ -236,10 +236,11 @@ struct TailHeader
         // Always 2048
         // Could be related to the address of the first unit
     std::uint32_t unused2;
+        // No idea
     std::uint32_t initialCount;
         // The number of std::uint32_t values in the array at the start of the tail data
-    std::uint32_t unknown2;
-        // No idea
+    std::uint32_t unused3;
+        // Always 0
 };
 ```
 
