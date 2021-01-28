@@ -75,6 +75,7 @@ struct DPCFile
         TailHeader tailHeader;
         TailU32PascalArray unknown0;
         TailU32PascalArray crc32s;
+            // Array of the CRC32 values of the resource name strings
         TailU32PascalArray unknown2;
         TailU32PascalArray unknown3;
         TailU32PascalArray unknown4;
