@@ -229,14 +229,19 @@ The last unit contains references to resources located after the tail in cases w
 ```cpp
 struct TailHeader
 {
-    std::uint32_t unknown0;
+    std::uint32_t manifestWorkingBufferCapacity;
+        // Used as the capacity of an internal byte vector
+        // A heap allocated buffer of size manifestWorkingBufferCapacity is used to load resources to be operated on
+        // This is effectively the padded size of the largest work object in the manifest
         // Always 524288
-        // Always divisible by 2048
-        // Possibly related to size or offset in a file
-    std::uint32_t alignment;
+        // Must be a multiple of 2048
+    std::uint32_t manifestOffset;
+        // Offset from the beginning of the file to the beginning of the unit containing the manifest
         // Always 2048
     std::uint32_t unknown1;
         // No idea
+    std::uint32_t initialCount;
+        // The number of std::uint32_t values in the array at the start of the tail data
     std::uint32_t unknown2;
         // No idea
 };
