@@ -70,12 +70,14 @@ struct DPCFile
     {
         TailHeader tailHeader;
         TailU32PascalArray unknown0;
-        TailU32PascalArray unknown1;
+        TailU32PascalArray crc32s;
         TailU32PascalArray unknown2;
         TailU32PascalArray unknown3;
         TailU32PascalArray unknown4;
         TailUnknownStrcuturePascalArray unknown5;
             // unknown[1-5] are all the same length which could indicate a SOA structure
+        TailUnknownStrcuture terminal;
+            // The value fields are always 0
         std::uint8_t padding[tailPaddedSize - sizeof(/* other fields */)];
     } tail;
     struct Resource
