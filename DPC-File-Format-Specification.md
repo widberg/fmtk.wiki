@@ -277,6 +277,7 @@ struct TailUnknownStruct
     std::uint32_t unknown0;
     std::uint32_t unknown1;
     std::uint32_t unknown2;
+        // Corresponds to an index of unknown0 in tail
     std::uint32_t unknown3;
     std::uint8_t padding[12]; // 0xFF
 };
