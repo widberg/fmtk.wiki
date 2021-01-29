@@ -218,6 +218,24 @@ struct UnitDescriptor
 };
 ```
 
+# Unit Type 253
+
+```cpp
+struct UnitType253
+{
+    struct
+    {
+        std::uint32_t dataSize;
+        std::uint32_t unknown0;
+        std::uint32_t unknown1;
+        std::uint32_t unknown2;
+        std::uint32_t crc32;
+        std::uint32_t crc32Unknown0;
+        std::uint8_t data[dataSize];
+    } items[subUnits];
+};
+```
+
 # Unit Header
 
 ```cpp
