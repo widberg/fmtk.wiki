@@ -74,11 +74,15 @@ struct DPCFile
     {
         TailHeader tailHeader;
         TailU32PascalArray unknown0;
+            // Not unique from 0 to count-1
         TailU32PascalArray crc32s;
             // Array of the CRC32 values of the resource name strings
         TailU32PascalArray unknown2;
+            // Not unique from 1 to ???
         TailU32PascalArray unknown3;
+            // Not unique from 1 to ???
         TailU32PascalArray unknown4;
+            // Each value is unique between 1 and count inclusive
         TailUnknownStrcuturePascalArray unknown5;
             // unknown[1-5] are all the same length which could indicate a SOA structure
         TailUnknownStrcuture terminal;
