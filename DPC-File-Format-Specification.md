@@ -315,6 +315,17 @@ struct TailUnknownStructPascalArray
 };
 ```
 
+# Resource
+
+```cpp
+struct Resource
+{
+    ResourceHeader resourceHeader;
+    std::uint8_t data[dataSize];
+    std::uint8_t padding[calculatePaddingSize(sizeof(ResourceHeader ) + dataSize)];
+};
+```
+
 # Resource Header
 
 ```cpp
