@@ -62,12 +62,7 @@ std::uint32_t calculatePaddingSize(std::uint32_t unpaddedSize)
 struct DPCFile
 {
     PrimaryHeader primaryHeader;
-    struct Unit
-    {
-        UnitHeader unitHeader;
-        std::uint8_t data[dataSize - sizeof(UnitHeader)];
-        std::uint8_t padding[paddedSize - dataSize];
-    } units[unitCount];
+    Unit units[unitCount];
 // The following fields do not exist in every file
 // A tail exists if and only if there is at least one resource bellow it
     struct Tail
