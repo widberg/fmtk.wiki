@@ -74,6 +74,7 @@ struct DPCFile
     {
         TailHeader tailHeader;
         TailU32PascalArray unknown0;
+            // Index in crc32s of the CRC32 hash of the resource at the current index
             // Not unique from 0 to count-1
             // Same size as resource array
         TailU32PascalArray crc32s;
