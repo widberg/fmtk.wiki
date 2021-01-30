@@ -203,7 +203,7 @@ struct UnitDescriptor
         //   * 249
         //   * 252
         //   * 253
-    std::uint32_t subUnits;
+    std::uint32_t subUnitCount;
         // Possibly number of sub units or resources in the unit
     std::uint32_t paddedSize;
         // Size of the unit data including padding
@@ -218,39 +218,36 @@ struct UnitDescriptor
 };
 ```
 
-# Unit Type 253
+# Unit
 
 ```cpp
-struct UnitType253
+struct Unit
 {
-    struct
-    {
-        std::uint32_t dataSize;
-        std::uint32_t unknown0;
-        std::uint32_t unknown1;
-        std::uint32_t unknown2;
-        std::uint32_t crc32;
-        std::uint32_t crc32Unknown0;
-        std::uint8_t data[dataSize];
-    } items[subUnits];
+    SubUnit subUnits[subUnitCount];
 };
 ```
 
-# Unit Header
+# SubUnit
 
 ```cpp
-struct UnitHeader
+struct SubUnit
 {
+    SubUnitHeader subUnitHeader;
+    std::uint8_t data[dataSize];
+};
+```
+
+# SubUnit Header
+
+```cpp
+struct SubUnitHeader
+{
+    std::uint32_t dataSize;
     std::uint32_t unknown0;
     std::uint32_t unknown1;
     std::uint32_t unknown2;
-    std::uint32_t unknown3;
-    std::uint32_t unknown4;
     std::uint32_t crc32;
-        // CRC32 hash of the unit name string
     std::uint32_t crc32Unknown0;
-        // Related to crc32
-        // Sometimes equivalent to crc32
 };
 ```
 
