@@ -78,8 +78,8 @@ struct DPCFile
             // Same size as resource array
         TailU32PascalArray crc32s;
             // Array of the CRC32 values of the resource name strings
-        TailU32PascalArray unknown2;
-            // Not unique from 1 to ???
+        TailU32PascalArray referenceCounts;
+            // Number of times the CRC32 hash at the same index in crc32s is referenced in the resources section
         TailU32PascalArray unknown3;
             // Not unique from 1 to ???
         TailU32PascalArray unknown4;
