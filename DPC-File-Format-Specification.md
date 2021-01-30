@@ -81,8 +81,8 @@ struct DPCFile
             // Array of the CRC32 values of the resource name strings
         TailU32PascalArray referenceCounts;
             // Number of times the CRC32 hash at the same index in crc32s is referenced in the resources section
-        TailU32PascalArray unknown3;
-            // unknown3 << 0xB is the size of some heap allocated buffer
+        TailU32PascalArray resourcePaddedSize;
+            // resourcePaddedSize << 0xB is the padded size of the resource
         TailU32PascalArray unknown4;
             // Each value is unique between 1 and count inclusive
         TailUnknownStrcuturePascalArray unknown5;
