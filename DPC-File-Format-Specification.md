@@ -243,11 +243,14 @@ struct SubUnit
 struct SubUnitHeader
 {
     std::uint32_t dataSize;
+        // Size of the data following the header
     std::uint32_t unknown0;
     std::uint32_t unknown1;
     std::uint32_t unknown2;
-    std::uint32_t crc32;
-    std::uint32_t crc32Unknown0;
+    std::uint32_t classCRC32;
+        // CRC32 hash of the class name
+    std::uint32_t nameCRC3232;
+        // CRC32 hash of the subUnit name
 };
 ```
 
