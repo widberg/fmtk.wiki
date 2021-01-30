@@ -82,7 +82,7 @@ struct DPCFile
         TailU32PascalArray referenceCounts;
             // Number of times the CRC32 hash at the same index in crc32s is referenced in the resources section
         TailU32PascalArray unknown3;
-            // Not unique from 1 to ???
+            // unknown3 << 0xB is the size of some heap allocated buffer
         TailU32PascalArray unknown4;
             // Each value is unique between 1 and count inclusive
         TailUnknownStrcuturePascalArray unknown5;
