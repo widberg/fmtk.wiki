@@ -75,6 +75,7 @@ struct DPCFile
         TailHeader tailHeader;
         TailU32PascalArray unknown0;
             // Not unique from 0 to count-1
+            // Same size as resource array
         TailU32PascalArray crc32s;
             // Array of the CRC32 values of the resource name strings
         TailU32PascalArray unknown2;
