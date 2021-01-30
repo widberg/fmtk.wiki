@@ -91,12 +91,7 @@ struct DPCFile
             // The value fields are always 0
         std::uint8_t padding[tailPaddedSize - sizeof(/* other fields */)];
     } tail;
-    struct Resource
-    {
-        ResourceHeader resourceHeader;
-        std::uint8_t data[dataSize];
-        std::uint8_t padding[calculatePaddingSize(sizeof(ResourceHeader) + sizeof(data))];
-    } resources[tail.unknown0.count];
+    Resource resources[tail.unknown0.count];
 };
 ```
 
