@@ -225,7 +225,40 @@ struct UnitDescriptor
 ```cpp
 struct Unit
 {
-    Resource resources[resourceCount];
+    UnitResource unitResources[resourceCount];
+};
+```
+
+# Unit Resource
+
+```cpp
+struct UnitResource
+{
+    UnitResourceHeader resourceHeader;
+    std::uint8_t data[dataSize];
+};
+```
+
+# Unit Resource Header
+
+```cpp
+struct UnitResourceHeader
+{
+    std::uint32_t dataSize;
+        // Size of the resource in the file excluding padding
+    std::uint32_t unknown0;
+        // No idea
+    std::uint32_t decompressedSize;
+        // Possibly the size of the resource data after decompression
+    std::uint32_t compressedSize;
+        // Size of the compressed data
+        // Equal to dataSize when data is LZ compressed
+        // Equal to 0 when data is not LZ compressed
+    std::uint32_t classCRC32;
+        // CRC32 value of the class name
+        // See the appendix CRC32 Reverse Lookup table
+    std::uint32_t crc32;
+        // CRC32 hash of the resource name string
 };
 ```
 
