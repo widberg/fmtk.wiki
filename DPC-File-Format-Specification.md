@@ -205,8 +205,8 @@ struct UnitDescriptor
         //   * 249
         //   * 252
         //   * 253
-    std::uint32_t subUnitCount;
-        // Possibly number of sub units or resources in the unit
+    std::uint32_t resourceCount;
+        // Rumber of resources in the resource array
     std::uint32_t paddedSize;
         // Size of the unit data including padding
     std::uint32_t dataSize;
@@ -225,43 +225,9 @@ struct UnitDescriptor
 ```cpp
 struct Unit
 {
-    SubUnit subUnits[subUnitCount];
+    Resource resources[resourceCount];
 };
 ```
-
-# SubUnit
-
-```cpp
-struct SubUnit
-{
-    SubUnitHeader subUnitHeader;
-    std::uint8_t data[dataSize];
-};
-```
-
-# SubUnit Header
-
-```cpp
-struct SubUnitHeader
-{
-    std::uint32_t dataSize;
-        // Size of the data following the header
-    std::uint32_t unknown0;
-    std::uint32_t unknown1;
-    std::uint32_t unknown2;
-    std::uint32_t classCRC32;
-        // CRC32 hash of the class name
-        // See the CRC32 Reverse Lookup table in the appendix
-    std::uint32_t nameCRC3232;
-        // CRC32 hash of the subUnit name
-};
-```
-
-Units can contain resources. The FONTES.DPC file has the atlas in the first unit and does not have a tail/resource section.
-
-The first unit contains crc32 hashes of strings used in Load* commands in the boot tsc scripts.
-
-The last unit contains references to resources located after the tail in cases where the tail exists.
 
 # Tail Header
 
