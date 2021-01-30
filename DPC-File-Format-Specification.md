@@ -91,7 +91,7 @@ struct DPCFile
             // The value fields are always 0
         std::uint8_t padding[tailPaddedSize - sizeof(/* other fields */)];
     } tail;
-    Resource resources[tail.unknown0.count];
+    Resource resources[tail.resourcesCRC32s.count];
 };
 ```
 
