@@ -95,7 +95,7 @@ struct DPCFile
         ResourceHeader resourceHeader;
         std::uint8_t data[dataSize];
         std::uint8_t padding[calculatePaddingSize(sizeof(ResourceHeader) + sizeof(data))];
-    } resources[];
+    } resources[tail.unknown0.count];
 };
 ```
 
