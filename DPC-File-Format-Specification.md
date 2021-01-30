@@ -290,6 +290,7 @@ struct TailUnknownStruct
         // Corresponds to an index of unknown0 in tail
     std::uint32_t unknown3;
     std::uint8_t padding[12]; // 0xFF
+        // This padding is overwritten at runtime by values loaded from other parts of the file
 };
 ```
 
