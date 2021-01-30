@@ -249,6 +249,7 @@ struct SubUnitHeader
     std::uint32_t unknown2;
     std::uint32_t classCRC32;
         // CRC32 hash of the class name
+        // See the CRC32 Reverse Lookup table in the appendix
     std::uint32_t nameCRC3232;
         // CRC32 hash of the subUnit name
 };
