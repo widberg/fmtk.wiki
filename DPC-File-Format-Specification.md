@@ -156,6 +156,8 @@ struct PrimaryHeader
         // Array of UnitDescriptions
         // Only the first unitCount number of unit descriptions are populated with information
         // The remaining descriptions are filled with null bytes
+    std::uint32_t zero;
+        // Always 0
     std::uint32_t tailPaddedSize;
         // tailPaddedSize << 0xB is the size of the tail
         // Equals 0 when there is no tail
