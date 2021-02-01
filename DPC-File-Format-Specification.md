@@ -185,6 +185,7 @@ struct UnitDescriptor
     std::uint32_t dataSize;
         // Size of the unit data excluding padding
     std::uint32_t unknown0;
+        // Offset from the beginning of some internal array of 16 byte structs
         // Always divisible by 2048
         // Possibly related to size or offset in a file
         // Added to values from the tail
