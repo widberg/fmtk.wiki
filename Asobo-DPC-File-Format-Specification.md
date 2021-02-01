@@ -248,17 +248,17 @@ struct Tail
         // Index in crc32s of the CRC32 hash of the resource at the current index
         // Not unique from 0 to count-1
         // Same size as resource array
-    TailU32PascalArray crc32s;
+    PascalArray<std::uint32_t> crc32s;
         // Array of the CRC32 values of the resource name strings
-    TailU32PascalArray referenceCounts;
+    PascalArray<std::uint32_t> referenceCounts;
         // Number of times the CRC32 hash at the same index in crc32s is referenced in the resources section
-    TailU32PascalArray resourcePaddedSize;
+    PascalArray<std::uint32_t> resourcePaddedSize;
         // resourcePaddedSize << 0xB is the padded size of the resource
-    TailU32PascalArray unknown4;
+    PascalArray<std::uint32_t> unknown4;
         // Each value is unique between 1 and count inclusive
         // Values of 0 are skipped in processing
         // 1 is subtracted from the value and used as an index in unknown5
-    TailUnknownStrcuturePascalArray unknown5;
+    PascalArray<TailUnknownStrcuture> unknown5;
         // Values are loaded into these structs at runtime
 
         // unknown[1-5] are all the same length which could indicate a SOA structure
@@ -285,14 +285,14 @@ struct TailHeader
 };
 ```
 
-# Tail std::uint32_t Pascal Array
+# Pascal Array
 
 ```cpp
-struct TailU32PascalArray
+struct PascalArray<T>
 {
     std::uint32_t count;
         // The number of values in the array
-    std::uint32_t data[count];
+    T data[count];
         // The array
 };
 ```
@@ -315,18 +315,6 @@ struct TailUnknownStruct
     std::uin32_t placeholder2;
         // Always 0xFFFFFFFF
         // Overwritten at runtime by a value loaded from another part of the file
-};
-```
-
-# Tail Unknown Struct Pascal Array
-
-```cpp
-struct TailUnknownStructPascalArray
-{
-    std::uint32_t count;
-        // The number of values in the array
-    TailUnknownStruct data[count];
-        // The array
 };
 ```
 
