@@ -65,32 +65,7 @@ struct DPCFile
     Unit units[unitCount];
 // The following fields do not exist in every file
 // A tail exists if and only if there is at least one resource bellow it
-    struct Tail
-    {
-        TailHeader tailHeader;
-        TailU32PascalArray resourcesCRC32s;
-            // Index in crc32s of the CRC32 hash of the resource at the current index
-            // Not unique from 0 to count-1
-            // Same size as resource array
-        TailU32PascalArray crc32s;
-            // Array of the CRC32 values of the resource name strings
-        TailU32PascalArray referenceCounts;
-            // Number of times the CRC32 hash at the same index in crc32s is referenced in the resources section
-        TailU32PascalArray resourcePaddedSize;
-            // resourcePaddedSize << 0xB is the padded size of the resource
-        TailU32PascalArray unknown4;
-            // Each value is unique between 1 and count inclusive
-            // Values of 0 are skipped in processing
-            // 1 is subtracted from the value and used as an index in unknown5
-        TailUnknownStrcuturePascalArray unknown5;
-            // Values are loaded into these structs at runtime
-
-            // unknown[1-5] are all the same length which could indicate a SOA structure
-            // The size of unknown[1-5] is the count of unique crc32s in the resources section
-        TailUnknownStrcuture terminal;
-            // The value fields are always 0
-        std::uint8_t padding[tailPaddedSize - sizeof(/* other fields */)];
-    } tail;
+    Tail tail;
     Resource resources[tail.resourcesCRC32s.count];
 };
 ```
@@ -256,6 +231,37 @@ struct UnitResourceHeader
         // See the appendix CRC32 Reverse Lookup table
     std::uint32_t crc32;
         // CRC32 hash of the resource name string
+};
+```
+
+# Tail
+
+```cpp
+struct Tail
+{
+    TailHeader tailHeader;
+    TailU32PascalArray resourcesCRC32s;
+        // Index in crc32s of the CRC32 hash of the resource at the current index
+        // Not unique from 0 to count-1
+        // Same size as resource array
+    TailU32PascalArray crc32s;
+        // Array of the CRC32 values of the resource name strings
+    TailU32PascalArray referenceCounts;
+        // Number of times the CRC32 hash at the same index in crc32s is referenced in the resources section
+    TailU32PascalArray resourcePaddedSize;
+        // resourcePaddedSize << 0xB is the padded size of the resource
+    TailU32PascalArray unknown4;
+        // Each value is unique between 1 and count inclusive
+        // Values of 0 are skipped in processing
+        // 1 is subtracted from the value and used as an index in unknown5
+    TailUnknownStrcuturePascalArray unknown5;
+        // Values are loaded into these structs at runtime
+
+        // unknown[1-5] are all the same length which could indicate a SOA structure
+        // The size of unknown[1-5] is the count of unique crc32s in the resources section
+    TailUnknownStrcuture terminal;
+        // The value fields are always 0
+    std::uint8_t padding[tailPaddedSize - sizeof(/* other fields */)];
 };
 ```
 
