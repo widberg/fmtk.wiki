@@ -82,6 +82,7 @@ struct DPCFile
             // Each value is unique between 1 and count inclusive
         TailUnknownStrcuturePascalArray unknown5;
             // unknown[1-5] are all the same length which could indicate a SOA structure
+            // The size of unknown[1-5] is the count of unique crc32s in the resources section
         TailUnknownStrcuture terminal;
             // The value fields are always 0
         std::uint8_t padding[tailPaddedSize - sizeof(/* other fields */)];
