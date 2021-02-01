@@ -188,7 +188,7 @@ struct UnitDescriptor
         // Possibly related to size or offset in a file
         // Added to values from the tail
     std::uint32_t crc32;
-        // CRC32 hash of the unit name string
+        // CRC32 hash of the name of the first resource in the unit
 };
 ```
 
