@@ -291,8 +291,15 @@ struct TailUnknownStruct
     std::uint32_t unknown2;
         // Corresponds to an index of unknown0 in tail
     std::uint32_t unknown3;
-    std::uint8_t padding[12]; // 0xFF
-        // This padding is overwritten at runtime by values loaded from other parts of the file
+    std::uin32_t placeholder0;
+        // Always 0xFFFFFFFF
+        // Overwritten at runtime by a value loaded from another part of the file
+    std::uin32_t placeholder1;
+        // Always 0xFFFFFFFF
+        // Overwritten at runtime by a value loaded from another part of the file
+    std::uin32_t placeholder2;
+        // Always 0xFFFFFFFF
+        // Overwritten at runtime by a value loaded from another part of the file
 };
 ```
 
