@@ -169,6 +169,7 @@ struct PrimaryHeader
 struct UnitDescriptor
 {
     std::uint32_t unitType;
+        // Unused
         // Values used in FUEL:
         //   * 0
         //   * 144
