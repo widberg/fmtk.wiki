@@ -80,7 +80,10 @@ struct DPCFile
             // resourcePaddedSize << 0xB is the padded size of the resource
         TailU32PascalArray unknown4;
             // Each value is unique between 1 and count inclusive
+            // Related to the loading of the unknown5 array
         TailUnknownStrcuturePascalArray unknown5;
+            // Values are loaded into these structs at runtime
+
             // unknown[1-5] are all the same length which could indicate a SOA structure
             // The size of unknown[1-5] is the count of unique crc32s in the resources section
         TailUnknownStrcuture terminal;
