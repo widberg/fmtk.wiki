@@ -80,7 +80,8 @@ struct DPCFile
             // resourcePaddedSize << 0xB is the padded size of the resource
         TailU32PascalArray unknown4;
             // Each value is unique between 1 and count inclusive
-            // Related to the loading of the unknown5 array
+            // Values of 0 are skipped in processing
+            // 1 is subtracted from the value and used as an index in unknown5
         TailUnknownStrcuturePascalArray unknown5;
             // Values are loaded into these structs at runtime
 
