@@ -5,5 +5,3 @@ Welcome to the FMTK wiki!
 [Commands](https://github.com/widberg/fmtk/wiki/Commands)
 
 [DPC File Format Specification](https://github.com/widberg/fmtk/wiki/DPC-File-Format-Specification)
-
-[Appendix](https://github.com/widberg/fmtk/wiki/Appendix)
