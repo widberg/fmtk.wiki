@@ -333,7 +333,7 @@ struct Resource
 {
     ResourceHeader resourceHeader;
     std::uint8_t data[dataSize];
-    std::uint8_t padding[calculatePaddingSize(sizeof(ResourceHeader ) + dataSize)];
+    std::uint8_t padding[calculatePaddingSize(sizeof(ResourceHeader) + dataSize)];
 };
 ```
 
@@ -359,6 +359,18 @@ struct ResourceHeader
         // CRC32 hash of the resource name string
 };
 ```
+
+# Classes
+
+There are many classes referenced by classCRC32 values. Some of them are specified bellow.
+
+## Mesh_Z
+
+## MeshData_Z
+
+## Node_Z
+
+## Bitmap_Z
 
 # Resource Formats
 
