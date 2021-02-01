@@ -184,11 +184,13 @@ struct UnitDescriptor
         // Size of the unit data including padding
     std::uint32_t dataSize;
         // Size of the unit data excluding padding
-    std::uint32_t unknown0;
-        // Offset from the beginning of some internal array of 16 byte structs
+    std::uint32_t workingBufferOffset;
+        // Offset from the beginning of the working buffer to the space this unit owns
         // Always divisible by 2048
-        // Possibly related to size or offset in a file
-        // Added to values from the tail
+        // More research is needed to determine the process of calculating this value
+        // Most likely the sum of the sizes of previous units space
+        // Size of space is a function of the unit size and resources referenced in the unit from the tail
+        // A max function is probably used to determine how big it needs to be for the biggest working object
     std::uint32_t crc32;
         // CRC32 hash of the name of the first resource in the unit
 };
