@@ -1,5 +1,3 @@
-# Custom CRC32 Reverse Lookup
-
 ```cpp
 std::unordered_map<std::uint32_t, std::string> crc32_reverse_lookup = {
 	{ 0, "" },
