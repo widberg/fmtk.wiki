@@ -210,22 +210,23 @@ struct Unit
 ```cpp
 struct UnitResource
 {
-    UnitResourceHeader resourceHeader;
+    ResourceHeader resourceHeader;
     std::uint8_t data[dataSize];
 };
 ```
 
-# Unit Resource Header
+# Resource Header
 
 ```cpp
-struct UnitResourceHeader
+struct ResourceHeader
 {
     std::uint32_t dataSize;
         // Size of the resource in the file excluding padding
-    std::uint32_t unknown0;
-        // No idea
+    std::uint32_t compressedOffset;
+        // Offset from the beginning of the data to the beginning of the compressed data
+        // Always 0 in non-unit resources
     std::uint32_t decompressedSize;
-        // Possibly the size of the resource data after decompression
+        // Size of the resource data after decompression
     std::uint32_t compressedSize;
         // Size of the compressed data
         // Equal to dataSize when data is LZ compressed
@@ -326,29 +327,6 @@ struct Resource
     ResourceHeader resourceHeader;
     std::uint8_t data[dataSize];
     std::uint8_t padding[calculatePaddingSize(sizeof(ResourceHeader) + dataSize)];
-};
-```
-
-# Resource Header
-
-```cpp
-struct ResourceHeader
-{
-    std::uint32_t dataSize;
-        // Size of the resource in the file excluding padding
-    std::uint32_t unknown0;
-        // No idea
-    std::uint32_t decompressedSize;
-        // Possibly the size of the resource data after decompression
-    std::uint32_t compressedSize;
-        // Size of the compressed data
-        // Equal to dataSize when data is LZ compressed
-        // Equal to 0 when data is not LZ compressed
-    std::uint32_t classCRC32;
-        // CRC32 value of the class name
-        // See the appendix CRC32 Reverse Lookup table
-    std::uint32_t crc32;
-        // CRC32 hash of the resource name string
 };
 ```
 
