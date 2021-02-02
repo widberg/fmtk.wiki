@@ -138,6 +138,7 @@ struct PrimaryHeader
         // The remaining descriptions are filled with null bytes
     std::uint32_t zero;
         // Always 0
+        // Used to pad the next field to a multiple of 16
     std::uint32_t relationalTablePaddedSize;
         // relationalTablePaddedSize << 0xB is the size of the relational table
         // Equals 0 when there is no relational table
