@@ -42,7 +42,7 @@ All fields are little-endian unless specified otherwise.
 
 ## Padding
 
-All top level structures (PrimaryHeader, Unit, Tail, and Resource) are padded with either 0x00 or 0xFF to a size that is a multiple of 2048. Units are padded with 0x00 and all other top level structures are padded with 0xFF. The functions to calculate the padded size of a section and the size of the padding are:
+All top level structures (PrimaryHeader, Unit, Relational Table, and Resource) are padded with either 0x00 or 0xFF to a size that is a multiple of 2048. Units are padded with 0x00 and all other top level structures are padded with 0xFF. The functions to calculate the padded size of a section and the size of the padding are:
 
 ```cpp
 std::uint32_t calculatePaddedSize(std::uint32_t unpaddedSize)
@@ -64,9 +64,9 @@ struct DPCFile
     PrimaryHeader primaryHeader;
     Unit units[unitCount];
 // The following fields do not exist in every file
-// A tail exists if and only if there is at least one resource bellow it
-    Tail tail;
-    Resource resources[tail.resourcesCRC32s.count];
+// A relational table exists if and only if there is at least one resource bellow it
+    RelationalTable relationalTable;
+    Resource resources[relationalTable.resourcesCRC32s.count];
 };
 ```
 
@@ -99,12 +99,12 @@ struct PrimaryHeader
     std::uint32_t resourceWorkingBufferCapacity;
         // Used as the capacity of an internal byte vector for BigFileLoader_Z
         // A heap allocated buffer of size resourceWorkingBufferCapacity is used to load resources to be operated on
-        // This is effectively the padded size of the largest work object in the tail and resources
+        // This is effectively the padded size of the largest work object in the relational table and resources
         // Must be a multiple of 2048
         // Equals 0 when there are no resources
     std::uint32_t paddedSize;
         // Sum of padded sizes specified in the unit descriptions
-        // sizeof(PrimaryHeader) + paddedSize will be the starting address of the tail
+        // sizeof(PrimaryHeader) + paddedSize will be the starting address of the relational table
     std::uint32_t versionPatch;
         // Corresponds to the patch version in the version string
         // versionPatch values and the corresponding versionString values:
@@ -138,19 +138,19 @@ struct PrimaryHeader
         // The remaining descriptions are filled with null bytes
     std::uint32_t zero;
         // Always 0
-    std::uint32_t tailPaddedSize;
-        // tailPaddedSize << 0xB is the size of the tail
-        // Equals 0 when there is no tail
-    std::uint32_t tailOffset;
-        // tailOffset << 0xB is the offset from the beginning of the file to the beginning of the tail
-        // Always equals primaryHeader.paddedSize + sizeof(PrimaryHeader) when there is a tail
-        // Equals 0 when there is no tail
-    std::uint32_t tailUnused0;
-        // Always equals tailUnused1
-    std::uint32_t tailUnused1;
-        // Always equals tailUnused0
-    std::uint32_t tailUnused2;
-        // If this value is larger than some unknown existing value some unknown internal buffer is resized to tailUnused2 << 12 bytes
+    std::uint32_t relationalTablePaddedSize;
+        // relationalTablePaddedSize << 0xB is the size of the relational table
+        // Equals 0 when there is no relational table
+    std::uint32_t relationalTableOffset;
+        // relationalTableOffset << 0xB is the offset from the beginning of the file to the beginning of the relational table
+        // Always equals primaryHeader.paddedSize + sizeof(PrimaryHeader) when there is a relational table
+        // Equals 0 when there is no relational table
+    std::uint32_t relationalTableUnused0;
+        // Always equals relationalTableUnused1
+    std::uint32_t relationalTableUnused1;
+        // Always equals relationalTableUnused0
+    std::uint32_t relationalTableUnused2;
+        // If this value is larger than some unknown existing value some unknown internal buffer is resized to relationalTableUnused2 << 12 bytes
         // The internal buffer is never used
     std::uint32_t incrediBuilderUnused0;
     std::uint32_t incrediBuilderUnused1;
@@ -189,7 +189,7 @@ struct UnitDescriptor
         // Always divisible by 2048
         // More research is needed to determine the process of calculating this value
         // Most likely the sum of the sizes of previous units space
-        // Size of space is a function of the unit size and resources referenced in the unit from the tail
+        // Size of space is a function of the unit size and resources referenced in the unit from the relational table
         // A max function is probably used to determine how big it needs to be for the biggest working object
     std::uint32_t crc32;
         // CRC32 hash of the name of the first resource in the unit
@@ -238,13 +238,13 @@ struct UnitResourceHeader
 };
 ```
 
-# Tail
+# RelationalTable
 
 ```cpp
-struct Tail
+struct RelationalTable
 {
-    TailHeader tailHeader;
-    TailU32PascalArray resourcesCRC32s;
+    RelationalTableHeader relationalTableHeader;
+    PascalArray<std::uint32_t> resourcesCRC32s;
         // Index in crc32s of the CRC32 hash of the resource at the current index
         // Not unique from 0 to count-1
         // Same size as resource array
@@ -258,21 +258,21 @@ struct Tail
         // Each value is unique between 1 and count inclusive
         // Values of 0 are skipped in processing
         // 1 is subtracted from the value and used as an index in unknown5
-    PascalArray<TailUnknownStrcuture> unknown5;
+    PascalArray<RelationalTableUnknownStrcuture> unknown5;
         // Values are loaded into these structs at runtime
 
         // unknown[1-5] are all the same length which could indicate a SOA structure
         // The size of unknown[1-5] is the count of unique crc32s in the resources section
-    TailUnknownStrcuture terminal;
+    RelationalTableUnknownStrcuture terminal;
         // The value fields are always 0
-    std::uint8_t padding[tailPaddedSize - sizeof(/* other fields */)];
+    std::uint8_t padding[relationalTablePaddedSize - sizeof(/* other fields */)];
 };
 ```
 
-# Tail Header
+# Relational Table Header
 
 ```cpp
-struct TailHeader
+struct RelationalTableHeader
 {
     std::uint32_t unused0;
         // Always 524288
@@ -296,15 +296,15 @@ struct PascalArray<T>
         // The array
 };
 ```
-# Tail Unknown Struct
+# Relational Table Unknown Struct
 
 ```cpp
-struct TailUnknownStruct
+struct RelationalTableUnknownStruct
 {
     std::uint32_t unknown0;
     std::uint32_t unknown1;
     std::uint32_t unknown2;
-        // Corresponds to an index of unknown0 in tail
+        // Corresponds to an index of unknown0 in relational table
     std::uint32_t unknown3;
     std::uin32_t placeholder0;
         // Always 0xFFFFFFFF
