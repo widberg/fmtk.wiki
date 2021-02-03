@@ -223,13 +223,15 @@ struct ResourceHeader
 {
     std::uint32_t dataSize;
         // Size of the resource in the file excluding padding
-    std::uint32_t compressedOffset;
-        // Offset from the beginning of the data to the beginning of the compressed data
+    std::uint32_t classObjectSize;
+        // Size of the class object data from the beginning of the data
+        // Offset from the beginning of the data to the beginning of the resource data
         // Always 0 in non-unit resources
     std::uint32_t decompressedSize;
         // Size of the resource data after decompression
+        // Equal to 0 when resource data is stored in the resource section
     std::uint32_t compressedSize;
-        // Size of the compressed data
+        // Size of the compressed resource data
         // Equal to dataSize when data is LZ compressed
         // Equal to 0 when data is not LZ compressed
     std::uint32_t classCRC32;
