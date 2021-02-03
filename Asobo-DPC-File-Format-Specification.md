@@ -167,7 +167,7 @@ struct PrimaryHeader
 # Unit Description
 
 ```cpp
-struct UnitDescriptor
+struct UnitDescription
 {
     std::uint32_t unitType;
         // Unused
