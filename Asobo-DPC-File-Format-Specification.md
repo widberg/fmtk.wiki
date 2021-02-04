@@ -203,6 +203,7 @@ struct UnitDescription
 struct Unit
 {
     UnitResource unitResources[resourceCount];
+    std::uint8_t padding[paddedSize - dataSize];
 };
 ```
 
