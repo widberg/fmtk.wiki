@@ -310,13 +310,13 @@ struct RelationalTableUnknownStruct
     std::uint32_t unknown2;
         // Corresponds to an index of unknown0 in relational table
     std::uint32_t unknown3;
-    std::uin32_t placeholder0;
+    std::uint32_t placeholder0;
         // Always 0xFFFFFFFF
         // Overwritten at runtime by a value loaded from another part of the file
-    std::uin32_t placeholder1;
+    std::uint32_t placeholder1;
         // Always 0xFFFFFFFF
         // Overwritten at runtime by a value loaded from another part of the file
-    std::uin32_t placeholder2;
+    std::uint32_t placeholder2;
         // Always 0xFFFFFFFF
         // Overwritten at runtime by a value loaded from another part of the file
 };
