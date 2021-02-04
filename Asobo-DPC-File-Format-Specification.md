@@ -300,10 +300,10 @@ struct PascalArray<T>
         // The array
 };
 ```
-# Relational Table Unknown Struct
+# Relational Table Unknown Strcuture
 
 ```cpp
-struct RelationalTableUnknownStruct
+struct RelationalTableUnknownStrcuture
 {
     std::uint32_t unknown0;
     std::uint32_t unknown1;
