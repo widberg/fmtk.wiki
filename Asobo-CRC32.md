@@ -74,7 +74,7 @@ uint32_t crc32(const char* str)
 
     for (size_t i = 0; str[i] != 0; ++i)
     {
-        value = (value >> 8) ^ crc32_tab[(scramble_tab[str[i]] ^ value) & 0xff];
+        value = (value >> 8) ^ crc32_tab[(scramble_tab[tolower(str[i])] ^ value) & 0xff];
     }
 
     return value;
