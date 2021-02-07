@@ -44,7 +44,7 @@ std::uint32_t crc32(const std::string& str)
 
     for (char c : str)
     {
-        value = (value >> 8) ^ crc32_table[(tolower(c) ^ value) & 0xff];
+        value = (value >> 8) ^ crc32_table[(std::tolower(c) ^ value) & 0xff];
     }
 
     return value;
