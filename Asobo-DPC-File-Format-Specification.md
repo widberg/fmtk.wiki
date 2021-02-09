@@ -34,7 +34,7 @@ A Pascal array is any contiguous array of data prefixed by its length. This term
 
 ## Research Tools
 
-For the time being I have very little idea how the DPC files are formatted so the included projects `dpc` and `dpcinfo` are being used to research the format.
+The included project `dpc` is being used to research the format.
 
 ## Endianness
 
