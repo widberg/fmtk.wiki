@@ -1,5 +1,19 @@
 Welcome to the FMTK wiki!
 
+### For Mod Developers
+
+[Quickstart Guide](https://github.com/widberg/fmtk/wiki/Quickstart-Guide)
+
 [Lua Scripting API](https://github.com/widberg/fmtk/wiki/Lua-Scripting-API)
 
 [Commands](https://github.com/widberg/fmtk/wiki/Commands)
+
+### For FMTK Developers
+
+[Asobo DPC File Format Specification](https://github.com/widberg/fmtk/wiki/Asobo-DPC-File-Format-Specification)
+
+[Asobo CRC32](https://github.com/widberg/fmtk/wiki/Asobo-CRC32)
+
+[Asobo CRC32 Reverse Lookup Table](https://github.com/widberg/fmtk/wiki/Asobo-CRC32-Reverse-Lookup-Table)
+
+[Asobo LZ Compression](https://github.com/widberg/fmtk/wiki/Asobo-LZ-Compression)
