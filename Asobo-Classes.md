@@ -193,7 +193,7 @@ struct Sound_Z // 14
         // Values used in FUEL:
         //   * 1
         //   * 3
-        //   * 4
+        //   * 5
         //   * 7
 };
 ```
