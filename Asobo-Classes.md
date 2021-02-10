@@ -324,6 +324,21 @@ struct Warp_Z_Data
 ## World_Z
 
 
+```cpp
+struct World_Z // 4
+{
+    std::uint32_t u0;
+};
+```
+
+```cpp
+struct World_Z_Data
+{
+    std::uint8_t data[];
+        // Theres some tables and a lot of padding
+        // I have no use for World_Z objects so I'm not looking further
+};
+```
 
 ## WorldRef_Z
 
