@@ -1,6 +1,19 @@
 ## Animation_Z
 
+```cpp
+struct Animation_Z // 4
+{
+    std::uint32_t unknownCRC32;
+};
+```
 
+```cpp
+struct Animation_Z_Data
+{
+    std::uint8_t data[];
+        // Theres at least 4 tables of relatively equal size just from a cursory glance at the file.
+};
+```
 
 ## Binary_Z
 
