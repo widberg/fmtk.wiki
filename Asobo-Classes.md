@@ -20,7 +20,57 @@ struct Binary_Z_Data
 
 ## Bitmap_Z
 
+```cpp
+struct Bitmap_Z // 32
+{
+    std::uint32_t crc32;
+    std::uint16_t u0;
+    std::uint32_t width;
+    std::uint32_t height;
+    std::uint8_t u1;
+    std::uint8_t u2;
+    std::uint8_t u3;
+    std::uint8_t u4;
+    std::uint8_t u5;
+    std::uint8_t bitmapType;
+    std::uint8_t u6;
+    std::uint8_t u7;
+    std::uint8_t u8;
+    std::uint8_t u9;
+    std::uint8_t u10;
+    std::uint8_t u11;
+    std::uint8_t u12;
+    std::uint8_t mipMapCount;
+    std::uint8_t u13;
+    std::uint8_t u14;
+    std::uint8_t u15;
+    std::uint8_t u16;
+};
+```
 
+```cpp
+struct Bitmap_Z // 13
+{
+    std::uint32_t crc32;
+    std::uint8_t u0;
+    std::uint8_t u1;
+    std::uint8_t u2;
+    std::uint8_t u3;
+    std::uint8_t u4;
+    std::uint8_t u5;
+    std::uint8_t u6;
+    std::uint8_t u7;
+    std::uint8_t u8;
+};
+```
+
+```cpp
+struct Bitmap_Z_Data
+{
+    std::uint8_t data[];
+        // DXT1 or DXT5 compressed image data based on bitmapType
+};
+```
 
 ## Camera_Z
 
