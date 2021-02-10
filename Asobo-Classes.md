@@ -4,7 +4,19 @@
 
 ## Binary_Z
 
+```cpp
+struct Binary_Z // 4
+{
+    std::uint32_t unknownCRC32;
+};
+```
 
+```cpp
+struct Binary_Z_Data
+{
+    std::uint8_t data[];
+};
+```
 
 ## Bitmap_Z
 
