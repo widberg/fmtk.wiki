@@ -56,6 +56,10 @@ std::uint32_t calculatePaddingSize(std::uint32_t unpaddedSize)
 }
 ```
 
+## Classes
+
+The word class is used to refer to one of the classes defined on the [Asobo Classes](https://github.com/widberg/fmtk/wiki/Asobo-Classes) page.
+
 # DPC File
 
 ```cpp
@@ -339,25 +343,3 @@ struct Resource
     std::uint8_t padding[calculatePaddingSize(sizeof(ResourceHeader) + dataSize)];
 };
 ```
-
-# Classes
-
-There are many classes referenced by classCRC32 values. Some of them are specified bellow.
-
-## Mesh_Z
-
-## MeshData_Z
-
-## Node_Z
-
-## Bitmap_Z
-
-# Resource Formats
-
-## Textures
-
-Texture resources are stored as DXT1 and DXT5 format DDS files with full mipmap usage. The standard DDS header is not included.
-
-## Models
-
-Models are stored as TMESH files which can be viewed using the Model Researcher software. A more fleshed out description of this format will be added once the DPC files can be unpacked and retain structural information.
