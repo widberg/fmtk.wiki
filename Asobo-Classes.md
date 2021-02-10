@@ -124,7 +124,36 @@
 
 ## UserDefine_Z
 
+```cpp
+struct UserDefine_Z // 4
+{
+    std::uint32_t nameCRC32;
+        // CRC32 hash of some name
+        // Not the same as the crc32
+};
+```
 
+```cpp
+struct UserDefine_Z // 8
+{
+    std::uint32_t nameCRC32;
+        // CRC32 hash of some name
+        // Not the same as the crc32
+    std::uint32_t zero;
+        // Always 0
+};
+```
+
+```cpp
+struct UserDefine_Z_Data
+{
+    std::uint32_t strLen;
+        // Size of the string contents of the UserDefine_Z
+    char str[strLen];
+        // String contents of the UserDefine_Z
+        // Not NULL terminated
+};
+```
 
 ## Warp_Z
 
