@@ -95,7 +95,20 @@ struct Bitmap_Z_Data
 
 ## Fonts_Z
 
+```cpp
+struct Fonts_Z // 4
+{
+    std::uint32_t fontNameCRC32;
+};
+```
 
+```cpp
+struct Fonts_Z_Data
+{
+    std::uint8_t data[];
+        // Some table relating the font atlas to its characters probably
+};
+```
 
 ## GameObj_Z
 
