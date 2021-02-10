@@ -139,7 +139,30 @@ struct GameObj_Z_Data
 
 ## Rtc_Z
 
+```cpp
+struct Rtc_Z // 4
+{
+    std::uint32_t unknownCRC32;
+        // Some crc32
+};
+```
 
+```cpp
+struct Rtc_Z // 8
+{
+    std::uint32_t unknownCRC32;
+        // Some crc32
+    std::uint32_t zero;
+        // Always 0
+};
+```
+
+```cpp
+struct Rtc_Z_Data
+{
+    // No idea
+};
+```
 
 ## Skel_Z
 
