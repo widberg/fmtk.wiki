@@ -24,7 +24,42 @@
 
 ## GameObj_Z
 
+```cpp
+struct GameObj_Z // 4
+{
+    std::uint32_t nameCRC32;
+        // CRC32 hash of some name
+};
+```
 
+```cpp
+struct GameObj_Z // > 4
+{
+    std::uint32_t nameCRC32;
+        // CRC32 hash of some name
+    std::uint32_t crc32Count;
+    std::uint32_t crc32s[crc32Count];
+};
+```
+
+```cpp
+struct GameObj_Z_Data
+{
+    std::uint32_t childCount;
+        // Number of children
+    struct Child
+    {
+        std::uint32_t strLen;
+            // Size of the string contents of the child
+        char str[strLen];
+            // String contents of the child
+            // NULL terminated
+        std::uint32_t u0;
+        std::uint32_t crc32Count;
+        std::uint32_t crc32s[crc32Count];
+    } children[childCount];
+};
+```
 
 ## GenWorld_Z
 
