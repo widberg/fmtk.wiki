@@ -155,7 +155,19 @@ struct GameObj_Z_Data
 
 ## GwRoad_Z
 
+```cpp
+struct GwRoad_Z // 4
+{
+    std::uint32_t u0;
+};
+```
 
+```cpp
+struct GwRoad_Z_Data
+{
+    std::uint8_t data[];
+};
+```
 
 ## LightData_Z
 
