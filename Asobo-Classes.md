@@ -104,7 +104,37 @@
 
 ## Sound_Z
 
+```cpp
+struct Sound_Z // 8
+{
+    std::uint32_t crc32;
+    std::uint32_t zero;
+};
+```
 
+```cpp
+struct Sound_Z // 14
+{
+    std::uint32_t crc32;
+    std::uint32_t sampleRate;
+    std::uint32_t dataSize;
+        // Size of the data
+    std::uint32_t soundType;
+        // Values used in FUEL:
+        //   * 1
+        //   * 3
+        //   * 4
+        //   * 7
+};
+```
+
+```cpp
+struct Sound_Z_Data
+{
+    std::uint8_t data[dataSize];
+        // Raw signed 16-bit PCM, little-endian, 1 channel audio data
+};
+```
 
 ## Spline_Z
 
