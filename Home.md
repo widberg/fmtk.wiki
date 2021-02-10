@@ -12,6 +12,8 @@ Welcome to the FMTK wiki!
 
 [Asobo DPC File Format Specification](https://github.com/widberg/fmtk/wiki/Asobo-DPC-File-Format-Specification)
 
+[Asobo Classes](https://github.com/widberg/fmtk/wiki/Asobo-Classes)
+
 [Asobo CRC32](https://github.com/widberg/fmtk/wiki/Asobo-CRC32)
 
 [Asobo CRC32 Reverse Lookup Table](https://github.com/widberg/fmtk/wiki/Asobo-CRC32-Reverse-Lookup-Table)
