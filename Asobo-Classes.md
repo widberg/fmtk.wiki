@@ -341,7 +341,20 @@ struct Sound_Z_Data
 
 ## SurfaceDatas_Z
 
+```cpp
+struct SurfaceDatas_Z // 4
+{
+    std::uint32_t unknownNodeCRC32;
+};
+```
 
+```cpp
+struct SurfaceDatas_Z_Data
+{
+    std::uint32_t one;
+        // Always 1
+};
+```
 
 ## UserDefine_Z
 
