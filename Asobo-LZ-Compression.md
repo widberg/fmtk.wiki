@@ -14,7 +14,7 @@ std::vector<std::uint8_t> unLZ(const std::vector<std::uint8_t>& data)
     std::uint32_t c, d, r, l, i, j, flag, flagmask, flagbit, pos, lenbits = 2;
 
 
-    const std::uint8_t* dp = data.data() + 28;
+    const std::uint8_t* dp = data.data() + 4;
 
     std::vector<std::uint8_t> decompressed;
 
@@ -24,7 +24,8 @@ std::vector<std::uint8_t> unLZ(const std::vector<std::uint8_t>& data)
     l = *(std::uint32_t*)dp;
     dp += sizeof(l);
 
-    std::uint32_t len = *(std::uint32_t*)data.data() + 24;
+    std::uint32_t len = *(std::uint32_t*)(data.data() + 4);
+    std::uint32_t decompLen = *(std::uint32_t*)(data.data());
 
     flagbit = 0;
 
@@ -45,7 +46,7 @@ std::vector<std::uint8_t> unLZ(const std::vector<std::uint8_t>& data)
         flagbit--;
 
         c = *(dp++);
-        if (dp >= data.data() + len)
+        if (decompLen == decompressed.size())
             break;
 
         if (flag == 0)
