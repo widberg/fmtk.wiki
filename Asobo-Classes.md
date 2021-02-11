@@ -302,7 +302,23 @@ struct LodData_Z_Data
 
 ## RotShapeData_Z
 
+```cpp
+struct RotShapeData_Z // 4
+{
+    std::uint32_t unknownNodeCRC32;
+};
+```
 
+```cpp
+struct RotShapeData_Z_Data
+{
+    std::uint32_t u0;
+    std::uint32_t shortCount;
+    std::uint16_t bytes[shortCount];
+    std::uint8_t padding[shortCount * 28];
+        // 0xFF
+};
+```
 
 ## Rtc_Z
 
