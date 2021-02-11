@@ -241,9 +241,9 @@ struct LodData_Z_Data
         std::uint32_t zero2;
         std::uint32_t zero3;
         std::uint32_t zero4;
-        std::uint32_t u3;
-        std::uint32_t u4;
-        std::uint32_t u5;
+        float scaleX;
+        float scaleY;
+        float scaleZ;
         std::uint32_t zero5;
         std::uint32_t zero6;
         std::uint32_t zero7;
@@ -294,7 +294,31 @@ struct LodData_Z_Data
 
 ## ParticlesData_Z
 
+```cpp
+struct ParticlesData_Z // 4
+{
+    std::uint32_t unknownNodeCRC32;
+};
+```
 
+```cpp
+struct ParticlesData_Z_Data
+{
+    std::uint8_t u0;
+    std::uint8_t u1;
+    std::uint8_t zero0;
+    std::uint8_t zero1;
+    float positionX;
+    float positionY;
+    float positionZ;
+    float velocityX;
+    float velocityY;
+    float velocityZ;
+    std::uint32_t shortCount;
+    std::uint16_t bytes[shortCount];
+    std::uint32_t zero3;
+};
+```
 
 ## RotShape_Z
 
