@@ -278,7 +278,31 @@ struct LodData_Z_Data
 
 ## MeshData_Z
 
+```cpp
+struct MeshData_Z // 4
+{
+    std::uint32_t unknownCRC32;
+};
+```
 
+```cpp
+struct MeshData_Z // 8
+{
+    std::uint32_t unknownCRC32;
+    std::uint32_t zero;
+};
+```
+
+```cpp
+struct MeshData_Z_Data
+{
+    std::uint32_t u0;
+    std::uint32_t zero0;
+    std::uint32_t zero1;
+    std::uint32_t zero2;
+    std::uint32_t zero3;
+};
+```
 
 ## Node_Z
 
