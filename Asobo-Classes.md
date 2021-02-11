@@ -171,7 +171,40 @@ struct GwRoad_Z_Data
 
 ## LightData_Z
 
+```cpp
+struct LightData_Z // 4
+{
+    std::uint32_t crc32;
+};
+```
 
+```cpp
+struct LightData_Z // 8
+{
+    std::uint32_t crc32;
+    std::uint32_t zero;
+};
+```
+
+```cpp
+struct LightData_Z_Data
+{
+    std::uint32_t count;
+    float normalX;
+    float normalY;
+    float normalZ;
+    float point0X;
+    float point0Y;
+    float point0Z;
+    std::uint32_t zero0;
+    std::uint32_t zero1;
+    std::uint32_t zero2;
+    std::uint32_t unknownSize;
+    float point1X;
+    float point2Y;
+    float point3Z;
+};
+```
 
 ## Lod_Z
 
