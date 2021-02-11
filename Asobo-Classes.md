@@ -269,7 +269,27 @@ struct LodData_Z_Data
 
 ## Material_Z
 
+```cpp
+struct Material_Z // 4
+{
+    std::uint32_t unknownCRC32;
+};
+```
 
+```cpp
+struct Material_Z // 8
+{
+    std::uint32_t unknownCRC32;
+    std::uint32_t zero;
+};
+```
+
+```cpp
+struct Material_Z_Data
+{
+    std::uint32_t data[43];
+};
+```
 
 ## MaterialAnim_Z
 
