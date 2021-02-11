@@ -256,10 +256,6 @@ struct LodData_Z_Data
 };
 ```
 
-## GameObj_Z
-
-
-
 ## Material_Z
 
 
