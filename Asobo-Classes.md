@@ -262,7 +262,46 @@ struct LodData_Z_Data
 
 ## MaterialAnim_Z
 
+```cpp
+struct MaterialAnim_Z // 4
+{
+    std::uint32_t unknownCRC32;
+};
+```
 
+```cpp
+struct MaterialAnim_Z_Data
+{
+    std::uint32_t count0;
+    std::uint8_t bytes0[count0];
+    std::uint32_t count1;
+    std::uint8_t bytes1[count1];
+    std::uint32_t count2;
+    std::uint8_t bytes2[count2];
+    std::uint32_t count3;
+    std::uint8_t bytes3[count3];
+    std::uint32_t count4;
+    std::uint8_t bytes4[count4];
+    std::uint32_t count5;
+    std::uint8_t bytes5[count5];
+    std::uint32_t count6;
+    std::uint8_t bytes6[count6];
+    std::uint32_t count7;
+    std::uint8_t bytes7[count7];
+    std::uint32_t count8;
+    std::uint8_t bytes8[count8];
+    std::uint32_t count9;
+    std::uint8_t bytes9[count9];
+    std::uint32_t count10;
+    std::uint8_t bytes10[count10];
+    std::uint32_t materialCRC32;
+    std::uint8_t unknown;
+    std::uint8_t unknown;
+    std::uint8_t unknown;
+    std::uint8_t unknown;
+    std::uint8_t unknown;
+};
+```
 
 ## MaterialObj_Z
 
