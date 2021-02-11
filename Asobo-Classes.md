@@ -306,7 +306,32 @@ struct MeshData_Z_Data
 
 ## Node_Z
 
+```cpp
+struct Node_Z // 4
+{
+    std::uint32_t parentNodeCRC32;
+};
+```
 
+```cpp
+struct Node_Z // > 4
+{
+    std::uint32_t parentNodeCRC32;
+    std::uint32_t crc32Count;
+    std::uint32_t crc32s[crc32Count];
+};
+```
+
+```cpp
+struct Node_Z_Data
+{
+    std::uint8_t data[234];
+        // Lots of floats equal to 0 and 1
+        // 72 bytes of 0xFF a little over half way through
+        // Lots of uint32 0s
+        // Some crc32s
+};
+```
 
 ## Omni_Z
 
