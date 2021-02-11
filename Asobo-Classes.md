@@ -305,7 +305,22 @@ struct MaterialAnim_Z_Data
 
 ## MaterialObj_Z
 
+```cpp
+struct MaterialObj_Z // 4
+{
+    std::uint32_t gameObjNameCRC32;
+};
+```
 
+```cpp
+struct MaterialObj_Z_Data
+{
+    std::uint32_t gameObjNameCRC32Count;
+    std::uint32_t gameObjNameCRC32s[gameObjNameCRC32Count];
+    std::uint32_t materialAnimCRC32sCount;
+    std::uint32_t materialAnimCRC32s[materialAnimCRC32sCount];
+};
+```
 
 ## Mesh_Z
 
