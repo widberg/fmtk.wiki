@@ -105,8 +105,19 @@ struct Fonts_Z // 4
 ```cpp
 struct Fonts_Z_Data
 {
-    std::uint8_t data[];
-        // Some table relating the font atlas to its characters probably
+    std::uint32_t characterCount;
+    struct Character
+    {
+        std::uint32_t id;
+        float u0;
+        float u1;
+        float u2;
+        float u3;
+        float u4;
+        float u5;
+    } characters[characterCount];
+    std::uint32_t materialCRC32Count;
+    std::uint32_t materialCRC32s[materialCRC32Count];
 };
 ```
 
