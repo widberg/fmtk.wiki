@@ -109,7 +109,9 @@ struct Fonts_Z_Data
     struct Character
     {
         std::uint32_t id;
-        float u0;
+            // Maybe ascii or unicode
+        std::uint32_t u0;
+            // Could be flags
         float u1;
         float u2;
         float u3;
