@@ -357,7 +357,28 @@ struct MaterialObj_Z_Data
 
 ## Mesh_Z
 
-
+```cpp
+struct Mesh_Z_Data
+{
+    std::uint8_t padding[24];
+    std::uint32_t materialCRC32Count;
+    std::uint32_t materialCRC32s[materialCRC32Count];
+    std::uint8_t padding[12];
+    std::uint32_t subMeshCount;
+    struct SubMesh
+    {
+        std::uint32_t vertexCount;
+        std::uint32_tvertexSize;
+        std::uint32_t u0;
+        std::uint8_t data[vertexCount * vertexSize];
+    } subMeshes[subMeshCount];
+    std::uint32_t u0;
+    std::uint32_t indexCount;
+    std::uint32_t u1;
+    std::uint16_t data[indexCount];
+    // ...
+};
+```
 
 ## MeshData_Z
 
