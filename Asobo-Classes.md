@@ -372,10 +372,13 @@ struct Mesh_Z_Data
         std::uint32_t u0;
         std::uint8_t data[vertexCount * vertexSize];
     } subMeshes[subMeshCount];
-    std::uint32_t u0;
-    std::uint32_t indexCount;
-    std::uint32_t u1;
-    std::uint16_t data[indexCount];
+    std::uint32_t indicesCount;
+    struct Indices
+    {
+        std::uint32_t indexCount;
+        std::uint32_t u1;
+        std::uint16_t data[indexCount];
+    } indices[indicesCount];
     // ...
 };
 ```
