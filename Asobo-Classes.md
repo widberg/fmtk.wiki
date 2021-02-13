@@ -110,13 +110,13 @@ struct Fonts_Z_Data
     {
         std::uint32_t id;
             // Maybe ascii or unicode
-        std::uint32_t u0;
-            // Could be flags
-        float u1;
-        float u2;
-        float u3;
-        float u4;
-        float u5;
+        std::uint32_t materialIndex;
+            // Index in the materialCRC32s table of the material with this character
+        float point;
+        float height;
+        float y;
+        float x;
+        float width;
     } characters[characterCount];
     std::uint32_t materialCRC32Count;
     std::uint32_t materialCRC32s[materialCRC32Count];
