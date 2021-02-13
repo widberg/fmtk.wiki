@@ -499,7 +499,13 @@ struct Rtc_Z // 8
 ```cpp
 struct Rtc_Z_Data
 {
-    // No idea
+    float u0;
+    std::uint32_t u1;
+    std::uint32_t unknownNodeCRC32;
+    std::uint32_t u2;
+    std::uint32_t u3;
+    std::uint32_t u4;
+    // ...
 };
 ```
 
