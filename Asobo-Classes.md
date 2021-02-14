@@ -399,8 +399,12 @@ struct Mesh_Z_Data
         std::uint16_t bFirst;
         std::uint16_t bSecond;
     } unknown1s[unknown1Count];
-    std::uint32_t unknown2Count;
-    std::uint32_t unknown2s[unknown2Count];
+    std::uint32_t pairCount;
+    struct Pair
+    {
+        std::uint16_t first;
+        std::uint16_t second;
+    } pairs[pairCount];
     std::uint32_t unknown3Count;
     std::uint16_t unknown3s[unknown3Count];
     std::uint32_t strCount;
