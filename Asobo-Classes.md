@@ -650,7 +650,24 @@ struct Rtc_Z_Data
 
 ## Skin_Z
 
-
+```cpp
+struct Skin_Z_Data
+{
+    std::uint32_t meshCRC32Count;
+    std::uint32_t meshCRC32s[meshCRC32Count];
+    std::uint32_t u0;
+    std::uint32_t u1;
+    std::uint32_t u2;
+    std::uint32_t u3;
+    float u4;
+    std::uint32_t u5;
+    std::uint32_t unknownCount;
+    struct Unknown
+    {
+        // ...
+    } unknowns[unknownCount];
+};
+```
 
 ## Sound_Z
 
