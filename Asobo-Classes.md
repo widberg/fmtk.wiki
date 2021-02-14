@@ -289,7 +289,49 @@ struct Material_Z // 8
 ```cpp
 struct Material_Z_Data
 {
-    std::uint32_t data[43];
+    float a;
+    float b;
+    float c;
+    float d;
+    float e;
+    float f;
+    float g;
+    std::int32_t h;
+    float i;
+    float j;
+    std::uint32_t k;
+    std::uint32_t l;
+    float m;
+    float n;
+    std::uint32_t o;
+    std::uint32_t p;
+    float q;
+    float r;
+    float s;
+    float t;
+    float u;
+    float v;
+    float w;
+    float x;
+    float y;
+    float z;
+    float aa;
+    float ab;
+    float ac;
+    float ad;
+    float ae;
+    float af;
+    float ag;
+    float ah;
+    std::uint32_t diffuseBitmapCRC32;
+    std::uint32_t unknownBitmapCRC320;
+    std::uint32_t metalBitmapCRC32;
+    std::uint32_t unknownBitmapCRC321;
+    std::uint32_t greyBitmapCRC32;
+    std::uint32_t normalBitmapCRC32;
+    std::uint32_t dirtBitmapCRC32;
+    std::uint32_t unknownBitmapCRC322;
+    std::uint32_t unknownBitmapCRC323;
 };
 ```
 
