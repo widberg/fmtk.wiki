@@ -379,7 +379,32 @@ struct Mesh_Z_Data
         std::uint32_t u1;
         std::uint16_t data[indexCount];
     } indices[indicesCount];
-    // ...
+    std::uint32_t u0;
+    std::uint32_t unknown0Count;
+    struct Unknown0
+    {
+        std::uint8_t data[52];
+    } unknown0s[unknown0Count];
+    std::uint32_t unknown1Count;
+    struct Unknown1
+    {
+        std::uint8_t data[32];
+    } unknown1s[unknown1Count];
+    std::uint32_t unknown2Count;
+    std::uint32_t unknown2s[unknown2Count];
+    std::uint32_t unknown3Count;
+    std::uint16_t unknown3s[unknown3Count];
+    std::uint32_t strCount;
+    struct String
+    {
+        std::uint32_t strLen;
+        char str[strLen];
+    };
+    std::uint32_t unknown4Count;
+    struct Unknown4
+    {
+        // ...
+    } unknown4s[unknown4Count];
 };
 ```
 
