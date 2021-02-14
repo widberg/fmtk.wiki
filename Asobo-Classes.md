@@ -661,11 +661,15 @@ struct Skin_Z_Data
     std::uint32_t u3;
     float u4;
     std::uint32_t u5;
-    std::uint32_t unknownCount;
-    struct Unknown
+    std::uint32_t unknown0Count;
+    struct Unknown0
     {
-        // ...
-    } unknowns[unknownCount];
+        std::uint32_t unknown1Count;
+        struct Unknown1
+        {
+            std::uint32_t data[25];
+        } unknown1s[unknown1Count];
+    } unknown0s[unknown0Count];
 };
 ```
 
