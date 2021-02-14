@@ -388,7 +388,16 @@ struct Mesh_Z_Data
     std::uint32_t unknown1Count;
     struct Unknown1
     {
-        std::uint8_t data[32];
+        float aX;
+        float aY;
+        float aZ;
+        std::uint16_t aFirst;
+        std::uint16_t aSecond;
+        float bX;
+        float bY;
+        float bZ;
+        std::uint16_t bFirst;
+        std::uint16_t bSecond;
     } unknown1s[unknown1Count];
     std::uint32_t unknown2Count;
     std::uint32_t unknown2s[unknown2Count];
