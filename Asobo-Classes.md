@@ -380,11 +380,11 @@ struct Mesh_Z_Data
         std::uint16_t data[indexCount];
     } indices[indicesCount];
     std::uint32_t u0;
-    std::uint32_t unknown0Count;
-    struct Unknown0
+    std::uint32_t materialRegionCount;
+    struct MaterialRegion
     {
         std::uint8_t data[52];
-    } unknown0s[unknown0Count];
+    } materialRegions[materialRegionCount];
     std::uint32_t unknown1Count;
     struct Unknown1
     {
