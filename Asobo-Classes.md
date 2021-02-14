@@ -561,30 +561,31 @@ struct ParticlesData_Z_Data
 ```cpp
 struct RotShape_Z_Data
 {
-    std::uint32_t u0;
+    std::uint32_t vector0Count;
+    struct Vector0
+    {
+        float x;
+        float y;
+        float z;
+    } vector0s[vector0Count];
     std::uint32_t u1;
-    float a;
-    float b;
-    float c;
-    std::uint32_t u2;
-    std::uint32_t u3;
-    std::uint32_t u4;
-    float d;
-    float e;
-    float f;
-    float g;
-    float h;
-    float i;
-    float j;
-    float k;
-    float l;
-    float m;
-    float n;
-    float o;
-    float p;
-    float q;
-    float r;
-    std::uint32_t materialCRC32;
+    std::uint32_t intCount;
+    std::uint32_t ints[intCount];
+    std::uint32_t vector1Count;
+    struct Vector1
+    {
+        float x;
+        float y;
+        float z;
+    } vector1s[vector1Count];
+    std::uint32_t pairCount;
+    struct Pair
+    {
+        float x;
+        float y;
+    } pairs[pairCount];
+    std::uint32_t materialCRC32Count;
+    std::uint32_t materialCRC32s[materialCRC32Count];
     float s;
     std::uint16_t u5;
 };
