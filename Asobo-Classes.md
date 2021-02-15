@@ -791,7 +791,19 @@ struct Sound_Z_Data
 
 ## Spline_Z
 
-
+```cpp
+struct Spline_Z_Data
+{
+    std::uint32_t unknown0Count;
+    struct Unknown0
+    {
+        float x;
+        float y;
+        float z;
+    } unknown0s[unknown0Count];
+    // ...
+};
+```
 
 ## SplineGraph_Z
 
