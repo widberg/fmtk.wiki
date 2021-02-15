@@ -604,7 +604,12 @@ struct Node_Z_Data
 
 ## Omni_Z
 
-
+```cpp
+struct Omni_Z_Data
+{
+    std::uint32_t data[50];
+};
+```
 
 ## Particles_Z
 
