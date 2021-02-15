@@ -109,7 +109,14 @@ struct Bitmap_Z_Data
 
 ## Camera_Z
 
-
+```cpp
+struct Camera_Z_Data
+{
+    float x;
+    float zero;
+    std::uint32_t nodeCRC32;
+};
+```
 
 ## CollisionVol_Z
 
