@@ -10,8 +10,30 @@ struct Animation_Z // 4
 ```cpp
 struct Animation_Z_Data
 {
-    std::uint8_t data[];
-        // Theres at least 4 tables of relatively equal size just from a cursory glance at the file.
+    float a;
+    float b;
+    std::uint16_t c;
+    std::uint16_t d;
+    std::uint32_t vectorCount;
+    struct Vector
+    {
+        float x;
+        float y;
+        float z;
+    } vectors[vectorCount];
+    std::uint32_t u0;
+    struct
+    {
+        std::uint16_t u0;
+        std::uint32_t unknownCount;
+        struct Unknown
+        {
+            float a;
+            std::uint16_t aData[10];
+        } unknowns[unknownCount];
+    } stuffs[2];
+    std::uint32_t u1;
+    // ...
 };
 ```
 
