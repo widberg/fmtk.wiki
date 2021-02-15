@@ -113,7 +113,13 @@ struct Bitmap_Z_Data
 
 ## CollisionVol_Z
 
-
+```cpp
+struct CollisionVol_Z
+{
+    std::uint32_t u0;
+    std::uint32_t data[62];
+};
+```
 
 ## Fonts_Z
 
