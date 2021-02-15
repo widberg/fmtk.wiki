@@ -807,7 +807,25 @@ struct Spline_Z_Data
 
 ## SplineGraph_Z
 
-
+```cpp
+struct SplineGraph_Z_Data
+{
+    std::uint32_t unknown0Count;
+    struct Unknown0
+    {
+        float x;
+        float y;
+        float z;
+    } unknown0s[unknown0Count];
+    // ...
+    std::uint32_t unknown1Count;
+    std::uint32_t unknown1s[unknown1Count];
+    std::uint32_t unknown2Count;
+    std::uint32_t unknown2s[unknown2Count];
+    std::uint32_t unknown3Count;
+    std::uint32_t unknown3s[unknown3Count];
+};
+```
 
 ## Surface_Z
 
