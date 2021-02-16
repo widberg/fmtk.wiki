@@ -805,7 +805,43 @@ struct Rtc_Z_Data
 
 ## Skel_Z
 
-
+```cpp
+struct Skel_Z_Data
+{
+    std::uint32_t u0;
+    float u1;
+    float u2;
+    float u3;
+    float u4;
+    std::uint32_t unknown0Count;
+    struct Unknown0
+    {
+        std::uint8_t data[248];
+    } unknown0s[unknown0Count];
+    std::uint32_t materialCRC32Count;
+    std::uint32_t materialCRC32s[materialCRC32Count];
+    std::uint32_t meshDataCRC32Count;
+    std::uint32_t meshDataCRC32s[meshDataCRC32Count];
+    std::uint32_t somethingCount;
+    struct Something
+    {
+        std::uint32_t count;
+        std::uint32_t data[count];
+    } somethings[somethingCount];
+    std::uint32_t unknown3Count;
+    std::uint32_t unknown4Count;
+    std::uint32_t unknown1Count;
+    struct Unknown1
+    {
+        std::uint8_t data[28];
+    } unknown1s[unknown1Count];
+    std::uint32_t unknown2Count;
+    struct Unknown2
+    {
+        std::uint8_t data[76];
+    } unknown2s[unknown2Count];
+};
+```
 
 ## Skin_Z
 
