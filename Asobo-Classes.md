@@ -110,6 +110,28 @@ struct Bitmap_Z_Data
 ## Camera_Z
 
 ```cpp
+struct Camera_Z // 98
+{
+    std::uint32_t nameCRC32;
+    std::uint32_t u0;
+    float floats[21];
+    std::uint32_t u1;
+    std::uint16_t u2;
+};
+```
+
+```cpp
+struct Camera_Z // 102
+{
+    std::uint32_t nameCRC32;
+    std::uint32_t u0;
+    float floats[22];
+    std::uint32_t u1;
+    std::uint16_t u2;
+};
+```
+
+```cpp
 struct Camera_Z_Data
 {
     float x;
