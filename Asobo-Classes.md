@@ -554,6 +554,22 @@ struct MaterialObj_Z_Data
 ## Mesh_Z
 
 ```cpp
+struct Mesh_Z
+{
+    std::uint32_t nameCRC32;
+    std::uint32_t meshDataCRC32;
+    float floats[21];
+    std::uint32_t u0;
+    std::uint16_t u1;
+    std::uint16_t u2;
+    float u3;
+    std::uint32_t u4;
+    // ...
+    
+};
+```
+
+```cpp
 struct Mesh_Z_Data
 {
     std::uint8_t padding[24];
