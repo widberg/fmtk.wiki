@@ -852,11 +852,15 @@ struct Skel_Z_Data
     float u2;
     float u3;
     float u4;
-    std::uint32_t unknown0Count;
-    struct Unknown0
+    std::uint32_t boneCount;
+    struct Bone
     {
-        std::uint8_t data[248];
-    } unknown0s[unknown0Count];
+        std::uint8_t data[140];
+        float mat[4][4];
+        std::uint32_t unk;
+        std::uint32_t parent;
+        std::uint8_t data[36];
+    } bones[boneCount];
     std::uint32_t materialCRC32Count;
     std::uint32_t materialCRC32s[materialCRC32Count];
     std::uint32_t meshDataCRC32Count;
