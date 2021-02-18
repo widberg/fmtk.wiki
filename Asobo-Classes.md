@@ -575,7 +575,29 @@ struct Mesh_Z_Data
     std::uint8_t padding[24];
     std::uint32_t materialCRC32Count;
     std::uint32_t materialCRC32s[materialCRC32Count];
-    std::uint8_t padding[12];
+    std::uint32_t unknown5Count;
+    struct Unknown5
+    {
+        std::uint32_t u0;
+        std::uint32_t u1;
+        std::uint32_t u2;
+        std::uint16_t u3;
+        std::uint16_t u4;
+        std::uint32_t u5;
+        std::uint32_t u6;
+        std::uint32_t u7;
+        std::uint16_t u8;
+        std::uint16_t u9;
+    } unknown5s[unknown5Count];
+    std::uint32_t unknown6Count;
+    struct Unknown6
+    {
+        std::uint16_t u0;
+        std::uint16_t u1;
+        std::uint16_t u2;
+        std::uint16_t u3;
+    } unknown6s[unknown6Count];
+    std::uint32_t unknown7Count;
     std::uint32_t subMeshCount;
     struct SubMesh
     {
@@ -628,7 +650,8 @@ struct Mesh_Z_Data
     std::uint32_t unknown4Count;
     struct Unknown4
     {
-        // ...
+        std::uint16_t u0;
+        std::uint32_t u1;
     } unknown4s[unknown4Count];
 };
 ```
