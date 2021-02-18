@@ -12,7 +12,7 @@ The Data PC files used in FUEL are asset archives that contain resources such as
 
 This page only specifies DPC versions v1.220.50.07 to v1.381.67.09 inclusive.
 
-Previous versions of the DPC format are partially specified on the [XeNTaX Wiki](https://wiki.xentax.com/index.php/Asobo_Studio_DPC_DPS).
+Other versions of the DPC format are partially specified on the [XeNTaX Wiki](https://wiki.xentax.com/index.php/Asobo_Studio_DPC_DPS).
 
 ## DPC File Template
 
