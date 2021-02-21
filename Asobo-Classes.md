@@ -544,10 +544,13 @@ struct MaterialObj_Z // 4
 ```cpp
 struct MaterialObj_Z_Data
 {
-    std::uint32_t gameObjNameCRC32Count;
-    std::uint32_t gameObjNameCRC32s[gameObjNameCRC32Count];
-    std::uint32_t materialAnimCRC32sCount;
-    std::uint32_t materialAnimCRC32s[materialAnimCRC32sCount];
+    std::uint32_t entryCount;
+    struct Entry
+    {
+        std::uint32_t gameObjNameCRC32;
+        std::uint32_t materialAnimCRC32sCount;
+        std::uint32_t materialAnimCRC32s[materialAnimCRC32sCount];
+    } entries[entryCount];
 };
 ```
 
