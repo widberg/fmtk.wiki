@@ -62,11 +62,8 @@ struct Bitmap_Z // 32
     std::uint16_t u0;
     std::uint32_t width;
     std::uint32_t height;
+    std::uint32_t dataSize;
     std::uint8_t u1;
-    std::uint8_t u2;
-    std::uint8_t u3;
-    std::uint8_t u4;
-    std::uint8_t u5;
     std::uint8_t bitmapType;
     std::uint8_t u6;
     std::uint8_t u7;
