@@ -94,17 +94,14 @@ struct PrimaryHeader
         // 0 if the DPC file is located in the RTC directory
     std::uint32_t unitCount;
         // Number of units in the DPC file
-    std::uint32_t unitWorkingBufferCapacity;
+    std::uint32_t unitWorkingBufferCapacityEven;
         // Used as the capacity of an internal byte vector for BigFileLoader_Z
-        // A heap allocated buffer of size unitWorkingBufferCapacity is used to load sections of unit files to be operated on as well as other temporary structures
-        // This is effectively the padded size of the largest work object in any unit
+        // A heap allocated buffer of size unitWorkingBufferCapacityEven is used to load even indexed units to be operated on
+        // This is effectively the padded size of the largest even indexed unit with the workingBufferOffset added to it
         // Must be a multiple of 2048
-        // Equals 0 when there are no units
-    std::uint32_t resourceWorkingBufferCapacity;
-        // Used as the capacity of an internal byte vector for BigFileLoader_Z
-        // A heap allocated buffer of size resourceWorkingBufferCapacity is used to load resources to be operated on
-        // This is effectively the padded size of the largest work object in the relational table and resources
-        // Must be a multiple of 2048
+    std::uint32_t unitWorkingBufferCapacityOdd;
+        // Same as above but for odd indexed units
+        // 0 when there are no odd indexed units
     std::uint32_t paddedSize;
         // Sum of padded sizes specified in the unit descriptions
         // sizeof(PrimaryHeader) + paddedSize will be the starting address of the relational table
