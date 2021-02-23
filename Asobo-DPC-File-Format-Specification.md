@@ -187,7 +187,7 @@ struct UnitDescription
         //   * 252
         //   * 253
     std::uint32_t resourceCount;
-        // Rumber of resources in the resource array
+        // Number of resources in the resource array
     std::uint32_t paddedSize;
         // Size of the unit data including padding
     std::uint32_t dataSize;
@@ -201,6 +201,7 @@ struct UnitDescription
         // Different classes may change the result of this calculation by doing additional decompression such as Bitmap_Z decompressing DXT data
         // More research is necessary to figure out how each classes data size is calculated
         // Always divisible by 2048
+        // Making this arbitrarily large so that the sum of all decompiled data will fit in the space is a waste of RAM but will effectively load the DPC
     std::uint32_t crc32;
         // CRC32 hash of the name of the first resource in the unit
 };
