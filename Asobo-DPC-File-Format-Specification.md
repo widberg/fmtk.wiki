@@ -4,6 +4,8 @@
 
 Any information on this page is subject to change. Something that is labeled as unused may be important in a previously unreached situation and end up being important. Variable and structure names are completely arbitrary and may not properly represent the purpose of the element, read the comments under each element for a more complete understanding of what it does and what values are legal.
 
+It is strongly recommended that you read this document in its entirety before using it as a reference because the minimal comments and arbitrary names are better understood in the context of the whole specification.
+
 ## What Is A DPC File?
 
 The Data PC files used in FUEL are asset archives that contain resources such as textures, models, animations, sounds, particle systems, and configuration data for various game elements.
@@ -16,7 +18,7 @@ Other versions of the DPC format are partially specified on the [XeNTaX Wiki](ht
 
 ## DPC File Template
 
-In the future this page will contain a 010 Hex Editor Template file or similar format to describe the DPC file format specification.
+In the future this page will contain a 010 Hex Editor Template file or similar format to describe the DPC file format specification in a more standardized format.
 
 ## Considerations For CRC32 And LZ
 
