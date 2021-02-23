@@ -197,11 +197,12 @@ struct UnitDescription
         // When isNotRTC == 1 this value is used as the workingBufferOffset otherwise it is unused but will still have a value
         // This is the size of the area used to decompress unitResources aka how far from the beginning of the working buffer to offset the unit data which may or may not have compressed resources in it
         // If there are no compressed resources then this will be 0 as no space is needed to decompress resources
+        // This may be 0 and contain compressed resources if the compressed data is sufficiently far enough in the unit that the space before it is enough to decompress
         // If there is at least one compressed resources then this equals calculatePaddedSize(laregestCompressedResource.resourceHeader.decompressedSize - (&laregestCompressedResource.data - &unit))
         // Different classes may change the result of this calculation by doing additional decompression such as Bitmap_Z decompressing DXT data
         // More research is necessary to figure out how each classes data size is calculated
         // Always divisible by 2048
-        // Making this arbitrarily large so that the sum of all decompiled data will fit in the space is a waste of RAM but will effectively load the DPC
+        // Making this arbitrarily large so that the sum of all decompressed data will fit in the space is a waste of RAM but will effectively load the DPC
     std::uint32_t crc32;
         // CRC32 hash of the name of the first resource in the unit
 };
