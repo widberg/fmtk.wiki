@@ -68,7 +68,7 @@ The word class is used to refer to one of the classes defined on the [Asobo Clas
 struct DPCFile
 {
     PrimaryHeader primaryHeader;
-    Unit units[unitCount];
+    Unit units[primaryHeader.unitCount];
 // The following fields do not exist in every file
 // A relational table exists if and only if there is at least one resource bellow it
     RelationalTable relationalTable;
