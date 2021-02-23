@@ -602,7 +602,7 @@ struct Mesh_Z_Data
     struct SubMesh
     {
         std::uint32_t vertexCount;
-        std::uint32_tvertexSize;
+        std::uint32_t vertexSize;
         std::uint32_t u0;
         std::uint8_t data[vertexCount * vertexSize];
     } subMeshes[subMeshCount];
