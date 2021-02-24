@@ -321,8 +321,8 @@ struct RelationalTableUnknownStrcuture
 {
     std::uint32_t unknown0;
     std::uint32_t unknown1;
-    std::uint32_t unknown2;
-        // Corresponds to an index of unknown0 in relational table
+    std::uint32_t resourcesCRC32index;
+        // Corresponds to an index of resourcesCRC32s in relational table
     std::uint32_t unknown3;
     std::uint32_t placeholder0;
         // Always 0xFFFFFFFF
