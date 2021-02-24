@@ -329,7 +329,6 @@ struct RelationalTableUnknownStrcuture
         // Always a multiple of 2048
     std::uint32_t placeholder0;
         // Always 0xFFFFFFFF
-        // Overwritten at runtime by a value loaded from another part of the file
     std::uint32_t placeholder1;
         // Always 0xFFFFFFFF
         // Overwritten at runtime by a value loaded from another part of the file
