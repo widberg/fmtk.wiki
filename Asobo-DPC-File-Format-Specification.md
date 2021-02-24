@@ -320,7 +320,9 @@ struct PascalArray<T>
 struct RelationalTableUnknownStrcuture
 {
     std::uint32_t unknown0;
+        // Seemingly random
     std::uint32_t unknown1;
+        // Seemingly random
     std::uint32_t resourcesCRC32index;
         // Corresponds to an index of resourcesCRC32s in relational table
     std::uint32_t unknown3;
