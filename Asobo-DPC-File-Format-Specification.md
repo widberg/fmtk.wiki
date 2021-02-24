@@ -324,6 +324,7 @@ struct RelationalTableUnknownStrcuture
     std::uint32_t resourcesCRC32index;
         // Corresponds to an index of resourcesCRC32s in relational table
     std::uint32_t unknown3;
+        // Always a multiple of 2048
     std::uint32_t placeholder0;
         // Always 0xFFFFFFFF
         // Overwritten at runtime by a value loaded from another part of the file
