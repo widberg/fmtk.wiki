@@ -333,9 +333,12 @@ struct RelationalTableUnknownStrcuture
         // The added number is constant across multiple runs
     std::uint16_t unknown3;
         // Always 0
-        // Over written at runtime with 1024
+        // Over written at runtime with some number
+        // The same number is used for all unknown3s in the same DPC
+        // The number is constant across multiple runs
     std::uint16_t unknown4;
         // Never 0
+        // Low-ish never more than ~100
     std::uint32_t placeholder0;
         // Always 0xFFFFFFFF
     std::uint32_t placeholder1;
