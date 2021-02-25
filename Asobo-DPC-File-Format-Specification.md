@@ -325,6 +325,8 @@ struct RelationalTableUnknownStrcuture
         // Seemingly random
     std::uint32_t resourcesCRC32index;
         // Corresponds to an index of resourcesCRC32s in relational table
+        // Index of the "master" resource for this shared structure
+        // For some reason resources are repeated verbatim multiple times and this one points to one special instance of this resource's data
         // Overwritten at runtime with a calculated value
         // Some number is added to each resourcesCRC32index
         // The same number is added to all resourcesCRC32indexs in the same DPC
