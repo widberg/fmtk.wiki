@@ -322,6 +322,8 @@ struct RelationalTableUnknownStrcuture
     std::uint32_t unknown0;
         // Seemingly random
         // Overwritten at runtime with a calculated value
+        // If two unknown0s in two different are equal before being overwritten, they will be equal after being overwritten
+        // This suggests that the calculate function is deterministic
     std::uint32_t unknown1;
         // Seemingly random
         // Lower byte is over written at runtime with 0x0400
