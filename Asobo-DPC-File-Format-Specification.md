@@ -324,7 +324,7 @@ struct RelationalTableUnknownStrcuture
         // Overwritten at runtime with a calculated value
     std::uint32_t unknown1;
         // Seemingly random
-        // Lower byte is over written at runtime with 0x4000
+        // Lower byte is over written at runtime with 0x0400
     std::uint32_t resourcesCRC32index;
         // Corresponds to an index of resourcesCRC32s in relational table
     std::uint32_t unknown3;
