@@ -321,16 +321,18 @@ struct RelationalTableUnknownStrcuture
 {
     std::uint32_t unknown0;
         // Seemingly random
+    std::uint32_t unknown1;
+        // Seemingly random
+    std::uint32_t resourcesCRC32index;
+        // Corresponds to an index of resourcesCRC32s in relational table
         // Overwritten at runtime with a calculated value
         // If two unknown0s in two different are equal before being overwritten, they will be equal after being overwritten
         // This suggests that the calculate function is deterministic
-    std::uint32_t unknown1;
-        // Seemingly random
-        // Lower byte is over written at runtime with 0x0400
-    std::uint32_t resourcesCRC32index;
-        // Corresponds to an index of resourcesCRC32s in relational table
-    std::uint32_t unknown3;
-        // Always a multiple of 2048
+    std::uint16_t unknown3;
+        // Always 0
+        // Over written at runtime with 1024
+    std::uint16_t unknown4;
+        // Never 0
     std::uint32_t placeholder0;
         // Always 0xFFFFFFFF
     std::uint32_t placeholder1;
