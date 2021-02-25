@@ -320,9 +320,9 @@ struct PascalArray<T>
 struct RelationalTableUnknownStrcuture
 {
     std::uint32_t unknown0;
-        // Seemingly random
+        // Often equal to the unknown1 of the structure right before this one
     std::uint32_t unknown1;
-        // Seemingly random
+        // Often equal to the unknown1 of the structure right after this one
     std::uint32_t resourcesCRC32index;
         // Corresponds to an index of resourcesCRC32s in relational table
         // Index of the "master" resource for this shared structure
@@ -331,11 +331,11 @@ struct RelationalTableUnknownStrcuture
         // Some number is added to each resourcesCRC32index
         // The same number is added to all resourcesCRC32indexs in the same DPC
         // The added number is constant across multiple runs
-    std::uint16_t unknown3;
+    std::uint16_t placeholderDPCIndex;
         // Always 0
-        // Over written at runtime with some number
-        // The same number is used for all unknown3s in the same DPC
-        // The number is constant across multiple runs
+        // Over written at runtime with the DPC's index
+        // A DPC's index represents when it was loaded in the load order
+        // First DPC to load will have 0, second will have 1, and so on
     std::uint16_t unknown4;
         // Never 0
         // Low-ish never more than ~100
