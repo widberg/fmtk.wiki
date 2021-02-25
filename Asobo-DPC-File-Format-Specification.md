@@ -326,8 +326,9 @@ struct RelationalTableUnknownStrcuture
     std::uint32_t resourcesCRC32index;
         // Corresponds to an index of resourcesCRC32s in relational table
         // Overwritten at runtime with a calculated value
-        // If two unknown0s in two different are equal before being overwritten, they will be equal after being overwritten
-        // This suggests that the calculate function is deterministic
+        // Some number is added to each resourcesCRC32index
+        // The same number is added to all resourcesCRC32indexs in the same DPC
+        // The added number is constant across multiple runs
     std::uint16_t unknown3;
         // Always 0
         // Over written at runtime with 1024
