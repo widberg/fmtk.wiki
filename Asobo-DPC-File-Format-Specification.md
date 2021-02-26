@@ -338,7 +338,7 @@ struct RelationalTableUnknownStrcuture
         // First DPC to load will have 0, second will have 1, and so on
     std::uint16_t unknown4;
         // Never 0
-        // Low-ish never more than ~100
+        // Number of elements in some table to iterate over and copy into a different table
     std::uint32_t placeholder0;
         // Always 0xFFFFFFFF
     std::uint32_t placeholder1;
