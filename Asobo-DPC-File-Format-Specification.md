@@ -337,14 +337,15 @@ struct RelationalTableUnknownStrcuture
     std::uint16_t unknown4;
         // Never 0
         // Number of elements in some table to iterate over and copy into a different table
-    std::uint32_t placeholder0;
+    std::uint32_t placeholderTimesReferenced;
         // Always 0xFFFFFFFF
-    std::uint32_t placeholder1;
+        // Over written at runtime to the total number of times this structure has been referenced
+    std::uint32_t placeholderCurrentReferencesShared;
         // Always 0xFFFFFFFF
-        // Overwritten at runtime by a value loaded from another part of the file
-    std::uint32_t placeholder2;
+        // Overwritten at runtime to the number of shared current references to this structure
+    std::uint32_t placeholderCurrentReferencesWeak;
         // Always 0xFFFFFFFF
-        // Overwritten at runtime by a value loaded from another part of the file
+        // Overwritten at runtime to the number of weak current references to this structure
 };
 ```
 
