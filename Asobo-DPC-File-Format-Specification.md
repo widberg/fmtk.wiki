@@ -329,7 +329,9 @@ struct RelationalTableUnknownStrcuture
         // Some number is added to each resourcesCRC32index
         // The same number is added to all resourcesCRC32indexs in the same DPC
         // The added number is constant across multiple runs
-    std::uint16_t placeholderDPCIndex;
+    std::uint8_t placeholder0;
+        // Always 0
+    std::uint8_t placeholderDPCIndex;
         // Always 0
         // Over written at runtime with the DPC's index
         // A DPC's index represents when it was loaded in the load order
