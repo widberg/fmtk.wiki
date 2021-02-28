@@ -323,7 +323,7 @@ struct RelationalTableUnknownStrcuture
         // Often equal to the unknown1 of the structure right before this one
     std::uint32_t unknown1;
         // Often equal to the unknown1 of the structure right after this one
-    std::uint32_t resourcesCRC32index;
+    std::uint32_t resourcesCRC32StartingIndex;
         // Corresponds to an index of resourcesCRC32s in the relational table
         // Overwritten at runtime with a calculated value
         // Some number is added to each resourcesCRC32index
@@ -336,9 +336,9 @@ struct RelationalTableUnknownStrcuture
         // Over written at runtime with the DPC's index
         // A DPC's index represents when it was loaded in the load order
         // First DPC to load will have 0, second will have 1, and so on
-    std::uint16_t unknown4;
+    std::uint16_t resourcesCRC32Count;
         // Never 0
-        // Number of elements in some table to iterate over and copy into a different table
+        // Number of elements in resourcesCRC32 to iterate over starting at resourcesCRC32StartingIndex
     std::uint32_t placeholderTimesReferenced;
         // Always 0xFFFFFFFF
         // Over written at runtime to the total number of times this structure has been referenced
