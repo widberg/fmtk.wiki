@@ -320,9 +320,9 @@ struct PascalArray<T>
 struct RelationalTableUnknownStrcuture
 {
     std::uint32_t unknown0;
-        // Often equal to the unknown1 of the structure right before this one
-    std::uint32_t unknown1;
-        // Often equal to the unknown1 of the structure right after this one
+        // Often equal to the unused0 of the structure right before this one
+    std::uint32_t unused0;
+        // Often equal to the unknown0 of the structure right after this one
     std::uint32_t resourcesCRC32StartingIndex;
         // Corresponds to an index of resourcesCRC32s in the relational table
         // Overwritten at runtime with a calculated value
