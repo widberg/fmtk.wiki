@@ -10,6 +10,43 @@ It is strongly recommended that you read this document in its entirety before us
 
 The Data PC files used in FUEL are asset archives that contain resources such as textures, models, animations, sounds, particle systems, and configuration data for various game elements.
 
+## Associated File Types
+
+### NPC
+
+Names PC
+
+Plaintext table of Asobo CRC32 hashes to human readable strings. CRC32 Hashes are represented as signed 32bit integers despite internally being used as unsigned 32bit integers.
+
+An NPC file consists of a list of names formatted as follows.
+
+```text
+<std::int32_t hash> "<std::string name>"<\n>
+```
+
+Sample:
+
+```text
+0 ""
+349401345 "DB:>SOUNDS>SFX>MENU>I_ME_CHANGE.WAV"
+1202944770 "DB:>LEVELS>FONTES>FONTES.TOTEMBITMAP"
+-681630461 "DB:>TEXTURES>FONTES>FNT_FONT1.TGA"
+1223335941 "SMALL_FONT"
+...
+
+```
+
+### LPC
+
+
+
+### LAYOUT
+
+
+
+### IWR
+
+
 ## DPC File Versions
 
 This page only specifies DPC versions v1.220.50.07 to v1.381.67.09 inclusive.
