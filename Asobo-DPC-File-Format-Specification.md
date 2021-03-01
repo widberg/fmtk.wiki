@@ -320,7 +320,7 @@ struct PascalArray<T>
 struct RelationalTableUnknownStrcuture
 {
     std::uint32_t startChunkIndex;
-        // Equals ??? + sum(resourcePaddedSize[all resources before the one referenced by resourcesCRC32StartingIndex])
+        // Equals relationalTableOffset + relationalTablePaddedSize + sum(resourcePaddedSize[all resources before the one referenced by resourcesCRC32StartingIndex])
         // Often equal to the endChunkIndex of the structure right before this one
         // The resourcePaddedSize is added to this to get a temporary value
         // Idk how the first startChunkIndex index is calculated but its probably related to the number of resources
