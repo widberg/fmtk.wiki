@@ -18,7 +18,7 @@ Names PC
 
 Plaintext table of Asobo CRC32 hashes to human readable strings. CRC32 Hashes are represented as signed 32bit integers despite internally being used as unsigned 32bit integers.
 
-An NPC file consists of a list of names formatted as follows.
+An NPC file consists of a list of names formatted as follows:
 
 ```text
 <std::int32_t hash> "<std::string name>"<\n>
@@ -40,14 +40,120 @@ Sample:
 
 ### LPC
 
+Layout PC
 
+```text
+BlockSectorPaddingSize 1344
+PoolSectorPaddingSize 0
+BigFileSize 59392
+ObjectsSize 55904
+NbObject 4
+EndDiskSize
+SortByBlock
+  0/  0	   55498	RTC_Z					"DB:>RTC>TRAFFIC2_RTC.TRTC"
+  0/  1	     272	NODE_Z					"DB:>RTC>TRAFFIC2_RTC.TRTC_BF_NODE_Z_-33686019"
+  0/  2	     146	CAMERA_Z					"DB:>RTC>TRAFFIC2_RTC.TRTC_BF_CAMERA_Z_0"
+  0/  3	      84	LIGHTDATA_Z					"DEFAULTSUNLIGHT"
+EndSortByBlock
+SortByDiskSpace
+   55498	"DB:>RTC>TRAFFIC2_RTC.TRTC"
+     272	"DB:>RTC>TRAFFIC2_RTC.TRTC_BF_NODE_Z_-33686019"
+     146	"DB:>RTC>TRAFFIC2_RTC.TRTC_BF_CAMERA_Z_0"
+      84	"DEFAULTSUNLIGHT"
+EndSortByDiskSpace
+SortByClassSize
+CLASS RTC_Z           	55498
+   55498	"DB:>RTC>TRAFFIC2_RTC.TRTC"
+CLASS NODE_Z          	272
+     272	"DB:>RTC>TRAFFIC2_RTC.TRTC_BF_NODE_Z_-33686019"
+CLASS CAMERA_Z        	146
+     146	"DB:>RTC>TRAFFIC2_RTC.TRTC_BF_CAMERA_Z_0"
+CLASS LIGHTDATA_Z     	84
+      84	"DEFAULTSUNLIGHT"
+EndSortByClassSize
+SortByInfos
+	"DB:>RTC>TRAFFIC2_RTC.TRTC"  Static 4 Stream 55470 FriendlyName "TRAFFIC2" 
+	"DB:>RTC>TRAFFIC2_RTC.TRTC_BF_NODE_Z_-33686019"  Static 4 Stream 244 FriendlyName "ASOBO001" 
+	"DB:>RTC>TRAFFIC2_RTC.TRTC_BF_CAMERA_Z_0"  Static 110 Stream 12 FriendlyName "TRAFFIC2" 
+	"DEFAULTSUNLIGHT"  Static 4 Stream 56 FriendlyName "DEFAULTSUNLIGHT" 
+EndSortByInfos
+SortDependencies
+1	"DB:>RTC>TRAFFIC2_RTC.TRTC"
+		"DB:>RTC>TRAFFIC2_RTC.TRTC_BF_NODE_Z_-33686019"
+EndSortDependencies
+SortShaders
+EndSortShaders
 
-### LAYOUT
+```
 
+### DPC.LAYOUT
 
+Data PC Layout
+
+Older format of LPC files
+
+Sample:
+
+```text
+00	O	       0	S	   18414	P	       0	[DB:>SOUNDS>SFX>MENU>I_IT_1.WAV]
+00	O	   18430	S	   44814	P	   28118	[DB:>SOUNDS>SFX>MENU>I_IT_3.WAV]
+00	O	   46564	S	   65550	P	   32458	[DB:>SOUNDS>SFX>MENU>I_ME_INVALID.WAV]
+00	O	   79038	S	  106510	P	   42542	[DB:>SOUNDS>SFX>MENU>I_ME_VALID.WAV]
+01	O	       0	S	   53614	P	   34344	[DB:>SOUNDS>SFX>MENU>I_IT_GO.WAV]
+01	O	   34360	S	   90126	P	   26922	[DB:>SOUNDS>SFX>MENU>I_ME_SHIFT.WAV]
+02	O	       0	S	   51214	P	   18247	[DB:>SOUNDS>SFX>MENU>I_ME_BACK.WAV]
+02	O	   18263	S	   65550	P	    9590	[DB:>SOUNDS>SFX>MENU>I_ME_CHANGE.WAV]
+02	O	   27869	S	   48814	P	   31391	[DB:>SOUNDS>SFX>MENU>I_IT_2.WAV]
+Sort by Disk Space
+   42542	[DB:>SOUNDS>SFX>MENU>I_ME_VALID.WAV]
+   34344	[DB:>SOUNDS>SFX>MENU>I_IT_GO.WAV]
+   32458	[DB:>SOUNDS>SFX>MENU>I_ME_INVALID.WAV]
+   31391	[DB:>SOUNDS>SFX>MENU>I_IT_2.WAV]
+   28118	[DB:>SOUNDS>SFX>MENU>I_IT_3.WAV]
+   26922	[DB:>SOUNDS>SFX>MENU>I_ME_SHIFT.WAV]
+   18414	[DB:>SOUNDS>SFX>MENU>I_IT_1.WAV]
+   18247	[DB:>SOUNDS>SFX>MENU>I_ME_BACK.WAV]
+    9590	[DB:>SOUNDS>SFX>MENU>I_ME_CHANGE.WAV]
+
+```
 
 ### IWR
 
+Include World Reference (I could stand for anything)
+
+Describes TWORLDREF dependencies. Only USA1.DPC in FUEL has one of these that isn't empty.
+
+An IWR file consists of a list of entries as follows:
+
+```text
+<std::string friendlyName><\n>
+<std::string worldReferncePath><\n>
+<for each dependency>
+<\t><std::string dependencyPath><\n>
+<end for each>
+```
+
+Sample:
+
+```text
+CR2
+DB:>LEVELS>HUBS>QUARTIER_1>3DNODEGEOMETRY>CR2.TWORLDREF
+	DB:>LEVELS>COURSES3>QUARTIER_1>3DNODEGEOMETRY>PROJECTEURROT_007.TROTSHAPE
+CR36
+DB:>LEVELS>HUBS>QUARTIER_1>3DNODEGEOMETRY>CR36.TWORLDREF
+	DB:>LEVELS>COURSES1>QUARTIER_1>3DNODEGEOMETRY>PROJECTEURROT_005.TROTSHAPE
+	DB:>LEVELS>HUBS>QUARTIER_1>3DNODEGEOMETRY>EVENT5_001.TVOLUME
+	DB:>LEVELS>HUBS>QUARTIER_1>3DNODEGEOMETRY>EVENT4_001.TVOLUME
+	DB:>LEVELS>HUBS>QUARTIER_1>3DNODEGEOMETRY>EVENT3_001.TVOLUME
+	DB:>LEVELS>HUBS>QUARTIER_1>3DNODEGEOMETRY>EVENT2_001.TVOLUME
+<...>
+CR69
+DB:>LEVELS>COURSES1>QUARTIER_1>3DNODEGEOMETRY>CR69.TWORLDREF
+	DB:>LEVELS>COURSES1>QUARTIER_1>3DNODEGEOMETRY>PROJECTEURROT_013.TROTSHAPE
+CR04
+DB:>LEVELS>COURSES1>QUARTIER_1>3DNODEGEOMETRY>CR04.TWORLDREF
+
+```
 
 ## DPC File Versions
 
