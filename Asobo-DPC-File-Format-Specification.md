@@ -321,6 +321,7 @@ struct RelationalTableUnknownStrcuture
 {
     std::uint32_t unknown0;
         // Often equal to the unused0 of the structure right before this one
+        // The resourcePaddedSize is added to this to get a temporary value
     std::uint32_t unused0;
         // Often equal to the unknown0 of the structure right after this one
     std::uint32_t resourcesCRC32StartingIndex;
