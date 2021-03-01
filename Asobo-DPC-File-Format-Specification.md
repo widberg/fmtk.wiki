@@ -272,17 +272,14 @@ struct RelationalTable
         // Number of times the CRC32 hash at the same index in crc32s is referenced in the resources section
     PascalArray<std::uint32_t> resourcePaddedSize;
         // resourcePaddedSize << 0xB is the padded size of the resource
-    PascalArray<std::uint32_t> unknown4;
+    PascalArray<std::uint32_t> referenceRecordsIndices;
         // Each value is unique between 1 and count inclusive
         // Values of 0 are skipped in processing
-        // 1 is subtracted from the value and used as an index in unknown5
-    PascalArray<RelationalTableUnknownStrcuture> unknown5;
-        // Values are loaded into these structs at runtime
-
-        // unknown[1-5] are all the same length which could indicate a SOA structure
-        // The size of unknown[1-5] is the count of unique crc32s in the resources section
-    RelationalTableUnknownStrcuture terminal;
-        // The value fields are always 0
+        // 1 is subtracted from the value and used as an index in referenceRecords
+    PascalArray<ReferenceRecord> referenceRecords;
+        // Describes relationships between resources
+    ReferenceRecord terminal;
+        // The non-placeholder value fields are always 0
     std::uint8_t padding[relationalTablePaddedSize - sizeof(/* other fields */)];
 };
 ```
@@ -314,10 +311,10 @@ struct PascalArray<T>
         // The array
 };
 ```
-# Relational Table Unknown Strcuture
+# Reference Record
 
 ```cpp
-struct RelationalTableUnknownStrcuture
+struct ReferenceRecord
 {
     std::uint32_t startChunkIndex;
         // Equals relationalTableOffset + relationalTablePaddedSize + sum(resourcePaddedSize[all resources before the one referenced by resourcesCRC32StartingIndex])
