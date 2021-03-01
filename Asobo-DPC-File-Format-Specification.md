@@ -119,7 +119,7 @@ Sort by Disk Space
 
 ### IWR
 
-Include World Reference (I could stand for anything)
+Information World Reference (I could stand for anything. Internal/Input/Include)
 
 Describes TWORLDREF dependencies. Only USA1.DPC in FUEL has one of these that isn't empty.
 
