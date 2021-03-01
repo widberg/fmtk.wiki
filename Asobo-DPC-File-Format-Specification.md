@@ -319,11 +319,15 @@ struct PascalArray<T>
 ```cpp
 struct RelationalTableUnknownStrcuture
 {
-    std::uint32_t unknown0;
-        // Often equal to the unused0 of the structure right before this one
+    std::uint32_t startChunkIndex;
+        // Often equal to the endChunkIndex of the structure right before this one
         // The resourcePaddedSize is added to this to get a temporary value
-    std::uint32_t unused0;
-        // Often equal to the unknown0 of the structure right after this one
+        // Idk how the first startChunkIndex index is calculated but its probably related to the number of resources
+    std::uint32_t endChunkIndex;
+        // Unused
+        // Equals startChunkIndex + sum(resourcePaddedSize[all resources referenced by resourcesCRC32StartingIndex and placeholderTimesReferenced])
+        // Often equal to the startChunkIndex of the structure right after this one
+        // End chunk index
     std::uint32_t resourcesCRC32StartingIndex;
         // Corresponds to an index of resourcesCRC32s in the relational table
         // Overwritten at runtime with a calculated value
