@@ -191,13 +191,13 @@ struct UnitDescription
     std::uint32_t unitType;
         // Unused
         // Values used in FUEL:
-        //   * 0
-        //   * 144
-        //   * 146
-        //   * 211
-        //   * 249
-        //   * 252
-        //   * 253
+        //   * 0 - Not the first unit
+        //   * 144 - Moto
+        //   * 146 - Traffic
+        //   * 211 - Tele
+        //   * 249 - World data
+        //   * 252 - Hub
+        //   * 253 - Data
     std::uint32_t resourceCount;
         // Number of resources in the resource array
     std::uint32_t paddedSize;
