@@ -162,14 +162,20 @@ struct PrimaryHeader
         // If this value is larger than some unknown existing value some unknown internal buffer is resized to relationalTableUnused2 << 12 bytes
         // The internal buffer is never used
         // Equals 0 when there is no relational table
-    std::uint32_t incrediBuilderUnused0;
-        // 0xFFFFFFFF if there are no resources in the units or resource section
-    std::uint32_t incrediBuilderUnused1;
-        // 0xFFFFFFFF if there are no resources in the units or resource section
-    std::uint32_t incrediBuilderUnused2;
-        // 0xFFFFFFFF if there are no resources in the units or resource section
+    std::uint32_t blockSectorPaddingSize;
+        // Unused
+        // Number of pad bytes in the block sector
+        // 0xFFFFFFFF if there is no incredibuilder data
+    std::uint32_t poolSectorPaddingSize;
+        // Unused
+        // Number of pad bytes in the pool sector
+        // 0xFFFFFFFF if there is no incredibuilder data
+    std::uint32_t fileSize;
+        // Unused
+        // Size of the file on disk
+        // 0xFFFFFFFF if there is no incredibuilder data
     char incrediBuilderString[128];
-        // Filled with 0xFF if there are no resources in the units or resource section
+        // Filled with 0xFF if there is no incredibuilder data
         // Irrelevant to decoding the DPC format
         // All variables prefixed by incrediBuilder may safely be filled with null bytes
     std::uint8_t padding[64];
