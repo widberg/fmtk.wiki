@@ -305,8 +305,9 @@ struct RelationalTableHeader
     std::uint32_t unused1;
         // Always 2048
         // Could be related to the address of the first unit
-    std::uint32_t unused2;
-        // No idea
+    std::uint32_t resourcesCRC32CountSum;
+        // Unused
+        // Sum of the resourcesCRC32Count values of all the reference records
 };
 ```
 
