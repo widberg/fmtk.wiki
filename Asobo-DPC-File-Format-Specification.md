@@ -40,7 +40,7 @@ A Pascal array is any contiguous array of data prefixed by its length. This term
 
 ```cpp
 template<class T>
-struct PascalArray<T>
+struct PascalArray
 {
     std::uint32_t size;
         // The number of values in the array
