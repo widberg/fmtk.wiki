@@ -78,7 +78,7 @@ All fields are little-endian unless specified otherwise.
 
 ## Padding
 
-All top level structures (PrimaryHeader, Block, Pool Manifest, and Resource) are padded with either 0x00 or 0xFF to a size that is a multiple of 2048. Blocks are padded with 0x00 and all other top level structures are padded with 0xFF. The functions to calculate the padded size of a section and the size of the padding are:
+All top level structures (PrimaryHeader, Block, Pool Manifest, and Object) are padded with either 0x00 or 0xFF to a size that is a multiple of 2048. Blocks are padded with 0x00 and all other top level structures are padded with 0xFF. The functions to calculate the padded size of a section and the size of the padding are:
 
 ```cpp
 std::uint32_t calculatePaddedSize(std::uint32_t unpaddedSize)
@@ -104,9 +104,9 @@ struct DPCFile
     PrimaryHeader primaryHeader;
     Block blocks[primaryHeader.blockCount];
 // The following fields do not exist in every file
-// A pool manifest exists if and only if there is at least one resource bellow it
+// A pool manifest exists if and only if there is at least one object bellow it
     PoolManifest poolManifest;
-    Resource resources[poolManifest.resourcesCRC32s.count];
+    Object objects[poolManifest.objectsCRC32s.count];
 };
 ```
 
@@ -228,8 +228,8 @@ struct BlockDescription
         //   * 249 - World data
         //   * 252 - Hub
         //   * 253 - Data
-    std::uint32_t resourceCount;
-        // Number of resources in the resource array
+    std::uint32_t objectCount;
+        // Number of objects in the object array
     std::uint32_t paddedSize;
         // Size of the block data including padding
     std::uint32_t dataSize;
@@ -237,16 +237,16 @@ struct BlockDescription
     std::uint32_t workingBufferOffset;
         // This one is complicated so bear with me
         // When isNotRTC == 1 this value is used as the workingBufferOffset otherwise it is unused but will still have a value
-        // This is the size of the area used to decompress blockResources aka how far from the beginning of the working buffer to offset the block data which may or may not have compressed resources in it
-        // If there are no compressed resources then this will be 0 as no space is needed to decompress resources
-        // This may be 0 and contain compressed resources if the compressed data is sufficiently far enough in the block that the space before it is enough to decompress
-        // If there is at least one compressed resources then this equals calculatePaddedSize(laregestCompressedResource.resourceHeader.decompressedSize - (&laregestCompressedResource.data - &block))
+        // This is the size of the area used to decompress blockObjects aka how far from the beginning of the working buffer to offset the block data which may or may not have compressed objects in it
+        // If there are no compressed objects then this will be 0 as no space is needed to decompress objects
+        // This may be 0 and contain compressed objects if the compressed data is sufficiently far enough in the block that the space before it is enough to decompress
+        // If there is at least one compressed objects then this equals calculatePaddedSize(laregestCompressedObject.objectHeader.decompressedSize - (&laregestCompressedObject.data - &block))
         // Different classes may change the result of this calculation by doing additional decompression such as Bitmap_Z decompressing DXT data
         // More research is necessary to figure out how each classes data size is calculated
         // Always divisible by 2048
         // Making this arbitrarily large so that the sum of all decompressed data will fit in the space is a waste of RAM but will effectively load the DPC
     std::uint32_t crc32;
-        // CRC32 hash of the name of the first resource in the block
+        // CRC32 hash of the name of the first object in the block
 };
 ```
 
@@ -255,44 +255,44 @@ struct BlockDescription
 ```cpp
 struct Block
 {
-    BlockResource blockResources[resourceCount];
+    BlockObject blockObjects[objectCount];
     std::uint8_t padding[paddedSize - dataSize];
 };
 ```
 
-# Block Resource
+# Block Object
 
 ```cpp
-struct BlockResource
+struct BlockObject
 {
-    ResourceHeader resourceHeader;
+    ObjectHeader objectHeader;
     std::uint8_t data[dataSize];
 };
 ```
 
-# Resource Header
+# Object Header
 
 ```cpp
-struct ResourceHeader
+struct ObjectHeader
 {
     std::uint32_t dataSize;
-        // Size of the resource in the file excluding padding
+        // Size of the object in the file excluding padding
     std::uint32_t classObjectSize;
         // Size of the class object data from the beginning of the data
-        // Offset from the beginning of the data to the beginning of the resource data
-        // Always 0 in non-block resources
+        // Offset from the beginning of the data to the beginning of the object data
+        // Always 0 in non-block objects
     std::uint32_t decompressedSize;
-        // Size of the resource data after decompression
-        // Equal to 0 when resource data is stored in the resource section
+        // Size of the object data after decompression
+        // Equal to 0 when object data is stored in the object sector
     std::uint32_t compressedSize;
-        // Size of the compressed resource data
+        // Size of the compressed object data
         // Equal to dataSize when data is LZ compressed
         // Equal to 0 when data is not LZ compressed
     std::uint32_t classCRC32;
         // CRC32 value of the class name
         // See the appendix CRC32 Reverse Lookup table
     std::uint32_t crc32;
-        // CRC32 hash of the resource name string
+        // CRC32 hash of the object name string
 };
 ```
 
@@ -302,22 +302,22 @@ struct ResourceHeader
 struct PoolManifest
 {
     PoolManifestHeader poolManifestHeader;
-    PascalArray<std::uint32_t> resourcesCRC32s;
-        // Index in crc32s of the CRC32 hash of the resource at the current index
+    PascalArray<std::uint32_t> objectsCRC32s;
+        // Index in crc32s of the CRC32 hash of the object at the current index
         // Not unique from 0 to count-1
-        // Same size as resource array
+        // Same size as object array
     PascalArray<std::uint32_t> crc32s;
-        // Array of the CRC32 values of the resource name strings
+        // Array of the CRC32 values of the object name strings
     PascalArray<std::uint32_t> referenceCounts;
-        // Number of times the CRC32 hash at the same index in crc32s is referenced in the resources section
-    PascalArray<std::uint32_t> resourcePaddedSize;
-        // resourcePaddedSize << 0xB is the padded size of the resource
+        // Number of times the CRC32 hash at the same index in crc32s is referenced in the pool sector
+    PascalArray<std::uint32_t> objectPaddedSize;
+        // objectPaddedSize << 0xB is the padded size of the object
     PascalArray<std::uint32_t> referenceRecordsIndices;
         // Each value is unique between 1 and count inclusive
         // Values of 0 are skipped in processing
         // 1 is subtracted from the value and used as an index in referenceRecords
     PascalArray<ReferenceRecord> referenceRecords;
-        // Describes relationships between resources
+        // Describes relationships between objects
     ReferenceRecord terminal;
         // The non-placeholder value fields are always 0
     std::uint8_t padding[poolManifestPaddedSize - sizeof(/* other fields */)];
@@ -335,9 +335,9 @@ struct PoolManifestHeader
     std::uint32_t unused1;
         // Always 2048
         // Could be related to the address of the first block
-    std::uint32_t resourcesCRC32CountSum;
+    std::uint32_t objectsCRC32CountSum;
         // Unused
-        // Sum of the resourcesCRC32Count values of all the reference records
+        // Sum of the objectsCRC32Count values of all the reference records
 };
 ```
 
@@ -347,20 +347,20 @@ struct PoolManifestHeader
 struct ReferenceRecord
 {
     std::uint32_t startChunkIndex;
-        // Equals poolManifestOffset + poolManifestPaddedSize + sum(resourcePaddedSize[all resources before the one referenced by resourcesCRC32StartingIndex])
+        // Equals poolManifestOffset + poolManifestPaddedSize + sum(objectPaddedSize[all objects before the one referenced by objectsCRC32StartingIndex])
         // Often equal to the endChunkIndex of the structure right before this one
-        // The resourcePaddedSize is added to this to get a temporary value
-        // Idk how the first startChunkIndex index is calculated but its probably related to the number of resources
+        // The objectPaddedSize is added to this to get a temporary value
+        // Idk how the first startChunkIndex index is calculated but its probably related to the number of objects
     std::uint32_t endChunkIndex;
         // Unused
-        // Equals startChunkIndex + sum(resourcePaddedSize[all resources referenced by resourcesCRC32StartingIndex and placeholderTimesReferenced])
+        // Equals startChunkIndex + sum(objectPaddedSize[all objects referenced by objectsCRC32StartingIndex and placeholderTimesReferenced])
         // Often equal to the startChunkIndex of the structure right after this one
         // End chunk index
-    std::uint32_t resourcesCRC32StartingIndex;
-        // Corresponds to an index of resourcesCRC32s in the pool manifest
+    std::uint32_t objectsCRC32StartingIndex;
+        // Corresponds to an index of objectsCRC32s in the pool manifest
         // Overwritten at runtime with a calculated value
-        // Some number is added to each resourcesCRC32index
-        // The same number is added to all resourcesCRC32indexs in the same DPC
+        // Some number is added to each objectsCRC32index
+        // The same number is added to all objectsCRC32indexs in the same DPC
         // The added number is constant across multiple runs
     std::uint8_t placeholder0;
         // Always 0
@@ -369,9 +369,9 @@ struct ReferenceRecord
         // Over written at runtime with the DPC's index
         // A DPC's index represents when it was loaded in the load order
         // First DPC to load will have 0, second will have 1, and so on
-    std::uint16_t resourcesCRC32Count;
+    std::uint16_t objectsCRC32Count;
         // Never 0
-        // Number of elements in resourcesCRC32 to iterate over starting at resourcesCRC32StartingIndex
+        // Number of elements in objectsCRC32 to iterate over starting at objectsCRC32StartingIndex
     std::uint32_t placeholderTimesReferenced;
         // Always 0xFFFFFFFF
         // Over written at runtime to the total number of times this structure has been referenced
@@ -384,14 +384,14 @@ struct ReferenceRecord
 };
 ```
 
-# Resource
+# Object
 
 ```cpp
-struct Resource
+struct Object
 {
-    ResourceHeader resourceHeader;
+    ObjectHeader objectHeader;
     std::uint8_t data[dataSize];
-    std::uint8_t padding[calculatePaddingSize(sizeof(ResourceHeader) + dataSize)];
+    std::uint8_t padding[calculatePaddingSize(sizeof(ObjectHeader) + dataSize)];
 };
 ```
 
