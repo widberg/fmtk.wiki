@@ -43,9 +43,7 @@ template<class T>
 struct PascalArray
 {
     std::uint32_t size;
-        // The number of values in the array
     T data[size];
-        // The array
 };
 ```
 
@@ -57,7 +55,7 @@ The included project `dpc` is being used to research the format.
 
 Questions I still want answers to:
 * A few unused variables remain
-
+  - Statistical analysis?
 * When is an object bumped to the pool?
   - References?
   - Size?
@@ -66,6 +64,7 @@ Questions I still want answers to:
   - CRC used in objects data?
 * Object locator pattern?
   - Related to block?
+  - CRC inverse brute force research?
   - `[a-zA-Z0-1_]+|DB:>[a-zA-Z0-1_>]+[.][a-zA-Z0-1_]+`
 * When does an object get compressed?
   - Size?
@@ -103,7 +102,7 @@ The word class is used to refer to one of the classes defined on the [Asobo Clas
 struct DPCFile
 {
     PrimaryHeader primaryHeader;
-    Unit units[primaryHeader.unitCount];
+    Block blocks[primaryHeader.blockCount];
 // The following fields do not exist in every file
 // A relational table exists if and only if there is at least one resource bellow it
     RelationalTable relationalTable;
@@ -129,9 +128,9 @@ struct PrimaryHeader
     std::uint32_t isNotRTC;
         // 1 if the DPC file is not located in the RTC directory
         // 0 if the DPC file is located in the RTC directory
-    std::uint32_t unitCount;
-        // Number of units in the DPC file
-    std::uint32_t unitWorkingBufferCapacityEven;
+    std::uint32_t blockCount;
+        // Number of blocks in the DPC file
+    std::uint32_t blockWorkingBufferCapacityEven;
         // Used as the capacity of an internal byte vector for BigFileLoader_Z
         // A heap allocated buffer of size unitWorkingBufferCapacityEven is used to load even indexed units to be operated on
         // This is effectively the padded size of the largest even indexed unit with the workingBufferOffset added to it
