@@ -38,10 +38,8 @@ const std::uint32_t crc32_table[CRC32_TABLE_SIZE] = {
     0xAFB010B1, 0xAB710D06, 0xA6322BDF, 0xA2F33668, 0xBCB4666D, 0xB8757BDA, 0xB5365D03, 0xB1F740B4,  // 248 [0xF8 .. 0xFF]
 };
 
-std::uint32_t crc32(const std::string& str)
+std::uint32_t crc32(const std::string& str, std::uint32_t value = 0)
 {
-    std::uint32_t value = 0;
-
     for (char c : str)
     {
         value = (value >> 8) ^ crc32_table[(std::tolower(c) ^ value) & 0xff];
