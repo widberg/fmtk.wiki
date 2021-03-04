@@ -57,11 +57,21 @@ The included project `dpc` is being used to research the format.
 
 Questions I still want answers to:
 * A few unused variables remain
-* When is an object bumped to the pool
-* When does an object reference another
-* Object locator pattern
-* When does an object get compressed
-* How is the number of blocks determined
+
+* When is an object bumped to the pool?
+  - References?
+  - Size?
+  - Type?
+* When does an object reference another?
+  - CRC used in objects data?
+* Object locator pattern?
+  - Related to block?
+  - `[a-zA-Z0-1_]+|DB:>[a-zA-Z0-1_>]+[.][a-zA-Z0-1_]+`
+* When does an object get compressed?
+  - Size?
+  - Type?
+* How is the number of blocks determined?
+  - Object locator?
 
 ## Endianness
 
