@@ -4,7 +4,7 @@
 
 Treat this document as if it were a tattered notebook you found while rummaging through my desk drawers; just because it’s formatted well doesn’t mean it’s true. Any information on this page is subject to change. Something that is labeled as unused may be important in a previously unreached situation and end up being important. Variable and structure names are completely arbitrary and may not properly represent the purpose of the element, read the comments under each element for a more complete understanding of what it does and what values are legal.
 
-It is strongly recommended that you read this document in its entirety before using it as a reference because the minimal comments and arbitrary names are better understood in the context of the whole specification. I often exclude the full sequence of structs containing a variable for the sake of brevity; this is most common with size and count variables. If you are unsure of where a variable is oncoming from, it is most likely in the struct's associated header member or a description struct, such as Unit Description, that is not directly in its ancestry. For this reason, a passing familiarity with the structures specified in this document is required and I would encourage you to read the whole document.
+It is strongly recommended that you read this document in its entirety before using it as a reference because the minimal comments and arbitrary names are better understood in the context of the whole specification. I often exclude the full sequence of structs containing a variable for the sake of brevity; this is most common with size and count variables. If you are unsure of where a variable is oncoming from, it is most likely in the struct's associated header member or a description struct, such as Block Description, that is not directly in its ancestry. For this reason, a passing familiarity with the structures specified in this document is required and I would encourage you to read the whole document.
 
 ## What Is A DPC File?
 
@@ -78,7 +78,7 @@ All fields are little-endian unless specified otherwise.
 
 ## Padding
 
-All top level structures (PrimaryHeader, Unit, Relational Table, and Resource) are padded with either 0x00 or 0xFF to a size that is a multiple of 2048. Units are padded with 0x00 and all other top level structures are padded with 0xFF. The functions to calculate the padded size of a section and the size of the padding are:
+All top level structures (PrimaryHeader, Block, Relational Table, and Resource) are padded with either 0x00 or 0xFF to a size that is a multiple of 2048. Blocks are padded with 0x00 and all other top level structures are padded with 0xFF. The functions to calculate the padded size of a section and the size of the padding are:
 
 ```cpp
 std::uint32_t calculatePaddedSize(std::uint32_t unpaddedSize)
@@ -132,14 +132,14 @@ struct PrimaryHeader
         // Number of blocks in the DPC file
     std::uint32_t blockWorkingBufferCapacityEven;
         // Used as the capacity of an internal byte vector for BigFileLoader_Z
-        // A heap allocated buffer of size unitWorkingBufferCapacityEven is used to load even indexed units to be operated on
-        // This is effectively the padded size of the largest even indexed unit with the workingBufferOffset added to it
+        // A heap allocated buffer of size blockWorkingBufferCapacityEven is used to load even indexed blocks to be operated on
+        // This is effectively the padded size of the largest even indexed block with the workingBufferOffset added to it
         // Must be a multiple of 2048
-    std::uint32_t unitWorkingBufferCapacityOdd;
-        // Same as above but for odd indexed units
-        // 0 when there are no odd indexed units
+    std::uint32_t blockWorkingBufferCapacityOdd;
+        // Same as above but for odd indexed blocks
+        // 0 when there are no odd indexed blocks
     std::uint32_t paddedSize;
-        // Sum of padded sizes specified in the unit descriptions
+        // Sum of padded sizes specified in the block descriptions
         // sizeof(PrimaryHeader) + paddedSize will be the starting address of the relational table
     std::uint32_t versionPatch;
         // Corresponds to the patch version in the version string
@@ -168,9 +168,9 @@ struct PrimaryHeader
         //      * "v1.325.50.07 - Asobo Studio - Internal Cross Technology"
         //   * 221
         //      * "v1.220.50.07 - Asobo Studio - Internal Cross Technology"
-    UnitDescription unitDescriptions[64];
-        // Array of UnitDescriptions
-        // Only the first unitCount number of unit descriptions are populated with information
+    BlockDescription blockDescriptions[64];
+        // Array of BlockDescriptions
+        // Only the first blockCount number of block descriptions are populated with information
         // The remaining descriptions are filled with null bytes
     std::uint32_t zero;
         // Always 0
@@ -213,15 +213,15 @@ struct PrimaryHeader
 };
 ```
 
-# Unit Description
+# Block Description
 
 ```cpp
-struct UnitDescription
+struct BlockDescription
 {
-    std::uint32_t unitType;
+    std::uint32_t blockType;
         // Unused
         // Values used in FUEL:
-        //   * 0 - Not the first unit
+        //   * 0 - Not the first block
         //   * 144 - Moto
         //   * 146 - Traffic
         //   * 211 - Tele
@@ -231,39 +231,39 @@ struct UnitDescription
     std::uint32_t resourceCount;
         // Number of resources in the resource array
     std::uint32_t paddedSize;
-        // Size of the unit data including padding
+        // Size of the block data including padding
     std::uint32_t dataSize;
-        // Size of the unit data excluding padding
+        // Size of the block data excluding padding
     std::uint32_t workingBufferOffset;
         // This one is complicated so bear with me
         // When isNotRTC == 1 this value is used as the workingBufferOffset otherwise it is unused but will still have a value
-        // This is the size of the area used to decompress unitResources aka how far from the beginning of the working buffer to offset the unit data which may or may not have compressed resources in it
+        // This is the size of the area used to decompress blockResources aka how far from the beginning of the working buffer to offset the block data which may or may not have compressed resources in it
         // If there are no compressed resources then this will be 0 as no space is needed to decompress resources
-        // This may be 0 and contain compressed resources if the compressed data is sufficiently far enough in the unit that the space before it is enough to decompress
-        // If there is at least one compressed resources then this equals calculatePaddedSize(laregestCompressedResource.resourceHeader.decompressedSize - (&laregestCompressedResource.data - &unit))
+        // This may be 0 and contain compressed resources if the compressed data is sufficiently far enough in the block that the space before it is enough to decompress
+        // If there is at least one compressed resources then this equals calculatePaddedSize(laregestCompressedResource.resourceHeader.decompressedSize - (&laregestCompressedResource.data - &block))
         // Different classes may change the result of this calculation by doing additional decompression such as Bitmap_Z decompressing DXT data
         // More research is necessary to figure out how each classes data size is calculated
         // Always divisible by 2048
         // Making this arbitrarily large so that the sum of all decompressed data will fit in the space is a waste of RAM but will effectively load the DPC
     std::uint32_t crc32;
-        // CRC32 hash of the name of the first resource in the unit
+        // CRC32 hash of the name of the first resource in the block
 };
 ```
 
-# Unit
+# Block
 
 ```cpp
-struct Unit
+struct Block
 {
-    UnitResource unitResources[resourceCount];
+    BlockResource blockResources[resourceCount];
     std::uint8_t padding[paddedSize - dataSize];
 };
 ```
 
-# Unit Resource
+# Block Resource
 
 ```cpp
-struct UnitResource
+struct BlockResource
 {
     ResourceHeader resourceHeader;
     std::uint8_t data[dataSize];
@@ -280,7 +280,7 @@ struct ResourceHeader
     std::uint32_t classObjectSize;
         // Size of the class object data from the beginning of the data
         // Offset from the beginning of the data to the beginning of the resource data
-        // Always 0 in non-unit resources
+        // Always 0 in non-block resources
     std::uint32_t decompressedSize;
         // Size of the resource data after decompression
         // Equal to 0 when resource data is stored in the resource section
@@ -296,7 +296,7 @@ struct ResourceHeader
 };
 ```
 
-# RelationalTable
+# Relational Table
 
 ```cpp
 struct RelationalTable
@@ -334,7 +334,7 @@ struct RelationalTableHeader
         // Must be a multiple of 2048
     std::uint32_t unused1;
         // Always 2048
-        // Could be related to the address of the first unit
+        // Could be related to the address of the first block
     std::uint32_t resourcesCRC32CountSum;
         // Unused
         // Sum of the resourcesCRC32Count values of all the reference records
