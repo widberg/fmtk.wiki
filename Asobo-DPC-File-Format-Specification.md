@@ -53,6 +53,16 @@ struct PascalArray
 
 The included project `dpc` is being used to research the format.
 
+## What’s Left?
+
+Questions I still want answers to:
+* A few unused variables remain
+* When is an object bumped to the pool
+* When does an object reference another
+* Object locator pattern
+* When does an object get compressed
+* How is the number of blocks determined
+
 ## Endianness
 
 All fields are little-endian unless specified otherwise.
