@@ -78,7 +78,7 @@ All fields are little-endian unless specified otherwise.
 
 ## Padding
 
-All top level structures (PrimaryHeader, Block, Relational Table, and Resource) are padded with either 0x00 or 0xFF to a size that is a multiple of 2048. Blocks are padded with 0x00 and all other top level structures are padded with 0xFF. The functions to calculate the padded size of a section and the size of the padding are:
+All top level structures (PrimaryHeader, Block, Pool Manifest, and Resource) are padded with either 0x00 or 0xFF to a size that is a multiple of 2048. Blocks are padded with 0x00 and all other top level structures are padded with 0xFF. The functions to calculate the padded size of a section and the size of the padding are:
 
 ```cpp
 std::uint32_t calculatePaddedSize(std::uint32_t unpaddedSize)
@@ -104,9 +104,9 @@ struct DPCFile
     PrimaryHeader primaryHeader;
     Block blocks[primaryHeader.blockCount];
 // The following fields do not exist in every file
-// A relational table exists if and only if there is at least one resource bellow it
-    RelationalTable relationalTable;
-    Resource resources[relationalTable.resourcesCRC32s.count];
+// A pool manifest exists if and only if there is at least one resource bellow it
+    PoolManifest poolManifest;
+    Resource resources[poolManifest.resourcesCRC32s.count];
 };
 ```
 
@@ -140,7 +140,7 @@ struct PrimaryHeader
         // 0 when there are no odd indexed blocks
     std::uint32_t paddedSize;
         // Sum of padded sizes specified in the block descriptions
-        // sizeof(PrimaryHeader) + paddedSize will be the starting address of the relational table
+        // sizeof(PrimaryHeader) + paddedSize will be the starting address of the pool manifest
     std::uint32_t versionPatch;
         // Corresponds to the patch version in the version string
         // versionPatch values and the corresponding versionString values:
@@ -175,23 +175,23 @@ struct PrimaryHeader
     std::uint32_t zero;
         // Always 0
         // Used to pad the next field to a multiple of 16
-    std::uint32_t relationalTablePaddedSize;
-        // relationalTablePaddedSize << 0xB is the size of the relational table
-        // Equals 0 when there is no relational table
-    std::uint32_t relationalTableOffset;
-        // relationalTableOffset << 0xB is the offset from the beginning of the file to the beginning of the relational table
-        // Always equals primaryHeader.paddedSize + sizeof(PrimaryHeader) when there is a relational table
-        // Equals 0 when there is no relational table
-    std::uint32_t relationalTableUnused0;
-        // Always equals relationalTableUnused1
-        // Equals 0 when there is no relational table
-    std::uint32_t relationalTableUnused1;
-        // Always equals relationalTableUnused0
-        // Equals 0 when there is no relational table
-    std::uint32_t relationalTableUnused2;
-        // If this value is larger than some unknown existing value some unknown internal buffer is resized to relationalTableUnused2 << 12 bytes
+    std::uint32_t poolManifestPaddedSize;
+        // poolManifestPaddedSize << 0xB is the size of the pool manifest
+        // Equals 0 when there is no pool manifest
+    std::uint32_t poolManifestOffset;
+        // poolManifestOffset << 0xB is the offset from the beginning of the file to the beginning of the pool manifest
+        // Always equals primaryHeader.paddedSize + sizeof(PrimaryHeader) when there is a pool manifest
+        // Equals 0 when there is no pool manifest
+    std::uint32_t poolManifestUnused0;
+        // Always equals poolManifestUnused1
+        // Equals 0 when there is no pool manifest
+    std::uint32_t poolManifestUnused1;
+        // Always equals poolManifestUnused0
+        // Equals 0 when there is no pool manifest
+    std::uint32_t poolManifestUnused2;
+        // If this value is larger than some unknown existing value some unknown internal buffer is resized to poolManifestUnused2 << 12 bytes
         // The internal buffer is never used
-        // Equals 0 when there is no relational table
+        // Equals 0 when there is no pool manifest
     std::uint32_t blockSectorPaddingSize;
         // Unused
         // Number of pad bytes in the block sector
@@ -296,12 +296,12 @@ struct ResourceHeader
 };
 ```
 
-# Relational Table
+# Pool Manifest
 
 ```cpp
-struct RelationalTable
+struct PoolManifest
 {
-    RelationalTableHeader relationalTableHeader;
+    PoolManifestHeader poolManifestHeader;
     PascalArray<std::uint32_t> resourcesCRC32s;
         // Index in crc32s of the CRC32 hash of the resource at the current index
         // Not unique from 0 to count-1
@@ -320,14 +320,14 @@ struct RelationalTable
         // Describes relationships between resources
     ReferenceRecord terminal;
         // The non-placeholder value fields are always 0
-    std::uint8_t padding[relationalTablePaddedSize - sizeof(/* other fields */)];
+    std::uint8_t padding[poolManifestPaddedSize - sizeof(/* other fields */)];
 };
 ```
 
-# Relational Table Header
+# Pool Manifest Header
 
 ```cpp
-struct RelationalTableHeader
+struct PoolManifestHeader
 {
     std::uint32_t unused0;
         // Always 524288
@@ -347,7 +347,7 @@ struct RelationalTableHeader
 struct ReferenceRecord
 {
     std::uint32_t startChunkIndex;
-        // Equals relationalTableOffset + relationalTablePaddedSize + sum(resourcePaddedSize[all resources before the one referenced by resourcesCRC32StartingIndex])
+        // Equals poolManifestOffset + poolManifestPaddedSize + sum(resourcePaddedSize[all resources before the one referenced by resourcesCRC32StartingIndex])
         // Often equal to the endChunkIndex of the structure right before this one
         // The resourcePaddedSize is added to this to get a temporary value
         // Idk how the first startChunkIndex index is calculated but its probably related to the number of resources
@@ -357,7 +357,7 @@ struct ReferenceRecord
         // Often equal to the startChunkIndex of the structure right after this one
         // End chunk index
     std::uint32_t resourcesCRC32StartingIndex;
-        // Corresponds to an index of resourcesCRC32s in the relational table
+        // Corresponds to an index of resourcesCRC32s in the pool manifest
         // Overwritten at runtime with a calculated value
         // Some number is added to each resourcesCRC32index
         // The same number is added to all resourcesCRC32indexs in the same DPC
