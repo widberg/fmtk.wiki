@@ -2,13 +2,13 @@
 
 ## CAUTION
 
-Any information on this page is subject to change. Something that is labeled as unused may be important in a previously unreached situation and end up being important. Variable and structure names are completely arbitrary and may not properly represent the purpose of the element, read the comments under each element for a more complete understanding of what it does and what values are legal.
+Treat this document as if it were a tattered notebook you found while rummaging through my desk drawers; just because it’s formatted well doesn’t mean it’s true. Any information on this page is subject to change. Something that is labeled as unused may be important in a previously unreached situation and end up being important. Variable and structure names are completely arbitrary and may not properly represent the purpose of the element, read the comments under each element for a more complete understanding of what it does and what values are legal.
 
 It is strongly recommended that you read this document in its entirety before using it as a reference because the minimal comments and arbitrary names are better understood in the context of the whole specification. I often exclude the full sequence of structs containing a variable for the sake of brevity; this is most common with size and count variables. If you are unsure of where a variable is oncoming from, it is most likely in the struct's associated header member or a description struct, such as Unit Description, that is not directly in its ancestry. For this reason, a passing familiarity with the structures specified in this document is required and I would encourage you to read the whole document.
 
 ## What Is A DPC File?
 
-The Data PC files used in FUEL are asset archives that contain resources such as textures, models, animations, sounds, particle systems, and configuration data for various game elements.
+The Data PC files used in FUEL are asset archives that contain serialized class objects such as textures, models, animations, sounds, particle systems, etc.
 
 ## DPC Associated File Types
 
@@ -382,7 +382,7 @@ struct Resource
 
 Names PC
 
-Plaintext table of Asobo CRC32 hashes to human readable strings. CRC32 Hashes are represented as signed 32bit integers despite internally being used as unsigned 32bit integers.
+Plaintext table of Asobo CRC32 hashes and their human readable strings. CRC32 Hashes are represented as signed 32bit integers despite internally being used as unsigned 32bit integers. The distinction between signed and unsigned is important because the hashing algorithm makes use of the right shift operation which compiles to different machine code instructions for signed and unsigned integers. It is unclear why the NPC format uses signed integers when the DPC format uses unsigned integers but my guess is that `fprintf` is used with the `%d` format specifier in their internal build tools because somebody didn’t want to lookup the unsigned integer format specifier.
 
 An NPC file consists of a list of names formatted as follows:
 
@@ -407,6 +407,8 @@ Sample:
 ## LPC
 
 Layout PC
+
+Describes the contents of a DPC archive. Analogous to a PDB file for an EXE.
 
 ```text
 BlockSectorPaddingSize 1344
@@ -456,7 +458,7 @@ EndSortShaders
 
 Data PC Layout
 
-Older format of LPC files
+Older format of LPC files.
 
 Sample:
 
