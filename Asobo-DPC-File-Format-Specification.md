@@ -72,6 +72,10 @@ Questions I still want answers to:
 * How is the number of blocks determined?
   - Object locator?
 
+## Uniform Object Locator
+
+A path to an object in a DPC.
+
 ## Endianness
 
 All fields are little-endian unless specified otherwise.
