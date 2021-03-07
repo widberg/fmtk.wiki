@@ -450,12 +450,12 @@ struct Material_Z_Data
     std::int32_t h;
     float i;
     float j;
-    std::uint32_t k;
-    std::uint32_t l;
+    std::int32_t k;
+    std::int32_t l;
     float m;
     float n;
-    std::uint32_t o;
-    std::uint32_t p;
+    std::int32_t o;
+    std::int32_t p;
     float q;
     float r;
     float s;
