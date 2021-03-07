@@ -547,3 +547,11 @@ CR04
 DB:>LEVELS>COURSES1>QUARTIER_1>3DNODEGEOMETRY>CR04.TWORLDREF
 
 ```
+
+## JPG
+
+It's just a jpg image file. Idk why its there. Identical except for the filename which changes to match the DPC it goes to. Only in the world folder for Monopoly. 
+
+Sample:
+
+A 2048px by 2048px black square image with a 1px thick white outline of a 601px by 1862px rectangle 93px away from the edge of the image top, left, and bottom.
