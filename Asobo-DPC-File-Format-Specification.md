@@ -75,6 +75,9 @@ Questions I still want answers to:
   - Type?
 * How is the number of blocks determined?
   - Object locator?
+* How is the order of blocks determined?
+* How is the order of objects in a block determined?
+  - Reversing the order causes the game to crash.
 
 ## Uniform Object Locator
 
