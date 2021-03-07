@@ -78,6 +78,7 @@ Questions I still want answers to:
 * How is the order of blocks determined?
 * How is the order of objects in a block determined?
   - Reversing the order causes the game to crash in some units; usually the first unit is most prone to this.
+  - Certain objects require other objects to be loaded first. TANIM TGAMEOBJ TNODE
 
 ## Uniform Object Locator
 
