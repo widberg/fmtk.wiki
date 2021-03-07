@@ -76,6 +76,8 @@ Questions I still want answers to:
 * How is the number of blocks determined?
   - Object locator?
 * How is the order of blocks determined?
+  - The order is important
+  - Evens and odds load in parallel so that's probably related
 * How is the order of objects in a block determined?
   - Reversing the order causes the game to crash in some units; usually the first unit is most prone to this.
   - Certain objects require other objects to be loaded first. TANIM TGAMEOBJ TNODE
