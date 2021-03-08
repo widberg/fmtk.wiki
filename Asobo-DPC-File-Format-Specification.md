@@ -345,9 +345,11 @@ struct PoolManifest
 struct PoolManifestHeader
 {
     std::uint32_t equals524288;
+        // Unused
         // Always 524288 = 256 << 12
         // Must be a multiple of 2048
     std::uint32_t equals2048;
+        // Unused
         // Always 2048 = 1 << 12
         // Could be related to the address of the first block or size of the primary header
     std::uint32_t objectsCRC32CountSum;
