@@ -16,7 +16,7 @@ The DPC file extension is used across Asobo’s catalog liberally; the structure
 
 ## DPC Associated File Types
 
-File types related to DPC files in FUEL and other Asobo games are specified at the end of this document.
+File types related to DPC files in FUEL and other Asobo games are specified [at the end of this document](#associated-file-types).
 
 ## DPC File Versions
 
