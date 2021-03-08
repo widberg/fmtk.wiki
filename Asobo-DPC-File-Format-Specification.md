@@ -350,12 +350,12 @@ struct PoolManifest
 ```cpp
 struct PoolManifestHeader
 {
-    std::uint32_t unused0;
-        // Always 524288
+    std::uint32_t equals524288;
+        // Always 524288 = 256 << 12
         // Must be a multiple of 2048
-    std::uint32_t unused1;
-        // Always 2048
-        // Could be related to the address of the first block
+    std::uint32_t equals2048;
+        // Always 2048 = 1 << 12
+        // Could be related to the address of the first block or size of the primary header
     std::uint32_t objectsCRC32CountSum;
         // Unused
         // Sum of the objectsCRC32Count values of all the reference records
