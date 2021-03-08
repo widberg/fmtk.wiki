@@ -200,12 +200,16 @@ struct PrimaryHeader
         // Always equals primaryHeader.paddedSize + sizeof(PrimaryHeader) when there is a pool manifest
         // Equals 0 when there is no pool manifest
     std::uint32_t poolManifestUnused0;
+        // Unused
         // Always equals poolManifestUnused1
         // Equals 0 when there is no pool manifest
     std::uint32_t poolManifestUnused1;
+        // Unused
         // Always equals poolManifestUnused0
         // Equals 0 when there is no pool manifest
     std::uint32_t poolManifestUnused2;
+        // Unused
+        // Always less than poolManifestUnused0 and poolManifestUnused1
         // If this value is larger than some unknown existing value some unknown internal buffer is resized to poolManifestUnused2 << 12 bytes
         // The internal buffer is never used
         // Equals 0 when there is no pool manifest
