@@ -682,14 +682,14 @@ struct MeshData_Z_Data
 ```cpp
 struct Node_Z // 4
 {
-    std::uint32_t parentNodeCRC32;
+    std::uint32_t friendlyNameCRC32;
 };
 ```
 
 ```cpp
 struct Node_Z // > 4
 {
-    std::uint32_t parentNodeCRC32;
+    std::uint32_t friendlyNameCRC32;
     std::uint32_t crc32Count;
     std::uint32_t crc32s[crc32Count];
 };
@@ -698,11 +698,19 @@ struct Node_Z // > 4
 ```cpp
 struct Node_Z_Data
 {
-    std::uint8_t data[234];
-        // Lots of floats equal to 0 and 1
-        // 72 bytes of 0xFF a little over half way through
-        // Lots of uint32 0s
-        // Some crc32s
+    std::uint32_t unknown0;
+    std::uint32_t unknown1;
+    std::uint32_t unknown2;
+    std::uint32_t unknown3;
+    std::uint32_t unknown4;
+    std::uint32_t unknown5;
+    std::uint32_t unknown6;
+    std::uint32_t unknown7;
+    std::uint32_t unknown8;
+    std::uint32_t unknown9;
+    float unknown10[24];
+    std::int16_t unknown11[17];
+    float unknown12[16];
 };
 ```
 
