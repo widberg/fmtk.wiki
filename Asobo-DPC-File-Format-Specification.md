@@ -63,7 +63,6 @@ Questions I still want answers to:
   - Size?
   - Type?
 * How is the number of blocks determined?
-  - Object locator?
 * How is the order of blocks determined?
   - The order is important
   - Evens and odds load in parallel so that's probably related
