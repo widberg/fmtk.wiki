@@ -1,6 +1,6 @@
 # Overview
 
-## CAUTION
+## Introduction
 
 Treat this document as if it were a tattered notebook you found while rummaging through my desk drawers; just because it’s formatted well doesn’t mean it’s true. Any information on this page is subject to change. Variable and structure names are completely arbitrary and may not properly represent the purpose of the field, read the comments under each element for a more complete understanding of what it does and what values are legal.
 
@@ -52,8 +52,6 @@ The included project `dpc` is being used to research the format.
 ## What’s Left?
 
 Questions I still want answers to:
-* A few unused variables remain
-  - Statistical analysis?
 * When is an object bumped to the pool?
   - References?
   - Size?
@@ -61,10 +59,6 @@ Questions I still want answers to:
   - Is it mandatory or an optimization?
 * When does an object reference another?
   - CRC used in objects data?
-* Object locator pattern?
-  - Related to block?
-  - CRC inverse brute force research?
-  - `[a-zA-Z0-1_]+|DB:>[a-zA-Z0-1_>]+[.][a-zA-Z0-1_]+`
 * When does an object get compressed?
   - Size?
   - Type?
@@ -80,6 +74,10 @@ Questions I still want answers to:
 ## Uniform Object Locator
 
 A path to an object in a DPC.
+
+The projects `crc32` and `crc32gpu` are being used to research possible ways to recover the Uniform Object Locator from the CRC32 hash.
+
+`[a-zA-Z0-1_]+|DB:>[a-zA-Z0-1_>\-]+[.][a-zA-Z0-1_\-]+`
 
 ## Endianness
 
