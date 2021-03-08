@@ -2,7 +2,7 @@
 
 ## CAUTION
 
-Treat this document as if it were a tattered notebook you found while rummaging through my desk drawers; just because it’s formatted well doesn’t mean it’s true. Any information on this page is subject to change. Something that is labeled as unused may be important in a previously unreached situation and end up being important. Variable and structure names are completely arbitrary and may not properly represent the purpose of the element, read the comments under each element for a more complete understanding of what it does and what values are legal.
+Treat this document as if it were a tattered notebook you found while rummaging through my desk drawers; just because it’s formatted well doesn’t mean it’s true. Any information on this page is subject to change. Variable and structure names are completely arbitrary and may not properly represent the purpose of the field, read the comments under each element for a more complete understanding of what it does and what values are legal.
 
 It is strongly recommended that you read this document in its entirety before using it as a reference because the minimal comments and arbitrary names are better understood in the context of the whole specification. I often exclude the full sequence of structs containing a variable for the sake of brevity; this is most common with size and count variables. If you are unsure of where a variable is oncoming from, it is most likely in the struct's associated header member or a description struct, such as Block Description, that is not directly in its ancestry. For this reason, a passing familiarity with the structures specified in this document is required and I would encourage you to read the whole document.
 
@@ -31,12 +31,6 @@ In the future this page will contain a 010 Hex Editor Template file or similar f
 ## Considerations For CRC32 And LZ
 
 All references in this specification to the CRC32 hashing function refer to the [Asobo CRC32 implementation](https://github.com/widberg/fmtk/wiki/Asobo-CRC32). Similarly, all references in this specification to the LZ compression algorithm refer to the [Asobo LZ implementation](https://github.com/widberg/fmtk/wiki/Asobo-LZ-Compression).
-
-## Unused And Unknowns
-
-Any variable with `unknown` in its name has an undetermined purpose. There may be information in the comment bellow it relating it to other variables or information about patterns observed in its value.
-
-Any variable with `unused` in its name is not used during the unpacking process. This limits the ability to determine what its value represents. There may be information in the comment bellow it relating it to other variables or information about patterns observed in its value. Think of these variables as unknowns that do not need to be known. Feel free to ignore them. Some variables without `unused` in the name are not used in the unpacking process but their purpose is known so they have a descriptive name.
 
 ## What Is A Pascal Array?
 
