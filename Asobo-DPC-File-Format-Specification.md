@@ -64,6 +64,7 @@ Questions I still want answers to:
   - References?
   - Size?
   - Type?
+  - Is it mandatory or an optimization?
 * When does an object reference another?
   - CRC used in objects data?
 * Object locator pattern?
