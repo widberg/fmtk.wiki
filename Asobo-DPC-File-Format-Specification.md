@@ -207,10 +207,11 @@ struct PrimaryHeader
         // Unused
         // Always equals poolManifestUnused0
         // Equals 0 when there is no pool manifest
-    std::uint32_t poolManifestUnused2;
+    std::uint32_t poolObjectDecompressionBufferCapacity;
         // Unused
+        // Always equals calculatePaddedSize(max(poolObjects.decompressedSize)) >> 12
         // Always less than poolManifestUnused0 and poolManifestUnused1
-        // If this value is larger than some unknown existing value some unknown internal buffer is resized to poolManifestUnused2 << 12 bytes
+        // If this value is larger than the existing pool object decompression buffer, the buffer is resized to poolObjectDecompressionBufferCapacity << 12 bytes
         // The internal buffer is never used
         // Equals 0 when there is no pool manifest
     std::uint32_t blockSectorPaddingSize;
