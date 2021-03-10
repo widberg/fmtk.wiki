@@ -24,10 +24,6 @@ This page only specifies DPC versions v1.220.50.07 to v1.381.67.09 inclusive.
 
 Other versions of the DPC format are partially specified on the [XeNTaX Wiki](https://wiki.xentax.com/index.php/Asobo_Studio_DPC_DPS).
 
-## DPC File Template
-
-In the future this page will contain a 010 Hex Editor Template file or similar format to describe the DPC file format specification in a more standardized format.
-
 ## Considerations For CRC32 And LZ
 
 All references in this specification to the CRC32 hashing function refer to the [Asobo CRC32 implementation](https://github.com/widberg/fmtk/wiki/Asobo-CRC32). Similarly, all references in this specification to the LZ compression algorithm refer to the [Asobo LZ implementation](https://github.com/widberg/fmtk/wiki/Asobo-LZ-Compression).
