@@ -32,23 +32,6 @@ In the future this page will contain a 010 Hex Editor Template file or similar f
 
 All references in this specification to the CRC32 hashing function refer to the [Asobo CRC32 implementation](https://github.com/widberg/fmtk/wiki/Asobo-CRC32). Similarly, all references in this specification to the LZ compression algorithm refer to the [Asobo LZ implementation](https://github.com/widberg/fmtk/wiki/Asobo-LZ-Compression).
 
-## What Is A Pascal Array?
-
-A Pascal array is any contiguous array of data prefixed by its length. This terminology is a generalization of the commonly used Pascal string which serves an identical function although limits itself to arrays of characters. By prefixing the array with its length the application reading the file may allocate sufficient space for the array before reading it from the file making it more efficient than scanning for a sentinel and seeking back to the beginning of the data after calculating the length of the array using the difference in file pointers from the beginning and end of the array.
-
-```cpp
-template<class T>
-struct PascalArray
-{
-    std::uint32_t size;
-    T data[size];
-};
-```
-
-## Research Tools
-
-The included project `dpc` is being used to research the format.
-
 ## What’s Left?
 
 Questions I still want answers to:
@@ -78,6 +61,10 @@ The projects `crc32` and `crc32gpu` are being used to research possible ways to 
 
 `[a-zA-Z0-1_]+|DB:>[a-zA-Z0-1_>\-]+[.][a-zA-Z0-1_\-]+`
 
+## Classes
+
+The word class is used to refer to one of the classes defined on the [Asobo Classes](https://github.com/widberg/fmtk/wiki/Asobo-Classes) page.
+
 ## Endianness
 
 All fields are little-endian unless specified otherwise.
@@ -98,9 +85,18 @@ std::uint32_t calculatePaddingSize(std::uint32_t unpaddedSize)
 }
 ```
 
-## Classes
+## What Is A Pascal Array?
 
-The word class is used to refer to one of the classes defined on the [Asobo Classes](https://github.com/widberg/fmtk/wiki/Asobo-Classes) page.
+A Pascal array is any contiguous array of data prefixed by its length. This terminology is a generalization of the commonly used Pascal string which serves an identical function although limits itself to arrays of characters. By prefixing the array with its length the application reading the file may allocate sufficient space for the array before reading it from the file making it more efficient than scanning for a sentinel and seeking back to the beginning of the data after calculating the length of the array using the difference in file pointers from the beginning and end of the array.
+
+```cpp
+template<class T>
+struct PascalArray
+{
+    std::uint32_t size;
+    T data[size];
+};
+```
 
 # DPC File
 
