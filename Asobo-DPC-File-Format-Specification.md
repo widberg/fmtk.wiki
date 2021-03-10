@@ -127,6 +127,7 @@ struct PrimaryHeader
         // Human readable version information
         // The length of this string MUST match the same format as bellow
         // It is best to use the latest version string than make your own
+        // If this is an invalid value, the game will get stuck in a loop
         // Values used in FUEL:
         //   * "v1.381.67.09 - Asobo Studio - Internal Cross Technology"
         //   * "v1.381.66.09 - Asobo Studio - Internal Cross Technology"
@@ -141,6 +142,7 @@ struct PrimaryHeader
     std::uint32_t blockCount;
         // Number of blocks in the DPC file
         // This field cannot be 0
+        // Empty DPCs are illegal and when one is encountered an error screen is displayed and the game is hard locked
     std::uint32_t blockWorkingBufferCapacityEven;
         // Used as the capacity of an internal byte vector for BigFileLoader_Z
         // A heap allocated buffer of size blockWorkingBufferCapacityEven is used to load even indexed blocks to be operated on
