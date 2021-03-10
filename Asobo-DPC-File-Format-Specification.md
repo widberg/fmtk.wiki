@@ -138,6 +138,7 @@ struct PrimaryHeader
         // 0 if the DPC file is located in the RTC directory
     std::uint32_t blockCount;
         // Number of blocks in the DPC file
+        // This field cannot be 0
     std::uint32_t blockWorkingBufferCapacityEven;
         // Used as the capacity of an internal byte vector for BigFileLoader_Z
         // A heap allocated buffer of size blockWorkingBufferCapacityEven is used to load even indexed blocks to be operated on
@@ -242,6 +243,7 @@ struct BlockDescription
         //   * 253 - Data
     std::uint32_t objectCount;
         // Number of objects in the object array
+        // This field cannot be 0
     std::uint32_t paddedSize;
         // Size of the block data including padding
     std::uint32_t dataSize;
