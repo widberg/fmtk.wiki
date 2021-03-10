@@ -125,6 +125,7 @@ struct PrimaryHeader
 {
     char versionString[256];
         // Human readable version information
+        // The length of this string MUST NOT be 0
         // Values used in FUEL:
         //   * "v1.381.67.09 - Asobo Studio - Internal Cross Technology"
         //   * "v1.381.66.09 - Asobo Studio - Internal Cross Technology"
