@@ -13,6 +13,6 @@ EndOfParsePilotLivery 13018790
 Required Object Types and Uniform Object Locators
 
 * Bitmap_Z referenced by the Material_Z
-* Material_Z referenced by the MaterialAnim_Z for each of normal, dirt, and diffuse, more...
-* MaterialAnim_Z referenced by the MaterialObj_Z -> `DB:>CHARACTERS>LIVERY_LIBS>PILOTS.TOTEMBITMAPLIVERY_XX_<HEAD|BODY|CHEST|LEGS><Type ID>LIVERY_<Livery ID with leading 0>_<HEAD|BODY|CHEST|LEGS><Type ID>`
-* MaterialObj_Z loaded by a TSC LoadMaterialLib -> `DB:>CHARACTERS>LIVERY_LIBS>PILOTS.TOTEMBITMAPLIVERY_XX_<HEAD|BODY|CHEST|LEGS><Type ID>`
+* Material_Z referenced by the MaterialAnim_Z -> diffuse and specular map
+* MaterialAnim_Z referenced by the MaterialObj_Z -> Accessed from the MaterialObj_Z by index
+* MaterialObj_Z loaded by a TSC LoadMaterialLib -> `DB:>CHARACTERS>LIVERY_LIBS>TEST.TOTEMBITMAP`
