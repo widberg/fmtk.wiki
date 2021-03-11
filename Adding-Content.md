@@ -10,9 +10,13 @@ AddPilotLiveryColor <HEAD|BODY|CHEST|LEGS><Type ID> <Livery ID> R128G0B0 R0G128B
 EndOfParsePilotLivery 13018790
 ```
 
-Required Object Types and Uniform Object Locators
+The Livery Itself:
 
 * Bitmap_Z referenced by the Material_Z
 * Material_Z referenced by the MaterialAnim_Z -> diffuse and specular map
 * MaterialAnim_Z referenced by the MaterialObj_Z -> Accessed from the MaterialObj_Z by index
 * MaterialObj_Z loaded by a TSC LoadMaterialLib -> `DB:>CHARACTERS>LIVERY_LIBS>TEST.TOTEMBITMAP`
+
+The Icon in the Menu:
+
+* Bitmap_Z
