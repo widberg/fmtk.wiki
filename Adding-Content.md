@@ -12,9 +12,9 @@ EndOfParsePilotLivery 13018790
 
 The Livery Itself:
 
-* Bitmap_Z referenced by the Material_Z
-* Material_Z referenced by the MaterialAnim_Z -> diffuse and specular map
-* MaterialAnim_Z referenced by the MaterialObj_Z -> Accessed from the MaterialObj_Z by index
+* Bitmap_Z referenced by the Material_Z -> diffuse and specular map
+* Material_Z referenced by the MaterialAnim_Z
+* MaterialAnim_Z referenced by the MaterialObj_Z -> Accessed from the MaterialObj_Z by index in the <HEAD|BODY|CHEST|LEGS> array
 * MaterialObj_Z loaded by a TSC LoadMaterialLib -> `DB:>CHARACTERS>LIVERY_LIBS>TEST.TOTEMBITMAP`
 
 The Icon in the Menu:
