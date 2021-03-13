@@ -5,8 +5,8 @@
 - [ ] Bitmap_Z
 - [ ] Camera_Z
 - [ ] CollisionVol_Z
-- [ ] Fonts_Z
-- [ ] GameObj_Z
+- [X] Fonts_Z
+- [X] GameObj_Z
 - [ ] GenWorld_Z
 - [ ] GwRoad_Z
 - [ ] LightData_Z
@@ -14,7 +14,7 @@
 - [ ] LodData_Z
 - [ ] Material_Z
 - [ ] MaterialAnim_Z
-- [ ] MaterialObj_Z
+- [X] MaterialObj_Z
 - [ ] Mesh_Z
 - [ ] MeshData_Z
 - [ ] Node_Z
@@ -26,12 +26,12 @@
 - [ ] Rtc_Z
 - [ ] Skel_Z
 - [ ] Skin_Z
-- [ ] Sound_Z
+- [X] Sound_Z
 - [ ] Spline_Z
 - [ ] SplineGraph_Z
 - [ ] Surface_Z
 - [ ] SurfaceDatas_Z
-- [ ] UserDefine_Z
+- [X] UserDefine_Z
 - [ ] Warp_Z
 - [ ] World_Z
 - [ ] WorldRef_Z
