@@ -1,6 +1,6 @@
 # Information
 
-6/35
+7/35
 
 - [ ] [Animation_Z](#Animation_Z)
 - [X] [Binary_Z](#Binary_Z)
@@ -34,7 +34,7 @@
 - [ ] [Surface_Z](#Surface_Z)
 - [ ] [SurfaceDatas_Z](#SurfaceDatas_Z)
 - [X] [UserDefine_Z](#UserDefine_Z)
-- [ ] [Warp_Z](#Warp_Z)
+- [X] [Warp_Z](#Warp_Z)
 - [ ] [World_Z](#World_Z)
 - [ ] [WorldRef_Z](#WorldRef_Z)
 
@@ -1114,14 +1114,78 @@ struct UserDefine_Z_Data
 ```cpp
 struct Warp_Z // 4
 {
-    std::uint32_t u0;
+    std::uint32_t friendlyNameCRC32;
 };
 ```
 
 ```cpp
 struct Warp_Z_Data
 {
-    std::uint32_t data[36];
+    std::uint32_t u0;
+    float u0;
+        // -50
+    float u1;
+        // -50
+    float u2;
+        // 50
+    float u3;
+        // -50
+    float u4;
+        // -50
+    float u5;
+        // -50
+    float u6;
+        // 50
+    float u7;
+        // -50
+    float u8;
+        // -50
+    float u9;
+        // 50
+    float u10;
+        // -50
+    float u11;
+        // 50
+    float u12;
+        // -50
+    float u13;
+        // 50
+    float u14;
+        // 50
+    float u15;
+        // -50
+    float u16;
+        // 50
+    float u17;
+        // -50
+    float u18;
+        // 50
+    float u19;
+        // 50
+    float u20;
+        // -50
+    float u21;
+        // 50
+    float u22;
+        // 50
+    float u23;
+        // 50
+    float u24;
+        // 1
+    float u25;
+        // 0
+    float u26;
+        // 50
+    float u27;
+    float u28;
+    float u29;
+    float u30;
+    float u31;
+    float u32;
+    float u33;
+        // 0
+    float u34;
+        // 0
 };
 ```
 
