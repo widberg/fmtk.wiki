@@ -700,14 +700,14 @@ struct Mesh_Z_Data
 ```cpp
 struct MeshData_Z // 4
 {
-    std::uint32_t unknownCRC32;
+    std::uint32_t friendlyNameCRC32;
 };
 ```
 
 ```cpp
 struct MeshData_Z // 8
 {
-    std::uint32_t unknownCRC32;
+    std::uint32_t friendlyNameCRC32;
     std::uint32_t zero;
 };
 ```
@@ -715,7 +715,10 @@ struct MeshData_Z // 8
 ```cpp
 struct MeshData_Z_Data
 {
-    std::uint32_t u0;
+    std::uint32_t notTRAFFIC_TMorP_MOTO;
+        // bool 0/1
+        // 0 for TRAFFIC_TM and P_MOTO
+        // 1 for things like THE_INTRO and vehicles
     std::uint32_t zero0;
     std::uint32_t zero1;
     std::uint32_t zero2;
