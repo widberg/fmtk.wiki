@@ -559,11 +559,8 @@ struct MaterialAnim_Z_Data
     std::uint32_t unknown13;
     std::uint32_t unknown14;
     std::uint32_t materialCRC32;
-    std::uint8_t unknown15;
+    std::uint32_t unknown15;
     std::uint8_t unknown16;
-    std::uint8_t unknown17;
-    std::uint8_t unknown18;
-    std::uint8_t unknown19;
 };
 ```
 
