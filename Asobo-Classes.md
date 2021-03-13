@@ -80,14 +80,15 @@ struct Animation_Z_Data
 ```cpp
 struct Binary_Z // 4
 {
-    std::uint32_t unknownCRC32;
+    std::uint32_t friendlyNameCRC32;
 };
 ```
 
 ```cpp
 struct Binary_Z_Data
 {
-    std::uint8_t data[];
+    std::uint32_t size;
+    std::uint8_t data[size];
 };
 ```
 
@@ -231,7 +232,7 @@ struct Fonts_Z_Data
 ```cpp
 struct GameObj_Z // 4
 {
-    std::uint32_t friendlyName;
+    std::uint32_t friendlyNameCRC32;
         // CRC32 hash of some name
 };
 ```
@@ -239,7 +240,7 @@ struct GameObj_Z // 4
 ```cpp
 struct GameObj_Z // > 4
 {
-    std::uint32_t friendlyName;
+    std::uint32_t friendlyNameCRC32;
         // CRC32 hash of some name
     std::uint32_t crc32Count;
     std::uint32_t crc32s[crc32Count];
