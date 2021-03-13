@@ -204,7 +204,7 @@ struct CollisionVol_Z
 ```cpp
 struct Fonts_Z // 4
 {
-    std::uint32_t fontNameCRC32;
+    std::uint32_t friendlyNameCRC32;
 };
 ```
 
