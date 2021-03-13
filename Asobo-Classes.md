@@ -1,5 +1,7 @@
 # Information
 
+6/35
+
 - [ ] [Animation_Z](#Animation_Z)
 - [X] [Binary_Z](#Binary_Z)
 - [ ] [Bitmap_Z](#Bitmap_Z)
