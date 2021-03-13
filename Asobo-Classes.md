@@ -231,7 +231,7 @@ struct Fonts_Z_Data
 ```cpp
 struct GameObj_Z // 4
 {
-    std::uint32_t nameCRC32;
+    std::uint32_t friendlyName;
         // CRC32 hash of some name
 };
 ```
@@ -239,7 +239,7 @@ struct GameObj_Z // 4
 ```cpp
 struct GameObj_Z // > 4
 {
-    std::uint32_t nameCRC32;
+    std::uint32_t friendlyName;
         // CRC32 hash of some name
     std::uint32_t crc32Count;
     std::uint32_t crc32s[crc32Count];
@@ -258,7 +258,11 @@ struct GameObj_Z_Data
         char str[strLen];
             // String contents of the child
             // NULL terminated
-        std::uint32_t u0;
+        std::uint32_t inWorld;
+            // bool 0/1
+            // 0 when the str is PIPO or empty or other values
+            // 1 when its a vehicle name or something
+            // maybe related to when the object is physical?
         std::uint32_t crc32Count;
         std::uint32_t crc32s[crc32Count];
     } children[childCount];
