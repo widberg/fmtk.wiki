@@ -1,7 +1,7 @@
 # Information
 
 - [ ] [Animation_Z](#Animation_Z)
-- [ ] [Binary_Z](#Binary_Z)
+- [X] [Binary_Z](#Binary_Z)
 - [ ] [Bitmap_Z](#Bitmap_Z)
 - [ ] [Camera_Z](#Camera_Z)
 - [ ] [CollisionVol_Z](#CollisionVol_Z)
