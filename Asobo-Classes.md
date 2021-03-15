@@ -1,6 +1,6 @@
 # Information
 
-7/35
+8/35
 
 - [ ] [Animation_Z](#Animation_Z)
 - [X] [Binary_Z](#Binary_Z)
@@ -32,7 +32,7 @@
 - [ ] [Spline_Z](#Spline_Z)
 - [ ] [SplineGraph_Z](#SplineGraph_Z)
 - [ ] [Surface_Z](#Surface_Z)
-- [ ] [SurfaceDatas_Z](#SurfaceDatas_Z)
+- [X] [SurfaceDatas_Z](#SurfaceDatas_Z)
 - [X] [UserDefine_Z](#UserDefine_Z)
 - [X] [Warp_Z](#Warp_Z)
 - [ ] [World_Z](#World_Z)
@@ -1061,7 +1061,7 @@ struct Surface_Z_Data
 ```cpp
 struct SurfaceDatas_Z // 4
 {
-    std::uint32_t unknownNodeCRC32;
+    std::uint32_t friendlyNameCRC32;
 };
 ```
 
