@@ -1,6 +1,6 @@
 # Information
 
-8/35
+9/35
 
 - [ ] [Animation_Z](#Animation_Z)
 - [X] [Binary_Z](#Binary_Z)
