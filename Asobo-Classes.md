@@ -127,15 +127,14 @@ struct Bitmap_Z // 32
 struct Bitmap_Z // 13
 {
     std::uint32_t crc32;
-    std::uint8_t u0;
-    std::uint8_t u1;
-    std::uint8_t u2;
-    std::uint8_t u3;
+    std::uint32_t zero0;
     std::uint8_t u4;
+        // Always 3
     std::uint8_t u5;
+        // 16, 14, 7
     std::uint8_t u6;
-    std::uint8_t u7;
-    std::uint8_t u8;
+        // 0, 2
+    std::uint16_t zero1;
 };
 ```
 
