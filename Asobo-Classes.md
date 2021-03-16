@@ -108,20 +108,17 @@ struct Bitmap_Z // 32
     std::uint8_t u1;
         // 0, 53, 60, 181
     std::uint8_t bitmapType;
-    std::uint32_t zero;
+    std::uint16_t zero;
         // Always 0
-    std::uint8_t u7;
-        // 0, 128
-    std::uint8_t dwFlags;
-        // 0, 191, 
+    float u7;
     std::uint8_t dxtVersion0;
     std::uint8_t mipMapCount;
-    std::uint8_t u10;
+    std::uint8_t u2;
         // Always 4
-    std::uint8_t u11;
+    std::uint8_t u3;
         // Always 3 except for the SHARED cubmap
     std::uint8_t dxtVersion1;
-    std::uint8_t u13;
+    std::uint8_t u4;
         // 0, 1, 2
 };
 ```
