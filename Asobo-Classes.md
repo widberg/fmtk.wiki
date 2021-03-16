@@ -100,24 +100,29 @@ struct Binary_Z_Data
 struct Bitmap_Z // 32
 {
     std::uint32_t crc32;
-    std::uint16_t u0;
+    std::uint16_t dwCaps2;
+        // Always 0 except for 1 image in SHARED where it's DDSCAPS2_CUBEMAP
     std::uint32_t width;
     std::uint32_t height;
     std::uint32_t dataSize;
     std::uint8_t u1;
+        // 0, 53, 60, 181
     std::uint8_t bitmapType;
-    std::uint8_t u6;
+    std::uint32_t zero;
+        // Always 0
     std::uint8_t u7;
-    std::uint8_t u8;
-    std::uint8_t u9;
-    std::uint8_t u10;
-    std::uint8_t u11;
-    std::uint8_t u12;
+        // 0, 128
+    std::uint8_t dwFlags;
+        // 0, 191, 
+    std::uint8_t dxtVersion0;
     std::uint8_t mipMapCount;
+    std::uint8_t u10;
+        // Always 4
+    std::uint8_t u11;
+        // Always 3 except for the SHARED cubmap
+    std::uint8_t dxtVersion1;
     std::uint8_t u13;
-    std::uint8_t u14;
-    std::uint8_t u15;
-    std::uint8_t u16;
+        // 0, 1, 2
 };
 ```
 
