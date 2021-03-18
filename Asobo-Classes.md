@@ -96,6 +96,9 @@ struct Binary_Z_Data
 
 ## Bitmap_Z
 
+Additional reading https://docs.microsoft.com/en-us/windows/win32/direct3ddds/dds-header
+https://github.com/microsoft/DirectXTex/blob/master/DirectXTex/DirectXTexDDS.cpp#L27
+
 ```cpp
 struct Bitmap_Z // 32
 {
@@ -107,6 +110,14 @@ struct Bitmap_Z // 32
     std::uint32_t dataSize;
     std::uint8_t u1;
         // 0, 53, 60, 181
+        // Flag masks:
+        //   * 0x80 unused
+        //   * 0x20 unused
+        //   * 0x10 unused
+        //   * 0x8 unused
+        //   * 0x4 something
+        //   * 0x1 unused
+        // If u1 & 0x4 == 0, then some bools are set
     std::uint8_t bitmapType;
     std::uint16_t zero;
         // Always 0
@@ -120,6 +131,10 @@ struct Bitmap_Z // 32
     std::uint8_t dxtVersion1;
     std::uint8_t u4;
         // 0, 1, 2
+        // If 1 some variable is ORed with 0x40
+        // If 2 is ORed with 0x20
+        // Else nothing
+        // Masked with 0x1f
 };
 ```
 
@@ -128,11 +143,11 @@ struct Bitmap_Z // 13
 {
     std::uint32_t crc32;
     std::uint32_t zero0;
-    std::uint8_t u4;
+    std::uint8_t u3;
         // Always 3
-    std::uint8_t u5;
+    std::uint8_t dxtVersion0;
         // 16, 14, 7
-    std::uint8_t u6;
+    std::uint8_t u4;
         // 0, 2
     std::uint16_t zero1;
 };
