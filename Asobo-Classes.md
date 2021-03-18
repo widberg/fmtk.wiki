@@ -1,5 +1,7 @@
 # Information
 
+Items with a `*` after them are currently being investigated.
+
 10/35 [28.57%]
 
 - [ ] [Animation_Z](#Animation_Z)
@@ -14,8 +16,8 @@
 - [ ] [LightData_Z](#LightData_Z)
 - [ ] [Lod_Z](#Lod_Z)
 - [ ] [LodData_Z](#LodData_Z)
-- [ ] [Material_Z](#Material_Z)
-- [ ] [MaterialAnim_Z](#MaterialAnim_Z)
+- [ ] [Material_Z](#Material_Z)*
+- [ ] [MaterialAnim_Z](#MaterialAnim_Z)*
 - [X] [MaterialObj_Z](#MaterialObj_Z)
 - [ ] [Mesh_Z](#Mesh_Z)
 - [X] [MeshData_Z](#MeshData_Z)
