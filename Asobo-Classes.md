@@ -2,7 +2,7 @@
 
 Items with a `*` after them are currently being investigated.
 
-10/35 [28.57%]
+11/35 [31.42%]
 
 - [ ] [Animation_Z](#Animation_Z)
 - [X] [Binary_Z](#Binary_Z)
@@ -16,7 +16,7 @@ Items with a `*` after them are currently being investigated.
 - [ ] [LightData_Z](#LightData_Z)
 - [ ] [Lod_Z](#Lod_Z)
 - [ ] [LodData_Z](#LodData_Z)
-- [ ] [Material_Z](#Material_Z)*
+- [X] [Material_Z](#Material_Z)*
 - [ ] [MaterialAnim_Z](#MaterialAnim_Z)*
 - [X] [MaterialObj_Z](#MaterialObj_Z)
 - [ ] [Mesh_Z](#Mesh_Z)
@@ -517,40 +517,8 @@ struct Material_Z // > 4
 ```cpp
 struct Material_Z_Data
 {
-    float a;
-    float b;
-    float c;
-    float d;
-    float e;
-    float f;
-    float g;
-    std::int32_t h;
-    float i;
-    float j;
-    std::int32_t k;
-    std::int32_t l;
-    float m;
-    float n;
-    std::int32_t o;
-    std::int32_t p;
-    float q;
-    float r;
-    float s;
-    float t;
-    float u;
-    float v;
-    float w;
-    float x;
-    float y;
-    float z;
-    float aa;
-    float ab;
-    float ac;
-    float ad;
-    float ae;
-    float af;
-    float ag;
-    float ah;
+    float vertexShaderConstantFs[34];
+        // Theres some uint32s in here so I'll need to see which data goes to which calls
     std::uint32_t diffuseBitmapCRC32;
     std::uint32_t unknownBitmapCRC320;
     std::uint32_t metalBitmapCRC32;
@@ -560,6 +528,11 @@ struct Material_Z_Data
     std::uint32_t dirtBitmapCRC32;
     std::uint32_t unknownBitmapCRC322;
     std::uint32_t unknownBitmapCRC323;
+    // The following fields are only present in the > 4 format
+    std::uint8_t unknown0;
+    std::uint32_t bitmapCRC32s[crc32Count];
+        // Do not match the crc32s in the header
+        // May be 0
 };
 ```
 
