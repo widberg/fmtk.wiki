@@ -16,7 +16,7 @@ Items with a `*` after them are currently being investigated.
 - [ ] [LightData_Z](#LightData_Z)
 - [ ] [Lod_Z](#Lod_Z)
 - [ ] [LodData_Z](#LodData_Z)
-- [X] [Material_Z](#Material_Z)*
+- [X] [Material_Z](#Material_Z)
 - [ ] [MaterialAnim_Z](#MaterialAnim_Z)*
 - [X] [MaterialObj_Z](#MaterialObj_Z)
 - [ ] [Mesh_Z](#Mesh_Z)
