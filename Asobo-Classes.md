@@ -1,10 +1,10 @@
 # Information
 
-9/35
+10/35 [28.57%]
 
 - [ ] [Animation_Z](#Animation_Z)
 - [X] [Binary_Z](#Binary_Z)
-- [ ] [Bitmap_Z](#Bitmap_Z)
+- [X] [Bitmap_Z](#Bitmap_Z)
 - [ ] [Camera_Z](#Camera_Z)
 - [ ] [CollisionVol_Z](#CollisionVol_Z)
 - [X] [Fonts_Z](#Fonts_Z)
@@ -138,6 +138,16 @@ struct Bitmap_Z // 32
 ```
 
 ```cpp
+struct Bitmap_Z_Data
+{
+    std::uint8_t data[];
+        // DXT1 or DXT5 compressed image data based on bitmapType
+};
+```
+
+Alternate format:
+
+```cpp
 struct Bitmap_Z // 13
 {
     std::uint32_t crc32;
@@ -155,6 +165,8 @@ struct Bitmap_Z // 13
 ```cpp
 struct Bitmap_Z_Data
 {
+    // HEADER STUFF
+    // Values in the original Bitmap_Z that aren't in the alternate
     std::uint8_t data[];
         // DXT1 or DXT5 compressed image data based on bitmapType
 };
