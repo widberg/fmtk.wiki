@@ -36,6 +36,8 @@ Questions I still want answers to:
   - Size?
   - Type?
   - Is it mandatory or an optimization?
+* Why are there duplicate objects in the pool?
+  - ???
 * When does an object reference another?
   - CRC used in objects data?
 * When does an object get compressed?
