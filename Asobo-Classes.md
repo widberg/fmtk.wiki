@@ -97,7 +97,6 @@ struct Binary_Z_Data
 ## Bitmap_Z
 
 Additional reading https://docs.microsoft.com/en-us/windows/win32/direct3ddds/dds-header
-https://github.com/microsoft/DirectXTex/blob/master/DirectXTex/DirectXTexDDS.cpp#L27
 
 ```cpp
 struct Bitmap_Z // 32
@@ -127,7 +126,7 @@ struct Bitmap_Z // 32
     std::uint8_t u2;
         // Always 4
     std::uint8_t u3;
-        // Always 3 except for the SHARED cubmap
+        // Always 3 except for the SHARED cubmap where it is 0
     std::uint8_t dxtVersion1;
     std::uint8_t u4;
         // 0, 1, 2
