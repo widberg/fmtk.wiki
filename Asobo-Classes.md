@@ -21,7 +21,7 @@ Items with a `*` after them are currently being investigated.
 - [X] [MaterialObj_Z](#MaterialObj_Z)
 - [ ] [Mesh_Z](#Mesh_Z)
 - [X] [MeshData_Z](#MeshData_Z)
-- [ ] [Node_Z](#Node_Z)
+- [ ] [Node_Z](#Node_Z)*
 - [ ] [Omni_Z](#Omni_Z)*
 - [ ] [Particles_Z](#Particles_Z)
 - [ ] [ParticlesData_Z](#ParticlesData_Z)
@@ -31,7 +31,7 @@ Items with a `*` after them are currently being investigated.
 - [ ] [Skel_Z](#Skel_Z)
 - [ ] [Skin_Z](#Skin_Z)
 - [X] [Sound_Z](#Sound_Z)
-- [ ] [Spline_Z](#Spline_Z)
+- [ ] [Spline_Z](#Spline_Z)*
 - [ ] [SplineGraph_Z](#SplineGraph_Z)
 - [ ] [Surface_Z](#Surface_Z)
 - [X] [SurfaceDatas_Z](#SurfaceDatas_Z)
