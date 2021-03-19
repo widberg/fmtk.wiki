@@ -22,7 +22,7 @@ Items with a `*` after them are currently being investigated.
 - [ ] [Mesh_Z](#Mesh_Z)
 - [X] [MeshData_Z](#MeshData_Z)
 - [ ] [Node_Z](#Node_Z)
-- [ ] [Omni_Z](#Omni_Z)
+- [ ] [Omni_Z](#Omni_Z)*
 - [ ] [Particles_Z](#Particles_Z)
 - [ ] [ParticlesData_Z](#ParticlesData_Z)
 - [ ] [RotShape_Z](#RotShape_Z)
