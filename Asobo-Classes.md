@@ -1,6 +1,7 @@
 # Information
 
 Items with a `*` after them are currently being investigated.
+- [X] means “good enough” not “complete”
 
 11/35 [31.42%]
 
