@@ -18,6 +18,8 @@ Welcome to the FMTK wiki!
 
 [Asobo CRC32 Reverse Lookup Table](https://github.com/widberg/fmtk/wiki/Asobo-CRC32-Reverse-Lookup-Table)
 
+[Asobo CRC32 Unsolved Hashes](https://github.com/widberg/fmtk/wiki/Asobo-CRC32-Unsolved-Hashes)
+
 [Asobo LZ Compression](https://github.com/widberg/fmtk/wiki/Asobo-LZ-Compression)
 
 [Adding Content](https://github.com/widberg/fmtk/wiki/Adding-Content)
