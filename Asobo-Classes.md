@@ -32,7 +32,7 @@ Items with a `*` after them are currently being investigated.
 - [ ] [Skel_Z](#Skel_Z)
 - [ ] [Skin_Z](#Skin_Z)
 - [X] [Sound_Z](#Sound_Z)
-- [ ] [Spline_Z](#Spline_Z)*
+- [X] [Spline_Z](#Spline_Z)
 - [ ] [SplineGraph_Z](#SplineGraph_Z)
 - [ ] [Surface_Z](#Surface_Z)
 - [X] [SurfaceDatas_Z](#SurfaceDatas_Z)
@@ -1027,6 +1027,17 @@ struct Sound_Z_Data
 ## Spline_Z
 
 ```cpp
+struct Spline_Z // 98
+{
+    std::uint32_t nameCRC32;
+    std::uint32_t zero;
+    float floats[21];
+    std::uint32_t u1;
+    std::uint16_t u2;
+};
+```
+
+```cpp
 struct Spline_Z_Data
 {
     std::uint32_t unknown0Count;
@@ -1041,15 +1052,26 @@ struct Spline_Z_Data
     {
         std::uint8_t data[240];
     } unknown1s[unknown1Count];
-    std::uint32_t unknown2;
-    std::uint32_t unknown3;
-    std::uint32_t unknown4;
-    std::uint32_t unknown5;
-    std::uint32_t unknown6;
+    float unknown2;
+    float unknown3;
+    float unknown4;
+    float unknown5;
+    float unknown6;
 };
 ```
 
 ## SplineGraph_Z
+
+```cpp
+struct SplineGraph_Z // 98
+{
+    std::uint32_t nameCRC32;
+    std::uint32_t zero;
+    float floats[21];
+    std::uint32_t u1;
+    std::uint16_t u2;
+};
+```
 
 ```cpp
 struct SplineGraph_Z_Data
@@ -1061,13 +1083,28 @@ struct SplineGraph_Z_Data
         float y;
         float z;
     } unknown0s[unknown0Count];
-    // ...
     std::uint32_t unknown1Count;
-    std::uint32_t unknown1s[unknown1Count];
-    std::uint32_t unknown2Count;
-    std::uint32_t unknown2s[unknown2Count];
-    std::uint32_t unknown3Count;
-    std::uint32_t unknown3s[unknown3Count];
+    struct Unknown1
+    {
+        std::uint8_t data[240];
+    } unknown1s[unknown1Count];
+    float unknown2;
+    float unknown3;
+    float unknown4;
+    float unknown5;
+    float unknown6;
+    std::uint32_t unknown7Count;
+    std::uint32_t unknown7s[unknown7Count];
+    std::uint32_t unknown8Count;
+    struct Unknown8
+    {
+        // ...
+    } unknown8s[unknown8Count];
+    std::uint32_t unknown9Count;
+    struct Unknown9
+    {
+        // ...
+    } unknown9s[unknown9Count];
 };
 ```
 
