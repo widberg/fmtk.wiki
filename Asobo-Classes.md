@@ -769,9 +769,22 @@ struct Node_Z_Data
 ## Omni_Z
 
 ```cpp
+struct Omni_Z // 98
+{
+    std::uint32_t nameCRC32;
+    std::uint32_t u0;
+    float floats[21];
+    std::uint32_t u1;
+    std::uint16_t u2;
+};
+```
+
+```cpp
 struct Omni_Z_Data
 {
-    std::uint32_t data[50];
+    std::uint32_t data[48];
+    std::uint32_t materialAnimCRC32;
+    std::uint32_t zero;
 };
 ```
 
@@ -791,10 +804,7 @@ struct ParticlesData_Z // 4
 ```cpp
 struct ParticlesData_Z_Data
 {
-    std::uint8_t u0;
-    std::uint8_t u1;
-    std::uint8_t zero0;
-    std::uint8_t zero1;
+    std::uint32_t unknown0;
     float positionX;
     float positionY;
     float positionZ;
@@ -802,7 +812,7 @@ struct ParticlesData_Z_Data
     float velocityY;
     float velocityZ;
     std::uint32_t shortCount;
-    std::uint16_t bytes[shortCount];
+    std::uint16_t short[shortCount];
     std::uint32_t zero3;
 };
 ```
