@@ -824,6 +824,17 @@ struct ParticlesData_Z_Data
 ## RotShape_Z
 
 ```cpp
+struct RotShape_Z // 98
+{
+    std::uint32_t nameCRC32;
+    std::uint32_t rotShapeDataCRC32;
+    float floats[21];
+    std::uint32_t u1;
+    std::uint16_t u2;
+};
+```
+
+```cpp
 struct RotShape_Z_Data
 {
     std::uint32_t vector0Count;
