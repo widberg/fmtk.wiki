@@ -1036,7 +1036,16 @@ struct Spline_Z_Data
         float y;
         float z;
     } unknown0s[unknown0Count];
-    // ...
+    std::uint32_t unknown1Count;
+    struct Unknown1
+    {
+        std::uint8_t data[240];
+    } unknown1s[unknown1Count];
+    std::uint32_t unknown2;
+    std::uint32_t unknown3;
+    std::uint32_t unknown4;
+    std::uint32_t unknown5;
+    std::uint32_t unknown6;
 };
 ```
 
