@@ -3,7 +3,7 @@
 Items with a `*` after them are currently being investigated.
 - [X] means “good enough” not “complete”
 
-11/35 [31.42%]
+13/35 [37.14%]
 
 - [ ] [Animation_Z](#Animation_Z)
 - [X] [Binary_Z](#Binary_Z)
@@ -25,9 +25,9 @@ Items with a `*` after them are currently being investigated.
 - [ ] [Node_Z](#Node_Z)*
 - [ ] [Omni_Z](#Omni_Z)*
 - [ ] [Particles_Z](#Particles_Z)
-- [ ] [ParticlesData_Z](#ParticlesData_Z)*
+- [X] [ParticlesData_Z](#ParticlesData_Z)*
 - [ ] [RotShape_Z](#RotShape_Z)
-- [ ] [RotShapeData_Z](#RotShapeData_Z)*
+- [X] [RotShapeData_Z](#RotShapeData_Z)*
 - [ ] [Rtc_Z](#Rtc_Z)
 - [ ] [Skel_Z](#Skel_Z)
 - [ ] [Skin_Z](#Skin_Z)
@@ -804,7 +804,8 @@ struct ParticlesData_Z // 4
 ```cpp
 struct ParticlesData_Z_Data
 {
-    std::uint32_t unknown0;
+    std::uint32_t equals257;
+        // Always 257
     float positionX;
     float positionY;
     float positionZ;
@@ -813,7 +814,8 @@ struct ParticlesData_Z_Data
     float velocityZ;
     std::uint32_t shortCount;
     std::uint16_t short[shortCount];
-    std::uint32_t zero3;
+    std::uint32_t zero;
+        // Always 0
 };
 ```
 
@@ -864,9 +866,10 @@ struct RotShapeData_Z // 4
 ```cpp
 struct RotShapeData_Z_Data
 {
-    std::uint32_t u0;
+    std::uint32_t one;
+        // Always 1
     std::uint32_t shortCount;
-    std::uint16_t bytes[shortCount];
+    std::uint16_t shorts[shortCount];
     std::uint8_t padding[shortCount * 28];
         // 0xFF
 };
