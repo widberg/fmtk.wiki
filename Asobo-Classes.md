@@ -3,7 +3,7 @@
 Items with a `*` after them are currently being investigated.
 - [X] means “good enough” not “complete”
 
-13/35 [37.14%]
+14/35 [40.00%]
 
 - [ ] [Animation_Z](#Animation_Z)
 - [X] [Binary_Z](#Binary_Z)
