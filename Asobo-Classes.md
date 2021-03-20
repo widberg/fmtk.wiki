@@ -768,6 +768,8 @@ struct Node_Z_Data
 
 ## Omni_Z
 
+Omni Light
+
 ```cpp
 struct Omni_Z // 98
 {
