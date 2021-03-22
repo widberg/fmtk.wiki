@@ -763,6 +763,8 @@ struct Node_Z_Data
     float unknown10[24];
     std::int16_t unknown11[17];
     float unknown12[16];
+    // The following fields are only in the >4 variety
+    std::uint8_t data[390];
 };
 ```
 
