@@ -16,8 +16,6 @@ Welcome to the FMTK wiki!
 
 [Asobo CRC32](https://github.com/widberg/fmtk/wiki/Asobo-CRC32)
 
-[Asobo CRC32 CSV](https://raw.githubusercontent.com/widberg/fmtk/master/crc32s.csv)
-
 [Asobo LZ Compression](https://github.com/widberg/fmtk/wiki/Asobo-LZ-Compression)
 
 [Adding Content](https://github.com/widberg/fmtk/wiki/Adding-Content)
