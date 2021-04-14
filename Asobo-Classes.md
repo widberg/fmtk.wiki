@@ -434,18 +434,18 @@ struct Lod_Z_Data
     std::uint32_t skinCRC32Count;
     std::uint32_t skinCRC32s[skinCRC32Count];
     std::uint32_t u1;
+    std::uint32_t u3;
     std::uint32_t unknown2Count;
     struct Unknown2
     {
-        std::uint32_t unknown3Count;
-        struct Unknown3
+        std::uint32_t soundEntryCount;
+        struct SoundEntry
         {
-            std::uint32_t a;
-            std::uint32_t b;
-        } unknown3s[unknown3Count];
+            std::uint32_t id;
+            std::uint32_t soundCRC32;
+        } soundEntries[soundEntryCount];
     } unknown2s[unknown2Count];
-    std::uint32_t u3;
-    std::uint32_t u4;
+    std::uint32_t zero;
 };
 ```
 
