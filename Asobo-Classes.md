@@ -41,14 +41,26 @@ Items with a `*` after them are currently being investigated.
 - [ ] [World_Z](#World_Z)
 - [ ] [WorldRef_Z](#WorldRef_Z)
 
-## Animation_Z
+# Headers
+
+More data may exist after these definitions but it is not read by the game.
+
+# `ResourceObject_Z : BaseObject_Z`
 
 ```cpp
-struct Animation_Z // 4
+struct ResourceObject_Z : BaseObject_Z // 4
 {
-    std::uint32_t unknownCRC32;
+    std::uint32_t friendlyNameCRC32;
 };
 ```
+
+# `Object_Z : ResourceObject_Z`
+
+
+
+# Classes
+
+## Animation_Z : ResourceObject_Z
 
 ```cpp
 struct Animation_Z_Data
@@ -83,14 +95,7 @@ struct Animation_Z_Data
 ## Binary_Z
 
 ```cpp
-struct Binary_Z // 4
-{
-    std::uint32_t friendlyNameCRC32;
-};
-```
-
-```cpp
-struct Binary_Z_Data
+struct Binary_Z : ResourceObject_Z
 {
     std::uint32_t size;
     std::uint8_t data[size];
@@ -232,14 +237,7 @@ struct CollisionVol_Z
 ## Fonts_Z
 
 ```cpp
-struct Fonts_Z // 4
-{
-    std::uint32_t friendlyNameCRC32;
-};
-```
-
-```cpp
-struct Fonts_Z_Data
+struct Fonts_Z : ResourceObject_Z
 {
     std::uint32_t characterCount;
     struct Character
@@ -262,25 +260,7 @@ struct Fonts_Z_Data
 ## GameObj_Z
 
 ```cpp
-struct GameObj_Z // 4
-{
-    std::uint32_t friendlyNameCRC32;
-        // CRC32 hash of some name
-};
-```
-
-```cpp
-struct GameObj_Z // > 4
-{
-    std::uint32_t friendlyNameCRC32;
-        // CRC32 hash of some name
-    std::uint32_t crc32Count;
-    std::uint32_t crc32s[crc32Count];
-};
-```
-
-```cpp
-struct GameObj_Z_Data
+struct GameObj_Z : ResourceObject_Z
 {
     std::uint32_t childCount;
         // Number of children
@@ -318,14 +298,7 @@ struct GenWorld_Z // 98
 ## GwRoad_Z
 
 ```cpp
-struct GwRoad_Z // 4
-{
-    std::uint32_t u0;
-};
-```
-
-```cpp
-struct GwRoad_Z_Data
+struct GwRoad_Z : ResourceObject_Z
 {
     std::uint8_t data[];
 };
@@ -334,22 +307,7 @@ struct GwRoad_Z_Data
 ## LightData_Z
 
 ```cpp
-struct LightData_Z // 4
-{
-    std::uint32_t crc32;
-};
-```
-
-```cpp
-struct LightData_Z // 8
-{
-    std::uint32_t crc32;
-    std::uint32_t zero;
-};
-```
-
-```cpp
-struct LightData_Z_Data
+struct LightData_Z : ResourceObject_Z
 {
     std::uint32_t count;
     float normalX;
@@ -452,15 +410,7 @@ struct Lod_Z_Data
 ## LodData_Z
 
 ```cpp
-struct LodData_Z// 4
-{
-    std::uint32_t nameCRC32;
-        // CRC32 hash of the name
-};
-```
-
-```cpp
-struct LodData_Z_Data
+struct LodData_Z : ResourceObject_Z
 {
     std::uint8_t unknownByte0;
     std::uint8_t unknownByte1;
@@ -500,23 +450,7 @@ struct LodData_Z_Data
 https://docs.microsoft.com/en-us/windows/win32/api/d3d9helper/nf-d3d9helper-idirect3ddevice9-setvertexshaderconstantf
 
 ```cpp
-struct Material_Z // 4
-{
-    std::uint32_t friendlyNameCRC32;
-};
-```
-
-```cpp
-struct Material_Z // > 4
-{
-    std::uint32_t friendlyNameCRC32;
-    std::uint32_t crc32Count;
-    std::uint32_t crc32s[crc32Count];
-};
-```
-
-```cpp
-struct Material_Z_Data
+struct Material_Z : ResourceObject_Z
 {
     float vertexShaderConstantFs[34];
         // Theres some uint32s in here so I'll need to see which data goes to which calls
@@ -540,14 +474,7 @@ struct Material_Z_Data
 ## MaterialAnim_Z
 
 ```cpp
-struct MaterialAnim_Z // 4
-{
-    std::uint32_t friendlyNameCRC32;
-};
-```
-
-```cpp
-struct MaterialAnim_Z_Data
+struct MaterialAnim_Z : ResourceObject_Z
 {
     std::uint32_t unknown0;
     std::uint32_t unknown1;
@@ -573,14 +500,7 @@ struct MaterialAnim_Z_Data
 ## MaterialObj_Z
 
 ```cpp
-struct MaterialObj_Z // 4
-{
-    std::uint32_t gameObjNameCRC32;
-};
-```
-
-```cpp
-struct MaterialObj_Z_Data
+struct MaterialObj_Z : ResourceObject_Z
 {
     std::uint32_t entryCount;
     struct Entry
@@ -701,22 +621,7 @@ struct Mesh_Z_Data
 ## MeshData_Z
 
 ```cpp
-struct MeshData_Z // 4
-{
-    std::uint32_t friendlyNameCRC32;
-};
-```
-
-```cpp
-struct MeshData_Z // 8
-{
-    std::uint32_t friendlyNameCRC32;
-    std::uint32_t zero;
-};
-```
-
-```cpp
-struct MeshData_Z_Data
+struct MeshData_Z : ResourceObject_Z
 {
     std::uint32_t notTRAFFIC_TMorP_MOTO;
         // bool 0/1
@@ -732,23 +637,7 @@ struct MeshData_Z_Data
 ## Node_Z
 
 ```cpp
-struct Node_Z // 4
-{
-    std::uint32_t friendlyNameCRC32;
-};
-```
-
-```cpp
-struct Node_Z // > 4
-{
-    std::uint32_t friendlyNameCRC32;
-    std::uint32_t crc32Count;
-    std::uint32_t crc32s[crc32Count];
-};
-```
-
-```cpp
-struct Node_Z_Data
+struct Node_Z : ResourceObject_Z
 {
     std::uint32_t unknown0;
     std::uint32_t unknown1;
@@ -799,14 +688,7 @@ struct Omni_Z_Data
 ## ParticlesData_Z
 
 ```cpp
-struct ParticlesData_Z // 4
-{
-    std::uint32_t unknownNodeCRC32;
-};
-```
-
-```cpp
-struct ParticlesData_Z_Data
+struct ParticlesData_Z : ResourceObject_Z
 {
     std::uint32_t equals257;
         // Always 257
@@ -872,14 +754,7 @@ struct RotShape_Z_Data
 ## RotShapeData_Z
 
 ```cpp
-struct RotShapeData_Z // 4
-{
-    std::uint32_t unknownNodeCRC32;
-};
-```
-
-```cpp
-struct RotShapeData_Z_Data
+struct RotShapeData_Z : ResourceObject_Z
 {
     std::uint32_t one;
         // Always 1
@@ -893,25 +768,7 @@ struct RotShapeData_Z_Data
 ## Rtc_Z
 
 ```cpp
-struct Rtc_Z // 4
-{
-    std::uint32_t unknownCRC32;
-        // Some crc32
-};
-```
-
-```cpp
-struct Rtc_Z // 8
-{
-    std::uint32_t unknownCRC32;
-        // Some crc32
-    std::uint32_t zero;
-        // Always 0
-};
-```
-
-```cpp
-struct Rtc_Z_Data
+struct Rtc_Z : ResourceObject_Z
 {
     float u0;
     std::uint32_t u1;
@@ -926,7 +783,7 @@ struct Rtc_Z_Data
 ## Skel_Z
 
 ```cpp
-struct Skel_Z_Data
+struct Skel_Z : ResourceObject_Z
 {
     std::uint32_t u0;
     float u1;
@@ -1139,14 +996,7 @@ struct Surface_Z_Data
 ## SurfaceDatas_Z
 
 ```cpp
-struct SurfaceDatas_Z // 4
-{
-    std::uint32_t friendlyNameCRC32;
-};
-```
-
-```cpp
-struct SurfaceDatas_Z_Data
+struct SurfaceDatas_Z : ResourceObject_Z
 {
     std::uint32_t one;
         // Always 1
@@ -1156,27 +1006,7 @@ struct SurfaceDatas_Z_Data
 ## UserDefine_Z
 
 ```cpp
-struct UserDefine_Z // 4
-{
-    std::uint32_t nameCRC32;
-        // CRC32 hash of some name
-        // Not the same as the crc32
-};
-```
-
-```cpp
-struct UserDefine_Z // 8
-{
-    std::uint32_t nameCRC32;
-        // CRC32 hash of some name
-        // Not the same as the crc32
-    std::uint32_t zero;
-        // Always 0
-};
-```
-
-```cpp
-struct UserDefine_Z_Data
+struct UserDefine_Z : ResourceObject_Z
 {
     std::uint32_t strLen;
         // Size of the string contents of the UserDefine_Z
@@ -1189,14 +1019,7 @@ struct UserDefine_Z_Data
 ## Warp_Z
 
 ```cpp
-struct Warp_Z // 4
-{
-    std::uint32_t friendlyNameCRC32;
-};
-```
-
-```cpp
-struct Warp_Z_Data
+struct Warp_Z : ResourceObject_Z
 {
     std::uint32_t u0;
     float u0;
@@ -1268,16 +1091,8 @@ struct Warp_Z_Data
 
 ## World_Z
 
-
 ```cpp
-struct World_Z // 4
-{
-    std::uint32_t u0;
-};
-```
-
-```cpp
-struct World_Z_Data
+struct World_Z : ResourceObject_Z
 {
     std::uint8_t data[];
         // Theres some tables and a lot of padding
