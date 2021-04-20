@@ -45,7 +45,7 @@ Items with a `*` after them are currently being investigated.
 
 More data may exist after these definitions but it is not read by the game.
 
-# `ResourceObject_Z : BaseObject_Z`
+## `ResourceObject_Z : BaseObject_Z`
 
 ```cpp
 struct ResourceObject_Z : BaseObject_Z // 4
@@ -54,24 +54,28 @@ struct ResourceObject_Z : BaseObject_Z // 4
 };
 ```
 
-# `Object_Z : Object_Z `
-
-
-# `Points_Z : ResourceObject_Z`
+## `Object_Z : ResourceObject_Z`
 
 ```cpp
-struct Points_Z
+struct Object_Z // 98
 {
     std::uint32_t nameCRC32;
-    std::uint32_t meshDataCRC32;
+    std::uint32_t crc32orZero;
     float floats[21];
-    std::uint32_t u0;
-    std::uint16_t u1;
+    std::uint32_t u1;
     std::uint16_t u2;
-    float u3;
-    std::uint32_t u4;
-    // ...
-    
+};
+```
+
+```cpp
+struct Object_Z // > 98
+{
+    std::uint32_t nameCRC32;
+    std::uint32_t crc32Count;
+    std::uint32_t crc32s[crc32Count];
+    float floats[21];
+    std::uint32_t u1;
+    std::uint16_t u2;
 };
 ```
 
@@ -200,29 +204,7 @@ struct Bitmap_Z_Data
 ## Camera_Z
 
 ```cpp
-struct Camera_Z // 98
-{
-    std::uint32_t nameCRC32;
-    std::uint32_t u0;
-    float floats[21];
-    std::uint32_t u1;
-    std::uint16_t u2;
-};
-```
-
-```cpp
-struct Camera_Z // 102
-{
-    std::uint32_t nameCRC32;
-    std::uint32_t u0;
-    float floats[22];
-    std::uint32_t u1;
-    std::uint16_t u2;
-};
-```
-
-```cpp
-struct Camera_Z_Data
+struct Camera_Z : Object_Z
 {
     float x;
     float zero;
@@ -233,18 +215,7 @@ struct Camera_Z_Data
 ## CollisionVol_Z
 
 ```cpp
-struct CollisionVol_Z // 98
-{
-    std::uint32_t nameCRC32;
-    std::uint32_t u0;
-    float floats[21];
-    std::uint32_t u1;
-    std::uint16_t u2;
-};
-```
-
-```cpp
-struct CollisionVol_Z
+struct CollisionVol_Z : Object_Z
 {
     std::uint32_t u0;
     std::uint32_t data[62];
@@ -302,13 +273,8 @@ struct GameObj_Z : ResourceObject_Z
 ## GenWorld_Z
 
 ```cpp
-struct GenWorld_Z // 98
+struct GenWorld_Z : Object_Z
 {
-    std::uint32_t nameCRC32;
-    std::uint32_t u0;
-    float floats[21];
-    std::uint32_t u1;
-    std::uint16_t u2;
 };
 ```
 
@@ -346,30 +312,7 @@ struct LightData_Z : ResourceObject_Z
 ## Lod_Z
 
 ```cpp
-struct Lod_Z // 98
-{
-    std::uint32_t nameCRC32;
-    std::uint32_t lodDataCRC32;
-    float floats[21];
-    std::uint32_t u1;
-    std::uint16_t u2;
-};
-```
-
-```cpp
-struct Lod_Z // > 98
-{
-    std::uint32_t nameCRC32;
-    std::uint32_t crc32Count;
-    std::uint32_t crc32s[crc32Count];
-    float floats[21];
-    std::uint32_t u1;
-    std::uint16_t u2;
-};
-```
-
-```cpp
-struct Lod_Z_Data
+struct Lod_Z : Object_Z
 {
     std::uint32_t unknown0Count;
     struct Unknown0
@@ -533,6 +476,22 @@ struct MaterialObj_Z : ResourceObject_Z
 ## Mesh_Z
 
 ```cpp
+struct Mesh_Z_Header : Object_Z
+{
+    std::uint32_t nameCRC32;
+    std::uint32_t meshDataCRC32;
+    float floats[21];
+    std::uint32_t u0;
+    std::uint16_t u1;
+    std::uint16_t u2;
+    float u3;
+    std::uint32_t u4;
+    // ...
+    
+};
+```
+
+```cpp
 struct Mesh_Z : Points_Z
 {
     std::uint8_t padding[24];
@@ -663,18 +622,7 @@ struct Node_Z : ResourceObject_Z
 Omni Light
 
 ```cpp
-struct Omni_Z // 98
-{
-    std::uint32_t nameCRC32;
-    std::uint32_t u0;
-    float floats[21];
-    std::uint32_t u1;
-    std::uint16_t u2;
-};
-```
-
-```cpp
-struct Omni_Z_Data
+struct Omni_Z : Object_Z
 {
     std::uint32_t data[48];
     std::uint32_t materialAnimCRC32;
@@ -684,7 +632,12 @@ struct Omni_Z_Data
 
 ## Particles_Z
 
+```cpp
+struct Particles_Z : Object_Z
+{
 
+};
+```
 
 ## ParticlesData_Z
 
@@ -709,18 +662,7 @@ struct ParticlesData_Z : ResourceObject_Z
 ## RotShape_Z
 
 ```cpp
-struct RotShape_Z // 98
-{
-    std::uint32_t nameCRC32;
-    std::uint32_t rotShapeDataCRC32;
-    float floats[21];
-    std::uint32_t u1;
-    std::uint16_t u2;
-};
-```
-
-```cpp
-struct RotShape_Z_Data
+struct RotShape_Z : Object_Z
 {
     std::uint32_t vector0Count;
     struct Vector0
@@ -828,7 +770,7 @@ struct Skel_Z : ResourceObject_Z
 ## Skin_Z
 
 ```cpp
-struct Skin_Z_Data
+struct Skin_Z : Object_Z
 {
     std::uint32_t meshCRC32Count;
     std::uint32_t meshCRC32s[meshCRC32Count];
@@ -887,18 +829,7 @@ struct Sound_Z_Data
 ## Spline_Z
 
 ```cpp
-struct Spline_Z // 98
-{
-    std::uint32_t nameCRC32;
-    std::uint32_t zero;
-    float floats[21];
-    std::uint32_t u1;
-    std::uint16_t u2;
-};
-```
-
-```cpp
-struct Spline_Z_Data
+struct Spline_Z : Object_Z
 {
     std::uint32_t unknown0Count;
     struct Unknown0
@@ -923,18 +854,7 @@ struct Spline_Z_Data
 ## SplineGraph_Z
 
 ```cpp
-struct SplineGraph_Z // 98
-{
-    std::uint32_t nameCRC32;
-    std::uint32_t zero;
-    float floats[21];
-    std::uint32_t u1;
-    std::uint16_t u2;
-};
-```
-
-```cpp
-struct SplineGraph_Z_Data
+struct SplineGraph_Z : Object_Z
 {
     std::uint32_t unknown0Count;
     struct Unknown0
@@ -971,7 +891,7 @@ struct SplineGraph_Z_Data
 ## Surface_Z
 
 ```cpp
-struct Surface_Z_Data
+struct Surface_Z : Object_Z
 {
     std::uint32_t unknown0Count;
     struct Unknown0
@@ -1103,4 +1023,9 @@ struct World_Z : ResourceObject_Z
 
 ## WorldRef_Z
 
+```cpp
+struct WorldRef_Z : Object_Z
+{
 
+};
+```
