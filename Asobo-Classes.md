@@ -795,18 +795,11 @@ struct Skin_Z : Object_Z
 ## Sound_Z
 
 ```cpp
-struct Sound_Z // 8
-{
-    std::uint32_t crc32;
-    std::uint32_t zero;
-};
-```
-
-```cpp
-struct Sound_Z // 14
+struct Sound_Z_Header : ResourceObject_Z
 {
     std::uint32_t crc32;
     std::uint32_t sampleRate;
+// the following fields only exist if sample rate > 0
     std::uint32_t dataSize;
         // Size of the data
     std::uint32_t soundType;
@@ -819,7 +812,7 @@ struct Sound_Z // 14
 ```
 
 ```cpp
-struct Sound_Z_Data
+struct Sound_Z
 {
     std::uint8_t data[dataSize];
         // Raw signed 16-bit PCM, little-endian, 1 channel audio data
