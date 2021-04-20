@@ -81,10 +81,10 @@ struct Object_Z // > 98
 
 # Classes
 
-## Animation_Z : ResourceObject_Z
+## Animation_Z
 
 ```cpp
-struct Animation_Z_Data
+struct Animation_Z : ResourceObject_Z
 {
     float a;
     float b;
