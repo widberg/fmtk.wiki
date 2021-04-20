@@ -54,6 +54,15 @@ struct ResourceObject_Z : BaseObject_Z // 4
 };
 ```
 
+```cpp
+struct ResourceObject_Z : BaseObject_Z // > 4
+{
+    std::uint32_t friendlyNameCRC32;
+    std::uint32_t crc32Count;
+    std::uint32_t crc32s[crc32Count];
+};
+```
+
 ## `Object_Z : ResourceObject_Z`
 
 ```cpp
