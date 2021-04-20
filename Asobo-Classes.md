@@ -61,9 +61,7 @@ struct Object_Z // 98
 {
     std::uint32_t nameCRC32;
     std::uint32_t crc32orZero;
-    float floats[21];
-    std::uint32_t u1;
-    std::uint16_t u2;
+    std::uint8_t floats[90];
 };
 ```
 
@@ -73,9 +71,7 @@ struct Object_Z // > 98
     std::uint32_t nameCRC32;
     std::uint32_t crc32Count;
     std::uint32_t crc32s[crc32Count];
-    float floats[21];
-    std::uint32_t u1;
-    std::uint16_t u2;
+    std::uint8_t floats[90];
 };
 ```
 
