@@ -8,7 +8,7 @@ Items with a `*` after them are currently being investigated.
 - [ ] [Animation_Z](#Animation_Z)
 - [X] [Binary_Z](#Binary_Z)
 - [X] [Bitmap_Z](#Bitmap_Z)
-- [ ] [Camera_Z](#Camera_Z)
+- [X] [Camera_Z](#Camera_Z)
 - [ ] [CollisionVol_Z](#CollisionVol_Z)
 - [X] [Fonts_Z](#Fonts_Z)
 - [X] [GameObj_Z](#GameObj_Z)
@@ -211,8 +211,11 @@ struct Bitmap_Z_Data
 ```cpp
 struct Camera_Z : Object_Z
 {
-    float x;
+    float angleOfView;
+        // radians
+        // always 0.8726646
     float zero;
+        // Near plane?
     std::uint32_t nodeCRC32;
 };
 ```
