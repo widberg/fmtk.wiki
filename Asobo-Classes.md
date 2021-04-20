@@ -1016,9 +1016,10 @@ struct Warp_Z : ResourceObject_Z
 ```cpp
 struct World_Z : ResourceObject_Z
 {
-    std::uint8_t data[];
-        // Theres some tables and a lot of padding
-        // I have no use for World_Z objects so I'm not looking further
+    // ...
+    // ...
+    // ...
+    // ...
 };
 ```
 
@@ -1027,6 +1028,17 @@ struct World_Z : ResourceObject_Z
 ```cpp
 struct WorldRef_Z : Object_Z
 {
-
+    // ...
+    // ...
+    std::uint32_t unknown0;
+    std::uint32_t unknown1;
+    std::uint32_t unknown2;
+    std::uint32_t unknown3;
+    std::uint32_t unknown4;
+    std::uint32_t unknown5;
+    // ...
+    std::uint32_t unknownSize;
+    std::uint8_t data[unknownSize];
+    // ...
 };
 ```
