@@ -54,9 +54,26 @@ struct ResourceObject_Z : BaseObject_Z // 4
 };
 ```
 
-# `Object_Z : ResourceObject_Z`
+# `Object_Z : Object_Z `
 
 
+# `Points_Z : ResourceObject_Z`
+
+```cpp
+struct Points_Z
+{
+    std::uint32_t nameCRC32;
+    std::uint32_t meshDataCRC32;
+    float floats[21];
+    std::uint32_t u0;
+    std::uint16_t u1;
+    std::uint16_t u2;
+    float u3;
+    std::uint32_t u4;
+    // ...
+    
+};
+```
 
 # Classes
 
@@ -516,23 +533,7 @@ struct MaterialObj_Z : ResourceObject_Z
 ## Mesh_Z
 
 ```cpp
-struct Mesh_Z
-{
-    std::uint32_t nameCRC32;
-    std::uint32_t meshDataCRC32;
-    float floats[21];
-    std::uint32_t u0;
-    std::uint16_t u1;
-    std::uint16_t u2;
-    float u3;
-    std::uint32_t u4;
-    // ...
-    
-};
-```
-
-```cpp
-struct Mesh_Z_Data
+struct Mesh_Z : Points_Z
 {
     std::uint8_t padding[24];
     std::uint32_t materialCRC32Count;
