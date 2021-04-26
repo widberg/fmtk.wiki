@@ -30,6 +30,7 @@ Due to the excessive number of commands, I will add details to the commands as I
 
 ## ActiveDebugHUD
 
+Enables the Y console menu
 
 ## ActiveTeleport
 
