@@ -104,11 +104,10 @@ struct DPCFile
     PrimaryHeader primaryHeader;
 // Block Sector
     Block blocks[primaryHeader.blockCount];
-// The following fields do not exist in every file
-// A pool manifest exists if and only if there is at least one object bellow it
+// The following fields only appear if primaryHeader.poolManifestPaddedSize is not 0
 // Pool Sector
     PoolManifest poolManifest;
-    Object objects[poolManifest.objectsCRC32s.count];
+    PoolObject objects[poolManifest.objectsCRC32s.count];
 };
 ```
 
@@ -397,10 +396,10 @@ struct ReferenceRecord
 };
 ```
 
-# Object
+# PoolObject
 
 ```cpp
-struct Object
+struct PoolObject
 {
     ObjectHeader objectHeader;
     std::uint8_t data[dataSize];
