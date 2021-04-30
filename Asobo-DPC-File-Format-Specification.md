@@ -377,9 +377,7 @@ struct ReferenceRecord
         // Some number is added to each objectsCRC32index
         // The same number is added to all objectsCRC32indexs in the same DPC
         // The added number is constant across multiple runs
-    std::uint8_t placeholder0;
-        // Always 0
-    std::uint8_t placeholderDPCIndex;
+    std::uint16_t placeholderDPCIndex;
         // Always 0
         // Over written at runtime with the DPC's index
         // A DPC's index represents when it was loaded in the load order
