@@ -190,10 +190,12 @@ struct PrimaryHeader
         // Always equals primaryHeader.paddedSize + sizeof(PrimaryHeader) when there is a pool manifest
         // Equals 0 when there is no pool manifest
     std::uint32_t poolManifestUnused0;
+        // NEEDS WORK
         // Unused
         // Always equals poolManifestUnused1
         // Equals 0 when there is no pool manifest
     std::uint32_t poolManifestUnused1;
+        // NEEDS WORK
         // Unused
         // Always equals poolManifestUnused0
         // Equals 0 when there is no pool manifest
@@ -230,6 +232,7 @@ struct PrimaryHeader
 struct BlockDescription
 {
     std::uint32_t blockType;
+        // NEEDS WORK
         // Unused
         // Values used in FUEL:
         //   * 0 - Not the first block
