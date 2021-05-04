@@ -50,6 +50,8 @@ Questions I still want answers to:
 * How is the order of objects in a block determined?
   - Reversing the order causes the game to crash in some units; usually the first unit is most prone to this.
   - Certain objects require other objects to be loaded first. TANIM TGAMEOBJ TNODE
+* How are the associative arrays in the pool manifest generated?
+  - Maybe an unordered_map-like container was used and its effectively random
 
 ## Uniform Object Locator
 
@@ -232,8 +234,9 @@ struct PrimaryHeader
 struct BlockDescription
 {
     std::uint32_t blockType;
-        // NEEDS WORK
         // Unused
+        // Not 100% sure what values map to what
+        // Honestly might be related to the version string
         // Values used in FUEL:
         //   * 0 - Not the first block
         //   * 144 - Moto
