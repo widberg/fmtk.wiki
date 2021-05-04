@@ -149,6 +149,7 @@ struct PrimaryHeader
         // Same as above but for odd indexed blocks
         // The buffer is created with a wrapper vector class around it
         // 0 when there are no odd indexed blocks
+        // can be 0 even with a pool
     std::uint32_t paddedSize;
         // Sum of padded sizes specified in the block descriptions
         // sizeof(PrimaryHeader) + paddedSize will be the starting address of the pool manifest
