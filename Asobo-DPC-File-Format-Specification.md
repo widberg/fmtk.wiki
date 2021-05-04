@@ -206,6 +206,7 @@ struct PrimaryHeader
         // Always less than poolManifestUnused0 and poolManifestUnused1
         // If this value is larger than the existing pool object decompression buffer, the buffer is resized to poolObjectDecompressionBufferCapacity << 12 bytes
         // The internal buffer is never used
+        // Since the buffer is never used this is a possible clue that pool objects are decompressed in the block buffers
         // Equals 0 when there is no pool manifest
     std::uint32_t blockSectorPaddingSize;
         // Unused
@@ -254,7 +255,6 @@ struct BlockDescription
         // Size of the block data excluding padding
     std::uint32_t workingBufferOffset;
         // NEEDS WORK
-        // This one is complicated so bear with me
         // When isNotRTC == 1 this value is used as the workingBufferOffset otherwise it is unused but will still have a value
         // This is the size of the area used to decompress blockObjects aka how far from the beginning of the working buffer to offset the block data which may or may not have compressed objects in it
         // If there are no compressed objects then this will be 0 as no space is needed to decompress objects
@@ -262,6 +262,7 @@ struct BlockDescription
         // If there is at least one compressed objects then this equals calculatePaddedSize(laregestCompressedObject.objectHeader.decompressedSize - (&laregestCompressedObject.data - &block))
         // Different classes may change the result of this calculation by doing additional decompression such as Bitmap_Z decompressing DXT data
         // More research is necessary to figure out how each classes data size is calculated
+        // Since the poolObjectDecompressionBufferCapacity buffer is never used this is a possible clue that pool objects are decompressed in the block buffers
         // Always divisible by 2048
         // Making this arbitrarily large so that the sum of all decompressed data will fit in the space is a waste of RAM but will effectively load the DPC
     std::uint32_t crc32;
