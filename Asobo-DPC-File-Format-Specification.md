@@ -140,12 +140,14 @@ struct PrimaryHeader
         // Empty DPCs are illegal and when one is encountered an error screen is displayed and the game is hard locked
     std::uint32_t blockWorkingBufferCapacityEven;
         // Used as the capacity of an internal byte vector for BigFileLoader_Z
+        // uses raw malloc
         // A heap allocated buffer of size blockWorkingBufferCapacityEven is used to load even indexed blocks to be operated on
         // This is effectively the padded size of the largest even indexed block with the workingBufferOffset added to it
         // Must be a multiple of 2048
         // This field cannot be 0
     std::uint32_t blockWorkingBufferCapacityOdd;
         // Same as above but for odd indexed blocks
+        // The buffer is created with a wrapper vector class around it
         // 0 when there are no odd indexed blocks
     std::uint32_t paddedSize;
         // Sum of padded sizes specified in the block descriptions
