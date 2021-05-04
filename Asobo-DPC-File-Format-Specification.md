@@ -253,6 +253,7 @@ struct BlockDescription
     std::uint32_t dataSize;
         // Size of the block data excluding padding
     std::uint32_t workingBufferOffset;
+        // NEEDS WORK
         // This one is complicated so bear with me
         // When isNotRTC == 1 this value is used as the workingBufferOffset otherwise it is unused but will still have a value
         // This is the size of the area used to decompress blockObjects aka how far from the beginning of the working buffer to offset the block data which may or may not have compressed objects in it
