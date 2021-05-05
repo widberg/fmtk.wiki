@@ -237,16 +237,15 @@ struct BlockDescription
 {
     std::uint32_t blockType;
         // Unused
-        // Not 100% sure what values map to what
-        // Honestly might be related to the version string
         // Values used in FUEL:
         //   * 0 - Not the first block
-        //   * 144 - Moto
-        //   * 146 - Traffic
-        //   * 211 - Tele
-        //   * 249 - World data
-        //   * 252 - Hub
-        //   * 253 - Data
+        //   * 144 - "v1.220.50.07 - Asobo Studio - Internal Cross Technology"
+        //   * 146 - "v1.325.50.07 - Asobo Studio - Internal Cross Technology"
+        //   * 211 - "v1.379.60.09 - Asobo Studio - Internal Cross Technology"
+        //   * 249 - "v1.381.64.09 - Asobo Studio - Internal Cross Technology"
+        //   * 249 - "v1.381.65.09 - Asobo Studio - Internal Cross Technology"
+        //   * 252 - "v1.381.66.09 - Asobo Studio - Internal Cross Technology"
+        //   * 253 - "v1.381.67.09 - Asobo Studio - Internal Cross Technology"
     std::uint32_t objectCount;
         // Number of objects in the object array
         // This field cannot be 0
