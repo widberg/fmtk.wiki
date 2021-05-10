@@ -381,7 +381,7 @@ struct ReferenceRecord
         // Idk how the first startChunkIndex index is calculated but its probably related to the number of objects
     std::uint32_t endChunkIndex;
         // Unused
-        // Equals startChunkIndex + sum(objectPaddedSize[all objects referenced by objectsCRC32StartingIndex and placeholderTimesReferenced])
+        // Equals poolManifestOffset + poolManifestPaddedSize + sum(objectPaddedSize[all objects before the one referenced by objectsCRC32StartingIndex + objectsCRC32Count])
         // Often equal to the startChunkIndex of the structure right after this one
         // End chunk index
     std::uint32_t objectsCRC32StartingIndex;
