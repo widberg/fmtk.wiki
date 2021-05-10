@@ -205,9 +205,10 @@ struct PrimaryHeader
         // Always equals poolManifestUnused0
         // Equals 0 when there is no pool manifest
     std::uint32_t poolObjectDecompressionBufferCapacity;
-        // Always equals calculatePaddedSize(max(poolObjects.decompressedSize)) >> 12
+        // USA1.DPC is the only DPC that does not follow the relation
+        // Always equals calculatePaddedSize(max(poolObjects.decompressedSize)) >> 11
         // Always less than poolManifestUnused0 and poolManifestUnused1
-        // If this value is larger than the existing pool object decompression buffer, the buffer is resized to poolObjectDecompressionBufferCapacity << 12 bytes
+        // If this value is larger than the existing pool object decompression buffer, the buffer is resized to poolObjectDecompressionBufferCapacity << 11 bytes
         // Equals 0 when there is no pool manifest
     std::uint32_t blockSectorPaddingSize;
         // Unused
