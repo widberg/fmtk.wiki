@@ -345,6 +345,7 @@ struct PoolManifest
         // 1 is subtracted from the value and used as an index in referenceRecords
     PascalArray<ReferenceRecord> referenceRecords;
         // Describes relationships between objects
+        // It is safe to remove duplicates and reorder this array as long as referenceRecordsIndices is updated accordingly
     ReferenceRecord terminal;
         // The non-placeholder value fields are always 0
     std::uint8_t padding[poolManifestPaddedSize - sizeof(/* other fields */)];
