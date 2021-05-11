@@ -195,15 +195,14 @@ struct PrimaryHeader
         // Always equals primaryHeader.paddedSize + sizeof(PrimaryHeader) when there is a pool manifest
         // Equals 0 when there is no pool manifest
     std::uint32_t poolManifestUnused0;
-        // NEEDS WORK
         // Unused
         // Always equals poolManifestUnused1
         // Equals 0 when there is no pool manifest
     std::uint32_t poolManifestUnused1;
         // NEEDS WORK
-        // Unused
         // Always equals poolManifestUnused0
         // Equals 0 when there is no pool manifest
+        // Is returned from one of the parse functions in the expression: (poolManifestUnused1 & 0xFFFFFF00) | 0x01
     std::uint32_t poolObjectDecompressionBufferCapacity;
         // Always equals calculatePaddedSize(max(poolObjects.decompressedSize)) >> 11
         // Regardless of whether the object is compresssed
