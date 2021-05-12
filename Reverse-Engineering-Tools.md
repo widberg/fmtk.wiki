@@ -17,3 +17,4 @@
 * https://docs.microsoft.com/en-us/sysinternals/downloads/strings
 * https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/findstr
 * https://www.magnumdb.com/
+* http://aluigi.altervista.org/mytoolz.htm#signsrch
