@@ -1,13 +1,13 @@
 # Custom LZ Compression
 
 ```cpp
-void lz_fuel_decompress(const char* compressed_buffer_ptr, std::uint32_t compressed_buffer_size, char* decompressed_buffer_ptr, std::uint32_t decompressed_buffer_size, bool is_in_place)
+void lz_fuel_decompress(const std::uint8_t* compressed_buffer_ptr, std::uint32_t compressed_buffer_size, std::uint8_t* decompressed_buffer_ptr, std::uint32_t decompressed_buffer_size, bool is_in_place)
 {
     // Magic Numbers
     constexpr std::uint32_t WINDOW_LOG = 0xe;
     constexpr std::uint32_t WINDOW_MASK = 0x3fff;
 
-    char* end_ptr = decompressed_buffer_ptr + decompressed_buffer_size;
+    std::uint8_t* end_ptr = decompressed_buffer_ptr + decompressed_buffer_size;
 
     while (true)
     {
@@ -25,7 +25,7 @@ void lz_fuel_decompress(const char* compressed_buffer_ptr, std::uint32_t compres
                 compressed_buffer_ptr += 2;
 
                 std::int32_t offset = (temp & temp_mask) + 1;
-                char* next_char_ptr = &decompressed_buffer_ptr[-offset];
+                std::uint8_t* next_char_ptr = &decompressed_buffer_ptr[-offset];
                 for (std::uint32_t length = (temp >> temp_shift) + 3; length > 0; --length)
                 {
                     *(decompressed_buffer_ptr++) = *(next_char_ptr++);
