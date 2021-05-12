@@ -17,7 +17,7 @@ void lz_fuel_decompress(const std::uint8_t* compressed_buffer_ptr, std::uint32_t
         std::uint32_t temp_mask = WINDOW_MASK >> len;
         compressed_buffer_ptr += 4;
 
-        for (std::uint8_t i = 0; i < 30; ++i, flag <<= 1)
+        for (std::uint8_t i = 0; i < 30; ++i)
         {
             if ((flag & 0x80000000) != 0)
             {
@@ -39,6 +39,8 @@ void lz_fuel_decompress(const std::uint8_t* compressed_buffer_ptr, std::uint32_t
             {
                 return;
             }
+
+            flag <<= 1;
         }
     }
 }
