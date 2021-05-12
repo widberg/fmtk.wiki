@@ -35,7 +35,7 @@ void lz_fuel_decompress(const std::uint8_t* compressed_buffer_ptr, std::uint32_t
                 *(decompressed_buffer_ptr++) = *(compressed_buffer_ptr++);
             }
 
-            if ((decompressed_buffer_ptr == end_ptr) || ((is_in_place != 0) && (decompressed_buffer_ptr > compressed_buffer_ptr)))
+            if ((decompressed_buffer_ptr == end_ptr) || (is_in_place && (decompressed_buffer_ptr > compressed_buffer_ptr)))
             {
                 return;
             }
