@@ -1,7 +1,7 @@
 # Custom LZSS Compression
 
 ```cpp
-void lz_fuel_decompress(const std::uint8_t* compressed_buffer_ptr, std::uint32_t compressed_buffer_size, std::uint8_t* decompressed_buffer_ptr, std::uint32_t decompressed_buffer_size, bool is_in_place)
+void lzss_fuel_decompress(const std::uint8_t* compressed_buffer_ptr, std::uint32_t compressed_buffer_size, std::uint8_t* decompressed_buffer_ptr, std::uint32_t decompressed_buffer_size, bool is_in_place)
 {
     // Magic Numbers
     constexpr std::uint32_t WINDOW_LOG = 0xe;
