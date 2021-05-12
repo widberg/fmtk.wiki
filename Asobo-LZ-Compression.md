@@ -1,77 +1,48 @@
 # Custom LZ Compression
 
 ```cpp
-constexpr std::uint32_t WINDOW_LOG = 14;
-constexpr std::uint32_t WINDOW_SIZE = (1 << WINDOW_LOG);
-constexpr std::uint32_t WINDOW_MASK = (1 << WINDOW_LOG) - 1;
-
-struct LZHeader
+void lz_fuel_decompress(const char* compressed_buffer_ptr, std::uint32_t compressed_buffer_size, char* decompressed_buffer_ptr, std::uint32_t decompressed_buffer_size, bool is_in_place)
 {
-	std::uint32_t decompressedSize;
-	std::uint32_t compressedSize;
-};
+    // Magic Numbers
+    constexpr std::uint32_t WINDOW_LOG = 0xe;
+    constexpr std::uint32_t WINDOW_MASK = 0x3fff;
 
-std::vector<std::uint8_t> decompress(const std::vector<std::uint8_t>& data)
-{
-	static std::uint8_t windowBuffer[WINDOW_SIZE];
-	std::memset(windowBuffer, 0, sizeof(windowBuffer));
+    char* end_ptr = decompressed_buffer_ptr + decompressed_buffer_size;
 
-	std::uint32_t d, r, i, j, flag, flagmask, flagbit, pos, lenbits = 2;
-	std::uint8_t currentByte;
+    while (true)
+    {
+        std::uint32_t flag = _byteswap_ulong(*(std::uint32_t*)compressed_buffer_ptr); // read as big endian
+        std::uint8_t len = flag & 0x3; // 0b11 [0-3]
+        std::uint8_t temp_mask = WINDOW_MASK >> len;
+        std::uint8_t temp_shift = WINDOW_LOG - len;
+        compressed_buffer_ptr += 4;
 
-	const LZHeader lzHeader = *reinterpret_cast<const LZHeader*>(data.data());
+        for (std::uint8_t i = 0; i < 30; ++i)
+        {
+            if ((flag & 0x80000000) != 0)
+            {
+                std::uint16_t temp = _byteswap_ushort(*(std::uint16_t*)compressed_buffer_ptr); // read as big endian
+                compressed_buffer_ptr += 2;
 
-	std::vector<std::uint8_t> decompressed;
-	decompressed.reserve(lzHeader.decompressedSize);
+                std::int32_t offset = (temp & temp_mask) + 1;
+                char* next_char_ptr = &decompressed_buffer_ptr[-offset];
+                for (std::uint32_t length = (temp >> temp_shift) + 3; length > 0; --length)
+                {
+                    *(decompressed_buffer_ptr++) = *(next_char_ptr++);
+                }
+            }
+            else
+            {
+                *(decompressed_buffer_ptr++) = *(compressed_buffer_ptr++);
+            }
 
-	const std::uint8_t* dataPointer = data.data() + sizeof(lzHeader);
+            if ((decompressed_buffer_ptr == end_ptr) || ((is_in_place != 0) && (decompressed_buffer_ptr > compressed_buffer_ptr)))
+            {
+                return;
+            }
 
-	flagbit = 0;
-
-	for (pos = 0; decompressed.size() < lzHeader.decompressedSize;)
-	{
-
-		if (flagbit <= 1)
-		{
-			flagmask = *(dataPointer++) << 24;
-			flagmask |= *(dataPointer++) << 16;
-			flagmask |= *(dataPointer++) << 8;
-			flagmask |= *(dataPointer++);
-			flagbit = 32 - 1;
-			lenbits = WINDOW_LOG - (flagmask & 3);
-		}
-
-		flag = (flagmask >> flagbit) & 1;
-		flagbit--;
-
-		currentByte = *(dataPointer++);
-
-		if (flag == 0)
-		{
-			// literal
-
-			windowBuffer[(pos++) & WINDOW_MASK] = currentByte;
-			decompressed.push_back(currentByte);
-		}
-		else
-		{
-			// match
-
-			d = *(dataPointer++);
-			j = (currentByte << 8) + d;
-
-			std::uint32_t length = (j >> lenbits) + 3;
-			d = (j & ((1 << lenbits) - 1)) + 1;
-
-			for (j = 0; j < length; j++)
-			{
-				currentByte = windowBuffer[(pos - d) & WINDOW_MASK];
-				windowBuffer[(pos++) & WINDOW_MASK] = currentByte;
-				decompressed.push_back(currentByte);
-			}
-		}
-	}
-
-	return decompressed;
+            flag <<= 1;
+        }
+    }
 }
 ```
