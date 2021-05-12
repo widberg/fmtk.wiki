@@ -13,22 +13,21 @@ void lz_fuel_decompress(const std::uint8_t* compressed_buffer_ptr, std::uint32_t
     {
         std::uint32_t flag = _byteswap_ulong(*(std::uint32_t*)compressed_buffer_ptr); // read as big endian
         std::uint8_t len = flag & 0x3; // 0b11 [0-3]
-        std::uint8_t temp_mask = WINDOW_MASK >> len;
         std::uint8_t temp_shift = WINDOW_LOG - len;
+        std::uint32_t temp_mask = WINDOW_MASK >> len;
         compressed_buffer_ptr += 4;
 
-        for (std::uint8_t i = 0; i < 30; ++i)
+        for (std::uint8_t i = 0; i < 30; ++i, flag <<= 1)
         {
             if ((flag & 0x80000000) != 0)
             {
                 std::uint16_t temp = _byteswap_ushort(*(std::uint16_t*)compressed_buffer_ptr); // read as big endian
                 compressed_buffer_ptr += 2;
 
-                std::int32_t offset = (temp & temp_mask) + 1;
-                std::uint8_t* next_char_ptr = &decompressed_buffer_ptr[-offset];
+                std::uint8_t* window_ptr = decompressed_buffer_ptr - ((temp & temp_mask) + 1);
                 for (std::uint32_t length = (temp >> temp_shift) + 3; length > 0; --length)
                 {
-                    *(decompressed_buffer_ptr++) = *(next_char_ptr++);
+                    *(decompressed_buffer_ptr++) = *(window_ptr++);
                 }
             }
             else
@@ -40,8 +39,6 @@ void lz_fuel_decompress(const std::uint8_t* compressed_buffer_ptr, std::uint32_t
             {
                 return;
             }
-
-            flag <<= 1;
         }
     }
 }
