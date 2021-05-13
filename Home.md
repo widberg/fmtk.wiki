@@ -8,6 +8,8 @@ Welcome to the FMTK wiki!
 
 [Commands](https://github.com/widberg/fmtk/wiki/Commands)
 
+[Developer Menus](https://github.com/widberg/fmtk/wiki/Developer-Menus)
+
 ### For FMTK Developers
 
 [Asobo DPC File Format Specification](https://github.com/widberg/fmtk/wiki/Asobo-DPC-File-Format-Specification)
