@@ -121,7 +121,7 @@ struct PrimaryHeader
     char versionString[256];
         // Human readable version information
         // The length of this string MUST match the same format as bellow
-        // It is best to use the latest version string than make your own
+        // It is better to use the latest version string than make your own
         // If this is an invalid value, the game will get stuck in a loop
         // Values used in FUEL:
         //   * "v1.381.67.09 - Asobo Studio - Internal Cross Technology"
@@ -362,12 +362,13 @@ struct PoolManifestHeader
 {
     std::uint32_t equals524288;
         // Unused
-        // Always 524288 = 256 << 12
+        // Always 524288 = 256 << 11
         // Must be a multiple of 2048
     std::uint32_t equals2048;
         // Unused
-        // Always 2048 = 1 << 12
-        // Could be related to the address of the first block or size of the primary header
+        // Always 2048 = 1 << 11
+        // Could be related to the address of the first block or size of the primary header or padding
+        // Must be a multiple of 2048
     std::uint32_t objectsCRC32CountSum;
         // Unused
         // Sum of the objectsCRC32Count values of all the reference records
