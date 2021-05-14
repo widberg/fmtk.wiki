@@ -43,6 +43,7 @@ Questions I still want answers to:
 * When does an object get compressed?
   - Size?
   - Type?
+  - Ratio?
 * How is the number of blocks determined?
 * How is the order of blocks determined?
   - The order is important
