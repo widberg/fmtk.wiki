@@ -275,6 +275,8 @@ struct BlockDescription
         // The previous statement is only half true; for the last block this field is exceptionally large
         // This may be 0 and contain compressed objects if the compressed data is sufficiently far enough in the block that the space before it is enough to decompress
         // If there is at least one compressed objects then this may be equal to calculatePaddedSize(laregestCompressedObject.objectHeader.decompressedSize - (&laregestCompressedObject.data - &block))
+        // Maybe this buffer is used to decompress DXT images
+        // The buffer holds indexing data similar to the pool manifest near the end of processing
         // Always divisible by 2048
     std::uint32_t crc32;
         // CRC32 hash of the name of the first object in the block
