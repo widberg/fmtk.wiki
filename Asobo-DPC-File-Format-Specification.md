@@ -44,6 +44,7 @@ Questions I still want answers to:
   - Size?
   - Type?
   - Ratio?
+  - The first object in a block is rarely compressed. This is to minimize the offset.
 * How is the number of blocks determined?
 * How is the order of blocks determined?
   - The order is important
