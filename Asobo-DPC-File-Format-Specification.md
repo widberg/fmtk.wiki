@@ -277,6 +277,7 @@ struct BlockDescription
         // When isNotRTC == 1 this value is used as the workingBufferOffset otherwise it is unused but will still have a value
         // This is the size of the area used to decompress/process blockObjects aka how far from the beginning of the working buffer to offset the block data which may or may not have compressed objects in it
         // The previous statement is only half true; for the last block this field is exceptionally large
+        // The last one might be big because it has to accommodate pool stuff sometimes
         // Indexing data similar to the pool manifest can be found in this space while the last field is processed
         // This may be 0 and contain compressed objects if the compressed data is sufficiently far enough in the block that the space before it is enough to decompress
         // If there is at least one compressed objects then this may be equal to calculatePaddedSize(laregestCompressedObject.objectHeader.decompressedSize - (&laregestCompressedObject.data - &block))
