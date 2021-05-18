@@ -200,11 +200,13 @@ struct PrimaryHeader
     std::uint32_t poolManifestUnused0;
         // NEEDS WORK
         // Unused
+        // This field are copied to the internal DPC header representation but that copy does not *appear* to be used
         // Always equals poolManifestUnused1
         // Equals 0 when there is no pool manifest
     std::uint32_t poolManifestUnused1;
         // NEEDS WORK
         // Unused
+        // This field are copied to the internal DPC header representation but that copy does not *appear* to be used
         // Always equals poolManifestUnused0
         // Equals 0 when there is no pool manifest
     std::uint32_t poolObjectDecompressionBufferCapacity;
