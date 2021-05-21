@@ -37,8 +37,9 @@ Questions I still want answers to:
   - Size?
   - Type?
   - Is it mandatory or an optimization?
+  - Other DPCs share the object?
 * Why are there duplicate objects in the pool?
-  - ???
+  - Something to do with the references needing continuous intervals
 * When does an object reference another?
   - CRC used in objects data?
 * When does an object get compressed?
