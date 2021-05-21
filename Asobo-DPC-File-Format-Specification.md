@@ -430,6 +430,7 @@ struct ReferenceRecord
 struct PoolObject
 {
     ObjectHeader objectHeader;
+        // If objectHeader.crc32 is identical to an objectHeader.crc32 in another DPC then the two objectHeaders MUST be identical.
     std::uint8_t data[dataSize];
     std::uint8_t padding[calculatePaddingSize(sizeof(ObjectHeader) + dataSize)];
 };
