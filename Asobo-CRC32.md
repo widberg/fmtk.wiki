@@ -2,7 +2,7 @@
 
 The code below is one of many possible implementations of Asobo’s custom 32-bit Cyclic Redundancy Check hashing function. The function in FUEL uses a C style string but I prefer the readability of the range-based for loop so I used a C++ standard library string in my implementation.
 
-A program that can brute force a list of possible inputs for a given output is in development.
+A program that can brute force a list of possible inputs for a given output is in development: https://github.com/widberg/fuel-brute.
 
 ```cpp
 #define CRC32_POLYNOMIAL (0x04C11DB7)
