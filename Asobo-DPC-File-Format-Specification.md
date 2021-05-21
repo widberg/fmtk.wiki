@@ -234,6 +234,7 @@ struct PrimaryHeader
         // Size of the file on disk
         // 0xFFFFFFFF if there is no incredibuilder data
     char incrediBuilderString[128];
+        // https://en.wikipedia.org/wiki/Incredibuild
         // Filled with 0xFF if there is no incredibuilder data
         // Irrelevant to decoding the DPC format
         // All variables prefixed by incrediBuilder may safely be filled with null bytes
