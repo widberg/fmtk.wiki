@@ -36,12 +36,13 @@ Questions I still want answers to:
   - References?
   - Size?
   - Type?
-  - Is it mandatory or an optimization?
+  - Is it mandatory or an optimization? It is an optional optimization.
   - Other DPCs share the object?
 * Why are there duplicate objects in the pool?
   - Something to do with the references needing continuous intervals
 * When does an object reference another?
   - CRC used in objects data?
+  - CRC used in base class object header
 * When does an object get compressed?
   - Size?
   - Type?
