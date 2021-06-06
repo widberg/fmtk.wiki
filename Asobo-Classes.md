@@ -4,7 +4,7 @@ Items with a `*` after them are currently being investigated.
 Items with a `✅` after them have an implemented fmt backend in the `dpc` tool.
 - [X] means “good enough” not “complete”
 
-15/35 [42.85%]
+15/35 [45.71%]
 
 - [ ] [Animation_Z](#Animation_Z)
 - [X] [Binary_Z](#Binary_Z)
@@ -19,8 +19,8 @@ Items with a `✅` after them have an implemented fmt backend in the `dpc` tool.
 - [ ] [Lod_Z](#Lod_Z)
 - [ ] [LodData_Z](#LodData_Z)
 - [X] [Material_Z](#Material_Z) ✅
-- [ ] [MaterialAnim_Z](#MaterialAnim_Z)*
-- [X] [MaterialObj_Z](#MaterialObj_Z)
+- [X] [MaterialAnim_Z](#MaterialAnim_Z) ✅
+- [X] [MaterialObj_Z](#MaterialObj_Z) ✅
 - [ ] [Mesh_Z](#Mesh_Z)
 - [X] [MeshData_Z](#MeshData_Z)
 - [ ] [Node_Z](#Node_Z)*
