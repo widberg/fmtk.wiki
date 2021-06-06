@@ -28,7 +28,7 @@ Items with a `✅` after them have an implemented fmt backend in the `dpc` tool.
 - [ ] [Particles_Z](#Particles_Z)
 - [X] [ParticlesData_Z](#ParticlesData_Z)
 - [ ] [RotShape_Z](#RotShape_Z)
-- [X] [RotShapeData_Z](#RotShapeData_Z)
+- [X] [RotShapeData_Z](#RotShapeData_Z) ✅
 - [ ] [Rtc_Z](#Rtc_Z)
 - [ ] [Skel_Z](#Skel_Z)
 - [ ] [Skin_Z](#Skin_Z)
