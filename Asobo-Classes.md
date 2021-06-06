@@ -22,7 +22,7 @@ Items with a `✅` after them have an implemented fmt backend in the `dpc` tool.
 - [X] [MaterialAnim_Z](#MaterialAnim_Z) ✅
 - [X] [MaterialObj_Z](#MaterialObj_Z) ✅
 - [ ] [Mesh_Z](#Mesh_Z)
-- [X] [MeshData_Z](#MeshData_Z)
+- [X] [MeshData_Z](#MeshData_Z) ✅
 - [ ] [Node_Z](#Node_Z)*
 - [ ] [Omni_Z](#Omni_Z)*
 - [ ] [Particles_Z](#Particles_Z)
