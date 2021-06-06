@@ -33,7 +33,7 @@ Items with a `✅` after them have an implemented fmt backend in the `dpc` tool.
 - [ ] [Skel_Z](#Skel_Z)
 - [ ] [Skin_Z](#Skin_Z)
 - [X] [Sound_Z](#Sound_Z)
-- [X] [Spline_Z](#Spline_Z)
+- [X] [Spline_Z](#Spline_Z) ✅
 - [ ] [SplineGraph_Z](#SplineGraph_Z)
 - [ ] [Surface_Z](#Surface_Z)
 - [X] [SurfaceDatas_Z](#SurfaceDatas_Z) ✅
