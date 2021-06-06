@@ -26,7 +26,7 @@ Items with a `✅` after them have an implemented fmt backend in the `dpc` tool.
 - [ ] [Node_Z](#Node_Z)*
 - [ ] [Omni_Z](#Omni_Z)*
 - [ ] [Particles_Z](#Particles_Z)
-- [X] [ParticlesData_Z](#ParticlesData_Z)
+- [X] [ParticlesData_Z](#ParticlesData_Z) ✅
 - [ ] [RotShape_Z](#RotShape_Z)
 - [X] [RotShapeData_Z](#RotShapeData_Z) ✅
 - [ ] [Rtc_Z](#Rtc_Z)
@@ -661,8 +661,8 @@ struct ParticlesData_Z : ResourceObject_Z
     float velocityX;
     float velocityY;
     float velocityZ;
-    std::uint32_t shortCount;
-    std::uint16_t short[shortCount];
+    std::uint32_t shortsCount;
+    std::uint16_t shorts[shortsCount];
     std::uint32_t zero;
         // Always 0
 };
