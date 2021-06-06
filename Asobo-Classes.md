@@ -2,7 +2,7 @@
 
 Items with a `*` after them are currently being investigated.
 Items with a `✅` after them have an implemented fmt backend in the `dpc` tool.
-- [X] means “good enough” not “complete”
+- [X] means “general structure complete” not “all fields complete”
 
 15/35 [45.71%]
 
