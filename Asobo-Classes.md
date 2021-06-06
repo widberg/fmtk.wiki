@@ -1,6 +1,7 @@
 # Information
 
 Items with a `*` after them are currently being investigated.
+Items with a `✅` after them have an implemented fmt backend in the `dpc` tool.
 - [X] means “good enough” not “complete”
 
 15/35 [42.85%]
@@ -11,13 +12,13 @@ Items with a `*` after them are currently being investigated.
 - [X] [Camera_Z](#Camera_Z)
 - [ ] [CollisionVol_Z](#CollisionVol_Z)
 - [X] [Fonts_Z](#Fonts_Z)
-- [X] [GameObj_Z](#GameObj_Z)
+- [X] [GameObj_Z](#GameObj_Z) ✅
 - [ ] [GenWorld_Z](#GenWorld_Z)
 - [ ] [GwRoad_Z](#GwRoad_Z)
 - [ ] [LightData_Z](#LightData_Z)
 - [ ] [Lod_Z](#Lod_Z)
 - [ ] [LodData_Z](#LodData_Z)
-- [X] [Material_Z](#Material_Z)
+- [X] [Material_Z](#Material_Z) ✅
 - [ ] [MaterialAnim_Z](#MaterialAnim_Z)*
 - [X] [MaterialObj_Z](#MaterialObj_Z)
 - [ ] [Mesh_Z](#Mesh_Z)
@@ -36,7 +37,7 @@ Items with a `*` after them are currently being investigated.
 - [ ] [SplineGraph_Z](#SplineGraph_Z)
 - [ ] [Surface_Z](#Surface_Z)
 - [X] [SurfaceDatas_Z](#SurfaceDatas_Z)
-- [X] [UserDefine_Z](#UserDefine_Z)
+- [X] [UserDefine_Z](#UserDefine_Z) ✅
 - [X] [Warp_Z](#Warp_Z)
 - [ ] [World_Z](#World_Z)
 - [ ] [WorldRef_Z](#WorldRef_Z)
