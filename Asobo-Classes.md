@@ -11,7 +11,7 @@ Items with a `✅` after them have an implemented fmt backend in the `dpc` tool.
 - [X] [Bitmap_Z](#Bitmap_Z)
 - [X] [Camera_Z](#Camera_Z)
 - [ ] [CollisionVol_Z](#CollisionVol_Z)
-- [X] [Fonts_Z](#Fonts_Z)
+- [X] [Font_Z](#Font_Z) ✅
 - [X] [GameObj_Z](#GameObj_Z) ✅
 - [ ] [GenWorld_Z](#GenWorld_Z)
 - [ ] [GwRoad_Z](#GwRoad_Z)
@@ -231,10 +231,10 @@ struct CollisionVol_Z : Object_Z
 };
 ```
 
-## Fonts_Z
+## Font_Z
 
 ```cpp
-struct Fonts_Z : ResourceObject_Z
+struct Font_Z : ResourceObject_Z
 {
     std::uint32_t characterCount;
     struct Character
