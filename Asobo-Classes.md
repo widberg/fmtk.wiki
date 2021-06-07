@@ -8,7 +8,7 @@ Items with a `✅` after them have an implemented fmt backend in the `dpc` tool.
 
 - [ ] [Animation_Z](#Animation_Z)
 - [X] [Binary_Z](#Binary_Z) ✅
-- [X] [Bitmap_Z](#Bitmap_Z)
+- [X] [Bitmap_Z](#Bitmap_Z) ✅
 - [X] [Camera_Z](#Camera_Z) ✅
 - [ ] [CollisionVol_Z](#CollisionVol_Z)
 - [X] [Font_Z](#Font_Z) ✅
