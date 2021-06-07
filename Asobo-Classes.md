@@ -157,12 +157,16 @@ struct Bitmap_Z // 32
         // Always 0
     float u7;
     std::uint8_t dxtVersion0;
+        // 14 - DXT1
+        // 16 - DXT5
     std::uint8_t mipMapCount;
     std::uint8_t u2;
         // Always 4
     std::uint8_t u3;
         // Always 3 except for the SHARED cubmap where it is 0
     std::uint8_t dxtVersion1;
+        // 14 - DXT1
+        // 16 - DXT5
     std::uint8_t u4;
         // 0, 1, 2
         // If 1 some variable is ORed with 0x40
