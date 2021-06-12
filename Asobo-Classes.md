@@ -827,12 +827,14 @@ struct Sound_Z_Header : ResourceObject_Z
 // the following fields only exist if sample rate > 0
     std::uint32_t dataSize;
         // Size of the data
-    std::uint32_t soundType;
+    std::uint16_t soundType;
         // Values used in FUEL:
         //   * 1
         //   * 3
         //   * 5
         //   * 7
+// optional
+    std::uint16_t zero;
 };
 ```
 
