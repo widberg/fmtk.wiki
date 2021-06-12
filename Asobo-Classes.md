@@ -465,7 +465,12 @@ struct MaterialAnim_Z : ResourceObject_Z
     std::uint32_t unknown6;
     std::uint32_t unknown7;
     std::uint32_t unknown8;
-    std::uint32_t unknown9;
+    std::uint32_t colorCount;
+    struct Color
+    {
+        float unknown;
+        std::uint32_t rgba;
+    } colors[colorCount];
     std::uint32_t unknown10;
     std::uint32_t unknown11;
     std::uint32_t unknown12;
