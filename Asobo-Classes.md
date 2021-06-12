@@ -136,7 +136,7 @@ Additional reading https://docs.microsoft.com/en-us/windows/win32/direct3ddds/dd
 ```cpp
 struct Bitmap_Z // 32
 {
-    std::uint32_t crc32;
+    std::uint32_t friendly_name_crc32;
     std::uint16_t dwCaps2;
         // Always 0 except for 1 image in SHARED where it's DDSCAPS2_CUBEMAP
     std::uint32_t width;
@@ -180,7 +180,7 @@ struct Bitmap_Z // 32
 struct Bitmap_Z_Data
 {
     std::uint8_t data[];
-        // DXT1 or DXT5 compressed image data based on bitmapType
+        // DXT1 or DXT5 compressed image data based on dxtVersion0
 };
 ```
 
@@ -189,7 +189,7 @@ Alternate format:
 ```cpp
 struct Bitmap_Z // 13
 {
-    std::uint32_t crc32;
+    std::uint32_t friendly_name_crc32;
     std::uint32_t zero0;
     std::uint8_t u3;
         // Always 3
@@ -204,10 +204,17 @@ struct Bitmap_Z // 13
 ```cpp
 struct Bitmap_Z_Data
 {
-    // HEADER STUFF
-    // Values in the original Bitmap_Z that aren't in the alternate
-    std::uint8_t data[];
-        // DXT1 or DXT5 compressed image data based on bitmapType
+    std::uint32_t width;
+    std::uint32_t height;
+    std::uint32_t zero;
+    std::uint32_t unknown0;
+        // 60
+    std::uint16_t unknown1;
+        // 7
+    std::uint8_t unknown2;
+        // 4
+    std::uint8_t data[data_size - 19];
+        // DXT1 or DXT5 compressed image data based on dxtVersion0
 };
 ```
 
