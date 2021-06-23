@@ -1,1 +1,0 @@
-This page will contain useful information about installing FMTK to your game directory and making mods in the future.
