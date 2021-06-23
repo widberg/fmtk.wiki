@@ -1,5 +1,9 @@
 Welcome to the FMTK wiki!
 
+### For FMTK Users and Mod Developers
+
+[Read the Docs](https://fmtk.rtfd.io)
+
 ### For FMTK Developers
 
 [Asobo DPC File Format Specification](https://github.com/widberg/fmtk/wiki/Asobo-DPC-File-Format-Specification)
