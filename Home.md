@@ -4,8 +4,6 @@ Welcome to the FMTK wiki!
 
 [Quickstart Guide](https://github.com/widberg/fmtk/wiki/Quickstart-Guide)
 
-[Lua Scripting API](https://github.com/widberg/fmtk/wiki/Lua-Scripting-API)
-
 [Commands](https://github.com/widberg/fmtk/wiki/Commands)
 
 [Developer Menus](https://github.com/widberg/fmtk/wiki/Developer-Menus)
