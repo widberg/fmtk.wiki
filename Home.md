@@ -2,8 +2,6 @@ Welcome to the FMTK wiki!
 
 ### For Mod Developers
 
-[Quickstart Guide](https://github.com/widberg/fmtk/wiki/Quickstart-Guide)
-
 [Commands](https://github.com/widberg/fmtk/wiki/Commands)
 
 [Developer Menus](https://github.com/widberg/fmtk/wiki/Developer-Menus)
