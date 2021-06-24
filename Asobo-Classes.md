@@ -6,7 +6,7 @@ Items with a `✅` after them have an implemented fmt backend in the `dpc` tool.
 
 15/35 [45.71%]
 
-- [ ] [Animation_Z](#Animation_Z)
+- [ ] [Anim_Z](#Anim_Z)
 - [X] [Binary_Z](#Binary_Z) ✅
 - [X] [Bitmap_Z](#Bitmap_Z) ✅
 - [X] [Camera_Z](#Camera_Z) ✅
@@ -87,10 +87,10 @@ struct Object_Z // > 98
 
 # Classes
 
-## Animation_Z
+## Anim_Z
 
 ```cpp
-struct Animation_Z : ResourceObject_Z
+struct Anim_Z : ResourceObject_Z
 {
     float a;
     float b;
