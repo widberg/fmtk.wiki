@@ -1,0 +1,16 @@
+The resources on this page may be more or less relevant depending on the game. You should read all of these resources to establish a groundwork knowledge of Asobo games. Most games are very similar so even if it doesn’t say the name of the game you’re modding, you should still check it out.
+
+## Reading List
+
+* [FMTK Wiki](https://github.com/widberg/fmtk/wiki) - Mostly the “For FMTK Developers” pages but it’s all useful
+* [XeNTaX Wiki](http://wiki.xentax.com/index.php/Asobo_Studio_DPC_DPS) - There are some links at the bottom you might find useful too
+* [FMTK FAQ](https://github.com/widberg/fmtk/wiki/FAQ) - See if your question has already been answered before contacting me
+
+## Projects
+
+The follow projects may be useful in and of themselves or the source code may be useful in developing the tool you need.
+
+* [FMTK](https://github.com/widberg/fmtk) - Mod loader that hooks functions
+* [dpc](https://github.com/widberg/dpc) - Tar analogous utility to work with the DPC file format
+* [fuel-brute](https://github.com/widberg/fuel-brute) - CRC32 Brute Force Solver For FUEL
+* [fuel-map](https://github.com/widberg/fuel-map) - It's just information about the FUEL map
