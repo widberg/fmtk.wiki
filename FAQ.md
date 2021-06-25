@@ -5,3 +5,7 @@ Probably not out of the box. Most Asobo games have similarities so you can proba
 ## How do I use `X`?
 
 Each project has a `README.md` file with usage instructions and links to further resources. If you have a question not answered by either of those then open an issue on the project with your question so I can add the information and help future users.
+
+## I want to mod `X`?
+
+Read [So You Want To Mod Asobo Games?](https://github.com/widberg/fmtk/wiki/So-You-Want-To-Mod-Asobo-Games%3F).
