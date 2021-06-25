@@ -179,3 +179,10 @@ std::uint32_t lzss_fuel_compress(const std::uint8_t* decompressed_buffer, std::u
 	return compressed_buffer_ptr - compressed_buffer;
 }
 ```
+
+## Acknowledgements
+
+* https://encode.su/threads/3555-Reverse-Engineering-Asobo-Custom-LZ-Variant-With-Multiple-Known-Past-Versions
+* https://encode.su/threads/3625-Derive-LZSS-Compression-Algorithm-From-Decompression-Algorithm-(Asobo-LZ-Variant)
+* https://encode.su/threads/3526-Asobo-s-Ratatouille-DPC-Data-Compression
+* https://encode.su/threads/3147-Reverse-Engineering-Custom-LZ-Variant
