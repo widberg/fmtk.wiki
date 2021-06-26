@@ -6,6 +6,11 @@ Items with a `✅` after them have an implemented fmt backend in the `dpc` tool.
 
 15/35 [45.71%]
 
+| Class Name | Structure | Complete | dpc fmt |
+-----------------------------------------------
+| Anim ||||
+| Binary | ✅ | ✅ | ✅ |
+
 - [ ] [Anim_Z](#Anim_Z)
 - [X] [Binary_Z](#Binary_Z) ✅
 - [X] [Bitmap_Z](#Bitmap_Z) ✅
