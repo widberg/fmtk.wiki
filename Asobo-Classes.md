@@ -8,8 +8,8 @@ Items with a `✅` after them have an implemented fmt backend in the `dpc` tool.
 
 | Class Name | Structure | Complete | dpc fmt |
 |------------|-----------|----------|---------|
-| Anim ||||
-| Binary | ✅ | ✅ | ✅ |
+| Anim_Z ||||
+| Binary_Z | ✅ | ✅ | ✅ |
 
 - [ ] [Anim_Z](#Anim_Z)
 - [X] [Binary_Z](#Binary_Z) ✅
