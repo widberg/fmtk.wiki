@@ -8,7 +8,7 @@ It is strongly recommended that you read this document in its entirety before us
 
 ## What Is A DPC File?
 
-The Data PC files used in FUEL are asset archives that contain serialized class objects such as textures, models, animations, sounds, particle systems, etc.
+The Data PC files used in FUEL are asset archives that contain serialized class objects such as textures, models, animations, sounds, particle systems, etc. Internally these types of files are called BigFiles.
 
 ## History of the DPC File
 
@@ -145,6 +145,7 @@ struct PrimaryHeader
         //   * "v1.325.50.07 - Asobo Studio - Internal Cross Technology"
         //   * "v1.220.50.07 - Asobo Studio - Internal Cross Technology"
     std::uint32_t isNotRTC;
+        // RTC = real time cinematics
         // 1 if the DPC file is not located in the RTC directory
         // 0 if the DPC file is located in the RTC directory
     std::uint32_t blockCount;
