@@ -42,6 +42,10 @@ Items with a `✅` after them have an implemented fmt backend in the `dpc` tool.
 - [ ] [World_Z](#World_Z)
 - [ ] [WorldRef_Z](#WorldRef_Z)
 
+# Older Versions
+
+While there are some noticeable differences, [the Chum World wiki](https://github.com/Jellonator/chum-world/wiki) looks incredibly useful.
+
 # Headers
 
 More data may exist after these definitions but it is not read by the game.
