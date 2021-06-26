@@ -51,7 +51,7 @@ Items with a `✅` after them have an implemented fmt backend in the `dpc` tool.
 
 While there are some noticeable differences, [the Chum World wiki](https://github.com/Jellonator/chum-world/wiki) looks incredibly useful.
 
-# Common Structure Definitions
+# Shared Structure Definitions
 
 ```cpp
 struct Vec2f
