@@ -51,9 +51,53 @@ Items with a `✅` after them have an implemented fmt backend in the `dpc` tool.
 
 While there are some noticeable differences, [the Chum World wiki](https://github.com/Jellonator/chum-world/wiki) looks incredibly useful.
 
+# Common Structure Definitions
+
+```cpp
+struct Vec2f
+{
+    float x;
+    float z;
+};
+
+struct Vec3f
+{
+    float x;
+    float z;
+    float y;
+};
+
+struct Quat
+{
+    float i;
+    float j;
+    float k;
+    float w;
+};
+
+struct Mat3f
+{
+    float data[3][3];
+        // left to right top to bottom. Row major.
+};
+
+struct Mat4f
+{
+    float data[4][4];
+        // left to right top to bottom. Row major.
+};
+
+template<class T>
+struct PascalArray
+{
+    std::uint32_t size;
+    T data[size];
+};
+```
+
 # Headers
 
-More data may exist after these definitions but it is not read by the game.
+More data may exist after these definitions but it is not read by the game in the general header deserialization functions. It is either unread or read by the classes individually.
 
 ## `ResourceObject_Z : BaseObject_Z`
 
