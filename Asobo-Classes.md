@@ -6,7 +6,7 @@
 | [Binary_Z](#Binary_Z) | ✅ | ✅ | ✅ |
 | [Bitmap_Z](#Bitmap_Z) | ✅ |  | ✅ |
 | [Camera_Z](#Camera_Z) | ✅ | ✅ | ✅ |
-| [CollisionVol_Z](#CollisionVol_Z) |  |  |  |
+| [CollisionVol_Z](#CollisionVol_Z) | ✅ | ✅ |  |
 | [Font_Z](#Font_Z) | ✅ | ✅ | ✅ |
 | [GameObj_Z](#GameObj_Z) | ✅ | ✅ | ✅ |
 | [GenWorld_Z](#GenWorld_Z) |  |  |  |
@@ -23,7 +23,7 @@
 | [Omni_Z](#Omni_Z) |  |  |  |
 | [Particles_Z](#Particles_Z) |  |  |  |
 | [ParticlesData_Z](#ParticlesData_Z) | ✅ | ✅ | ✅ |
-| [RotShape_Z](#RotShape_Z) | ✅ | ✅ | ✅ |
+| [RotShape_Z](#RotShape_Z) | ✅ | ✅ |  |
 | [RotShapeData_Z](#RotShapeData_Z) | ✅ | ✅ | ✅ |
 | [Rtc_Z](#Rtc_Z) |  |  |  |
 | [Skel_Z](#Skel_Z) |  |  |  |
@@ -283,8 +283,12 @@ struct Camera_Z : Object_Z
 ```cpp
 struct CollisionVol_Z : Object_Z
 {
-    std::uint32_t u0;
-    std::uint32_t data[62];
+    std::uint32_t unknown0;
+    Mat4f localTransform;
+    Mat4f localTransformInverse;
+    std::uint32_t zeros[28];
+    crc32_t volumeType;
+    std::uint32_t unknown1;
 };
 ```
 
