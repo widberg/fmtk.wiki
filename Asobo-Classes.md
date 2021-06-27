@@ -30,7 +30,7 @@
 | [Skin_Z](#Skin_Z) | ✅ |  |  |
 | [Sound_Z](#Sound_Z) | ✅ | ✅ | ✅ |
 | [Spline_Z](#Spline_Z) | ✅ | ✅ | ✅ |
-| [SplineGraph_Z](#SplineGraph_Z) |  |  |  |
+| [SplineGraph_Z](#SplineGraph_Z) | ✅ |  |  |
 | [Surface_Z](#Surface_Z) |  |  |  |
 | [SurfaceDatas_Z](#SurfaceDatas_Z) | ✅ | ✅ | ✅ |
 | [UserDefine_Z](#UserDefine_Z) | ✅ | ✅ | ✅ |
