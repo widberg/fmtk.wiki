@@ -29,7 +29,7 @@
 | [Skel_Z](#Skel_Z) |  |  |  |
 | [Skin_Z](#Skin_Z) |  |  |  |
 | [Sound_Z](#Sound_Z) | ✅ | ✅ | ✅ |
-| [Spline_Z](#Spline_Z) | ✅ |  | ✅ |
+| [Spline_Z](#Spline_Z) | ✅ | ✅ | ✅ |
 | [SplineGraph_Z](#SplineGraph_Z) |  |  |  |
 | [Surface_Z](#Surface_Z) |  |  |  |
 | [SurfaceDatas_Z](#SurfaceDatas_Z) | ✅ | ✅ | ✅ |
@@ -941,16 +941,24 @@ struct Sound_Z
 struct Spline_Z : Object_Z
 {
     PascalArray<Vec3f> vertices;
-    std::uint32_t unknown1Count;
-    struct Unknown1
+    std::uint32_t splineSectionCount;
+    struct SplineSection
     {
-        std::uint8_t data[240];
-    } unknown1s[unknown1Count];
-    float unknown2;
-    float unknown3;
-    float unknown4;
-    float unknown5;
-    float unknown6;
+        std::uint16_t p1;
+        std::uint16_t p2;
+        std::uint16_t p1_t;
+        std::uint16_t p2_t;
+        std::uint32_t unknown0;
+        float length;
+        struct SplineSubsection
+        {
+            Vec3f point1;
+            Vec3f point2;
+            float length;
+        } subsections[8];
+    } unknown1s[splineSectionCount];
+    float unknown0[4];
+    float length;
 };
 ```
 
