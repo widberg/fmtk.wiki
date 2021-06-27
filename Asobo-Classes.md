@@ -940,13 +940,7 @@ struct Sound_Z
 ```cpp
 struct Spline_Z : Object_Z
 {
-    std::uint32_t unknown0Count;
-    struct Unknown0
-    {
-        float x;
-        float y;
-        float z;
-    } unknown0s[unknown0Count];
+    PascalArray<Vec3f> vertices;
     std::uint32_t unknown1Count;
     struct Unknown1
     {
