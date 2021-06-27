@@ -26,8 +26,8 @@
 | [RotShape_Z](#RotShape_Z) | ✅ | ✅ |  |
 | [RotShapeData_Z](#RotShapeData_Z) | ✅ | ✅ | ✅ |
 | [Rtc_Z](#Rtc_Z) |  |  |  |
-| [Skel_Z](#Skel_Z) |  |  |  |
-| [Skin_Z](#Skin_Z) |  |  |  |
+| [Skel_Z](#Skel_Z) | ✅ |  |  |
+| [Skin_Z](#Skin_Z) | ✅ |  |  |
 | [Sound_Z](#Sound_Z) | ✅ | ✅ | ✅ |
 | [Spline_Z](#Spline_Z) | ✅ | ✅ | ✅ |
 | [SplineGraph_Z](#SplineGraph_Z) |  |  |  |
