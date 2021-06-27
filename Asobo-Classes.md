@@ -1,51 +1,42 @@
 # Information
 
-Items with a `*` after them are currently being investigated.
-Items with a `✅` after them have an implemented fmt backend in the `dpc` tool.
-- [X] means “general structure complete” not “all fields complete”
-
-15/35 [45.71%]
-
 | Class Name | Structure | Complete | dpc fmt |
 |------------|-----------|----------|---------|
-| Anim_Z ||||
-| Binary_Z | ✅ | ✅ | ✅ |
-
-- [ ] [Anim_Z](#Anim_Z)
-- [X] [Binary_Z](#Binary_Z) ✅
-- [X] [Bitmap_Z](#Bitmap_Z) ✅
-- [X] [Camera_Z](#Camera_Z) ✅
-- [ ] [CollisionVol_Z](#CollisionVol_Z)
-- [X] [Font_Z](#Font_Z) ✅
-- [X] [GameObj_Z](#GameObj_Z) ✅
-- [ ] [GenWorld_Z](#GenWorld_Z)
-- [ ] [GwRoad_Z](#GwRoad_Z)
-- [ ] [LightData_Z](#LightData_Z)
-- [ ] [Lod_Z](#Lod_Z)
-- [ ] [LodData_Z](#LodData_Z)
-- [X] [Material_Z](#Material_Z) ✅
-- [X] [MaterialAnim_Z](#MaterialAnim_Z) ✅
-- [X] [MaterialObj_Z](#MaterialObj_Z) ✅
-- [ ] [Mesh_Z](#Mesh_Z)
-- [X] [MeshData_Z](#MeshData_Z) ✅
-- [ ] [Node_Z](#Node_Z)*
-- [ ] [Omni_Z](#Omni_Z)*
-- [ ] [Particles_Z](#Particles_Z)
-- [X] [ParticlesData_Z](#ParticlesData_Z) ✅
-- [ ] [RotShape_Z](#RotShape_Z)
-- [X] [RotShapeData_Z](#RotShapeData_Z) ✅
-- [ ] [Rtc_Z](#Rtc_Z)
-- [ ] [Skel_Z](#Skel_Z)
-- [ ] [Skin_Z](#Skin_Z)
-- [X] [Sound_Z](#Sound_Z) ✅
-- [X] [Spline_Z](#Spline_Z) ✅
-- [ ] [SplineGraph_Z](#SplineGraph_Z)
-- [ ] [Surface_Z](#Surface_Z)
-- [X] [SurfaceDatas_Z](#SurfaceDatas_Z) ✅
-- [X] [UserDefine_Z](#UserDefine_Z) ✅
-- [X] [Warp_Z](#Warp_Z) ✅
-- [ ] [World_Z](#World_Z)
-- [ ] [WorldRef_Z](#WorldRef_Z)
+| [Anim_Z](#Anim_Z) ||||
+| [Binary_Z](#Binary_Z) | ✅ | ✅ | ✅ |
+| [Bitmap_Z](#Bitmap_Z) | ✅ |  | ✅ |
+| [Camera_Z](#Camera_Z) | ✅ | ✅ | ✅ |
+| [CollisionVol_Z](#CollisionVol_Z) |  |  |  |
+| [Font_Z](#Font_Z) | ✅ | ✅ | ✅ |
+| [GameObj_Z](#GameObj_Z) | ✅ | ✅ | ✅ |
+| [GenWorld_Z](#GenWorld_Z) |  |  |  |
+| [GwRoad_Z](#GwRoad_Z) |  |  |  |
+| [LightData_Z](#LightData_Z) |  |  |  |
+| [Lod_Z](#Lod_Z) |  |  |  |
+| [LodData_Z](#LodData_Z) |  |  |  |
+| [Material_Z](#Material_Z) | ✅ |  | ✅ |
+| [MaterialAnim_Z](#MaterialAnim_Z) | ✅ |  | ✅ |
+| [MaterialObj_Z](#MaterialObj_Z) | ✅ | ✅ | ✅ |
+| [Mesh_Z](#Mesh_Z) | ✅ |  |  |
+| [MeshData_Z](#MeshData_Z) | ✅ | ✅ | ✅ |
+| [Node_Z](#Node_Z) |  |  |  |
+| [Omni_Z](#Omni_Z) |  |  |  |
+| [Particles_Z](#Particles_Z) |  |  |  |
+| [ParticlesData_Z](#ParticlesData_Z) | ✅ | ✅ | ✅ |
+| [RotShape_Z](#RotShape_Z) |  |  |  |
+| [RotShapeData_Z](#RotShapeData_Z) | ✅ | ✅ | ✅ |
+| [Rtc_Z](#Rtc_Z) |  |  |  |
+| [Skel_Z](#Skel_Z) |  |  |  |
+| [Skin_Z](#Skin_Z) |  |  |  |
+| [Sound_Z](#Sound_Z) | ✅ | ✅ | ✅ |
+| [Spline_Z](#Spline_Z) | ✅ |  | ✅ |
+| [SplineGraph_Z](#SplineGraph_Z) |  |  |  |
+| [Surface_Z](#Surface_Z) |  |  |  |
+| [SurfaceDatas_Z](#SurfaceDatas_Z) | ✅ | ✅ | ✅ |
+| [UserDefine_Z](#UserDefine_Z) | ✅ | ✅ | ✅ |
+| [Warp_Z](#Warp_Z) | ✅ | ✅ | ✅ |
+| [World_Z](#World_Z) |  |  |  |
+| [WorldRef_Z](#WorldRef_Z) |  |  |  |
 
 # Older Versions
 
