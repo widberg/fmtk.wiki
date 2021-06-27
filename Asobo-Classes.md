@@ -615,8 +615,7 @@ struct Mesh_Z_Header : Object_Z
 struct Mesh_Z : Points_Z
 {
     std::uint8_t padding[24];
-    std::uint32_t materialCRC32Count;
-    std::uint32_t materialCRC32s[materialCRC32Count];
+    PascalArray<crc32_t> materialCRC32s;
     std::uint32_t unknown5Count;
     struct Unknown5
     {
@@ -688,7 +687,7 @@ struct Mesh_Z : Points_Z
     {
         std::uint32_t strLen;
         char str[strLen];
-    };
+    } strs[strCount];
     std::uint32_t unknown4Count;
     struct Unknown4
     {
@@ -1049,11 +1048,7 @@ struct Warp_Z : ResourceObject_Z
         // 0
     float radius;
         // 50
-    struct Vector2f
-    {
-        float x;
-        float y;
-    } texcoords[4];
+    Vec2f texcoords[4];
 };
 ```
 
