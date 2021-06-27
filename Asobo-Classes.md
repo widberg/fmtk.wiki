@@ -11,7 +11,7 @@
 | [GameObj_Z](#GameObj_Z) | ✅ | ✅ | ✅ |
 | [GenWorld_Z](#GenWorld_Z) |  |  |  |
 | [GwRoad_Z](#GwRoad_Z) |  |  |  |
-| [LightData_Z](#LightData_Z) |  |  |  |
+| [LightData_Z](#LightData_Z) | ✅ |  |  |
 | [Lod_Z](#Lod_Z) |  |  |  |
 | [LodData_Z](#LodData_Z) |  |  |  |
 | [Material_Z](#Material_Z) | ✅ |  | ✅ |
@@ -991,13 +991,7 @@ struct SplineGraph_Z : Object_Z
 ```cpp
 struct Surface_Z : Object_Z
 {
-    std::uint32_t unknown0Count;
-    struct Unknown0
-    {
-        float x;
-        float y;
-        float z;
-    } unknown0s[unknown0Count];
+    PascalArray<Vec3f> vertices;
     std::uint32_t unknown1Count;
     struct Unknown1
     {
