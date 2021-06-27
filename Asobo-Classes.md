@@ -23,7 +23,7 @@
 | [Omni_Z](#Omni_Z) |  |  |  |
 | [Particles_Z](#Particles_Z) |  |  |  |
 | [ParticlesData_Z](#ParticlesData_Z) | ✅ | ✅ | ✅ |
-| [RotShape_Z](#RotShape_Z) |  |  |  |
+| [RotShape_Z](#RotShape_Z) | ✅ | ✅ | ✅ |
 | [RotShapeData_Z](#RotShapeData_Z) | ✅ | ✅ | ✅ |
 | [Rtc_Z](#Rtc_Z) |  |  |  |
 | [Skel_Z](#Skel_Z) |  |  |  |
@@ -84,6 +84,8 @@ struct PascalArray
     std::uint32_t size;
     T data[size];
 };
+
+using crc32_t = std::uint32_t;
 ```
 
 # Headers
@@ -778,33 +780,14 @@ struct ParticlesData_Z : ResourceObject_Z
 ```cpp
 struct RotShape_Z : Object_Z
 {
-    std::uint32_t vector0Count;
-    struct Vector0
-    {
-        float x;
-        float y;
-        float z;
-    } vector0s[vector0Count];
-    std::uint32_t u1;
-    std::uint32_t intCount;
-    std::uint32_t ints[intCount];
-    std::uint32_t vector1Count;
-    struct Vector1
-    {
-        float x;
-        float y;
-        float z;
-    } vector1s[vector1Count];
-    std::uint32_t pairCount;
-    struct Pair
-    {
-        float x;
-        float y;
-    } pairs[pairCount];
-    std::uint32_t materialCRC32Count;
-    std::uint32_t materialCRC32s[materialCRC32Count];
-    float s;
-    std::uint16_t u5;
+    PascalArray<Vec3f> verticies;
+    float u1;
+    PascalArray<std::uint32_t> ints;
+    PascalArray<Vec3f> sizes;
+    PascalArray<Vec2f> texcoords;
+    PascalArray<crc32_t> materialCRC32s;
+    float scale;
+    std::uint16_t billboardMode;
 };
 ```
 
