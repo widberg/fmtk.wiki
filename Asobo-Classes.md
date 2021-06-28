@@ -14,7 +14,7 @@ The same warning about accuracy from the [Asobo DPC File Format Specification](h
 | [GenWorld_Z](#GenWorld_Z) |  |  |  |
 | [GwRoad_Z](#GwRoad_Z) |  |  |  |
 | [LightData_Z](#LightData_Z) | ✅ | ✅ |  |
-| [Lod_Z](#Lod_Z) |  |  |  |
+| [Lod_Z](#Lod_Z) | ✅ |  |  |
 | [LodData_Z](#LodData_Z) | ✅ |  |  |
 | [Material_Z](#Material_Z) | ✅ |  | ✅ |
 | [MaterialAnim_Z](#MaterialAnim_Z) | ✅ |  | ✅ |
