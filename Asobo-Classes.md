@@ -117,7 +117,8 @@ struct Object_Z // 98
 {
     std::uint32_t nameCRC32;
     std::uint32_t crc32orZero;
-    std::uint8_t floats[90];
+    Mat4f transform;
+    std::uint8_t floats[26];
 };
 ```
 
