@@ -2,6 +2,8 @@
 
 FUEL uses a byte-aligned, sliding window Lempel–Ziv–Storer–Szymanski (LZSS) variant with 32 bit control flags.
 
+The `lzss_fuel_compress` function isn't an exact match for the one used in Asobo's tools, because it has a better compression ratio, but it produces valid compressed data. The original `lzss_fuel_compress` isn't in any of the shipped game executables from what I can tell but I'm happy to be proven wrong.
+
 ```cpp
 void lzss_fuel_decompress(const std::uint8_t* compressed_buffer_ptr, std::uint32_t compressed_buffer_size, std::uint8_t* decompressed_buffer_ptr, std::uint32_t decompressed_buffer_size, bool is_in_place)
 {
