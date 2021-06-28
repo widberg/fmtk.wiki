@@ -33,7 +33,7 @@ This page is for my notes only and will not be linked from any other pages.
 ## 2007
 
 * Ratatouille - Asobo - ACE
-  - [QuickBMS](http://aluigi.altervista.org/quickbms.htm) - Asobo Ratatouille
+  - [QuickBMS](https://aluigi.altervista.org/quickbms.htm#others) - Asobo Ratatouille
 
 ## 2008
 
