@@ -127,6 +127,8 @@ struct ResourceObject_Z : BaseObject_Z // > 4
 
 ## `Object_Z : ResourceObject_Z`
 
+[Chum World TransformationHeader](https://github.com/Jellonator/chum-world/wiki#transformation-header)
+
 ```cpp
 struct Object_Z // 98
 {
