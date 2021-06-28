@@ -20,11 +20,11 @@ This page is for my notes only and will not be linked from any other pages.
 
 ## 2004
 
-* The Mummy: The Animated Series - Asobo - ACE
+* The Mummy: The Animated Series - Asobo - Zouna
 
 ## 2005
 
-* CT Special Forces: Fire for effect (Nemesis Strike) - Asobo - ACE
+* CT Special Forces: Fire for effect (Nemesis Strike) - Asobo - Zouna
 
 ## 2006
 
