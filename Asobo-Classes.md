@@ -873,23 +873,26 @@ struct Skel_Z : ResourceObject_Z
 ```cpp
 struct Skin_Z : Object_Z
 {
-    std::uint32_t meshCRC32Count;
-    std::uint32_t meshCRC32s[meshCRC32Count];
+    PascalArray<crc32_t> meshCRC32s;
     std::uint32_t u0;
     std::uint32_t u1;
     std::uint32_t u2;
     std::uint32_t u3;
-    float u4;
-    std::uint32_t u5;
-    std::uint32_t unknown0Count;
-    struct Unknown0
+    float oneAndAHalf;
+    std::uint32_t dataCount;
+    std::uint32_t skinSectionCount;
+    struct SkinSection
     {
-        std::uint32_t unknown1Count;
-        struct Unknown1
+        std::uint32_t skinSubsectionCount;
+        struct SkinSubsection
         {
-            std::uint32_t data[25];
-        } unknown1s[unknown1Count];
-    } unknown0s[unknown0Count];
+            crc32_t vertexGroupCRC32;
+            crc32_t unknownCRC320;
+            crc32_t unknownCRC321;
+            crc32_t unknownCRC322;
+            std::uint32_t data[dataCount];
+        } skinSubsections[skinSubsectionCount];
+    } skinSections[skinSectionCount];
 };
 ```
 
