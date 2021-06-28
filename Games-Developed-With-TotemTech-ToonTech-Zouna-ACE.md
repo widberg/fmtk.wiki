@@ -1,6 +1,7 @@
 ## 2001
 
 * Jimmy Neutron Boy Genius
+  - [Chum World](https://github.com/Jellonator/chum-world)
 
 ## 2002
 
