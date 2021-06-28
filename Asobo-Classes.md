@@ -68,9 +68,9 @@ struct Vec4f
 
 struct Vec3u32
 {
-    float x;
-    float z;
-    float y;
+    std::uint32_t x;
+    std::uint32_t z;
+    std::uint32_t y;
 };
 
 struct Quat
