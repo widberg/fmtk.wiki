@@ -21,7 +21,7 @@ The same warning about accuracy from the [Asobo DPC File Format Specification](h
 | [MaterialObj_Z](#MaterialObj_Z) | ✅ | ✅ | ✅ |
 | [Mesh_Z](#Mesh_Z) | ✅ |  |  |
 | [MeshData_Z](#MeshData_Z) | ✅ | ✅ | ✅ |
-| [Node_Z](#Node_Z) |  |  |  |
+| [Node_Z](#Node_Z) | ✅ |  |  |
 | [Omni_Z](#Omni_Z) |  |  |  |
 | [Particles_Z](#Particles_Z) |  |  |  |
 | [ParticlesData_Z](#ParticlesData_Z) | ✅ | ✅ | ✅ |
