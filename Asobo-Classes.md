@@ -757,6 +757,8 @@ struct MeshData_Z : ResourceObject_Z
 
 ## Node_Z
 
+[Chum World NODE](https://github.com/Jellonator/chum-world/wiki/NODE)
+
 ```cpp
 struct Node_Z : ResourceObject_Z
 {
