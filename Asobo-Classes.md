@@ -11,7 +11,7 @@
 | [GameObj_Z](#GameObj_Z) | ✅ | ✅ | ✅ |
 | [GenWorld_Z](#GenWorld_Z) |  |  |  |
 | [GwRoad_Z](#GwRoad_Z) |  |  |  |
-| [LightData_Z](#LightData_Z) | ✅ |  |  |
+| [LightData_Z](#LightData_Z) | ✅ | ✅ |  |
 | [Lod_Z](#Lod_Z) |  |  |  |
 | [LodData_Z](#LodData_Z) |  |  |  |
 | [Material_Z](#Material_Z) | ✅ |  | ✅ |
@@ -52,6 +52,13 @@ struct Vec2f
 };
 
 struct Vec3f
+{
+    float x;
+    float z;
+    float y;
+};
+
+struct Vec3u32
 {
     float x;
     float z;
@@ -363,20 +370,19 @@ struct GwRoad_Z : ResourceObject_Z
 ```cpp
 struct LightData_Z : ResourceObject_Z
 {
-    std::uint32_t count;
-    float normalX;
-    float normalY;
-    float normalZ;
-    float point0X;
-    float point0Y;
-    float point0Z;
-    std::uint32_t zero0;
-    std::uint32_t zero1;
-    std::uint32_t zero2;
-    std::uint32_t unknownSize;
-    float point1X;
-    float point2Y;
-    float point3Z;
+    std::uint32_t unknown0;
+        // 0/1
+    Vec3f color;
+        // normalized rgb
+    Vec3f unknown1;
+        // not normalized
+    Vec3u32 unknown2;
+        // (-1, -1, -1)/(0, 0, 0)
+    std::uint32_t unknownFlag;
+        // 0x00200000 if unknown0 = 0
+        // 0x00400000 if unknown0 = 1
+    Vec3f unknown3;
+        // not normalized
 };
 ```
 
