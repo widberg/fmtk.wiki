@@ -51,7 +51,7 @@
 
 ## 2010
 
-* Racket Sports Party|Racquet Sports / Racket Sports / Racket Sports Party
+* Racket Sports Party
 
 ## 2012
 
