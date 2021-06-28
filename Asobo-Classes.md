@@ -33,7 +33,7 @@ The same warning about accuracy from the [Asobo DPC File Format Specification](h
 | [Sound_Z](#Sound_Z) | ✅ | ✅ | ✅ |
 | [Spline_Z](#Spline_Z) | ✅ | ✅ | ✅ |
 | [SplineGraph_Z](#SplineGraph_Z) | ✅ |  |  |
-| [Surface_Z](#Surface_Z) |  |  |  |
+| [Surface_Z](#Surface_Z) | ✅ |  |  |
 | [SurfaceDatas_Z](#SurfaceDatas_Z) | ✅ | ✅ | ✅ |
 | [UserDefine_Z](#UserDefine_Z) | ✅ | ✅ | ✅ |
 | [Warp_Z](#Warp_Z) | ✅ | ✅ | ✅ |
@@ -1117,7 +1117,13 @@ struct Surface_Z : Object_Z
     std::uint8_t opt;
     if (opt)
     {
-        // ...
+        PascalArray<std::uint32_t> unknown13s;
+        PascalArray<std::uint16_t> unknown14s;
+        struct Unknown15
+        {
+            std::uint32_t data[52];
+        } unknown15;
+        std::uint32_t unknown16Count;
     }
 };
 ```
