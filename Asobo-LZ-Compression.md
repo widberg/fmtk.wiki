@@ -47,7 +47,8 @@ void lzss_fuel_decompress(const std::uint8_t* compressed_buffer_ptr, std::uint32
     }
 }
 
-std::uint32_t lzss_fuel_compress(const std::uint8_t* decompressed_buffer, std::uint32_t decompressed_buffer_size, std::uint8_t* compressed_buffer, std::uint32_t compressed_buffer_size) {
+std::uint32_t lzss_fuel_compress(const std::uint8_t* decompressed_buffer, std::uint32_t decompressed_buffer_size, std::uint8_t* compressed_buffer, std::uint32_t compressed_buffer_size)
+{
 	constexpr std::uint32_t WINDOW_LOG = 14;
 	constexpr std::uint32_t WINDOW_MASK = (1 << WINDOW_LOG) - 1;
 	constexpr std::uint32_t MATCH_NUM = 30;
