@@ -183,6 +183,8 @@ struct Anim_Z : ResourceObject_Z
 
 ## Binary_Z
 
+[Chum World TXT](https://github.com/Jellonator/chum-world/wiki/TXT)
+
 ```cpp
 struct Binary_Z : ResourceObject_Z
 {
@@ -192,6 +194,8 @@ struct Binary_Z : ResourceObject_Z
 ```
 
 ## Bitmap_Z
+
+[Chum World BITMAP](https://github.com/Jellonator/chum-world/wiki/BITMAP)
 
 Additional reading https://docs.microsoft.com/en-us/windows/win32/direct3ddds/dds-header
 
@@ -282,6 +286,8 @@ struct Bitmap_Z_Data
 
 ## Camera_Z
 
+[Chum World CAMERA](https://github.com/Jellonator/chum-world/wiki/CAMERA)
+
 ```cpp
 struct Camera_Z : Object_Z
 {
@@ -295,6 +301,8 @@ struct Camera_Z : Object_Z
 ```
 
 ## CollisionVol_Z
+
+[Chum World COLLISIONVOL](https://github.com/Jellonator/chum-world/wiki/COLLISIONVOL)
 
 ```cpp
 struct CollisionVol_Z : Object_Z
@@ -332,6 +340,8 @@ struct Font_Z : ResourceObject_Z
 ```
 
 ## GameObj_Z
+
+[Chum World GAMEOBJ](https://github.com/Jellonator/chum-world/wiki/GAMEOBJ)
 
 ```cpp
 struct GameObj_Z : ResourceObject_Z
@@ -375,6 +385,8 @@ struct GwRoad_Z : ResourceObject_Z
 
 ## LightData_Z
 
+[Chum World LIGHT](https://github.com/Jellonator/chum-world/wiki/LIGHT)
+
 ```cpp
 struct LightData_Z : ResourceObject_Z
 {
@@ -395,6 +407,8 @@ struct LightData_Z : ResourceObject_Z
 ```
 
 ## Lod_Z
+
+[Chum World LOD](https://github.com/Jellonator/chum-world/wiki/LOD)
 
 ```cpp
 struct Lod_Z : Object_Z
@@ -492,6 +506,8 @@ struct LodData_Z : ResourceObject_Z
 
 ## Material_Z
 
+[Chum World MATERIAL](https://github.com/Jellonator/chum-world/wiki/MATERIAL)
+
 https://docs.microsoft.com/en-us/windows/win32/api/d3d9helper/nf-d3d9helper-idirect3ddevice9-setvertexshaderconstantf
 
 ```cpp
@@ -522,6 +538,8 @@ struct Material_Z : ResourceObject_Z
 ```
 
 ## MaterialAnim_Z
+
+[Chum World MATERIALANIM](https://github.com/Jellonator/chum-world/wiki/MATERIALANIM)
 
 ```cpp
 struct MaterialAnim_Z : ResourceObject_Z
@@ -599,6 +617,8 @@ struct MaterialAnim_Z : ResourceObject_Z
 
 ## MaterialObj_Z
 
+[Chum World MATERIALOBJ](https://github.com/Jellonator/chum-world/wiki/MATERIALOBJ)
+
 ```cpp
 struct MaterialObj_Z : ResourceObject_Z
 {
@@ -614,6 +634,8 @@ struct MaterialObj_Z : ResourceObject_Z
 ```
 
 ## Mesh_Z
+
+[Chum World MESH](https://github.com/Jellonator/chum-world/wiki/MESH)
 
 ```cpp
 struct Mesh_Z_Header : Object_Z
@@ -758,6 +780,8 @@ struct Node_Z : ResourceObject_Z
 
 ## Omni_Z
 
+[Chum World OMNI](https://github.com/Jellonator/chum-world/wiki/OMNI)
+
 Omni Light
 
 ```cpp
@@ -799,6 +823,8 @@ struct ParticlesData_Z : ResourceObject_Z
 ```
 
 ## RotShape_Z
+
+[Chum World ROTSHAPE](https://github.com/Jellonator/chum-world/wiki/ROTSHAPE)
 
 ```cpp
 struct RotShape_Z : Object_Z
@@ -889,6 +915,8 @@ struct Skel_Z : ResourceObject_Z
 
 ## Skin_Z
 
+[Chum World SKIN](https://github.com/Jellonator/chum-world/wiki/SKIN)
+
 ```cpp
 struct Skin_Z : Object_Z
 {
@@ -916,6 +944,8 @@ struct Skin_Z : Object_Z
 ```
 
 ## Sound_Z
+
+[Chum World SOUND](https://github.com/Jellonator/chum-world/wiki/SOUND)
 
 ```cpp
 struct Sound_Z_Header : ResourceObject_Z
@@ -945,6 +975,8 @@ struct Sound_Z
 ```
 
 ## Spline_Z
+
+[Chum World SPLINE](https://github.com/Jellonator/chum-world/wiki/SPLINE)
 
 ```cpp
 struct Spline_Z : Object_Z
@@ -1010,6 +1042,8 @@ struct SplineGraph_Z : Object_Z
 
 ## Surface_Z
 
+[Chum World SURFACE](https://github.com/Jellonator/chum-world/wiki/SURFACE)
+
 ```cpp
 struct Surface_Z : Object_Z
 {
@@ -1040,6 +1074,8 @@ struct SurfaceDatas_Z : ResourceObject_Z
 
 ## UserDefine_Z
 
+[Chum World USERDEFINE](https://github.com/Jellonator/chum-world/wiki/USERDEFINE)
+
 ```cpp
 struct UserDefine_Z : ResourceObject_Z
 {
@@ -1052,6 +1088,8 @@ struct UserDefine_Z : ResourceObject_Z
 ```
 
 ## Warp_Z
+
+[Chum World WARP](https://github.com/Jellonator/chum-world/wiki/WARP)
 
 Skybox
 
@@ -1076,6 +1114,8 @@ struct Warp_Z : ResourceObject_Z
 ```
 
 ## World_Z
+
+[Chum World WORLD](https://github.com/Jellonator/chum-world/wiki/WORLD)
 
 ```cpp
 struct World_Z : ResourceObject_Z
