@@ -4,6 +4,7 @@ The resources on this page may be more or less relevant depending on the game. Y
 
 * [FMTK Wiki](https://github.com/widberg/fmtk/wiki) - Mostly the “For FMTK Developers” pages but it’s all useful
 * [XeNTaX Wiki](http://wiki.xentax.com/index.php/Asobo_Studio_DPC_DPS) - There are some links at the bottom you might find useful too
+* [Chum World wiki](https://github.com/Jellonator/chum-world/wiki) - Early BigFile format specification and some amazing object format specifications
 * [FMTK FAQ](https://github.com/widberg/fmtk/wiki/FAQ) - See if your question has already been answered before contacting me
 
 ## Projects
@@ -21,5 +22,4 @@ My projects:
 Other projects:
 
 * [Chum World](https://github.com/Jellonator/chum-world) - DPC and object format unpacker for BigSky TotemTech games
-* [Chum World wiki](https://github.com/Jellonator/chum-world/wiki) - Early BigFile format specification and some amazing object format specifications
 * [QuickBMS](https://aluigi.altervista.org/quickbms.htm#others) - Asobo Ratatouille - Semi-functional DPC unpacker for Ratatouille
