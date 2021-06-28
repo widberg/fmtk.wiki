@@ -1,11 +1,11 @@
 [Home](https://github.com/widberg/fmtk/wiki)  
 [FAQ](https://github.com/widberg/fmtk/wiki/FAQ)  
 
-### For FMTK Users and Mod Developers
+For FMTK Users and Mod Developers
 
 [Read the Docs](https://fmtk.rtfd.io)  
 
-### For FMTK Developers
+For FMTK Developers
 
 [Asobo DPC File Format Specification](https://github.com/widberg/fmtk/wiki/Asobo-DPC-File-Format-Specification)  
 [Asobo Classes](https://github.com/widberg/fmtk/wiki/Asobo-Classes)  
