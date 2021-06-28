@@ -40,7 +40,7 @@
 
 # Older Versions
 
-While there are some noticeable differences, [the Chum World wiki](https://github.com/Jellonator/chum-world/wiki) looks incredibly useful.
+While there are some noticeable differences, [the Chum World wiki](https://github.com/Jellonator/chum-world/wiki) is incredibly useful.
 
 # Shared Structure Definitions
 
