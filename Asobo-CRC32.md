@@ -1,6 +1,6 @@
-# Custom CRC32
+This version of the 32-bit Cyclic Redundancy Check hashing function is not unique to Asobo but is notable in that it differs from [the standard set by IEEE 802.3](https://www.xilinx.com/support/documentation/application_notes/xapp209.pdf).
 
-The code below is one of many possible implementations of Asobo’s custom 32-bit Cyclic Redundancy Check hashing function. The function in FUEL uses a C style string but I prefer the readability of the range-based for loop so I used a C++ standard library string in my implementation.
+The code below is one of many possible implementations of Asobo’s 32-bit Cyclic Redundancy Check hashing function. The function in FUEL uses a C style string but I prefer the readability of the range-based for loop so I used a C++ standard library string in my implementation.
 
 A program that can brute force a list of possible inputs for a given output is in development: https://github.com/widberg/fuel-brute.
 
