@@ -1,5 +1,7 @@
 # Information
 
+The same warning about accuracy from the [Asobo DPC File Format Specification](https://github.com/widberg/fmtk/wiki/Asobo-DPC-File-Format-Specification) entry applies to this page. I recommend reading that entry first.
+
 | Class Name | Structure | Complete | dpc fmt |
 |------------|-----------|----------|---------|
 | [Anim_Z](#Anim_Z) ||||
