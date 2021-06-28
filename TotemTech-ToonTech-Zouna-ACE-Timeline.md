@@ -1,4 +1,4 @@
-This page is for my notes only and will not be linked from any other pages.
+For the time being this page is for my notes only and will not be linked from any other pages.
 
 ## 2001
 
