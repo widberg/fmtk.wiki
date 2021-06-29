@@ -872,7 +872,19 @@ struct Omni_Z : Object_Z
 ```cpp
 struct Particles_Z : Object_Z
 {
-
+    std::uint32_t unknown0Count;
+    struct Unknown0
+    {
+        std::uint32_t data[19];
+        // ...
+    } unknown0s[unknown0Count];
+    std::uint32_t unknown1Count;
+    struct Unknown1
+    {
+        std::uint8_t data[64];
+    } unknown1s[unknown1Count];
+    std::uint32_t unknown2;
+    std::uint16_t unknown3;
 };
 ```
 
