@@ -503,7 +503,7 @@ struct GenWorld_Z : Object_Z
 ```cpp
 struct GwRoad_Z : ResourceObject_Z
 {
-    std::uint8_t data[];
+    // ...
 };
 ```
 
