@@ -17,9 +17,6 @@ For the time being this page is for my notes only and will not be linked from an
 ## 2004
 
 * Sitting Ducks - Asobo - Zouna
-
-## 2004
-
 * The Mummy: The Animated Series - Asobo - Zouna
 
 ## 2005
@@ -43,17 +40,11 @@ For the time being this page is for my notes only and will not be linked from an
 
 * Fuel - Asobo - ACE
   - [fmtk](https://github.com/widberg/fmtk)
-
-## 2009
-
 * Up - Asobo - ACE
 
 ## 2010
 
 * Toy Story 3 - Asobo - ACE
-
-## 2010
-
 * Racket Sports Party - Asobo - ACE
 
 ## 2012
@@ -63,31 +54,6 @@ For the time being this page is for my notes only and will not be linked from an
 ## 2014
 
 * Monopoly Plus - Asobo - ACE
-
-## 2016
-
-* Fragments – HoloLens - Asobo - ACE
-
-## 2016
-
-* Young Conker – HoloLens - Asobo - ACE
-
-## 2016
-
-* ReCore - Asobo - ACE
-
-## 2016
-
-* Quantum Break - Asobo - ACE
-
-## 2017
-
-* Disneyland Adventures - Asobo - ACE
-  - [Tool for Disneyland Adventures](https://forum.xentax.com/viewtopic.php?t=18879)
-
-## 2017
-
-* Zoo Tycoon: Ultimate Ani­mal Collection - Asobo - ACE
 
 ## 2019
 
