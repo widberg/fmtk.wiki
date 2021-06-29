@@ -1,0 +1,9 @@
+You can help by...
+
+* [Resolving an issue](https://github.com/widberg/fmtk/issues)
+* [Seeing what's left to do with the DPC format](https://github.com/widberg/fmtk/wiki/Asobo-DPC-File-Format-Specification#whats-left)
+* [Investigating incomplete classes](https://github.com/widberg/fmtk/wiki/Asobo-Classes)
+* Investigating the save game format
+* Add a new feature
+* Do network analysis in preparation for the server emulator
+* [Add information to the docs](https://fmtk.rtfd.io/)
