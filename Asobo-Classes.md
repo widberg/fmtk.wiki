@@ -38,7 +38,7 @@ The same warning about accuracy from the [Asobo DPC File Format Specification](h
 | [UserDefine_Z](#UserDefine_Z) | ✅ | ✅ | ✅ |
 | [Warp_Z](#Warp_Z) | ✅ | ✅ | ✅ |
 | [World_Z](#World_Z) |  |  |  |
-| [WorldRef_Z](#WorldRef_Z) |  |  |  |
+| [WorldRef_Z](#WorldRef_Z) | ✅ |  |  |
 
 # Older Versions
 
@@ -1313,7 +1313,16 @@ struct World_Z : ResourceObject_Z
 ```cpp
 struct WorldRef_Z : Object_Z
 {
-    // ... __thiscall
+    // thiscall 7AAD40
+    std::uint32_t unknown11;
+    std::uint32_t unknown12;
+    std::uint32_t unknown13;
+    std::uint32_t unknown14;
+    std::uint32_t unknown15;
+    std::uint32_t unknown16;
+    PascallArray<std::uint32_t>unknown17s;
+    std::uint32_t unknownSize;
+    std::uint8_t unknowns[unknownSize];
     std::uint32_t unknown0Count;
     struct Unknown0
     {
