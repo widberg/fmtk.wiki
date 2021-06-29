@@ -91,6 +91,7 @@ For the time being this page is for my notes only and will not be linked from an
 ## 2019
 
 * A Plague Tale: Innocence - Asobo - ACE
+  - [A Plague Tale: Innocence Tool](https://forum.xentax.com/viewtopic.php?t=20481) - source code lost :(
 
 ## 2020
 
