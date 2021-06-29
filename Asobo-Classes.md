@@ -27,7 +27,7 @@ The same warning about accuracy from the [Asobo DPC File Format Specification](h
 | [ParticlesData_Z](#ParticlesData_Z) | ✅ | ✅ | ✅ |
 | [RotShape_Z](#RotShape_Z) | ✅ | ✅ |  |
 | [RotShapeData_Z](#RotShapeData_Z) | ✅ | ✅ | ✅ |
-| [Rtc_Z](#Rtc_Z) |  |  |  |
+| [Rtc_Z](#Rtc_Z) | ✅ |  |  |
 | [Skel_Z](#Skel_Z) | ✅ |  |  |
 | [Skin_Z](#Skin_Z) | ✅ |  |  |
 | [Sound_Z](#Sound_Z) | ✅ | ✅ | ✅ |
@@ -1112,6 +1112,69 @@ struct Rtc_Z : ResourceObject_Z
         PascalArray<Unknown2> unknown5s;
     } unknown2s[unknown2Count];
     PascalArray<std::uint32_t> unknown3s;
+    std::uint32_t unknown4Count;
+    struct Unknown4
+    {
+        std::uint32_t unknown0;
+        std::uint16_t unknown1;
+    } unknown4s[unknown4Count];
+    std::uint16_t unknown5flag;
+    std::uint32_t unknown5Count;
+    struct Unknown5
+    {
+       struct Unknown
+       {
+           std::uint32_t unknown0;
+           std::uint32_t unknown1;
+       } unknowns[3];
+    } unknown5s[unknown5Count];
+    std::uint16_t unknown6flag;
+    std::uint32_t unknown6Count;
+    struct Unknown6
+    {
+       std::uint32_t unknown0;
+       std::uint32_t unknown1;
+       std::uint32_t unknown2;
+    } unknown6s[unknown6Count];
+    std::uint16_t unknown7flag;
+    PascalArray<Unknown6> unknown7s;
+    std::uint32_t unknown8Count;
+    struct Unknown8
+    {
+        std::uint32_t unknown0;
+        std::uint32_t unknown1;
+        std::uint32_t unknown2;
+        std::uint32_t unknown3;
+        std::uint8_t unknown4;
+        std::uint32_t unknown5;
+        std::uint32_t unknown6;
+    } unknown8s[unknown8Count];
+    std::uint32_t unknown9Count;
+    struct Unknown9
+    {
+        std::uint32_t unknown0;
+        std::uint32_t unknown1;
+        std::uint32_t unknown2;
+        std::uint32_t unknown3;
+        std::uint32_t unknown4;
+        std::uint32_t unknown5;
+    } unknown9s[unknown9Count];
+    PascalArray<std::uint32_t> unknown10s;
+    PascalArray<std::uint32_t> unknown11s;
+    std::uint32_t unknown12Count;
+    struct Unknown12
+    {
+        std::uint32_t unknown0;
+        std::uint32_t unknown1Count;
+        struct Unknown1
+        {
+           std::uint32_t unknown0;
+           std::uint32_t unknown1;
+           std::uint32_t unknown2;
+           std::uint32_t unknown3;
+           std::uint32_t unknown4;
+        } unknown1s[unknown1Count];
+    } unknown12s[unknown12Count];
 };
 ```
 
