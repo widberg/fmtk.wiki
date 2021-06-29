@@ -37,7 +37,7 @@ The same warning about accuracy from the [Asobo DPC File Format Specification](h
 | [SurfaceDatas_Z](#SurfaceDatas_Z) | ✅ | ✅ | ✅ |
 | [UserDefine_Z](#UserDefine_Z) | ✅ | ✅ | ✅ |
 | [Warp_Z](#Warp_Z) | ✅ | ✅ | ✅ |
-| [World_Z](#World_Z) |  |  |  |
+| [World_Z](#World_Z) | ✅ |  |  |
 | [WorldRef_Z](#WorldRef_Z) | ✅ |  |  |
 
 # Older Versions
@@ -1334,7 +1334,13 @@ struct World_Z : ResourceObject_Z
     PascalArray<std::uint32_t> unknown4s;
     PascalArray<Unknown2> unknown5s;
     // end thiscalls
-    
+    PascalArray<std::uint32_t> unknown6s;
+    PascalArray<std::uint32_t> unknown7s;
+    PascalArray<std::uint32_t> unknown8s;
+    PascalArray<std::uint32_t> unknown9s;
+    PascalArray<std::uint32_t> unknown10s;
+    PascalArray<std::uint32_t> unknown11s;
+    PascalArray<std::uint32_t> unknown12s;
 };
 ```
 
