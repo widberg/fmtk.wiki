@@ -1313,17 +1313,26 @@ struct World_Z : ResourceObject_Z
 ```cpp
 struct WorldRef_Z : Object_Z
 {
-    // ...
-    // ...
-    std::uint32_t unknown0;
+    // ... __thiscall
+    std::uint32_t unknown0Count;
+    struct Unknown0
+    {
+        std::uint8_t data[64];
+    } unknown0s[unknown0Count];
     std::uint32_t unknown1;
     std::uint32_t unknown2;
     std::uint32_t unknown3;
     std::uint32_t unknown4;
     std::uint32_t unknown5;
-    // ...
-    std::uint32_t unknownSize;
-    std::uint8_t data[unknownSize];
-    // ...
+    std::uint32_t unknown6;
+    std::uint32_t unknown7Count;
+    struct Unknown7
+    {
+        std::uint32_t unknown0;
+        std::uint32_t unknown1;
+    } unknown7s[unknown7Count];
+    std::uint32_t unknown8Size;
+    std::uint8_t unknown8s[unknown8Size];
+    PascalArray<std::uint32_t> unknown9s;
 };
 ```
