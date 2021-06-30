@@ -14,7 +14,7 @@ For FMTK Developers
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Bitmap_Z](https://github.com/widberg/fmtk/wiki/Bitmap_Z)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Camera_Z](https://github.com/widberg/fmtk/wiki/Camera_Z)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[CollisionVol_Z](https://github.com/widberg/fmtk/wiki/CollisionVol_Z)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Font_Z](https://github.com/widberg/fmtk/wiki/Font_Z)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Fonts_Z](https://github.com/widberg/fmtk/wiki/Fonts_Z)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[GameObj_Z](https://github.com/widberg/fmtk/wiki/GameObj_Z)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[GenWorld_Z](https://github.com/widberg/fmtk/wiki/GenWorld_Z)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[GwRoad_Z](https://github.com/widberg/fmtk/wiki/GwRoad_Z)  
