@@ -22,17 +22,26 @@ struct Skel_Z : ResourceObject_Z
     {
         PascalArray<std::uint32_t> data;
     } somethings[somethingCount];
-    std::uint32_t unknown3Count;
+    PascalArray<std::uint32_t> unknown3;
     std::uint32_t unknown4Count;
-    std::uint32_t unknown1Count;
-    struct Unknown1
+    struct Unknown4
     {
-        std::uint8_t data[28];
-    } unknown1s[unknown1Count];
+        std::uint32_t unknown0;
+        std::uint32_t unknown1;
+        std::uint32_t unknown2;
+        std::uint32_t unknown3;
+        std::uint32_t unknown4;
+        std::uint32_t unknown5;
+        std::uint32_t unknown6;
+    } unknown4s[unknown4Count];
+    PascalArray<Unknown4> unknown1s;
     std::uint32_t unknown2Count;
     struct Unknown2
     {
-        std::uint8_t data[76];
+        std::uint8_t data[64];
+        std::uint32_t unknown0;
+        std::uint32_t unknown1;
+        std::uint32_t unknown2;
     } unknown2s[unknown2Count];
 };
 ```
