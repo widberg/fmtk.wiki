@@ -70,6 +70,12 @@ struct PascalString
     char string[size];
 };
 
+struct PascalStringNULL
+{
+    std::uint32_t size;
+    char string[size - 1];
+};
+
 using crc32_t = std::uint32_t;
 ```
 
