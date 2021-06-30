@@ -19,7 +19,7 @@ struct Mesh_Z_Header : Object_Z
 ```cpp
 struct Mesh_Z : Points_Z
 {
-    PascalArray<Vec3f> vertices;
+    PascalArray<Vec3f> vecs;
     std::uint32_t unknown0Count;
     struct Unknown0
     {
