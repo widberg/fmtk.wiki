@@ -1,5 +1,5 @@
 ```cpp
-struct Anim_Z : ResourceObject_Z
+struct Animation_Z : ResourceObject_Z
 {
     float a;
     float b;
