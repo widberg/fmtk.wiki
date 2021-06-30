@@ -20,8 +20,7 @@ struct Skel_Z : ResourceObject_Z
     std::uint32_t somethingCount;
     struct Something
     {
-        std::uint32_t count;
-        std::uint32_t data[count];
+        PascalArray<std::uint32_t> data;
     } somethings[somethingCount];
     std::uint32_t unknown3Count;
     std::uint32_t unknown4Count;
