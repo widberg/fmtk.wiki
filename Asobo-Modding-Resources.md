@@ -7,6 +7,11 @@ The resources on this page may be more or less relevant depending on the game. Y
 * [Chum World wiki](https://github.com/Jellonator/chum-world/wiki) - Early BigFile format specification and some amazing object format specifications
 * [FMTK FAQ](https://github.com/widberg/fmtk/wiki/FAQ) - See if your question has already been answered before contacting me
 
+## Watchlist
+
+* [The Story of Totem: How a Cancelled Dreamcast Game Became Flight Simulator 2020](https://www.youtube.com/watch?v=xCECvC3iaVo)
+* [The True Story of BigSky Interactive - Revenge of the Flying Dutchman](https://www.youtube.com/watch?v=OhZpn6ui2c4)
+
 ## Projects
 
 The follow projects may be useful in and of themselves or the source code may be useful in developing the tool you need.
