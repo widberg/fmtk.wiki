@@ -117,7 +117,7 @@ struct Object_Z // > 98
 
 | Class Name | Structure | Complete | dpc fmt |
 |------------|-----------|----------|---------|
-| [Anim_Z](https://github.com/widberg/fmtk/wiki/Anim_Z) | ✅ |  |  |
+| [Animation_Z](https://github.com/widberg/fmtk/wiki/Animation_Z) | ✅ |  |  |
 | [Binary_Z](https://github.com/widberg/fmtk/wiki/Binary_Z) | ✅ | ✅ | ✅ |
 | [Bitmap_Z](https://github.com/widberg/fmtk/wiki/Bitmap_Z) | ✅ |  | ✅ |
 | [Camera_Z](https://github.com/widberg/fmtk/wiki/Camera_Z) | ✅ | ✅ | ✅ |
