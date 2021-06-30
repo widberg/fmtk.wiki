@@ -21,5 +21,5 @@ My projects:
 
 Other projects:
 
-* [Chum World](https://github.com/Jellonator/chum-world) - DPC and object format unpacker for BigSky TotemTech games
+* [Chum World](https://github.com/Jellonator/chum-world) - BigFile and object format unpacker for BigSky TotemTech games
 * [QuickBMS - Asobo Ratatouille script](https://aluigi.altervista.org/quickbms.htm#others) - Semi-functional DPC unpacker for Ratatouille
