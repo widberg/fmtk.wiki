@@ -9,11 +9,17 @@ struct Skel_Z : ResourceObject_Z
     std::uint32_t boneCount;
     struct Bone
     {
-        std::uint8_t data[140];
+        std::uint32_t unknown0;
+        std::uint8_t data[136];
         Mat4f mat;
-        std::uint32_t unknown;
+        std::uint32_t unknown1;
         std::uint32_t parentIndex;
-        std::uint8_t data[36];
+        std::uint8_t data[16];
+        std::uint32_t unknown2;
+        std::uint32_t unknown3;
+        std::uint32_t unknown4;
+        std::uint32_t unknown5;
+        std::uint32_t unknown6;
     } bones[boneCount];
     PascalArray<crc32_t> materialCRC32s;
     PascalArray<crc32_t> meshDataCRC32s;
