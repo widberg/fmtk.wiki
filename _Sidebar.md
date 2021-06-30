@@ -9,7 +9,7 @@ For FMTK Developers
 
 [Asobo DPC File Format Specification](https://github.com/widberg/fmtk/wiki/Asobo-DPC-File-Format-Specification)  
 [Asobo Classes](https://github.com/widberg/fmtk/wiki/Asobo-Classes)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Anim_Z](https://github.com/widberg/fmtk/wiki/Anim_Z)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Animation_Z](https://github.com/widberg/fmtk/wiki/Animation_Z)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Binary_Z](https://github.com/widberg/fmtk/wiki/Binary_Z)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Bitmap_Z](https://github.com/widberg/fmtk/wiki/Bitmap_Z)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Camera_Z](https://github.com/widberg/fmtk/wiki/Camera_Z)  
