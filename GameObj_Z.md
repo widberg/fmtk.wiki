@@ -4,7 +4,6 @@
 struct GameObj_Z : ResourceObject_Z
 {
     std::uint32_t childCount;
-        // Number of children
     struct Child
     {
         PascalStringNULL str;
