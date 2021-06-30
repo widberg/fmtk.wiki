@@ -165,7 +165,7 @@ struct Mesh_Z : Points_Z
     std::uint32_t unknown14Count;
     struct Unknown14
     {
-        PascalArray<std::uint8_t> unknown0s;
+        PascalArray<std::uint8_t> name;
         std::uint32_t unknown1;
         std::uint16_t unknown2;
         PascalArray<std::uint16_t> unknown4s;
