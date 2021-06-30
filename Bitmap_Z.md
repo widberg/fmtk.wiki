@@ -1,0 +1,88 @@
+[Chum World BITMAP](https://github.com/Jellonator/chum-world/wiki/BITMAP)
+
+Additional reading https://docs.microsoft.com/en-us/windows/win32/direct3ddds/dds-header
+
+```cpp
+struct Bitmap_Z // 32
+{
+    std::uint32_t friendly_name_crc32;
+    std::uint16_t dwCaps2;
+        // Always 0 except for 1 image in SHARED where it's DDSCAPS2_CUBEMAP
+    std::uint32_t width;
+    std::uint32_t height;
+    std::uint32_t dataSize;
+    std::uint8_t u1;
+        // 0, 53, 60, 181
+        // Flag masks:
+        //   * 0x80 unused
+        //   * 0x20 unused
+        //   * 0x10 unused
+        //   * 0x8 unused
+        //   * 0x4 something
+        //   * 0x1 unused
+        // If u1 & 0x4 == 0, then some bools are set
+    std::uint8_t bitmapType;
+    std::uint16_t zero;
+        // Always 0
+    float u7;
+    std::uint8_t dxtVersion0;
+        // 14 - DXT1
+        // 16 - DXT5
+    std::uint8_t mipMapCount;
+    std::uint8_t u2;
+        // Always 4
+    std::uint8_t u3;
+        // Always 3 except for the SHARED cubmap where it is 0
+    std::uint8_t dxtVersion1;
+        // 14 - DXT1
+        // 16 - DXT5
+    std::uint8_t u4;
+        // 0, 1, 2
+        // If 1 some variable is ORed with 0x40
+        // If 2 is ORed with 0x20
+        // Else nothing
+        // Masked with 0x1f
+};
+```
+
+```cpp
+struct Bitmap_Z_Data
+{
+    std::uint8_t data[];
+        // DXT1 or DXT5 compressed image data based on dxtVersion0
+};
+```
+
+Alternate format:
+
+```cpp
+struct Bitmap_Z // 13
+{
+    std::uint32_t friendly_name_crc32;
+    std::uint32_t zero0;
+    std::uint8_t u3;
+        // Always 3
+    std::uint8_t dxtVersion0;
+        // 16, 14, 7
+    std::uint8_t u4;
+        // 0, 2
+    std::uint16_t zero1;
+};
+```
+
+```cpp
+struct Bitmap_Z_Data
+{
+    std::uint32_t width;
+    std::uint32_t height;
+    std::uint32_t zero;
+    std::uint32_t unknown0;
+        // 60
+    std::uint16_t unknown1;
+        // 7
+    std::uint8_t unknown2;
+        // 4
+    std::uint8_t data[data_size - 19];
+        // DXT1 or DXT5 compressed image data based on dxtVersion0
+};
+```
