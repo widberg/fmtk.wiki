@@ -128,18 +128,18 @@ struct Object_Z // > 98
 | [GwRoad_Z](https://github.com/widberg/fmtk/wiki/GwRoad_Z) | ✅ |  |  |
 | [LightData_Z](https://github.com/widberg/fmtk/wiki/LightData_Z) | ✅ | ✅ |  |
 | [Lod_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | ✅ |  |  |
-| [LodData_Z](https://github.com/widberg/fmtk/wiki/LodData_Z) | ✅ |  |  |
+| [LodData_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | ✅ |  |  |
 | [Material_Z](https://github.com/widberg/fmtk/wiki/Material_Z) | ✅ |  | ✅ |
 | [MaterialAnim_Z](https://github.com/widberg/fmtk/wiki/MaterialAnim_Z) | ✅ |  | ✅ |
 | [MaterialObj_Z](https://github.com/widberg/fmtk/wiki/MaterialObj_Z) | ✅ | ✅ | ✅ |
 | [Mesh_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | ✅ |  |  |
-| [MeshData_Z](https://github.com/widberg/fmtk/wiki/MeshData_Z) | ✅ | ✅ | ✅ |
+| [MeshData_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | ✅ | ✅ | ✅ |
 | [Node_Z](https://github.com/widberg/fmtk/wiki/Node_Z) | ✅ |  |  |
 | [Omni_Z](https://github.com/widberg/fmtk/wiki/Omni_Z) | ✅ |  |  |
 | [Particles_Z](https://github.com/widberg/fmtk/wiki/Particles_Z) | ✅ |  |  |
-| [ParticlesData_Z](https://github.com/widberg/fmtk/wiki/ParticlesData_Z) | ✅ | ✅ | ✅ |
+| [ParticlesData_Z](https://github.com/widberg/fmtk/wiki/Particles_Z) | ✅ | ✅ | ✅ |
 | [RotShape_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | ✅ | ✅ |  |
-| [RotShapeData_Z](https://github.com/widberg/fmtk/wiki/RotShapeData_Z) | ✅ | ✅ | ✅ |
+| [RotShapeData_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | ✅ | ✅ | ✅ |
 | [Rtc_Z](https://github.com/widberg/fmtk/wiki/Rtc_Z) | ✅ |  |  |
 | [Skel_Z](https://github.com/widberg/fmtk/wiki/Skel_Z) | ✅ |  |  |
 | [Skin_Z](https://github.com/widberg/fmtk/wiki/Skin_Z) | ✅ |  |  |
@@ -147,7 +147,7 @@ struct Object_Z // > 98
 | [Spline_Z](https://github.com/widberg/fmtk/wiki/Spline_Z) | ✅ | ✅ | ✅ |
 | [SplineGraph_Z](https://github.com/widberg/fmtk/wiki/SplineGraph_Z) | ✅ |  |  |
 | [Surface_Z](https://github.com/widberg/fmtk/wiki/Surface_Z) | ✅ |  |  |
-| [SurfaceDatas_Z](https://github.com/widberg/fmtk/wiki/SurfaceDatas_Z) | ✅ | ✅ | ✅ |
+| [SurfaceDatas_Z](https://github.com/widberg/fmtk/wiki/Surface_Z) | ✅ | ✅ | ✅ |
 | [UserDefine_Z](https://github.com/widberg/fmtk/wiki/UserDefine_Z) | ✅ | ✅ | ✅ |
 | [Warp_Z](https://github.com/widberg/fmtk/wiki/Warp_Z) | ✅ | ✅ | ✅ |
 | [World_Z](https://github.com/widberg/fmtk/wiki/World_Z) | ✅ |  |  |

@@ -80,3 +80,11 @@ struct Surface_Z : Object_Z
     }
 };
 ```
+
+```cpp
+struct SurfaceDatas_Z : ResourceObject_Z
+{
+    std::uint32_t one;
+        // Always 1
+};
+```
