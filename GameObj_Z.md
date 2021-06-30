@@ -3,8 +3,8 @@
 ```cpp
 struct GameObj_Z : ResourceObject_Z
 {
-    std::uint32_t childCount;
-    struct Child
+    std::uint32_t prefabCount;
+    struct Prefab
     {
         PascalStringNULL str;
             // String contents of the child
@@ -15,6 +15,6 @@ struct GameObj_Z : ResourceObject_Z
             // 1 when its a vehicle name or something
             // maybe related to when the object is physical?
         PascalArray<crc32_t> crc32s;
-    } children[childCount];
+    } prefabs[prefabCount];
 };
 ```
