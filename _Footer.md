@@ -1,1 +1,1 @@
-[Home](https://github.com/widberg/fmtk/wiki)
+[Home](https://github.com/widberg/fmtk/wiki) • [Read the Docs](https://fmtk.rtfd.io)
