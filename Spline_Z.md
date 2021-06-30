@@ -18,7 +18,7 @@ struct Spline_Z : Object_Z
             Vec3f point1;
             Vec3f point2;
             float length;
-        } subsections[8];
+        } splineSubsections[8];
     } splineSections[splineSectionCount];
     float unknown0[4];
     float length;
