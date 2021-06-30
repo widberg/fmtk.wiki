@@ -6,7 +6,8 @@ Omni Light
 struct Omni_Z : Object_Z
 {
     std::uint32_t data[48];
-    std::uint32_t materialAnimCRC32;
-    std::uint32_t zero;
+    crc32_t crc32s[2];
+        // [0] has been observed to contain a materialAnimCRC32
+        // [1] has been observed to contain zero
 };
 ```
