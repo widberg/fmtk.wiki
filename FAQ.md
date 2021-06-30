@@ -1,6 +1,6 @@
 ## How Can I Help?
 
-Read the [How Can I Help?](https://github.com/widberg/fmtk/wiki/How-Can-I-Help%3F) entry.
+Read the [How To Help](https://github.com/widberg/fmtk/wiki/How-To-Help) entry.
 
 ## Will this work with `X` Asobo game?
 
