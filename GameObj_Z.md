@@ -7,9 +7,7 @@ struct GameObj_Z : ResourceObject_Z
         // Number of children
     struct Child
     {
-        std::uint32_t strLen;
-            // Size of the string contents of the child
-        char str[strLen];
+        PascalStringNULL str;
             // String contents of the child
             // NULL terminated
         std::uint32_t inWorld;
