@@ -1,5 +1,5 @@
 ```cpp
-struct Font_Z : ResourceObject_Z
+struct Fonts_Z : ResourceObject_Z
 {
     std::uint32_t characterCount;
     struct Character
