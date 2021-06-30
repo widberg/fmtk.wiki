@@ -113,6 +113,7 @@ struct Object_Z // 98
     Quat rot;
     Mat4f transform;
     float unknown2;
+        // 0, 99.99999
     float unknown0;
     std::uint16_t unknown1;
 };
@@ -127,6 +128,7 @@ struct Object_Z // > 98
     Quat rot;
     Mat4f transform;
     float unknown2;
+        // 0, 99.99999
     float unknown0;
     std::uint16_t unknown1;
 };
