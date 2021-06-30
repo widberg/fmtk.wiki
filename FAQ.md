@@ -12,4 +12,4 @@ Each project has a `README.md` file with usage instructions and links to further
 
 ## I want to mod `X` Asobo game.
 
-Read [So You Want To Mod Asobo Games?](https://github.com/widberg/fmtk/wiki/So-You-Want-To-Mod-Asobo-Games%3F).
+Read the [Asobo Modding Resources](https://github.com/widberg/fmtk/wiki/Asobo-Modding-Resources) entry.
