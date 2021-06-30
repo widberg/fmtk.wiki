@@ -64,6 +64,12 @@ struct PascalArray
     T data[size];
 };
 
+struct PascalString
+{
+    std::uint32_t size;
+    char string[size];
+};
+
 using crc32_t = std::uint32_t;
 ```
 
