@@ -23,11 +23,7 @@ struct Skel_Z : ResourceObject_Z
     } bones[boneCount];
     PascalArray<crc32_t> materialCRC32s;
     PascalArray<crc32_t> meshDataCRC32s;
-    std::uint32_t somethingCount;
-    struct Something
-    {
-        PascalArray<std::uint32_t> data;
-    } somethings[somethingCount];
+    PascalArray<PascalArray<std::uint32_t>> unknown2;
     PascalArray<std::uint32_t> unknown3;
     std::uint32_t unknown4Count;
     struct Unknown4
