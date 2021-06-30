@@ -8,7 +8,9 @@ For FMTK Users and Mod Developers
 For FMTK Developers
 
 [Asobo DPC File Format Specification](https://github.com/widberg/fmtk/wiki/Asobo-DPC-File-Format-Specification)  
-[Asobo Classes](https://github.com/widberg/fmtk/wiki/Asobo-Classes)  
+<details>  
+  <summary>[Asobo Classes](https://github.com/widberg/fmtk/wiki/Asobo-Classes)</summary>  
+
 &nbsp;&nbsp;&nbsp;&nbsp;[Anim_Z](https://github.com/widberg/fmtk/wiki/Anim_Z)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Binary_Z](https://github.com/widberg/fmtk/wiki/Binary_Z)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Bitmap_Z](https://github.com/widberg/fmtk/wiki/Bitmap_Z)  
@@ -44,6 +46,7 @@ For FMTK Developers
 &nbsp;&nbsp;&nbsp;&nbsp;[Warp_Z](https://github.com/widberg/fmtk/wiki/Warp_Z)  
 &nbsp;&nbsp;&nbsp;&nbsp;[World_Z](https://github.com/widberg/fmtk/wiki/World_Z)  
 &nbsp;&nbsp;&nbsp;&nbsp;[WorldRef_Z](https://github.com/widberg/fmtk/wiki/WorldRef_Z)  
+</details>  
 [Asobo CRC32](https://github.com/widberg/fmtk/wiki/Asobo-CRC32)  
 [Asobo LZ Compression](https://github.com/widberg/fmtk/wiki/Asobo-LZ-Compression)  
 [Reverse Engineering Tools](https://github.com/widberg/fmtk/wiki/Reverse-Engineering-Tools)  
