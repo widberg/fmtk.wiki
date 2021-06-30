@@ -15,8 +15,7 @@ struct GameObj_Z : ResourceObject_Z
             // 0 when the str is PIPO or empty or other values
             // 1 when its a vehicle name or something
             // maybe related to when the object is physical?
-        std::uint32_t crc32Count;
-        std::uint32_t crc32s[crc32Count];
+        PascalArray<crc32_t> crc32s;
     } children[childCount];
 };
 ```
