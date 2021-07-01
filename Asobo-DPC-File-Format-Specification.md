@@ -39,6 +39,7 @@ All references in this specification to the CRC32 hashing function refer to the 
 Questions I still want answers to:
 * How are the fields with `// NEEDS WORK` calculated?
 * When is an object bumped to the pool?
+  - Maybe something to do with the extended class object headers? (The > ones)
   - References?
   - Size?
   - Type?
