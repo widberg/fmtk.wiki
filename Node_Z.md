@@ -12,11 +12,12 @@ struct Node_Z : ResourceObject_Z
     std::uint32_t unknown6;
     std::uint32_t unknown7;
     std::uint32_t unknown8;
-    std::uint32_t unknown9;
-    float unknown10[24];
+    float unknown9;
+    std::uint8_t unknown10s[32];
+    Mat4f mat0;
     std::int16_t unknown11[17];
-    float unknown12[16];
+    Mat4f mat1;
     // The following fields are only in the >4 variety
-    std::uint8_t data[390];
+    std::uint8_t data[156];
 };
 ```
