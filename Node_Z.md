@@ -3,12 +3,12 @@
 ```cpp
 struct Node_Z : ResourceObject_Z
 {
-    std::uint32_t unknown0;
-    std::uint32_t unknown1;
-    std::uint32_t unknown2;
-    std::uint32_t unknown3;
-    std::uint32_t unknown4;
-    std::uint32_t unknown5;
+    crc32_t parentCRC32;
+    crc32_t someNodeCRC320;
+    crc32_t someNodeCRC321;
+    crc32_t someNodeCRC322;
+    crc32_t someCRC320;
+    crc32_t someCRC321;
     std::uint32_t unknown6;
     std::uint32_t unknown7;
     std::uint32_t unknown8;
