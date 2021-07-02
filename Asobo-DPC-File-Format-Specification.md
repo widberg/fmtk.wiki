@@ -119,6 +119,7 @@ struct DPCFile
 // Block Sector
     Block blocks[primaryHeader.blockCount];
 // The following fields only appear if primaryHeader.poolManifestPaddedSize is not 0
+// The pool is exclusive to BigFiles opened with the OpenBFS command; this is the streaming version of the OpenBF command.
 // Pool Sector
     PoolManifest poolManifest;
     PoolObject objects[poolManifest.objectsCRC32s.count];
