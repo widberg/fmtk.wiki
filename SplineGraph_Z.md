@@ -5,7 +5,10 @@ struct SplineGraph_Z : Object_Z
     std::uint32_t unknown1Count;
     struct Unknown1
     {
-        std::uint8_t data[60][4];
+        struct Unknown
+        {
+            std::uint8_t data[60];
+        } unknowns[4];
     } unknown1s[unknown1Count];
     float unknown2;
     float unknown3;
