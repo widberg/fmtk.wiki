@@ -11,8 +11,7 @@ struct GenWorld_Z : Object_Z
     std::uint32_t unknown7Count;
     struct Unknown7
     {
-        std::uint32_t unknown0Count;
-        std::uint8_t unknown0s[unknown0Count];
+        PascalArray<std::uint8_t> unknown0s;
         PascalArray<std::uint32_t> unknown1s;
     } unknown7s[unknown7Count];
     std::uint32_t unknown8Count;
