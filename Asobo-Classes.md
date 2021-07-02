@@ -37,6 +37,13 @@ struct Vec3u32
     std::uint32_t y;
 };
 
+struct Vec3i32
+{
+    std::int32_t x;
+    std::int32_t z;
+    std::int32_t y;
+};
+
 struct Quat
 {
     float i;
