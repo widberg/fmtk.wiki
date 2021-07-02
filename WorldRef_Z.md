@@ -9,8 +9,7 @@ struct WorldRef_Z : Object_Z
     std::uint32_t unknown15;
     std::uint32_t unknown16;
     PascallArray<std::uint32_t>unknown17s;
-    std::uint32_t unknownSize;
-    std::uint8_t unknowns[unknownSize];
+    PascalArray<std::uint8_t> unknowns;
     std::uint32_t unknown0Count;
     struct Unknown0
     {
@@ -29,8 +28,7 @@ struct WorldRef_Z : Object_Z
         std::uint32_t unknown0;
         std::uint32_t unknown1;
     } unknown7s[unknown7Count];
-    std::uint32_t unknown8Size;
-    std::uint8_t unknown8s[unknown8Size];
+    PascalArray<std::uint8_t> unknown8s;
     PascalArray<std::uint32_t> unknown9s;
 };
 ```
