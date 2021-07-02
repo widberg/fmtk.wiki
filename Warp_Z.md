@@ -6,12 +6,7 @@ Skybox
 struct Warp_Z : ResourceObject_Z
 {
     std::uint32_t materialCRC32;
-    struct Vector
-    {
-        float x;
-        float z;
-        float y;
-    } vertices[8];
+    Vec3f vertices[8];
     float u24;
         // 1
     float u25;
