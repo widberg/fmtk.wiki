@@ -21,3 +21,10 @@ struct Node_Z : ResourceObject_Z
     std::uint8_t data[156];
 };
 ```
+
+```cpp
+struct Node_Z : ResourceObject_Z // >234
+{
+    // ...
+};
+```
