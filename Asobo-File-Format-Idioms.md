@@ -72,4 +72,6 @@ struct Map
 ## CRC32 Type
 
 ```cpp
+using crc32_t = std::uint32_t;
+    // Same as a std::uint32_t with the semantic distinction that the value must be a valid object path hash or 0
 ```
