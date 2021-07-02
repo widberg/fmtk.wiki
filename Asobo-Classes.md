@@ -64,25 +64,6 @@ struct Mat4f
         // left to right top to bottom. Row major.
 };
 
-template<class T>
-struct PascalArray
-{
-    std::uint32_t size;
-    T data[size];
-};
-
-struct PascalString
-{
-    std::uint32_t size;
-    char string[size];
-};
-
-struct PascalStringNULL
-{
-    std::uint32_t size;
-    char string[size - 1];
-};
-
 using crc32_t = std::uint32_t;
     // Same as a DWORD with the semantic distinction that the value must be a valid object path hash or 0
 ```
