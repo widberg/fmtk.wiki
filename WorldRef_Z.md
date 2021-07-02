@@ -10,11 +10,7 @@ struct WorldRef_Z : Object_Z
     std::uint32_t unknown16;
     PascallArray<std::uint32_t>unknown17s;
     PascalArray<std::uint8_t> unknowns;
-    std::uint32_t unknown0Count;
-    struct Unknown0
-    {
-        std::uint8_t data[64];
-    } unknown0s[unknown0Count];
+    PascalArray<Mat4f> unknown0s;
     // end thiscalls
     std::uint32_t unknown1;
     std::uint32_t unknown2;
