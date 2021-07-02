@@ -9,7 +9,7 @@ struct LightData_Z : ResourceObject_Z
         // normalized rgb
     Vec3f unknown1;
         // not normalized
-    Vec3u32 unknown2;
+    Vec3i32 unknown2;
         // (-1, -1, -1)/(0, 0, 0)
     std::uint32_t unknownFlag;
         // 0x00200000 if unknown0 = 0
