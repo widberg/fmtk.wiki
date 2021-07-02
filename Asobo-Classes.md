@@ -124,8 +124,9 @@ struct Object_Z // 98
 struct Object_Z // > 98
 {
     crc32_t friendlyNameCRC32;
-    std::uint32_t crc32Count;
-    std::uint32_t crc32orZero[crc32Count + 1];
+    PascalArray<crc32_t> crc32s;
+    crc32_t dataCRC32;
+        // The associated data object for this object or 0 if there is none
     Quat rot;
     Mat4f transform;
     float unknown2;
