@@ -68,3 +68,8 @@ struct Map
 ```
 
 `T` is usually a `crc32_t`. Sometimes it is a `std::uint32_t` representing an index or unique ID of some kind.
+
+## CRC32 Type
+
+```cpp
+```
