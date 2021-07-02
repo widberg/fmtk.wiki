@@ -11,6 +11,28 @@ struct PascalArray
 };
 ```
 
+## Pascal Strings
+
+```cpp
+struct PascalString
+{
+    std::uint32_t size;
+    char string[size];
+};
+```
+
+Non-null terminated Pascal string.
+
+```cpp
+struct PascalStringNULL
+{
+    std::uint32_t size;
+    char string[size - 1];
+};
+```
+
+Null terminated Pascal string.
+
 ## Associative Array
 
 ```cpp
