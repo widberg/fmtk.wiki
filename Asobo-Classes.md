@@ -63,9 +63,6 @@ struct Mat4f
     float data[4][4];
         // left to right top to bottom. Row major.
 };
-
-using crc32_t = std::uint32_t;
-    // Same as a DWORD with the semantic distinction that the value must be a valid object path hash or 0
 ```
 
 # Headers
