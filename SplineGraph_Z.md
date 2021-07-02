@@ -13,17 +13,7 @@ struct SplineGraph_Z : Object_Z
     float unknown5;
     float unknown6;
     PascalArray<std::uint32_t> unknown7s;
-    std::uint32_t unknown8Count;
-    struct Unknown8
-    {
-         std::uint32_t unknown0size;
-         std::uint8_t data[unknown0size];
-    } unknown8s[unknown8Count];
-    std::uint32_t unknown9Count;
-    struct Unknown9
-    {
-         std::uint32_t unknown0size;
-         std::uint8_t data[unknown0size];
-    } unknown9s[unknown9Count];
+    PascalArray<PascalArray<std::uint8_t>> unknown8s;
+    PascalArray<PascalArray<std::uint8_t>> unknown9s;
 };
 ```
