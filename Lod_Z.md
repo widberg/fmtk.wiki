@@ -23,8 +23,7 @@ struct Lod_Z : Object_Z
     std::uint32_t unknown2Count;
     std::uint32_t unknown3Count;
     float u0;
-    std::uint32_t skinCRC32Count;
-    std::uint32_t skinCRC32s[skinCRC32Count];
+    PascalArray<crc32_t> skinCRC32s;
     std::uint32_t u1;
     std::uint32_t u3;
     std::uint32_t unknown2Count;
