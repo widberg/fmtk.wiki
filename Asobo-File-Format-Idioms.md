@@ -1,6 +1,6 @@
-This page contains various common structures found across many of the file formats.
+This page contains various common structures found across many of the file formats. Consider this a quick reference.
 
-## PascalArray
+## Pascal Array
 
 ```cpp
 template<class T>
