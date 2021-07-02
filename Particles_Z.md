@@ -47,11 +47,7 @@ struct Particles_Z : Object_Z
          PascalArray<Unknown4> unknown7s;
          std::uint32_t unknown8;
     } unknown0s[unknown0Count];
-    std::uint32_t unknown1Count;
-    struct Unknown1
-    {
-        std::uint8_t data[64];
-    } unknown1s[unknown1Count];
+    PascalArray<Mat4f> mats;
     std::uint32_t unknown2;
     std::uint16_t unknown3;
 };
