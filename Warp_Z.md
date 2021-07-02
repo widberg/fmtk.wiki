@@ -7,9 +7,9 @@ struct Warp_Z : ResourceObject_Z
 {
     std::uint32_t materialCRC32;
     Vec3f vertices[8];
-    float u24;
+    float one;
         // 1
-    float u25;
+    float zero;
         // 0
     float radius;
         // 50
