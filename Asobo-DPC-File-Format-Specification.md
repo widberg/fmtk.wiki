@@ -62,7 +62,7 @@ Questions I still want answers to:
   - Reversing the order causes the game to crash in some units; usually the first unit is most prone to this.
   - Certain objects require other objects to be loaded first. TANIM TGAMEOBJ TNODE
 * How are the associative arrays in the pool manifest generated?
-  - Maybe an unordered_map-like container was used and its effectively random
+  - Maybe an unordered_map-like container was used and it’s effectively random
 
 ## Uniform Object Locator
 
@@ -108,7 +108,7 @@ struct DPCFile
 // The pool is exclusive to BigFiles opened with the OpenBFS command; this is the streaming version of the OpenBF command.
 // Pool Sector
     PoolManifest poolManifest;
-    PoolObject objects[poolManifest.objectsCRC32s.count];
+    PoolObject objects[poolManifest.objectsCRC32s.size];
 };
 ```
 
