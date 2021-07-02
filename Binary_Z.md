@@ -3,7 +3,6 @@
 ```cpp
 struct Binary_Z : ResourceObject_Z
 {
-    std::uint32_t size;
-    std::uint8_t data[size];
+    PascalArray<std::uint8_t> data;
 };
 ```
