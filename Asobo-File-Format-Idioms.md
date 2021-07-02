@@ -14,6 +14,7 @@ struct PascalArray
 ## Associative Array
 
 ```cpp
+template<class T, class U>
 struct AssociativeArray
 {
     PascalArray<T> values;
