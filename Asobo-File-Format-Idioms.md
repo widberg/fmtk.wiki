@@ -56,15 +56,14 @@ The `indices` array contains information mapping values in `values` to an associ
 
 ```cpp
 template<class T, class U>
-struct Map
+struct Pair
 {
-    std::uint32_t size;
-    struct Pair
-    {
-        T key;
-        U value;
-    } pairs[size];
+    T key;
+    U value;
 };
+
+template<class T, class U>
+using Map = PascalArray<Pair<T, U>>;
 ```
 
 `T` is usually a `crc32_t`. Sometimes it is a `std::uint32_t` representing an index or unique ID of some kind.
