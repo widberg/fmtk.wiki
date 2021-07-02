@@ -1,4 +1,4 @@
-This page contains various common structures found across many of the file formats. Consider this a quick reference.
+This page contains various common structures found across many of the file formats. Be on the lookout for these. Consider this a quick reference.
 
 ## Pascal Array
 
