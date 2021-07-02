@@ -41,4 +41,5 @@ For FMTK Developers
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[WorldRef_Z](https://github.com/widberg/fmtk/wiki/WorldRef_Z)  
 [Asobo CRC32](https://github.com/widberg/fmtk/wiki/Asobo-CRC32)  
 [Asobo LZ Compression](https://github.com/widberg/fmtk/wiki/Asobo-LZ-Compression)  
+[Asobo File Format Idioms](https://github.com/widberg/fmtk/wiki/Asobo-File-Format-Idioms)  
 [Reverse Engineering Tools](https://github.com/widberg/fmtk/wiki/Reverse-Engineering-Tools)  
