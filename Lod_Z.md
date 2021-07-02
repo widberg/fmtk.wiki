@@ -16,25 +16,10 @@ struct Lod_Z : Object_Z
     std::uint32_t unknown1Count;
     struct Unknown1
     {
-        float a;
-        float b;
-        float c;
-        float d;
-        float e;
-        float f;
-        float g;
-        float h;
-        float i;
-        float j;
-        float k;
-        float l;
-        float m;
-        float n;
-        float o;
-        float p;
+        Mat4f transformation;
         std::uint32_t q;
         float r;
-    };
+    } unknown1s[unknown1Count];
     std::uint32_t unknown2Count;
     std::uint32_t unknown3Count;
     float u0;
