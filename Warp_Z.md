@@ -5,7 +5,7 @@ Skybox
 ```cpp
 struct Warp_Z : ResourceObject_Z
 {
-    std::uint32_t materialCRC32;
+    crc32_t materialCRC32;
     Vec3f vertices[8];
     float one;
         // 1
