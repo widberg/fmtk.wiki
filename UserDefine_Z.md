@@ -3,9 +3,7 @@
 ```cpp
 struct UserDefine_Z : ResourceObject_Z
 {
-    std::uint32_t strLen;
-        // Size of the string contents of the UserDefine_Z
-    char str[strLen];
+    PascalString str;
         // String contents of the UserDefine_Z
         // Not NULL terminated
 };
