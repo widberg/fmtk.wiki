@@ -8,6 +8,8 @@ While there are some noticeable differences, [the Chum World wiki](https://githu
 
 # Shared Structure Definitions
 
+In addition to the usual [Asobo File Format Idioms](https://github.com/widberg/fmtk/wiki/Asobo-File-Format-Idioms) the following structures are shared by some of the object formats.
+
 ```cpp
 struct Vec2f
 {
