@@ -1,3 +1,5 @@
+This page contains various common structures found across many of the file formats.
+
 ## Associative Array
 
 ```cpp
