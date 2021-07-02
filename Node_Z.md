@@ -17,8 +17,6 @@ struct Node_Z : ResourceObject_Z
     Mat4f mat0;
     std::int16_t unknown11[17];
     Mat4f mat1;
-    // The following fields are only in the >4 variety
-    std::uint8_t data[156];
 };
 ```
 
