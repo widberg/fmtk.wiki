@@ -72,6 +72,10 @@ The projects `crc32` and `crc32gpu` are being used to research possible ways to 
 
 `[a-zA-Z0-1_]+|DB:>[a-zA-Z0-1_>\-]+[.][a-zA-Z0-1_\-]+`
 
+## Shared Structures
+
+[Asobo File Format Idioms](https://github.com/widberg/fmtk/wiki/Asobo-File-Format-Idioms)
+
 ## Classes
 
 The word class is used to refer to one of the classes defined on the [Asobo Classes](https://github.com/widberg/fmtk/wiki/Asobo-Classes) page.
