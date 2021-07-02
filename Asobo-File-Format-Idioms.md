@@ -1,18 +1,5 @@
 This page contains various common structures found across many of the file formats. Be on the lookout for these. Consider this a quick reference.
 
-## Pascal Array
-
-```cpp
-template<class T>
-struct PascalArray
-{
-    std::uint32_t size;
-    T data[size];
-};
-```
-
-A Pascal array is any contiguous array of data prefixed by its length. This terminology is a generalization of the commonly used Pascal string which serves an identical function although limits itself to arrays of characters. By prefixing the array with its length the application reading the file may allocate sufficient space for the array before reading it from the file making it more efficient than scanning for a sentinel and seeking back to the beginning of the data after calculating the length of the array using the difference in file pointers from the beginning and end of the array.
-
 ## Pascal Strings
 
 ```cpp
@@ -34,6 +21,19 @@ struct PascalStringNULL
 ```
 
 Null terminated Pascal string.
+
+## Pascal Array
+
+```cpp
+template<class T>
+struct PascalArray
+{
+    std::uint32_t size;
+    T data[size];
+};
+```
+
+A Pascal array is any contiguous array of data prefixed by its length. This terminology is a generalization of the commonly used Pascal string which serves an identical function although limits itself to arrays of characters. By prefixing the array with its length the application reading the file may allocate sufficient space for the array before reading it from the file making it more efficient than scanning for a sentinel and seeking back to the beginning of the data after calculating the length of the array using the difference in file pointers from the beginning and end of the array.
 
 ## Associative Array
 
