@@ -10,9 +10,8 @@ struct World_Z : ResourceObject_Z
     std::uint32_t unknown14;
     std::uint32_t unknown15;
     std::uint32_t unknown16;
-    PascalArray<std::uint32_t>unknown17s;
-    std::uint32_t unknownSize;
-    std::uint8_t unknowns[unknownSize];
+    PascalArray<std::uint32_t> unknown17s;
+    PascalArray<std::uint8_t> unknowns;
     PascalArray<Mat4f> Mats;
     // thiscall 00643740
     Mat4f unknown0;
