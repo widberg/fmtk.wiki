@@ -89,16 +89,15 @@ More data may exist after these definitions but it is not read by the game in th
 ```cpp
 struct ResourceObject_Z : BaseObject_Z // 4
 {
-    std::uint32_t friendlyNameCRC32;
+    crc32_t friendlyNameCRC32;
 };
 ```
 
 ```cpp
 struct ResourceObject_Z : BaseObject_Z // > 4
 {
-    std::uint32_t friendlyNameCRC32;
-    std::uint32_t crc32Count;
-    std::uint32_t crc32s[crc32Count];
+    crc32_t friendlyNameCRC32;
+    PascalArray<crc32_t> crc32s;
 };
 ```
 
@@ -109,8 +108,9 @@ struct ResourceObject_Z : BaseObject_Z // > 4
 ```cpp
 struct Object_Z // 98
 {
-    std::uint32_t nameCRC32;
-    std::uint32_t crc32orZero;
+    crc32_t friendlyNameCRC32;
+    crc32_t dataCRC32;
+        // The associated data object for this object or 0 if there is none
     Quat rot;
     Mat4f transform;
     float unknown2;
@@ -123,7 +123,7 @@ struct Object_Z // 98
 ```cpp
 struct Object_Z // > 98
 {
-    std::uint32_t nameCRC32;
+    crc32_t friendlyNameCRC32;
     std::uint32_t crc32Count;
     std::uint32_t crc32orZero[crc32Count + 1];
     Quat rot;
