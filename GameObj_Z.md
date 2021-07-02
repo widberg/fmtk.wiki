@@ -15,6 +15,7 @@ struct GameObj_Z : ResourceObject_Z
             // 1 when its a vehicle name or something
             // maybe related to when the object is physical?
         PascalArray<crc32_t> crc32s;
+            // Child objects in the hierarchy
     } prefabs[prefabCount];
 };
 ```
