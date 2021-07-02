@@ -98,14 +98,14 @@ struct Mesh_Z : Points_Z
     {
         std::uint32_t vertexCount;
         std::uint32_t vertexSize;
-        std::uint32_t u0;
+        std::uint32_t vertexGroupCRC32;
         std::uint8_t data[vertexCount * vertexSize];
     } subMeshes[subMeshCount];
     std::uint32_t indicesCount;
     struct Indices
     {
         std::uint32_t indexCount;
-        std::uint32_t u1;
+        std::uint32_t vertexGroupCRC32;
         std::uint16_t data[indexCount];
     } indices[indicesCount];
     std::uint32_t unknown11Count;
