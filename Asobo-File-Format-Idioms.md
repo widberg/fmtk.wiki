@@ -24,3 +24,20 @@ struct AssociativeArray
 ```
 
 The `indices` array contains information mapping values in `values` to an associated value in `associatedValues` this mapping may be 1-to-1 or many-to-1. The associated value for a value at index `i` in `values` is `associatedValues[indices[i]]`.
+
+## Map
+
+```cpp
+template<class T, class U>
+struct Map
+{
+    std::uint32_t size;
+    struct Pair
+    {
+        T key;
+        U value;
+    } pairs[size];
+};
+```
+
+`T` is usually a `crc32_t`. Sometimes it is a `std::uint32_t` representing an index or unique ID of some kind.
