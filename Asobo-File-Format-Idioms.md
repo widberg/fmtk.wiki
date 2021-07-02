@@ -1,6 +1,6 @@
 This page contains various common structures found across many of the file formats. Be on the lookout for these. Consider this a quick reference.
 
-## Pascal Strings
+## Pascal String
 
 ```cpp
 struct PascalString
@@ -11,6 +11,8 @@ struct PascalString
 ```
 
 Non-null terminated Pascal string.
+
+## Pascal String NULL
 
 ```cpp
 struct PascalStringNULL
