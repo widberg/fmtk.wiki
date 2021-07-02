@@ -19,6 +19,7 @@ struct PascalStringNULL
 {
     std::uint32_t size;
     char string[size - 1];
+    char null;
 };
 ```
 
