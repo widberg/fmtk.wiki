@@ -41,16 +41,16 @@ A Pascal array is any contiguous array of data prefixed by its length. This term
 ## Associative Array
 
 ```cpp
-template<class T, class U>
+template<class T, class U, class V>
 struct AssociativeArray
 {
     PascalArray<T> values;
-    PascalArray<std::uint8_t> indices;
-    PascalArray<U> associatedValues;
+    PascalArray<U> indices;
+    PascalArray<V> associatedValues;
 };
 ```
 
-The `indices` array contains information mapping values in `values` to an associated value in `associatedValues` this mapping may be 1-to-1 or many-to-1. The associated value for a value at index `i` in `values` is `associatedValues[indices[i]]`.
+The `indices` array contains information mapping values in `values` to an associated value in `associatedValues` this mapping may be 1-to-1 or many-to-1. The associated value for a value at index `i` in `values` is `associatedValues[indices[i]]`. `U` is usually either `std::uint32_t` or `std::uint8_t` depending on the anticipated size of the `associatedValues` array.
 
 ## Map
 
@@ -66,7 +66,7 @@ template<class T, class U>
 using Map = PascalArray<Pair<T, U>>;
 ```
 
-`T` is usually a `crc32_t`. Sometimes it is a `std::uint32_t` representing an index or unique ID of some kind.
+`T` is usually a `crc32_t`. Sometimes it is a `std::uint32_t` representing an index or unique ID of some kind. 1-to-1 map.
 
 ## CRC32 Type
 
