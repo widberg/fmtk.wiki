@@ -131,7 +131,7 @@ struct Object_Z // > 98
 | [Binary_Z](https://github.com/widberg/fmtk/wiki/Binary_Z) | ✅ | ✅ | ✅ |
 | [Bitmap_Z](https://github.com/widberg/fmtk/wiki/Bitmap_Z) | ✅ |  | ✅ |
 | [Camera_Z](https://github.com/widberg/fmtk/wiki/Camera_Z) | ✅ | ✅ | ✅ |
-| [CollisionVol_Z](https://github.com/widberg/fmtk/wiki/CollisionVol_Z) | ✅ | ✅ |  |
+| [CollisionVol_Z](https://github.com/widberg/fmtk/wiki/CollisionVol_Z) | ✅ | ✅ | ✅ |
 | [Fonts_Z](https://github.com/widberg/fmtk/wiki/Fonts_Z) | ✅ | ✅ | ✅ |
 | [GameObj_Z](https://github.com/widberg/fmtk/wiki/GameObj_Z) | ✅ | ✅ | ✅ |
 | [GenWorld_Z](https://github.com/widberg/fmtk/wiki/GenWorld_Z) | ✅ |  |  |
