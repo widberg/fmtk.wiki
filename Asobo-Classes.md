@@ -161,4 +161,4 @@ struct Object_Z // > 98
 | [UserDefine_Z](https://github.com/widberg/fmtk/wiki/UserDefine_Z) | ✅ | ✅ | ✅ |
 | [Warp_Z](https://github.com/widberg/fmtk/wiki/Warp_Z) | ✅ | ✅ | ✅ |
 | [World_Z](https://github.com/widberg/fmtk/wiki/World_Z) | ✅ |  | ✅ |
-| [WorldRef_Z](https://github.com/widberg/fmtk/wiki/WorldRef_Z) | ✅ |  |  |
+| [WorldRef_Z](https://github.com/widberg/fmtk/wiki/WorldRef_Z) | ✅ |  | ✅ |
