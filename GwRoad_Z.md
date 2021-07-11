@@ -41,6 +41,6 @@ struct GwRoad_Z : ResourceObject_Z
         std::uint32_t unknown7;
         std::uint32_t unknown8s[unknown0 & 0xFFFF];
     } unknown5s[unknown5Count];
-    std::uint32_t unknown6;
+    std::uint32_t unknown10;
 };
 ```
