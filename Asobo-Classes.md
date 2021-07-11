@@ -137,8 +137,8 @@ struct Object_Z // > 98
 | [GenWorld_Z](https://github.com/widberg/fmtk/wiki/GenWorld_Z) | ✅ |  | ✅ |
 | [GwRoad_Z](https://github.com/widberg/fmtk/wiki/GwRoad_Z) | ✅ |  | ✅ |
 | [LightData_Z](https://github.com/widberg/fmtk/wiki/LightData_Z) | ✅ | ✅ | ✅ |
-| [Lod_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | ✅ |  |  |
-| [LodData_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | ✅ |  |  |
+| [Lod_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | ✅ |  | ✅ |
+| [LodData_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | ✅ |  | ✅ |
 | [Material_Z](https://github.com/widberg/fmtk/wiki/Material_Z) | ✅ |  | ✅ |
 | [MaterialAnim_Z](https://github.com/widberg/fmtk/wiki/MaterialAnim_Z) | ✅ |  | ✅ |
 | [MaterialObj_Z](https://github.com/widberg/fmtk/wiki/MaterialObj_Z) | ✅ | ✅ | ✅ |
