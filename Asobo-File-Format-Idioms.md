@@ -68,6 +68,20 @@ using Map = PascalArray<Pair<T, U>>;
 
 `T` is usually a `crc32_t`. Sometimes it is a `std::uint32_t` representing an index or unique ID of some kind. 1-to-1 map.
 
+## Optional
+
+```cpp
+template<class T>
+struct Optional
+{
+    std::uint8_t isSome;
+    if (isSome != 0)
+    {
+        T data;
+    }
+};
+```
+
 ## CRC32 Type
 
 ```cpp
