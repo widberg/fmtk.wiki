@@ -4,14 +4,7 @@
 struct Surface_Z : Object_Z
 {
     PascalArray<Vec3f> vertices;
-    std::uint32_t unknown1Count;
-    struct Unknown1
-    {
-        float w;
-        float x;
-        float y;
-        float z;
-    } unknown1s[unknown1Count];
+    PascalArray<Quat> unknown1s;
     std::uint32_t unknown2Count;
     struct Unknown2
     {
