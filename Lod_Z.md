@@ -20,8 +20,8 @@ struct Lod_Z : Object_Z
         std::uint32_t q;
         float r;
     } unknown1s[unknown1Count];
-    std::uint32_t unknown2Count;
-    std::uint32_t unknown3Count;
+    std::uint32_t unknown2;
+    std::uint32_t unknown3;
     float u0;
     PascalArray<crc32_t> skinCRC32s;
     std::uint32_t u1;
@@ -35,8 +35,8 @@ struct Lod_Z : Object_Z
             std::uint32_t soundCRC32;
         } soundEntries[soundEntryCount];
     } unknown2s[unknown2Count];
-    std::uint32_t unknown3Count;
-    std::uint32_t unknown4;
+    std::uint32_t unknown4Count;
+    std::uint32_t unknown5;
 };
 ```
 
