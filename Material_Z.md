@@ -3,7 +3,7 @@
 https://docs.microsoft.com/en-us/windows/win32/api/d3d9helper/nf-d3d9helper-idirect3ddevice9-setvertexshaderconstantf
 
 ```cpp
-struct Material_Z : ResourceObject_Z
+struct Material_Z : ResourceObject_Z // 172
 {
     Vec4f color;
         // rgba
@@ -24,7 +24,7 @@ struct Material_Z : ResourceObject_Z
 ```
 
 ```cpp
-struct Material_Z : ResourceObject_Z // >8
+struct Material_Z : ResourceObject_Z // 177
 {
     Vec4f color;
         // rgba
@@ -33,7 +33,30 @@ struct Material_Z : ResourceObject_Z // >8
     float vertexShaderConstantFs[31];
         // Theres some uint32s in here so I'll need to see which data goes to which calls
     std::uint8_t unknownCRC32Count;
-    crc32_t unknownCRC32s[unknownCRC32Count];
+    std::uint8_t opt;
+    if (opt != 0)
+    {
+        crc32_t unknownCRC32s[2];
+    }
+    std::uint32_t bitmapCRC32s[6];
+};
+```
+
+```cpp
+struct Material_Z : ResourceObject_Z // 181
+{
+    Vec4f color;
+        // rgba
+    Vec3f emission;
+    std::int32_t unknown0;
+    float vertexShaderConstantFs[34];
+        // Theres some uint32s in here so I'll need to see which data goes to which calls
+    std::uint8_t unknownCRC32Count;
+    std::uint8_t opt;
+    if (opt != 0)
+    {
+        crc32_t unknownCRC32s[2];
+    }
     std::uint32_t bitmapCRC32s[6];
 };
 ```
