@@ -142,7 +142,7 @@ struct Object_Z // > 98
 | [Material_Z](https://github.com/widberg/fmtk/wiki/Material_Z) | ✅ |  | ✅ |
 | [MaterialAnim_Z](https://github.com/widberg/fmtk/wiki/MaterialAnim_Z) | ✅ |  | ✅ |
 | [MaterialObj_Z](https://github.com/widberg/fmtk/wiki/MaterialObj_Z) | ✅ | ✅ | ✅ |
-| [Mesh_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | ✅ |  |  |
+| [Mesh_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | ✅ |  | ✅ |
 | [MeshData_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | ✅ | ✅ | ✅ |
 | [Node_Z](https://github.com/widberg/fmtk/wiki/Node_Z) | ✅ |  | ✅ |
 | [Omni_Z](https://github.com/widberg/fmtk/wiki/Omni_Z) | ✅ |  | ✅ |
