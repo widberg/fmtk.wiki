@@ -29,7 +29,7 @@ struct Material_Z : ResourceObject_Z
 ```
 
 ```cpp
-struct Material_Z : ResourceObject_Z // >4
+struct Material_Z : ResourceObject_Z // >8
 {
     Vec4f color;
         // rgba
