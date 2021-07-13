@@ -32,7 +32,6 @@ struct Material_Z : ResourceObject_Z // 177
     std::int32_t unknown0;
     float vertexShaderConstantFs[31];
         // Theres some uint32s in here so I'll need to see which data goes to which calls
-    std::uint8_t unknownCRC32Count;
     std::uint8_t opt;
     if (opt != 0)
     {
@@ -51,7 +50,6 @@ struct Material_Z : ResourceObject_Z // 181
     std::int32_t unknown0;
     float vertexShaderConstantFs[34];
         // Theres some uint32s in here so I'll need to see which data goes to which calls
-    std::uint8_t unknownCRC32Count;
     std::uint8_t opt;
     if (opt != 0)
     {
