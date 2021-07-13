@@ -50,6 +50,58 @@ struct Lod_Z : Object_Z
 ```
 
 ```cpp
+//------------------------------------------------
+//--- 010 Editor v11.0.1 Binary Template
+//------------------------------------------------
+
+struct Lod_Z
+{
+    uint32 unknown0Count;
+    struct Unknown0
+    {
+        float a;
+        float b;
+        float c;
+        float d;
+        uint32 e;
+        float f;
+    } unknown0s[unknown0Count];
+    uint32 unknown1Count;
+    struct Unknown1
+    {
+        float transformation[16];
+        uint32 q;
+        float r;
+    } unknown1s[unknown1Count];
+    uint32 unknown2;
+    uint32 unknown3;
+    float u0;
+    uint32 count;
+    uint32 skinCRC32s[count];
+    uint32 u1;
+    uint32 soundEntriesOption;
+    if (soundEntriesOption) {
+        uint32 soundEntryCount;
+        struct SoundEntry
+        {
+            uint32 id;
+            uint32 soundCRC32;
+        } soundEntries[soundEntryCount];
+    }
+    uint32 unknown4Option;
+    if (unknown4Option) {
+        uint32 unknown4Count;
+        struct Unknown4
+        {
+            uint32 a;
+            uint32 b;
+        } unknown4s[unknown4Count];
+    }
+    uint32 unknown5;
+} lod;
+```
+
+```cpp
 struct LodData_Z : ResourceObject_Z
 {
     std::uint8_t unknownByte0;
