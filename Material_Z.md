@@ -8,10 +8,9 @@ struct Material_Z : ResourceObject_Z
     Vec4f color;
         // rgba
     Vec3f emission;
-    float vertexShaderConstantFs[20];
+    std::int32_t unknown0;
+    float vertexShaderConstantFs[26];
         // Theres some uint32s in here so I'll need to see which data goes to which calls
-    Mat3f transform;
-    Vec2f translate;
     std::uint32_t diffuseBitmapCRC32;
     std::uint32_t unknownBitmapCRC320;
     std::uint32_t metalBitmapCRC32;
@@ -22,7 +21,7 @@ struct Material_Z : ResourceObject_Z
     std::uint32_t unknownBitmapCRC322;
     std::uint32_t unknownBitmapCRC323;
     // The following fields are only present in the > 4 format
-    std::uint8_t unknown0;
+    std::uint8_t unknown1;
     std::uint32_t bitmapCRC32s[crc32Count];
         // Do not match the crc32s in the header
         // May be 0
