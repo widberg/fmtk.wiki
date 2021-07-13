@@ -36,6 +36,7 @@ struct Lod_Z : Object_Z
         } soundEntries[soundEntryCount];
     } unknown2s[unknown2Count];
     std::uint32_t unknown3Count;
+    std::uint32_t unknown4;
 };
 ```
 
