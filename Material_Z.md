@@ -20,11 +20,6 @@ struct Material_Z : ResourceObject_Z
     std::uint32_t dirtBitmapCRC32;
     std::uint32_t unknownBitmapCRC322;
     std::uint32_t unknownBitmapCRC323;
-    // The following fields are only present in the > 4 format
-    std::uint8_t unknown1;
-    std::uint32_t bitmapCRC32s[crc32Count];
-        // Do not match the crc32s in the header
-        // May be 0
 };
 ```
 
