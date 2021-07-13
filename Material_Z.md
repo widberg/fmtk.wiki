@@ -27,3 +27,17 @@ struct Material_Z : ResourceObject_Z
         // May be 0
 };
 ```
+
+```cpp
+struct Material_Z : ResourceObject_Z // >4
+{
+    Vec4f color;
+        // rgba
+    Vec3f emission;
+    std::int32_t unknown0;
+    float vertexShaderConstantFs[31];
+        // Theres some uint32s in here so I'll need to see which data goes to which calls
+    std::uint8_t unknown1;
+    std::uint32_t bitmapCRC32s[6];
+};
+```
