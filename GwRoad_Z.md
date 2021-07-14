@@ -14,8 +14,8 @@ struct GwRoad_Z : ResourceObject_Z
         std::uint16_t pointCount;
         struct Point
         {
-            std::uint32_t encodedVec2hf;
-            std::uint8_t a;
+            std::uint8_t encodedVec2fData[5];
+                // see decode_vec2f_data below
         } points[pointCount];
     } roadss[roadCount];
     std::uint32_t unknown5Count;
@@ -35,6 +35,19 @@ struct GwRoad_Z : ResourceObject_Z
     } unknown5s[unknown5Count];
     crc32_t unknownCRC32;
 };
+```
+
+Function to decode the encodedVec2fData
+
+```cpp
+Vec2f decode_vec2f_data(const std::uint8_t* data)
+{
+    std::int32_t *cursor = reinterpret_cast<std::int32_t*>(data);
+    std::int32_t a = _byteswap_ulong(*cursor++);
+    std::int32_t x = a >> 12;
+    std::int32_t y = ((*cursor++ | (a << 8)) << 12) >> 12;
+    return Vec2f {x / 4.0, y / 4.0};
+}
 ```
 
 ```cpp
