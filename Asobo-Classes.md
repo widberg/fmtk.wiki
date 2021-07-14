@@ -135,7 +135,7 @@ struct Object_Z // > 98
 | [Fonts_Z](https://github.com/widberg/fmtk/wiki/Fonts_Z) | ✅ | ✅ | ✅ |
 | [GameObj_Z](https://github.com/widberg/fmtk/wiki/GameObj_Z) | ✅ | ✅ | ✅ |
 | [GenWorld_Z](https://github.com/widberg/fmtk/wiki/GenWorld_Z) | ✅ |  | ✅ |
-| [GwRoad_Z](https://github.com/widberg/fmtk/wiki/GwRoad_Z) | ✅ |  | ✅ |
+| [GwRoad_Z](https://github.com/widberg/fmtk/wiki/GwRoad_Z) | ✅ | ✅ | ✅ |
 | [LightData_Z](https://github.com/widberg/fmtk/wiki/LightData_Z) | ✅ | ✅ | ✅ |
 | [Lod_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | ✅ |  | ✅ |
 | [LodData_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | ✅ |  | ✅ |
