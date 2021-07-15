@@ -8,7 +8,7 @@ struct WorldRef_Z : Object_Z
     std::uint32_t unknown14;
     std::uint32_t unknown15;
     std::uint32_t unknown16;
-    PascallArray<std::uint32_t>unknown17s;
+    PascallArray<std::uint32_t> unknown17s;
     PascalArray<std::uint8_t> unknowns;
     PascalArray<Mat4f> unknown0s;
     // end thiscalls
@@ -27,4 +27,42 @@ struct WorldRef_Z : Object_Z
     PascalArray<std::uint8_t> unknown8s;
     PascalArray<std::uint32_t> unknown9s;
 };
+```
+
+```cpp
+//------------------------------------------------
+//--- 010 Editor v11.0.1 Binary Template
+//------------------------------------------------
+
+struct WorldRef_Z
+{
+    uint32 unknown11;
+    uint32 unknown12;
+    uint32 unknown13;
+    uint32 unknown14;
+    uint32 unknown15;
+    uint32 unknown16;
+    uint32 unknown17Count;
+    uint32 unknown17s[unknown17Count];
+    uint32 unknownCount;
+    byte unknowns[unknownCount];
+    uint32 unknown0Count;
+    float unknown0s[unknown0Count * 16];
+    uint32 unknown1;
+    uint32 unknown2;
+    uint32 unknown3;
+    uint32 unknown4;
+    uint32 unknown5;
+    uint32 unknown6;
+    uint32 unknown7Count;
+    struct Unknown7
+    {
+        uint32 unknown0;
+        uint32 unknown1;
+    } unknown7s[unknown7Count];
+    uint32 unknown8Count;
+    byte unknown8s[unknown8Count];
+    uint32 unknown9Count;
+    uint32 unknown9s[unknown9Count];
+} worldref;
 ```
