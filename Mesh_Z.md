@@ -25,6 +25,11 @@ struct Mesh_Z_Header : Object_Z
         std::uint32_t unknown1;
         std::uint32_t unknown2;
     } unknown4s[unknown4Count];
+// The following fields only appear in the CHALGE versions
+    std::uint32_t zero0;
+    std::uint32_t zero1;
+    std::uint32_t zero2;
+    std::uint32_t zero3;
 };
 ```
 
