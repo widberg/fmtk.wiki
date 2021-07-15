@@ -366,6 +366,281 @@ struct Mesh_Z
 } mesh;
 ```
 
+Alt version
+
+```cpp
+struct Mesh_Z_Alt : Points_Z
+{
+    PascalArray<Vec3f> vecs;
+    std::uint32_t unknown0Count;
+    struct Unknown0
+    {
+        std::uint32_t unknown0;
+        std::uint32_t unknown1;
+        std::uint32_t unknown2;
+        std::uint32_t unknown3;
+    } unknown0s[unknown0Count];
+    std::uint32_t unknown1Count;
+    struct Unknown1
+    {
+        std::uint32_t unknown0;
+        std::uint32_t unknown1;
+    } unknown1s[unknown1Count];
+    PascalArray<Vec3f> vertices1;
+    std::uint32_t unknown2Count;
+    struct Unknown2
+    {
+        PascalArray<std::uint16_t> unknown0s;
+        std::uint32_t unknown1;
+        std::uint32_t unknown2;
+    } unknown2s[unknown2Count];
+    // if (objectHeader.unknown1 & 2 != 0)
+    // {
+    //     PascalArray<std::uint32_t> unknown3s;
+    // }
+        // This condition is never true
+    std::uint32_t unknown4Count;
+    struct Unknown4
+    {
+        std::uint32_t unknown0Count;
+        struct Unknown0
+        {
+            std::uint32_t unknown0;
+            std::uint32_t unknown1;
+        } unknown0s[unknown0Count];
+    } unknown4s[unknown4Count];
+    PascalArray<crc32_t> materialCRC32s;
+    std::uint32_t unknown6Count;
+    struct Unknown6
+    {
+        std::uint32_t unknown0;
+        std::uint32_t unknown1;
+        std::uint32_t unknown2;
+        std::uint32_t unknown3;
+        std::uint32_t unknown4;
+        std::uint32_t unknown5;
+        std::uint32_t unknown6;
+        std::uint32_t unknown7;
+    } unknown6s[unknown6Count];
+    std::uint32_t unknown7Count;
+    struct Unknown7
+    {
+        std::uint16_t unknown0;
+        std::uint16_t unknown1;
+        std::uint16_t unknown2;
+        std::uint16_t unknown3;
+    } unknown7s[unknown7Count];
+    std::uint32_t unknown8Count;
+    struct Unknown8
+    {
+        std::uint32_t unknown0;
+        std::uint32_t unknown1;
+        std::uint32_t unknown2;
+        std::uint32_t unknown3;
+        std::uint32_t unknown4;
+        std::uint32_t unknown5;
+        std::uint32_t unknown6;
+        std::uint32_t unknown7;
+    } unknown8s[unknown8Count];
+    std::uint32_t subMeshCount;
+    struct SubMesh
+    {
+        std::uint32_t vertexCount;
+        std::uint32_t vertexSize;
+        std::uint32_t vertexGroupCRC32;
+        std::uint8_t data[vertexCount * vertexSize];
+    } subMeshes[subMeshCount];
+    std::uint32_t indicesCount;
+    struct Indices
+    {
+        std::uint32_t indexCount;
+        std::uint32_t vertexGroupCRC32;
+        std::uint16_t data[indexCount];
+    } indices[indicesCount];
+    std::uint32_t unknown11Count;
+    struct Unknown11
+    {
+        std::uint32_t unknown0;
+        std::uint32_t unknown1;
+        std::uint32_t unknown2;
+        std::uint32_t unknown3;
+        std::uint32_t unknown4;
+        std::uint32_t unknown5;
+        std::uint32_t unknown6;
+        std::uint32_t unknown7;
+        std::uint32_t unknown8;
+        std::uint32_t unknown9;
+        std::uint32_t unknown10;
+        std::uint32_t unknown11;
+        std::uint32_t unknown12;
+        std::uint32_t unknown13;
+        std::uint32_t unknown14;
+    } unknown11s[unknown11Count];
+    std::uint32_t unknown13Count;
+    struct Unknown13
+    {
+        std::uint32_t unknown0s[12];
+        std::uint32_t unknown1Count;
+        struct Unknown1
+        {
+            std::uint32_t unknown0;
+            std::uint32_t unknown1;
+            std::uint32_t unknown2;
+            std::uint32_t unknown3;
+            std::uint32_t unknown4;
+            std::uint32_t unknown5;
+            std::uint32_t unknown6;
+        } unknown1s[unknown1Count];
+    } unknown13s[unknown13Count];
+    std::uint32_t unknown12Count;
+    struct Unknown12
+    {
+        std::uint16_t u0;
+        std::uint32_t u1;
+    } unknown12s[unknown12Count];
+};
+```
+
+```cpp
+//------------------------------------------------
+//--- 010 Editor v11.0.1 Binary Template
+//------------------------------------------------
+
+struct Mesh_Z_Alt
+{
+    uint32 vecCount;
+    float vecs[vecCount * 3];
+    uint32 unknown0Count;
+    struct Unknown0
+    {
+        uint32 unknown0;
+        uint32 unknown1;
+        uint32 unknown2;
+        uint32 unknown3;
+    } unknown0s[unknown0Count];
+    uint32 unknown1Count;
+    struct Unknown1
+    {
+        uint32 unknown0;
+        uint32 unknown1;
+    } unknown1s[unknown1Count];
+    uint32 vertexCount;
+    float vertices1[vertexCount * 3];
+    uint32 unknown2Count;
+    struct Unknown2
+    {
+        uint32 unknown0Count;
+        uint16 unknown0s[unknown0Count];
+        uint32 unknown1;
+        uint32 unknown2;
+    } unknown2s[unknown2Count] <optimize=false>;
+    // if (someHeaderValue)
+    // {
+    //     PascalArray<uint32> unknown3s;
+    // }
+    uint32 unknown4Count;
+    struct Unknown4
+    {
+        uint32 unknown0Count;
+        struct Unknown4Unknown0
+        {
+            uint32 unknown0;
+            uint32 unknown1;
+        } unknown0s[unknown0Count];
+    } unknown4s[unknown4Count] <optimize=false>;
+    uint32 materialCRC32Count;
+    uint32 materialCRC32s[materialCRC32Count];
+    uint32 unknown6Count;
+    struct Unknown6
+    {
+        uint32 unknown0;
+        uint32 unknown1;
+        uint32 unknown2;
+        uint32 unknown3;
+        uint32 unknown4;
+        uint32 unknown5;
+        uint32 unknown6;
+        uint32 unknown7;
+    } unknown6s[unknown6Count];
+    uint32 unknown7Count;
+    struct Unknown7
+    {
+        uint16 unknown0;
+        uint16 unknown1;
+        uint16 unknown2;
+        uint16 unknown3;
+    } unknown7s[unknown7Count];
+    uint32 unknown8Count;
+    struct Unknown8
+    {
+        uint32 unknown0;
+        uint32 unknown1;
+        uint32 unknown2;
+        uint32 unknown3;
+        uint32 unknown4;
+        uint32 unknown5;
+        uint32 unknown6;
+        uint32 unknown7;
+    } unknown8s[unknown8Count];
+    uint32 subMeshCount;
+    struct SubMesh
+    {
+        uint32 vertexCount;
+        uint32 vertexSize;
+        uint32 vertexGroupCRC32;
+        byte data[vertexCount * vertexSize];
+    } subMeshes[subMeshCount] <optimize=false>;
+    uint32 indicesCount;
+    struct Indices
+    {
+        uint32 indexCount;
+        uint32 vertexGroupCRC32;
+        uint16 data[indexCount];
+    } indices[indicesCount] <optimize=false>;
+    uint32 unknown11Count;
+    struct Unknown11
+    {
+        uint32 unknown0;
+        uint32 unknown1;
+        uint32 unknown2;
+        uint32 unknown3;
+        uint32 unknown4;
+        uint32 unknown5;
+        uint32 unknown6;
+        uint32 unknown7;
+        uint32 unknown8;
+        uint32 unknown9;
+        uint32 unknown10;
+        uint32 unknown11;
+        uint32 unknown12;
+        uint32 unknown13;
+        uint32 unknown14;
+    } unknown11s[unknown11Count];
+    uint32 unknown13Count;
+    struct Unknown13
+    {
+        uint32 unknown0s[12];
+        uint32 unknown1Count;
+        struct Unknown13Unknown1
+        {
+            uint32 unknown0;
+            uint32 unknown1;
+            uint32 unknown2;
+            uint32 unknown3;
+            uint32 unknown4;
+            uint32 unknown5;
+            uint32 unknown6;
+        } unknown1s[unknown1Count];
+    } unknown13s[unknown13Count] <optimize=false>;
+    uint32 unknown12Count;
+    struct Unknown12
+    {
+        uint16 u0;
+        uint32 u1;
+    } unknown12s[unknown12Count];
+} mesh;
+```
+
 ```cpp
 struct MeshData_Z : ResourceObject_Z
 {
