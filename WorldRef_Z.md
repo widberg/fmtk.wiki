@@ -26,6 +26,9 @@ struct WorldRef_Z : Object_Z
     } unknown7s[unknown7Count];
     PascalArray<std::uint8_t> unknown8s;
     PascalArray<std::uint32_t> unknown9s;
+    std::uint32_t zero;
+        // Always 0
+        // Never read by the game
 };
 ```
 
@@ -64,5 +67,6 @@ struct WorldRef_Z
     byte unknown8s[unknown8Count];
     uint32 unknown9Count;
     uint32 unknown9s[unknown9Count];
+    uint32 zero;
 } worldref;
 ```
