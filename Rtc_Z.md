@@ -6,7 +6,7 @@ struct Rtc_Z : ResourceObject_Z
     struct Unknown1
     {
         std::uint32_t unknownNodeCRC32;
-        std::uint16_t unknown1;
+        std::uint16_t unknown2flag;
         std::uint32_t unknown2Count;
         struct Unknown2
         {
