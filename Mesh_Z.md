@@ -54,10 +54,11 @@ struct Mesh_Z : Points_Z
         std::uint32_t unknown1;
         std::uint32_t unknown2;
     } unknown2s[unknown2Count];
-    if (someHeaderValue)
-    {
-        PascalArray<std::uint32_t> unknown3s;
-    }
+    // if (objectHeader.unknown1 & 2 != 0)
+    // {
+    //     PascalArray<std::uint32_t> unknown3s;
+    // }
+        // This condition is never true
     std::uint32_t unknown4Count;
     struct Unknown4
     {
@@ -226,10 +227,6 @@ struct Mesh_Z
         uint32 unknown1;
         uint32 unknown2;
     } unknown2s[unknown2Count] <optimize=false>;
-    // if (someHeaderValue)
-    // {
-    //     PascalArray<uint32> unknown3s;
-    // }
     uint32 unknown4Count;
     struct Unknown4
     {
