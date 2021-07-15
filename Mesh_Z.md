@@ -3,16 +3,28 @@
 ```cpp
 struct Mesh_Z_Header : Object_Z
 {
-    std::uint32_t nameCRC32;
-    std::uint32_t meshDataCRC32;
-    float floats[21];
-    std::uint32_t u0;
-    std::uint16_t u1;
-    std::uint16_t u2;
-    float u3;
-    std::uint32_t u4;
-    // ...
-    
+    Object_Z objectHeader;
+    PascalArray<crc32_t> crc32s;
+    std::uint32_t unknown0;
+    std::uint32_t unknown1;
+    std::uint32_t unknown2;
+    std::uint32_t unknown3Count;
+    struct Unknown3
+    {
+        std::uint32_t unknown0;
+        std::uint32_t unknown1;
+        std::uint32_t unknown2;
+        std::uint32_t unknown3;
+        std::uint32_t unknown4;
+        std::uint32_t unknown5;
+    } unknown3s[unknown3Count];
+    std::uint32_t unknown4Count;
+    struct Unknown4
+    {
+        std::uint8_t unknown0s[64];
+        std::uint32_t unknown1;
+        std::uint32_t unknown2;
+    } unknown4s[unknown4Count];
 };
 ```
 
