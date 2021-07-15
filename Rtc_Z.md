@@ -11,7 +11,7 @@ struct Rtc_Z : ResourceObject_Z
         struct Unknown2
         {
             std::uint32_t unknown0;
-            std::uint32_tunknown1;
+            std::uint32_t unknown1;
             std::uint32_t unknown2;
         } unknown2s[unknown2Count];
         std::uint16_t unknown3flag;
