@@ -1,7 +1,8 @@
 ```cpp
 struct Rtc_Z : ResourceObject_Z
 {
-    float unknown0;
+    float duration;
+        // duration of the cinematic?
     std::uint32_t unknown1Count;
     struct Unknown1
     {
