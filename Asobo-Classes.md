@@ -155,7 +155,7 @@ struct Object_Z // > 98
 | [Skin_Z](https://github.com/widberg/fmtk/wiki/Skin_Z) | ✅ |  | ✅ |
 | [Sound_Z](https://github.com/widberg/fmtk/wiki/Sound_Z) | ✅ | ✅ | ✅ |
 | [Spline_Z](https://github.com/widberg/fmtk/wiki/Spline_Z) | ✅ | ✅ | ✅ |
-| [SplineGraph_Z](https://github.com/widberg/fmtk/wiki/SplineGraph_Z) | ✅ |  | ✅ |
+| [SplineGraph_Z](https://github.com/widberg/fmtk/wiki/SplineGraph_Z) | ✅ | ✅ | ✅ |
 | [Surface_Z](https://github.com/widberg/fmtk/wiki/Surface_Z) | ✅ |  | ✅ |
 | [SurfaceDatas_Z](https://github.com/widberg/fmtk/wiki/Surface_Z) | ✅ | ✅ | ✅ |
 | [UserDefine_Z](https://github.com/widberg/fmtk/wiki/UserDefine_Z) | ✅ | ✅ | ✅ |
