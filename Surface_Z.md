@@ -30,26 +30,9 @@ struct Surface_Z : Object_Z
         std::uint32_t unknown0;
         std::uint32_t unknown1;
     } unknown7s[unknown7Count];
-    std::uint32_t unknown8Count;
-    struct Unknown8
-    {
-        std::uint32_t unknown0;
-        std::uint32_t unknown1;
-        std::uint32_t unknown2;
-    } unknown8s[unknown8Count];
-    std::uint32_t unknown9Count;
-    struct Unknown9
-    {
-        std::uint32_t unknown0;
-        std::uint32_t unknown1;
-        std::uint32_t unknown2;
-    } unknown9s[unknown9Count];
-    std::uint32_t unknown10Count;
-    struct Unknown10
-    {
-        std::uint32_t unknown0;
-        std::uint32_t unknown1;
-    } unknown10s[unknown10Count];
+    PascalArray<Vec3f> vertex8s;
+    PascalArray<Vec3f> vertex9s;
+    PascalArray<Vec2f> vertex10s;
     std::uint32_t unknown11Count;
     struct Unknown11
     {
