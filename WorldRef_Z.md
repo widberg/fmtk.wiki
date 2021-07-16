@@ -14,12 +14,14 @@ struct WorldRef_Z : Object_Z
     // end thiscalls
     Vec3f pointA;
     Vec3f pointB;
-    std::uint32_t unknown7Count;
-    struct Unknown7
+    std::uint32_t uuidPairCount;
+    struct UUIDPair
     {
-        std::uint32_t unknown0;
-        std::uint32_t unknown1;
-    } unknown7s[unknown7Count];
+        std::uint32_t uuid0;
+            // some number that looks like a crc32 but isnt
+            // these valeus are generally close to each other
+        std::uint32_t uuid1;
+    } uuidPairs[uuidPairCount];
     PascalStringNULL initScript;
         // comma separated list of TSC commands
         // EX: "OpenBF WORLD\USA1_REGION_HUB_SALTLAKE_37923066;LoadWorldRef DB:>LEVELS>HUBS>QUARTIER_1>3DNODEGEOMETRY>HUB_SALTLAKE.TWORLDREF;CloseBF"
