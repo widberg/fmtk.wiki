@@ -13,3 +13,7 @@ Each project has a `README.md` file with usage instructions and links to further
 ## I want to mod `X` Asobo game.
 
 Read the [Asobo Modding Resources](https://github.com/widberg/fmtk/wiki/Asobo-Modding-Resources) entry.
+
+## Why does every repository in the FMTK family use a different language/toolchain?
+
+This endeavor started as, and continues as, a learning exercise for me. If I stuck with what I'm best at, C++, then progress probably would have been faster but I would not have learned nearly as much as I have. There is also an element of, "right tool for the job." There's no denying that using Rust with `nom`+`nom-derive` has accelerated the development of the `dpc` tool immensely.
