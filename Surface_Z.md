@@ -20,9 +20,16 @@ struct Surface_Z : Object_Z
     {
         struct Unknown5
         {
-            std::uint32_t data[43];
+            std::uint32_t unknown0;
+            std::uint16_t unknown1;
+            std::uint16_t unknown2;
+            std::uint32_t unknown3;
+            std::uint32_t unknown4;
+            std::uint32_t data[11];
+            Mat4f mat;
+            std::uint32_t data[11];
         } unknown5;
-        std::uint32_t unknown6;
+        std::uint32_t materialAnimCRC32;
     } unknown4s[unknown4Count];
     std::uint32_t unknown7Count;
     struct Unknown7
