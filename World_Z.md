@@ -4,17 +4,18 @@
 struct World_Z : ResourceObject_Z
 {
     // thiscall 007AAD40
-    std::uint32_t unknown11;
-    std::uint32_t unknown12;
-    std::uint32_t unknown13;
+    std::uint32_t nodeCRC32;
+    std::uint32_t warpCRC32;
+    std::uint32_t gameObjCRC32;
     std::uint32_t unknown14;
-    std::uint32_t unknown15;
-    std::uint32_t unknown16;
+    std::uint32_t genWorldCRC32;
+    std::uint32_t nodeCRC32;
     PascalArray<std::uint32_t> unknown17s;
     PascalArray<std::uint8_t> unknowns;
     // thiscall 00643740
     Mat4f unknown0;
-    PascalArray<std::uint32_t> unknown1s;
+    PascalArray<std::int32_t> indices;
+        // can be -1
     std::uint32_t unknow2Count;
     struct Unknown2
     {
@@ -35,7 +36,7 @@ struct World_Z : ResourceObject_Z
     PascalArray<std::uint32_t> unknown8s;
     PascalArray<std::uint32_t> unknown9s;
     PascalArray<std::uint32_t> unknown10s;
-    PascalArray<std::uint32_t> unknown11s;
+    PascalArray<std::uint32_t> splineGraphCRC32s;
     PascalArray<std::uint32_t> unknown12s;
     PascalArray<std::uint32_t> unknown13s;
 };
