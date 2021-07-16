@@ -5,11 +5,11 @@ struct World_Z : ResourceObject_Z
 {
     // thiscall 007AAD40
     crc32_t nodeCRC32;
-    crc32_t  warpCRC32;
-    crc32_t  gameObjCRC32;
-    crc32_t  unused14;
-    crc32_t  genWorldCRC32;
-    crc32_t  nodeCRC32;
+    crc32_t warpCRC32;
+    crc32_t gameObjCRC32;
+    crc32_t unused14;
+    crc32_t genWorldCRC32;
+    crc32_t nodeCRC32;
     PascalArray<std::uint32_t> unused17s;
     PascalArray<std::uint8_t> unuseds;
     // thiscall 00643740
