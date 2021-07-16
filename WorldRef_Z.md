@@ -10,7 +10,7 @@ struct WorldRef_Z : Object_Z
     std::uint32_t nodeCRC32;
     PascallArray<std::uint32_t> unused17s;
     PascalArray<std::uint8_t> unuseds;
-    PascalArray<Mat4f> unknown0s;
+    PascalArray<Mat4f> mats;
     // end thiscalls
     Vec3f pointA;
     Vec3f pointB;
