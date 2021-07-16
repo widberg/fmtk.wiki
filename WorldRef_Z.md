@@ -20,7 +20,9 @@ struct WorldRef_Z : Object_Z
         std::uint32_t unknown0;
         std::uint32_t unknown1;
     } unknown7s[unknown7Count];
-    PascalStringNULL name;
+    PascalStringNULL initScript;
+        // comma separated list of TSC commands
+        // EX: "OpenBF WORLD\USA1_REGION_HUB_SALTLAKE_37923066;LoadWorldRef DB:>LEVELS>HUBS>QUARTIER_1>3DNODEGEOMETRY>HUB_SALTLAKE.TWORLDREF;CloseBF"
     PascalArray<crc32_t> nodeCRC32s;
     std::uint32_t zero;
         // Always 0
