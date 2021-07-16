@@ -1,19 +1,19 @@
 ```cpp
 struct GenWorld_Z : Object_Z
 {
-    std::uint32_t unknown0;
-    std::uint32_t unknown1;
-    std::uint32_t unknown2;
+    std::uint32_t nodeCRC32;
+    std::uint32_t userDefineCRC32;
+    std::uint32_t gwRoadCRC32;
     PascalArray<std::uint32_t> unknown3s;
     PascalArray<std::uint32_t> unknown4s;
     PascalArray<std::uint32_t> unknown5s;
     std::uint32_t unknown6;
-    std::uint32_t unknown7Count;
-    struct Unknown7
+    std::uint32_t categoryCount;
+    struct Category
     {
-        PascalArray<std::uint8_t> unknown0s;
-        PascalArray<PascalArray<std::uint32_t>> unknown1s;
-    } unknown7s[unknown7Count];
+        PascalArray<std::uint8_t> name;
+        PascalArray<PascalArray<std::uint32_t>> nodeCRC32Arrays;
+    } categories[unknown7Count];
     std::uint32_t unknown8Count;
     struct Unknown8
     {
@@ -42,12 +42,15 @@ struct GenWorld_Z : Object_Z
         std::uint32_t unknown0;
         std::uint32_t unknown1;
     } unknown12s[unknown12Count];
-    std::uint32_t unknown13Count;
-    struct Unknown13
+    std::uint32_t regionCount;
+    struct Region
     {
-        std::uint8_t unknown0s[32];
-        PascalArray<std::uint32_t> unknown1;
-    } unknown13s[unknown13Count];
+        std::uint8_t nameBuffer[32];
+            // 32 byte char array containing a null terminated string
+            // nameBuffer[31] is always 0xFF
+        PascalArray<std::uint32_t> indices;
+            // Indices into some array
+    } regions[unknown13Count];
 };
 ```
 
@@ -58,9 +61,9 @@ struct GenWorld_Z : Object_Z
 
 struct GenWorld_Z
 {
-    uint32 unknown0;
-    uint32 unknown1;
-    uint32 unknown2;
+    uint32 nodeCRC32;
+    uint32 userDefineCRC32;
+    uint32 gwRoadCRC32;
     uint32 unknown3Count;
     uint32 unknown3s[unknown3Count];
     uint32 unknown4Count;
@@ -68,18 +71,18 @@ struct GenWorld_Z
     uint32 unknown5Count;
     uint32 unknown5s[unknown5Count];
     uint32 unknown6;
-    uint32 unknown7Count;
-    struct Unknown7
+    uint32 categoryCount;
+    struct Category
     {
-        uint32 unknown10Count;
-        byte unknown0s[unknown10Count];
-        uint32 unknown1Count;
-        struct Unknown1
+        uint32 nameSize;
+        byte name[nameSize];
+        uint32 nodeArrayCount;
+        struct NodeArray
         {
-            uint32 unknown3Count;
-            uint32 unknown3s[unknown3Count];
-        } unknown1s[unknown1Count];
-    } unknown7s[unknown7Count] <optimize=false>;
+            uint32 nodeCount;
+            uint32 nodes[nodeCount];
+        } nodeCRC32Arrays[nodeArrayCount];
+    } categories[categoryCount] <optimize=false>;
     uint32 unknown8Count;
     struct Unknown8
     {
@@ -109,12 +112,12 @@ struct GenWorld_Z
         uint32 unknown0;
         uint32 unknown1;
     } unknown12s[unknown12Count];
-    uint32 unknown13Count;
-    struct Unknown13
+    uint32 regionCount;
+    struct Region
     {
-        byte unknown0s[32];
-        uint32 unknown1Count;
-        uint32 unknown1s[unknown1Count];
-    } unknown13s[unknown13Count] <optimize=false>;
+        byte nameBuffer[32];
+        uint32 indexCount;
+        uint32 indices[indexCount];
+    } regions[regionCount] <optimize=false>;
 } genworld;
 ```
