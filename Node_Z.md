@@ -7,8 +7,8 @@ struct Node_Z : ResourceObject_Z
     crc32_t someNodeCRC320;
     crc32_t someNodeCRC321;
     crc32_t someNodeCRC322;
-    crc32_t someCRC320;
-    crc32_t someCRC321;
+    crc32_t lodCRC32;
+    crc32_t lodDataCRC32;
     std::uint32_t unknown6;
     std::uint32_t unknown7;
     std::uint32_t unknown8;
