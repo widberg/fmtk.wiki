@@ -43,8 +43,8 @@ struct GenWorld_Z : Object_Z
         std::uint8_t nameBuffer[32];
             // 32 byte char array containing a null terminated string
             // nameBuffer[31] is always 0xFF
-        PascalArray<std::uint32_t> indices;
-            // Indices into some array
+        PascalArray<std::uint32_t> coordsLineSegmentsIndices;
+            // Indices into the coordsLineSegments array
     } regions[unknown13Count];
 };
 ```
