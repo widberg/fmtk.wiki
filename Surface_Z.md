@@ -65,6 +65,88 @@ struct Surface_Z : Object_Z
 ```
 
 ```cpp
+//------------------------------------------------
+//--- 010 Editor v11.0.1 Binary Template
+//------------------------------------------------
+
+struct Surface_Z
+{
+    uint32 vertexCount;
+    float vertices[vertexCount * 3];
+    uint32 quatCount;
+    float quats[quatCount * 4];
+    uint32 unknown2Count;
+    struct Unknown2
+    {
+        byte data[32];
+    } unknown2s[unknown2Count];
+    uint32 unknown3Count;
+    struct Unknown3
+    {
+        byte data[32];
+    } unknown3s[unknown3Count];
+    uint32 unknown4Count;
+    struct Unknown4
+    {
+        struct Unknown4Unknown5
+        {
+            uint32 data[43];
+        } unknown5;
+        uint32 unknown6;
+    } unknown4s[unknown4Count];
+    uint32 unknown7Count;
+    struct Unknown7
+    {
+        uint32 unknown0;
+        uint32 unknown1;
+    } unknown7s[unknown7Count];
+    uint32 unknown8Count;
+    struct Unknown8
+    {
+        uint32 unknown0;
+        uint32 unknown1;
+        uint32 unknown2;
+    } unknown8s[unknown8Count];
+    uint32 unknown9Count;
+    struct Unknown9
+    {
+        uint32 unknown0;
+        uint32 unknown1;
+        uint32 unknown2;
+    } unknown9s[unknown9Count];
+    uint32 unknown10Count;
+    struct Unknown10
+    {
+        uint32 unknown0;
+        uint32 unknown1;
+    } unknown10s[unknown10Count];
+    uint32 unknown11Count;
+    struct Unknown11
+    {
+        uint16 unknown0;
+    } unknown11s[unknown11Count];
+    uint32 unknown12Count;
+    struct Unknown12
+    {
+        byte data[32];
+    } unknown12s[unknown12Count];
+    byte opt;
+    if (opt)
+    {
+        uint32 unknown13Count;
+        uint32 unknown13s[unknown13Count];
+        uint32 unknown14Count;
+        uint16 unknown14s[unknown14Count];
+        struct Unknown15
+        {
+            uint32 data[52];
+        } unknown15;
+        uint32 unknown16Count;
+    }
+} surface;
+```
+
+```cpp
 struct SurfaceDatas_Z : ResourceObject_Z
 {
     std::uint32_t one;
