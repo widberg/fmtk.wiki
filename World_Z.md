@@ -4,41 +4,49 @@
 struct World_Z : ResourceObject_Z
 {
     // thiscall 007AAD40
-    std::uint32_t nodeCRC32;
-    std::uint32_t warpCRC32;
-    std::uint32_t gameObjCRC32;
-    std::uint32_t unknown14;
-    std::uint32_t genWorldCRC32;
-    std::uint32_t nodeCRC32;
-    PascalArray<std::uint32_t> unknown17s;
-    PascalArray<std::uint8_t> unknowns;
+    crc32_t nodeCRC32;
+    crc32_t  warpCRC32;
+    crc32_t  gameObjCRC32;
+    crc32_t  unused14;
+    crc32_t  genWorldCRC32;
+    crc32_t  nodeCRC32;
+    PascalArray<std::uint32_t> unused17s;
+    PascalArray<std::uint8_t> unuseds;
     // thiscall 00643740
     Mat4f unknown0;
-    PascalArray<std::int32_t> indices;
+    PascalArray<std::int32_t> indices0;
         // can be -1
     std::uint32_t unknow2Count;
     struct Unknown2
     {
-        std::uint32_t unknown0;
-        std::uint32_t unknown1;
-        std::uint32_t unknown2;
-        std::uint32_t unknown3;
+        std::uint32_t placeholder0;
+            // 0xFFFFFFFF
+        std::uint32_t placeholder1;
+            // 0xFFFFFFFF
+        std::uint32_t index;
+            // starting at 1
+        std::uint32_t placeholder2;
+            // 0xFFFFFFFF
         std::uint32_t unknown4;
-        std::uint32_t unknown5;
+            // UUID?
+            // Increments by 1
+            // Starts at a very large number
+        std::uint32_t zero;
     } unknown2s[unknow2Count];
     // thiscall 00643740
     Mat4f unknown3s;
-    PascalArray<std::uint32_t> unknown4s;
+    PascalArray<std::int32_t> indices1;;
+        // can be -1
     PascalArray<Unknown2> unknown5s;
     // end thiscalls
-    PascalArray<std::uint32_t> unknown6s;
-    PascalArray<std::uint32_t> unknown7s;
-    PascalArray<std::uint32_t> unknown8s;
-    PascalArray<std::uint32_t> unknown9s;
-    PascalArray<std::uint32_t> unknown10s;
-    PascalArray<std::uint32_t> splineGraphCRC32s;
-    PascalArray<std::uint32_t> unknown12s;
-    PascalArray<std::uint32_t> unknown13s;
+    PascalArray<crc32_t> unused6s;
+    PascalArray<crc32_t> unused7s;
+    PascalArray<crc32_t> unused8s;
+    PascalArray<crc32_t> unused9s;
+    PascalArray<crc32_t> unused10s;
+    PascalArray<crc32_t> splineGraphCRC32s;
+    PascalArray<crc32_t> unused12s;
+    PascalArray<crc32_t> materialAnimCRC32;
 };
 ```
 
