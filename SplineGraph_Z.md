@@ -39,3 +39,44 @@ struct SplineGraph_Z : Object_Z
         // filled with 0s
 };
 ```
+
+```cpp
+//------------------------------------------------
+//--- 010 Editor v11.0.1 Binary Template
+//------------------------------------------------
+
+struct SplineGraph_Z
+{
+    uint32 unknown0Count;
+    float unknown0s[unknown0Count * 3];
+    uint32 unknown1Count;
+    struct Unknown1
+    {
+        struct Unknown
+        {
+            uint16 unknown0;
+            uint16 unknown1;
+            uint16 unknown2;
+            uint16 unknown3;
+            uint16 unknown4;
+            uint16 unknown5;
+            float data[12];
+        } unknowns[4];
+    } unknown1s[unknown1Count];
+    float unknown2;
+    float unknown3;
+    float unknown4;
+    float unknown5;
+    float unknown6;
+    uint32 unknown7Count;
+    uint32 unknown7s[unknown7Count];
+    uint32 unknown8Count;
+    struct Unknown8
+    {
+        uint32 unknownCount;
+        byte unknown[unknownCount];
+    } unknown8s[unknown8Count];
+    uint32 unknown9Count;
+    Unknown8 unknown9s[unknown9Count];
+} splinegraph;
+```
