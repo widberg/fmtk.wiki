@@ -8,6 +8,7 @@ struct GenWorld_Z : Object_Z
     PascalArray<std::uint32_t> bitmapCRC32s;
     PascalArray<std::uint32_t> materialCRC32s;
     std::uint32_t unknown6;
+        // always 41
     std::uint32_t categoryCount;
     struct Category
     {
@@ -17,8 +18,15 @@ struct GenWorld_Z : Object_Z
     std::uint32_t unknown8Count;
     struct Unknown8
     {
-        std::uint32_t unknown0;
-        std::uint8_t data[127];
+        std::uint32_t zero;
+            // always zero?
+        Mat4f mat;
+        Quat quat;
+        Vec3f vec;
+        std::int32_t unknown0;
+        std::int8_t unknown1;
+        std::int32_t unknown2;
+        std::int16_t unknown3;
     } unknown8s[unknown8Count];
     PascalArray<Mat4f> mats;
     std::uint32_t unused10Count;
