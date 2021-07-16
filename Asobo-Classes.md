@@ -145,7 +145,7 @@ struct Object_Z // > 98
 | [Mesh_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | ✅ |  | ✅ |
 | [MeshData_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | ✅ | ✅ | ✅ |
 | [Node_Z](https://github.com/widberg/fmtk/wiki/Node_Z) | ✅ |  | ✅ |
-| [Omni_Z](https://github.com/widberg/fmtk/wiki/Omni_Z) | ✅ |  | ✅ |
+| [Omni_Z](https://github.com/widberg/fmtk/wiki/Omni_Z) | ✅ | ✅ | ✅ |
 | [Particles_Z](https://github.com/widberg/fmtk/wiki/Particles_Z) | ✅ |  | ✅ |
 | [ParticlesData_Z](https://github.com/widberg/fmtk/wiki/Particles_Z) | ✅ | ✅ | ✅ |
 | [RotShape_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | ✅ | ✅ | ✅ |
