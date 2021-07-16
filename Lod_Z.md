@@ -108,8 +108,8 @@ struct LodData_Z : ResourceObject_Z
     std::uint8_t unknownByte1;
     std::uint8_t zeroByte0;
     std::uint8_t zeroByte0;
-    std::uint32_t crc32Count;
-    std::uint32_t crc32s[crc32Count];
+    std::uint32_t meshDataCRC32Count;
+    std::uint32_t meshDataCRC32s[meshDataCRC32Count];
     std::uint32_t zero0;
     std::uint8_t hasMore;
     if (hasMore)
