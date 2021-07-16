@@ -31,12 +31,12 @@ struct GenWorld_Z : Object_Z
         std::uint32_t unused4;
     } unused10s[unused10Count];
     PascalArray<Vec2f> coords;
-    std::uint32_t unknown12Count;
-    struct Unknown12
+    std::uint32_t coordsLineSegmentCount;
+    struct CoordsLineSegment
     {
-        std::uint32_t unknown0;
-        std::uint32_t unknown1;
-    } unknown12s[unknown12Count];
+        std::uint32_t coordsIndexA;
+        std::uint32_t coordsIndexB;
+    } coordsLineSegments[coordsLineSegmentCount];
     std::uint32_t regionCount;
     struct Region
     {
