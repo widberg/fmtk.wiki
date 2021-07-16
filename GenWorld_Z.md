@@ -21,15 +21,15 @@ struct GenWorld_Z : Object_Z
         std::uint8_t data[127];
     } unknown8s[unknown8Count];
     PascalArray<Mat4f> mats;
-    std::uint32_t unknown10Count;
-    struct Unknown10
+    std::uint32_t unused10Count;
+    struct Unused10
     {
-        std::uint32_t unknown0;
-        std::uint32_t unknown1s[8];
-        std::uint32_t unknown2;
-        std::uint32_t unknown3;
-        std::uint32_t unknown4;
-    } unknown10s[unknown10Count];
+        std::uint32_t unused0;
+        std::uint32_t unused1s[8];
+        std::uint32_t unused2;
+        std::uint32_t unused3;
+        std::uint32_t unused4;
+    } unused10s[unused10Count];
     PascalArray<Vec2f> coords;
     std::uint32_t unknown12Count;
     struct Unknown12
