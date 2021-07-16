@@ -2,30 +2,26 @@
 struct WorldRef_Z : Object_Z
 {
     // thiscall 7AAD40
-    std::uint32_t unknown11;
-    std::uint32_t unknown12;
-    std::uint32_t unknown13;
-    std::uint32_t unknown14;
-    std::uint32_t unknown15;
-    std::uint32_t unknown16;
-    PascallArray<std::uint32_t> unknown17s;
-    PascalArray<std::uint8_t> unknowns;
+    std::uint32_t nodeCRC32;
+    std::uint32_t warpCRC32;
+    std::uint32_t gameObjCRC32;
+    std::uint32_t unused14;
+    std::uint32_t genWorldCRC32;
+    std::uint32_t nodeCRC32;
+    PascallArray<std::uint32_t> unused17s;
+    PascalArray<std::uint8_t> unuseds;
     PascalArray<Mat4f> unknown0s;
     // end thiscalls
-    std::uint32_t unknown1;
-    std::uint32_t unknown2;
-    std::uint32_t unknown3;
-    std::uint32_t unknown4;
-    std::uint32_t unknown5;
-    std::uint32_t unknown6;
+    Vec3f pointA;
+    Vec3f pointB;
     std::uint32_t unknown7Count;
     struct Unknown7
     {
         std::uint32_t unknown0;
         std::uint32_t unknown1;
     } unknown7s[unknown7Count];
-    PascalArray<std::uint8_t> unknown8s;
-    PascalArray<std::uint32_t> unknown9s;
+    PascalStringNULL name;
+    PascalArray<crc32_t> nodeCRC32s;
     std::uint32_t zero;
         // Always 0
         // Never read by the game
