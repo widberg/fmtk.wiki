@@ -4,9 +4,9 @@ struct GenWorld_Z : Object_Z
     std::uint32_t nodeCRC32;
     std::uint32_t userDefineCRC32;
     std::uint32_t gwRoadCRC32;
-    PascalArray<std::uint32_t> unknown3s;
-    PascalArray<std::uint32_t> unknown4s;
-    PascalArray<std::uint32_t> unknown5s;
+    PascalArray<std::uint32_t> binaryCRC32s;
+    PascalArray<std::uint32_t> bitmapCRC32s;
+    PascalArray<std::uint32_t> materialCRC32s;
     std::uint32_t unknown6;
     std::uint32_t categoryCount;
     struct Category
@@ -64,12 +64,12 @@ struct GenWorld_Z
     uint32 nodeCRC32;
     uint32 userDefineCRC32;
     uint32 gwRoadCRC32;
-    uint32 unknown3Count;
-    uint32 unknown3s[unknown3Count];
-    uint32 unknown4Count;
-    uint32 unknown4s[unknown4Count];
-    uint32 unknown5Count;
-    uint32 unknown5s[unknown5Count];
+    uint32 binaryCRC32Count;
+    uint32 binaryCRC32[binaryCRC32Count];
+    uint32 bitmapCRC32Count;
+    uint32 bitmapCRC32s[bitmapCRC32Count];
+    uint32 bitmapCRC32Count;
+    uint32 bitmapCRC32s[bitmapCRC32Count];
     uint32 unknown6;
     uint32 categoryCount;
     struct Category
