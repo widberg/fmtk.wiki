@@ -125,7 +125,7 @@ struct Object_Z // > 98
 
 # Classes
 
-| Class Name | Structure | Complete | dpc fmt |
+| Class Name | Structure | Static Complete | dpc fmt |
 |------------|-----------|----------|---------|
 | [Animation_Z](https://github.com/widberg/fmtk/wiki/Animation_Z) | ✅ |  | ✅ |
 | [Binary_Z](https://github.com/widberg/fmtk/wiki/Binary_Z) | ✅ | ✅ | ✅ |
@@ -144,7 +144,7 @@ struct Object_Z // > 98
 | [MaterialObj_Z](https://github.com/widberg/fmtk/wiki/MaterialObj_Z) | ✅ | ✅ | ✅ |
 | [Mesh_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | ✅ |  | ✅ |
 | [MeshData_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | ✅ | ✅ | ✅ |
-| [Node_Z](https://github.com/widberg/fmtk/wiki/Node_Z) | ✅ |  | ✅ |
+| [Node_Z](https://github.com/widberg/fmtk/wiki/Node_Z) | ✅ | ✅ | ✅ |
 | [Omni_Z](https://github.com/widberg/fmtk/wiki/Omni_Z) | ✅ | ✅ | ✅ |
 | [Particles_Z](https://github.com/widberg/fmtk/wiki/Particles_Z) | ✅ |  | ✅ |
 | [ParticlesData_Z](https://github.com/widberg/fmtk/wiki/Particles_Z) | ✅ | ✅ | ✅ |
