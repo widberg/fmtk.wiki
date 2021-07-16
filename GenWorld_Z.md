@@ -30,12 +30,7 @@ struct GenWorld_Z : Object_Z
         std::uint32_t unknown3;
         std::uint32_t unknown4;
     } unknown10s[unknown10Count];
-    std::uint32_t unknown11Count;
-    struct Unknown11
-    {
-        std::uint32_t unknown0;
-        std::uint32_t unknown1;
-    } unknown11s[unknown11Count];
+    PascalArray<Vec2f> coords;
     std::uint32_t unknown12Count;
     struct Unknown12
     {
@@ -100,12 +95,12 @@ struct GenWorld_Z
         uint32 unknown3;
         uint32 unknown4;
     } unknown10s[unknown10Count];
-    uint32 unknown11Count;
-    struct Unknown11
+    uint32 coordCount;
+    struct Coord
     {
-        uint32 unknown0;
-        uint32 unknown1;
-    } unknown11s[unknown11Count];
+        float unknown0;
+        float unknown1;
+    } coords[coordCount];
     uint32 unknown12Count;
     struct Unknown12
     {
