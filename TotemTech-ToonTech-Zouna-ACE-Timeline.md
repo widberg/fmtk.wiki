@@ -1,13 +1,11 @@
-For the time being this page is for my notes only and will not be linked from any other pages.
-
 ## 2001
 
-* Jimmy Neutron Boy Genius - BigSky - ToonTech
+* Jimmy Neutron Boy Genius - BigSky - TotemTech
   - [Chum World](https://github.com/Jellonator/chum-world)
 
 ## 2002
 
-* SpongeBob SquarePants: Revenge of the Flying Dutchman - BigSky - ToonTech
+* SpongeBob SquarePants: Revenge of the Flying Dutchman - BigSky - TotemTech/ToonTech
   - [Chum World](https://github.com/Jellonator/chum-world)
 
 ## 2003
