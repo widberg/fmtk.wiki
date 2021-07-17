@@ -33,6 +33,10 @@ For the time being this page is for my notes only and will not be linked from an
 * Ratatouille - Asobo - ACE
   - [QuickBMS](https://aluigi.altervista.org/quickbms.htm#others) - Asobo Ratatouille
   - GameCube version has debug symbols
+    - [gcit](http://www.wiibackupmanager.co.uk/gcit.html)
+    - [Ghidra](https://ghidra-sre.org/)
+    - [Ghidra GameCube Loader](https://github.com/Cuyler36/Ghidra-GameCube-Loader)
+    - [ghidra-gekko-broadway-lang](https://github.com/aldelaro5/ghidra-gekko-broadway-lang)
 
 ## 2008
 
