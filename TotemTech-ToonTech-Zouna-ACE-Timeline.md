@@ -26,15 +26,18 @@ For the time being this page is for my notes only and will not be linked from an
 ## 2006
 
 * Garfield: A Tail of Two Kitties (Garfield 2) - Asobo - ACE
+  - PC version has names and layouts
 
 ## 2007
 
 * Ratatouille - Asobo - ACE
   - [QuickBMS](https://aluigi.altervista.org/quickbms.htm#others) - Asobo Ratatouille
+  - GameCube version has debug symbols
 
 ## 2008
 
 * WALL-E - Asobo - ACE
+  - PSP version has names and layouts
 
 ## 2009
 
@@ -54,6 +57,7 @@ For the time being this page is for my notes only and will not be linked from an
 ## 2014
 
 * Monopoly Plus - Asobo - ACE
+  - PC version has names and layouts
 
 ## 2019
 
