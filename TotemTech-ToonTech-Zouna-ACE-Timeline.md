@@ -39,6 +39,7 @@
 ## 2008
 
 * WALL-E - Asobo - ACE
+  - Mac version has debug symbols
   - PSP version has names and layouts
 
 ## 2009
