@@ -51,12 +51,6 @@ void lzss_fuel_decompress(const std::uint8_t* compressed_buffer_ptr, std::uint32
 ```
 
 ```cpp
-#include <cstdint>
-#include <algorithm>
-#include <intrin.h>
-#include <stdio.h>
-#include <stdlib.h>
-
 struct packet
 {
   int match_length;
