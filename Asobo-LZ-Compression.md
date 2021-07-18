@@ -114,40 +114,27 @@ std::uint32_t Pack_Z::EncodePacket(const std::uint8_t *uncompressed_buffer_ptr, 
     }
     else
     {
-      const std::uint8_t *v17;
+      const std::uint8_t *ptr;
 
       std::uint32_t match_length = 2;
       while (1)
       {
-        const std::uint8_t *v10 = v6->ptr;
         if (v15 > v6->ptr)
           break;
-        if (uncompressed_buffer_ptr[2] == v10[2])
+        if (uncompressed_buffer_ptr[2] == v6->ptr[2])
         {
-          std::uint32_t v8;
           std::uint32_t j;
-          for (j = 3;; ++j)
+          for (j = 3; v6->ptr[j] == uncompressed_buffer_ptr[j] && v4 != j; ++j);
+          if (match_length < j)
           {
-            if (v10[j] != uncompressed_buffer_ptr[j])
-            {
-              v8 = j;
-              goto LABEL_15;
-            }
             if (v4 == j)
-              break;
-          }
-          v8 = v4;
-        LABEL_15:
-          if (match_length < v8)
-          {
-            if (v4 == v8)
             {
-              v17 = v6->ptr;
+              ptr = v6->ptr;
               match_length = v4;
               goto LABEL_23;
             }
             match_length = j;
-            v17 = v6->ptr;
+            ptr = v6->ptr;
           }
         }
         v6 = v6->prev;
@@ -158,7 +145,7 @@ std::uint32_t Pack_Z::EncodePacket(const std::uint8_t *uncompressed_buffer_ptr, 
       total_length += match_length;
       pPacket->total_length = total_length;
       pPacket->match_lengths[i] = match_length - 3;
-      pPacket->match_data[i] = uncompressed_buffer_ptr - v17;
+      pPacket->match_data[i] = uncompressed_buffer_ptr - ptr;
       uncompressed_buffer_ptr += match_length;
       match_end = &window_ptr[match_length];
     }
