@@ -56,7 +56,6 @@ struct packet
   int match_length;
   int total_length;
   int match_num;
-  int field_C;
   int match_lengths[50];
   int match_data[50];
 };
@@ -196,10 +195,6 @@ std::uint32_t Pack_Z::EncodeRS(const std::uint8_t *uncompressed_buffer, std::uin
     this->packets[1].match_length = 3;
     this->packets[2].match_length = 4;
     this->packets[3].match_length = 5;
-    this->packets[0].field_C = 0;
-    this->packets[1].field_C = 0;
-    this->packets[2].field_C = 0;
-    this->packets[3].field_C = 0;
     this->match_root.ptr = 0;
     this->match_root.prev = 0;
     this->match_root.next = 0;
@@ -275,7 +270,6 @@ std::uint32_t Pack_Z::EncodeRS(const std::uint8_t *uncompressed_buffer, std::uin
       }
 
       packet *v17 = &this->packets[len];
-      ++v17->field_C;
       std::uint32_t flag = 0;
       for (std::uint32_t i = 0; i < v17->match_num; ++i)
       {
@@ -333,13 +327,6 @@ std::uint32_t Pack_Z::EncodeRS(const std::uint8_t *uncompressed_buffer, std::uin
   this->compressed_size = compressed_buffer_ptr - compressed_buffer;
   *reinterpret_cast<std::uint32_t *>(&compressed_buffer[4]) = this->compressed_size;
   return this->compressed_size;
-}
-```
-
-```cpp
-std::uint32_t lzss_fuel_compress(const std::uint8_t *uncompressed_buffer, std::uint32_t uncompressed_buffer_size, std::uint8_t *compressed_buffer, std::uint32_t compressed_buffer_size)
-{
-    // Coming Soon!
 }
 ```
 
