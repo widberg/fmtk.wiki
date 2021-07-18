@@ -348,46 +348,6 @@ std::uint32_t Pack_Z::EncodeRS(const std::uint8_t *uncompressed_buffer, std::uin
   *reinterpret_cast<std::uint32_t *>(&compressed_buffer[4]) = this->compressed_size;
   return this->compressed_size;
 }
-
-std::uint32_t flen(FILE *f)
-{
-  fseek(f, 0, SEEK_END);
-  std::uint32_t len = ftell(f);
-  fseek(f, 0, SEEK_SET);
-  return len;
-}
-
-int main(int argc, char **argv)
-{
-
-  if (argc < 3)
-    return 2;
-
-  FILE *f = fopen(argv[1], "rb");
-  if (f == 0)
-    return 2;
-  FILE *g = fopen(argv[2], "wb");
-  if (g == 0)
-    return 2;
-
-  std::uint32_t inpsize = flen(f);
-  std::uint8_t *inp = new std::uint8_t[inpsize];
-  if (inp == 0)
-    return 3;
-
-  std::uint32_t outsize = inpsize * 2;
-  std::uint8_t *out = new std::uint8_t[outsize];
-  if (out == 0)
-    return 3;
-
-  inpsize = fread(inp, 1, inpsize, f);
-
-  Pack_Z pack;
-  std::uint32_t compressed_size = pack.EncodeRS(inp, out, inpsize, outsize);
-
-  fwrite(out, 1, compressed_size, g);
-}
-
 ```
 
 ```cpp
