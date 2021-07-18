@@ -2,7 +2,7 @@
 
 FUEL uses a byte-aligned, sliding window Lempel–Ziv–Storer–Szymanski (LZSS) variant with 32 bit control flags.
 
-The same compression method is used in most Asobo games. At this time I can confirm it is used in Ratatouille and WALL-E. The WALL-E (Mac) debug symbols use the `Pack_Z::DecodeRS` and `Pack_Z::EncodeRS` method names for these functions.
+The same compression method is used in most Asobo games. At this time I can confirm it is used in Ratatouille and WALL-E. The WALL-E (Mac) debug symbols use the `UnPack_Z::DecodeRS` and `Pack_Z::EncodeRS` method names for these functions.
 
 ```cpp
 void lzss_fuel_decompress(const std::uint8_t* compressed_buffer_ptr, std::uint32_t compressed_buffer_size, std::uint8_t* decompressed_buffer_ptr, std::uint32_t decompressed_buffer_size, bool is_in_place)
