@@ -70,23 +70,18 @@ struct Match
 struct Pack_Z
 {
 public:
-  std::uint32_t Pack_Z::EncodePacket(const std::uint8_t *uncompressed_buffer_ptr, packet *pPacket);
+  bool Pack_Z::EncodePacket(const std::uint8_t *uncompressed_buffer_ptr, packet *pPacket);
   std::uint32_t Pack_Z::EncodeRS(const std::uint8_t *uncompressed_buffer, std::uint8_t *compressed_buffer, std::uint32_t uncompressed_buffer_size, std::uint32_t compressed_buffer_size);
 
 private:
-  Match *window_buffer;
-  Match *matches;
-  Match match_root;
+  Match window_buffer[0x8000];
+  Match matches[0x10000];
   Match *window_ptr;
-  packet packets[4];
   const std::uint8_t *uncompressed_buffer;
   const std::uint8_t *uncompressed_buffer_end;
-  std::uint8_t *compressed_buffer;
-  std::uint32_t uncompressed_buffer_size;
-  int compressed_size;
 };
 
-std::uint32_t Pack_Z::EncodePacket(const std::uint8_t *uncompressed_buffer_ptr, packet *pPacket)
+bool Pack_Z::EncodePacket(const std::uint8_t *uncompressed_buffer_ptr, packet *pPacket)
 {
   Match *window_ptr = this->window_ptr;
   std::uint32_t v4 = (1 << pPacket->match_length) + 2;
@@ -96,10 +91,7 @@ std::uint32_t Pack_Z::EncodePacket(const std::uint8_t *uncompressed_buffer_ptr, 
   {
     Match *match_end;
 
-    const std::uint8_t *v5 = this->uncompressed_buffer;
-    if (&uncompressed_buffer_ptr[-v20] >= v5)
-      v5 = &uncompressed_buffer_ptr[-v20];
-    const std::uint8_t *v15 = v5;
+    const std::uint8_t *v5 = std::max(this->uncompressed_buffer, &uncompressed_buffer_ptr[-v20]);
     Match *v6 = window_ptr->prev;
     const std::uint8_t *v7 = this->uncompressed_buffer_end;
     if (&uncompressed_buffer_ptr[v4] >= v7)
@@ -119,7 +111,7 @@ std::uint32_t Pack_Z::EncodePacket(const std::uint8_t *uncompressed_buffer_ptr, 
       std::uint32_t match_length = 2;
       while (1)
       {
-        if (v15 > v6->ptr)
+        if (v5 > v6->ptr)
           break;
         if (uncompressed_buffer_ptr[2] == v6->ptr[2])
         {
@@ -155,20 +147,15 @@ std::uint32_t Pack_Z::EncodePacket(const std::uint8_t *uncompressed_buffer_ptr, 
     if (uncompressed_buffer_ptr == this->uncompressed_buffer_end)
     {
       pPacket->match_num = i + 1;
-      return 0;
+      return false;
     }
   }
   pPacket->match_num = 30;
-  return 1;
+  return true;
 }
 
 std::uint32_t Pack_Z::EncodeRS(const std::uint8_t *uncompressed_buffer, std::uint8_t *compressed_buffer, std::uint32_t uncompressed_buffer_size, std::uint32_t compressed_buffer_size)
 {
-  this->compressed_buffer = compressed_buffer;
-  this->uncompressed_buffer_size = uncompressed_buffer_size;
-  this->window_buffer = (Match *)malloc(0x60000u);
-  this->matches = (Match *)malloc(0xC0000u);
-
   *reinterpret_cast<std::uint32_t *>(compressed_buffer) = uncompressed_buffer_size;
   std::uint8_t *compressed_buffer_ptr = compressed_buffer + 8;
 
@@ -178,17 +165,18 @@ std::uint32_t Pack_Z::EncodeRS(const std::uint8_t *uncompressed_buffer, std::uin
   {
     this->uncompressed_buffer = uncompressed_buffer;
     this->uncompressed_buffer_end = &uncompressed_buffer[buffer_size];
-    this->packets[0].match_length = 2;
-    this->packets[1].match_length = 3;
-    this->packets[2].match_length = 4;
-    this->packets[3].match_length = 5;
-    this->match_root.ptr = 0;
-    this->match_root.prev = 0;
-    this->match_root.next = 0;
+    
+    packet packets[4];
+    packets[0].match_length = 2;
+    packets[1].match_length = 3;
+    packets[2].match_length = 4;
+    packets[3].match_length = 5;
+    
+    Match match_root = {};
 
     for (std::uint32_t i = 0; i != 0x10000; ++i)
     {
-      this->matches[i].prev = &this->match_root;
+      this->matches[i].prev = &match_root;
       this->matches[i].ptr = 0;
       this->matches[i].next = 0;
     }
@@ -216,27 +204,27 @@ std::uint32_t Pack_Z::EncodeRS(const std::uint8_t *uncompressed_buffer, std::uin
     {
       std::uint8_t len;
 
-      this->packets[3].total_length = 0;
-      this->packets[2].total_length = 0;
-      this->packets[1].total_length = 0;
-      this->packets[0].total_length = 0;
+      packets[3].total_length = 0;
+      packets[2].total_length = 0;
+      packets[1].total_length = 0;
+      packets[0].total_length = 0;
 
-      if (Pack_Z::EncodePacket(uncompressed_buffer_ptr, &this->packets[3]) && this->packets[3].total_length <= 540)
+      if (Pack_Z::EncodePacket(uncompressed_buffer_ptr, &packets[3]) && packets[3].total_length <= 540)
       {
-        if (Pack_Z::EncodePacket(uncompressed_buffer_ptr, &this->packets[2]))
+        if (Pack_Z::EncodePacket(uncompressed_buffer_ptr, &packets[2]))
         {
-          len = (this->packets[2].total_length <= this->packets[3].total_length) + 2;
-          if (this->packets[len].total_length <= 300)
+          len = (packets[2].total_length <= packets[3].total_length) + 2;
+          if (packets[len].total_length <= 300)
           {
-            if (Pack_Z::EncodePacket(uncompressed_buffer_ptr, &this->packets[1]))
+            if (Pack_Z::EncodePacket(uncompressed_buffer_ptr, &packets[1]))
             {
-              if (this->packets[1].total_length > this->packets[len].total_length)
+              if (packets[1].total_length > packets[len].total_length)
                 len = 1;
 
-              if (this->packets[len].total_length <= 180)
+              if (packets[len].total_length <= 180)
               {
-                Pack_Z::EncodePacket(uncompressed_buffer_ptr, &this->packets[0]);
-                if (this->packets[0].total_length >= this->packets[len].total_length)
+                Pack_Z::EncodePacket(uncompressed_buffer_ptr, &packets[0]);
+                if (packets[0].total_length >= packets[len].total_length)
                   len = 0;
               }
             }
@@ -256,7 +244,7 @@ std::uint32_t Pack_Z::EncodeRS(const std::uint8_t *uncompressed_buffer, std::uin
         len = 3;
       }
 
-      packet *v17 = &this->packets[len];
+      packet *v17 = &packets[len];
       std::uint32_t flag = 0;
       for (std::uint32_t i = 0; i < v17->match_num; ++i)
       {
@@ -267,7 +255,7 @@ std::uint32_t Pack_Z::EncodeRS(const std::uint8_t *uncompressed_buffer, std::uin
       *reinterpret_cast<std::uint32_t *>(compressed_buffer_ptr) = _byteswap_ulong(flag | len);
       compressed_buffer_ptr += 4;
 
-      packet *currentPacket = &this->packets[len];
+      packet *currentPacket = &packets[len];
       for (std::uint32_t i = 0; i < currentPacket->match_num; ++i)
       {
         if (currentPacket->match_lengths[i] == -1)
@@ -295,7 +283,7 @@ std::uint32_t Pack_Z::EncodeRS(const std::uint8_t *uncompressed_buffer, std::uin
           std::uint32_t match_index = _byteswap_ushort(*reinterpret_cast<const std::uint16_t *>(ptr));
           Match *current = &this->window_buffer[i & 0x7FFF];
           Match *next = &this->matches[match_index];
-          current->next->prev = &this->match_root;
+          current->next->prev = &match_root;
           current->ptr = ptr;
           current->prev = next->prev;
           current->next = next;
@@ -308,12 +296,9 @@ std::uint32_t Pack_Z::EncodeRS(const std::uint8_t *uncompressed_buffer, std::uin
     }
   }
 
-  free(this->window_buffer);
-  free(this->matches);
-
-  this->compressed_size = compressed_buffer_ptr - compressed_buffer;
-  *reinterpret_cast<std::uint32_t *>(&compressed_buffer[4]) = this->compressed_size;
-  return this->compressed_size;
+  std::uint32_t compressed_size = compressed_buffer_ptr - compressed_buffer;
+  *reinterpret_cast<std::uint32_t *>(&compressed_buffer[4]) = compressed_size;
+  return compressed_size;
 }
 ```
 
