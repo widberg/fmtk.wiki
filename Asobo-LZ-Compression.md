@@ -53,7 +53,7 @@ void lzss_fuel_decompress(const std::uint8_t* compressed_buffer_ptr, std::uint32
 std::uint32_t lzss_fuel_compress(const std::uint8_t *uncompressed_buffer, std::uint32_t uncompressed_buffer_size, std::uint8_t *compressed_buffer, std::uint32_t compressed_buffer_size)
 {
     // Coming Soon!
-};
+}
 ```
 
 This alternate compression function has a better compression ratio than the original one used by Asobo.
