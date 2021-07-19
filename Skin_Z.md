@@ -17,11 +17,41 @@ struct Skin_Z : Object_Z
         struct SkinSubsection
         {
             crc32_t vertexGroupCRC32;
-            crc32_t unknownCRC320;
-            crc32_t unknownCRC321;
-            crc32_t unknownCRC322;
+            crc32_t unknown0;
+            crc32_t unknown1;
+            crc32_t unknown2;
             std::uint32_t data[dataCount];
         } skinSubsections[skinSubsectionCount];
     } skinSections[skinSectionCount];
 };
+```
+
+```cpp
+//------------------------------------------------
+//--- 010 Editor v11.0.1 Binary Template
+//------------------------------------------------
+struct Skin_Z
+{
+    uint32 meshCRC32Count;
+    uint32 meshCRC32s[meshCRC32Count];
+    uint32 u0;
+    uint32 u1;
+    uint32 u2;
+    uint32 u3;
+    float oneAndAHalf;
+    uint32 dataCount;
+    uint32 skinSectionCount;
+    struct SkinSection
+    {
+        uint32 skinSubsectionCount;
+        struct SkinSubsection
+        {
+            uint32 vertexGroupCRC32;
+            uint32 unknown0;
+            uint32 unknown1;
+            uint32 unknown2;
+            uint32 data[dataCount];
+        } skinSubsections[skinSubsectionCount];
+    } skinSections[skinSectionCount] <optimize=false>;
+} skin;
 ```
