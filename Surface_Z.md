@@ -85,46 +85,52 @@ struct Surface_Z
     {
         byte data[32];
     } unknown3s[unknown3Count];
-    uint32 unknown4Count;
-    struct Unknown4
+    uint32 surfaceCount;
+    struct Surface
     {
         struct Unknown4Unknown5
         {
-            uint32 data[43];
+            uint32 unknown0;
+            uint16 curveIndices[4];
+            uint32 surfaceIndex;
+            float data[12];
+            float mat[16];
+            uint16 quatsIndices[4];
+            uint16 unknown3s[17];
+            uint16 surfaceIndicesIndex;
         } unknown5;
-        uint32 unknown6;
-    } unknown4s[unknown4Count];
-    uint32 unknown7Count;
-    struct Unknown7
+        uint32 materialAnimCRC32;
+    } surfaces[surfaceCount];
+    uint32 curveCount;
+    struct Curve
     {
-        uint32 unknown0;
-        uint32 unknown1;
-    } unknown7s[unknown7Count];
-    uint32 unknown8Count;
-    struct Unknown8
+        uint16 p1;
+        uint16 p2;
+        uint16 p1_t;
+        uint16 p2_t;
+    } curves[curveCount];
+    uint32 normalCount;
+    struct Normal
     {
-        uint32 unknown0;
-        uint32 unknown1;
-        uint32 unknown2;
-    } unknown8s[unknown8Count];
+        float x;
+        float y;
+        float z;
+    } normals[normalCount];
     uint32 unknown9Count;
     struct Unknown9
     {
-        uint32 unknown0;
-        uint32 unknown1;
-        uint32 unknown2;
+        float unknown0;
+        float unknown1;
+        float unknown2;
     } unknown9s[unknown9Count];
     uint32 unknown10Count;
     struct Unknown10
     {
-        uint32 unknown0;
-        uint32 unknown1;
+        float unknown0;
+        float unknown1;
     } unknown10s[unknown10Count];
-    uint32 unknown11Count;
-    struct Unknown11
-    {
-        uint16 unknown0;
-    } unknown11s[unknown11Count];
+    uint32 surfaceIndexCount;
+    uint16 surfaceIndices[surfaceIndexCount];
     uint32 unknown12Count;
     struct Unknown12
     {
@@ -133,23 +139,19 @@ struct Surface_Z
     byte opt;
     if (opt)
     {
-        uint32 unknown13Count;
-        uint32 unknown13s[unknown13Count];
-        uint32 unknown14Count;
-        uint16 unknown14s[unknown14Count];
+        uint32 polylineCount;
+        struct Polyline
+        {
+            uint16 surfaceIndex;
+            uint16 count;
+        } polylines[polylineCount];
+        uint32 surfaceIndicies1Count;
+        uint16 surfaceIndicies1[surfaceIndicies1Count];
         struct Unknown15
         {
-            uint32 data[52];
+            float data[52];
         } unknown15;
-        uint32 unknown16Count;
+        uint32 surfaceCount1;
     }
 } surface;
-```
-
-```cpp
-struct SurfaceDatas_Z : ResourceObject_Z
-{
-    std::uint32_t one;
-        // Always 1
-};
 ```
