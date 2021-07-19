@@ -104,10 +104,7 @@ struct Lod_Z
 ```cpp
 struct LodData_Z : ResourceObject_Z
 {
-    std::uint8_t unknownByte0;
-    std::uint8_t unknownByte1;
-    std::uint8_t zeroByte0;
-    std::uint8_t zeroByte0;
+    std::uint8_t unknown0;
     std::uint32_t meshDataCRC32Count;
     std::uint32_t meshDataCRC32s[meshDataCRC32Count];
     std::uint32_t zero0;
