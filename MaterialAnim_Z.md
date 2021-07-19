@@ -35,7 +35,6 @@ struct MaterialAnim_Z : ResourceObject_Z
     std::uint16_t unknown9flag;
     std::uint32_t unknown9Count;
     MaterialAnimZUnknown89 unknown9s[unknown9Count];
-    std::uint16_t unknown10flag;
     std::uint32_t unknown10Count;
     struct MaterialAnimZUnknown1011
     {
@@ -45,7 +44,6 @@ struct MaterialAnim_Z : ResourceObject_Z
         float unknown3;
         float unknown4;
     } unknown10s[unknown10Count];
-    std::uint16_t unknown11flag;
     std::uint32_t unknown11Count;
     MaterialAnimZUnknown1011 unknown11s[unknown11Count];
     std::uint32_t materialCRC32;
