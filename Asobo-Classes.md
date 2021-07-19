@@ -152,7 +152,7 @@ struct Object_Z // > 98
 | [RotShapeData_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | ✅ | ✅ | ✅ |
 | [Rtc_Z](https://github.com/widberg/fmtk/wiki/Rtc_Z) | ✅ |  | ✅ |
 | [Skel_Z](https://github.com/widberg/fmtk/wiki/Skel_Z) | ✅ |  | ✅ |
-| [Skin_Z](https://github.com/widberg/fmtk/wiki/Skin_Z) | ✅ |  | ✅ |
+| [Skin_Z](https://github.com/widberg/fmtk/wiki/Skin_Z) | ✅ | ✅ | ✅ |
 | [Sound_Z](https://github.com/widberg/fmtk/wiki/Sound_Z) | ✅ | ✅ | ✅ |
 | [Spline_Z](https://github.com/widberg/fmtk/wiki/Spline_Z) | ✅ | ✅ | ✅ |
 | [SplineGraph_Z](https://github.com/widberg/fmtk/wiki/SplineGraph_Z) | ✅ | ✅ | ✅ |
