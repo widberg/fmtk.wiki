@@ -4,7 +4,7 @@
 struct Surface_Z : Object_Z
 {
     PascalArray<Vec3f> vertices;
-    PascalArray<Quat> unknown1s;
+    PascalArray<Vec4f> vec4fs;
     std::uint32_t unknown2Count;
     struct Unknown2
     {
@@ -15,36 +15,34 @@ struct Surface_Z : Object_Z
     {
         std::uint8_t data[32];
     } unknown3s[unknown3Count];
-    std::uint32_t unknown4Count;
-    struct Unknown4
+    std::uint32_t surfaceCount;
+    struct Surface
     {
         struct Unknown5
         {
             std::uint32_t unknown0;
-            std::uint16_t unknown1;
-            std::uint16_t unknown2;
-            std::uint32_t unknown3;
-            std::uint32_t unknown4;
-            std::uint32_t data[11];
+            std::uint16_t curveIndices[4];
+            uint32 surfaceIndex;
+            float data[12];
             Mat4f mat;
-            std::uint32_t data[11];
+            std::uint16_t vec4fsIndices[4];
+            std::uint16_t unknown3s[17];
+            std::uint16_t surfaceIndicesIndex;
         } unknown5;
         std::uint32_t materialAnimCRC32;
-    } unknown4s[unknown4Count];
-    std::uint32_t unknown7Count;
-    struct Unknown7
+    } surfaces[surfaceCount];
+    uint32 curveCount;
+    struct Curve
     {
-        std::uint32_t unknown0;
-        std::uint32_t unknown1;
-    } unknown7s[unknown7Count];
-    PascalArray<Vec3f> vertex8s;
+        std::uint16_t p1;
+        std::uint16_t p2;
+        std::uint16_t p1_t;
+        std::uint16_t p2_t;
+    } curves[curveCount];
+    PascalArray<Vec3f> normals;
     PascalArray<Vec3f> vertex9s;
     PascalArray<Vec2f> vertex10s;
-    std::uint32_t unknown11Count;
-    struct Unknown11
-    {
-        std::uint16_t unknown0;
-    } unknown11s[unknown11Count];
+    PascalArray<std::uint16_t> surfaceIndices;
     std::uint32_t unknown12Count;
     struct Unknown12
     {
@@ -53,13 +51,20 @@ struct Surface_Z : Object_Z
     std::uint8_t opt;
     if (opt)
     {
-        PascalArray<std::uint32_t> unknown13s;
-        PascalArray<std::uint16_t> unknown14s;
+        std::uint32_t polylineCount;
+        struct Polyline
+        {
+            std::uint16_t surfaceIndex;
+            std::uint16_t count;
+        } polylines[polylineCount];
+        std::uint32_t surfaceIndicies1Count;
+        std::uint16_t surfaceIndicies1[surfaceIndicies1Count];
         struct Unknown15
         {
-            std::uint32_t data[52];
+            float data[48];
+            std::uint32_t unknown0s[4];
         } unknown15;
-        std::uint32_t unknown16Count;
+        std::uint32_t surfaceCount1;
     }
 };
 ```
