@@ -3,23 +3,11 @@
 ```cpp
 struct MaterialAnim_Z : ResourceObject_Z
 {
-    std::uint32_t unknown0Count;
-    struct MaterialAnimZUnknown0
-    {
-        float unknown0;
-        float unknown1;
-    } unknown0s[unknown0Count];
-    std::uint16_t unknown2flag;
-    std::uint32_t unknown2Count;
-    struct MaterialAnimZUnknown23
-    {
-        float unknown0;
-        float unknown1;
-        float unknown2;
-    } unknown2s[unknown2Count];
-    std::uint16_t unknown3flag;
-    std::uint32_t unknown3Count;
-    MaterialAnimZUnknown23 unknown3s[unknown3Count];
+    PascalArray<Vec2f> keyframedVec2fs;
+    std::uint16_t keyframedVec3fs0flag;
+    PascalArray<Vec3f> keyframedVec3fs0;
+    std::uint16_t keyframedVec3fs1flag;
+    PascalArray<Vec3f> keyframedVec3fs1;
     std::uint16_t colors4flag;
     std::uint32_t colors4Count;
     struct Color
@@ -27,18 +15,10 @@ struct MaterialAnim_Z : ResourceObject_Z
         float unknown0;
         std::uin32_t rgba;
     } colors4s[colors4Count];
-    std::uint16_t unknown5flag;
-    std::uint32_t unknown5Count;
-    struct MaterialAnimZUnknown56
-    {
-        float unknown0;
-        float unknown1;
-        float unknown2;
-        float unknown3;
-    } unknown5s[unknown5Count];
-    std::uint16_t unknown6flag;
-    std::uint32_t unknown6Count;
-    MaterialAnimZUnknown56 unknown6s[unknown6Count];
+    std::uint16_t keyframedVec4fs0flag;
+    PascalArray<Vec4f> keyframedVec4fs0;
+    std::uint16_t keyframedVec4fs1flag;
+    PascalArray<Vec4f> keyframedVec4fs1;
     std::uint16_t colors7flag;
     std::uint32_t colors7Count;
     Color colors7s[colors7Count];
