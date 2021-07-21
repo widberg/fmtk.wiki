@@ -133,3 +133,63 @@ struct ParticlesData_Z : ResourceObject_Z
         // Always 0
 };
 ```
+
+```cpp
+//------------------------------------------------
+//--- 010 Editor v11.0.1 Binary Template
+//------------------------------------------------
+
+struct Particles_Z_Alt
+{
+    uint32 elementCount;
+    struct ParticlesElement
+    {
+         byte unknown[76];
+         uint16 unknown1flag;
+         uint32 unknown1Count;
+         struct Unknown1
+         {
+             uint32 unknown0;
+             uint32 unknown1;
+         } unknown1s[unknown1Count];
+         uint16 unknown2flag;
+         uint32 unknown2Count;
+         struct Unknown2
+         {
+             uint32 unknown0;
+             uint32 unknown1;
+             uint32 unknown2;
+         } unknown2s[unknown2Count];
+         uint16 unknown3flag;
+         uint32 unknown3Count;
+         Unknown2 unknown3s[unknown3Count];
+         uint16 unknown4flag;
+         uint32 unknown4Count;
+         struct Unknown4
+         {
+             uint32 unknown0;
+             uint32 unknown1;
+         } unknown4s[unknown4Count];
+         uint16 unknown5flag;
+         uint32 unknown5Count;
+         struct Unknown5
+         {
+             uint32 unknown0;
+             uint32 unknown1;
+             uint32 unknown2;
+             uint32 unknown3;
+         } unknown5s[unknown5Count];
+         uint16 unknown6flag;
+         uint32 unknown6Count;
+         Unknown5 unknown6s[unknown6Count];
+         uint16 unknown7flag;
+         uint32 unknown7Count;
+         Unknown4 unknown7s[unknown7Count];
+         uint32 unknown8;
+    } elements[elementCount];
+    uint32 matCount;
+    float mats[matCount * 16];
+    uint32 unknown2;
+    uint16 unknown3;
+} particles;
+```
