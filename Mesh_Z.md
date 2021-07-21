@@ -34,6 +34,57 @@ struct Mesh_Z_Header : Object_Z
 ```
 
 ```cpp
+//------------------------------------------------
+//--- 010 Editor v11.0.1 Binary Template
+//------------------------------------------------
+
+struct MeshZHeaderAlt {
+    struct Object_Z
+    {
+        uint32 friendlyNameCRC32;
+        uint32 crc32Count;
+        uint32 crc32s[crc32Count];
+        uint32 dataCRC32;
+        float rot[4];
+        float transform[16];
+        float unknown2;
+        float unknown0;
+        uint16 unknown1;
+    } object;
+    float unknown0s[3];
+    uint32 unknown1s[4];
+    uint32 unknown10Count;
+    struct Unknown10
+    {
+        uint32 unknown0;
+        float unknown2s[3];
+        uint32 unknown3s[2];
+    } unknown10s[unknown10Count] <optimize=false>;
+    uint32 unknown3s[2];
+    uint32 unknown4Count;
+    byte unknown4s[unknown4Count * 6];
+    uint32 unknown5Count;
+    uint32 unknown5s[unknown5Count * 8];
+    uint32 unknown6Count;
+    uint32 unknown6s[unknown6Count];
+    uint32 unknown7Count;
+    uint16 unknown7s[unknown7Count];
+    uint32 unknown8Count;
+    struct Unknown8
+    {
+        uint32 nameSize;
+        byte name[nameSize];
+        uint32 unknown0;
+        uint16 unknown0flag;
+        uint32 unknown0Count;
+        uint16 unknown0s[unknown0Count];
+        uint32 unknown1Count;
+        float unknown1s[unknown1Count * 4];
+    } unknown8s[unknown8Count] <optimize=false>;
+} meshheader;
+```
+
+```cpp
 struct Mesh_Z : Points_Z
 {
     PascalArray<Vec3f> vecs;
