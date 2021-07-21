@@ -1,8 +1,8 @@
 ```cpp
 struct Particles_Z : Object_Z
 {
-    std::uint32_t unknown0Count;
-    struct Unknown0
+    std::uint32_t elementCount;
+    struct ParticlesElement
     {
          std::uint32_t data[19];
          std::uint16_t unknown1flag;
@@ -46,7 +46,7 @@ struct Particles_Z : Object_Z
          std::uint16_t unknown7flag;
          PascalArray<Unknown4> unknown7s;
          std::uint32_t unknown8;
-    } unknown0s[unknown0Count];
+    } elements[elementCount];
     PascalArray<Mat4f> mats;
     std::uint32_t unknown2;
     std::uint16_t unknown3;
