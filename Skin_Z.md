@@ -57,3 +57,33 @@ struct Skin_Z
     } skinSections[skinSectionCount] <optimize=false>;
 } skin;
 ```
+
+```cpp
+//------------------------------------------------
+//--- 010 Editor v11.0.1 Binary Template
+//------------------------------------------------
+
+struct Skin_Z_Alt
+{
+    uint32 meshCRC32Count;
+    uint32 meshCRC32s[meshCRC32Count];
+    uint32 u0;
+    uint32 u1;
+    byte u2;
+    float oneAndAHalf;
+    uint32 dataCount;
+    uint32 skinSectionCount;
+    struct SkinSection
+    {
+        uint32 skinSubsectionCount;
+        struct SkinSubsection
+        {
+            uint32 vertexGroupCRC32;
+            uint32 unknown0;
+            uint32 unknown1;
+            uint32 unknown2;
+            uint32 data[dataCount];
+        } skinSubsections[skinSubsectionCount];
+    } skinSections[skinSectionCount] <optimize=false>;
+} skin;
+```
