@@ -21,6 +21,30 @@ struct Node_Z : ResourceObject_Z
 ```
 
 ```cpp
+//------------------------------------------------
+//--- 010 Editor v11.0.1 Binary Template
+//------------------------------------------------
+
+struct Node_Z
+{
+    uint32 parentCRC32;
+    uint32 someNodeCRC320;
+    uint32 someNodeCRC321;
+    uint32 someNodeCRC322;
+    uint32 lodCRC32;
+    uint32 lodDataCRC32;
+    uint32 unknown6;
+    uint32 unknown7;
+    uint32 unknown8;
+    float unknown9;
+    byte unknown10s[32];
+    float mat0[16];
+    int16 unknown11[17];
+    float mat1[16];
+} node;
+```
+
+```cpp
 struct Node_Z : ResourceObject_Z // >234
 {
     // ...
