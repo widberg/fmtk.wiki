@@ -45,8 +45,27 @@ struct Node_Z
 ```
 
 ```cpp
-struct Node_Z : ResourceObject_Z // >234
+struct Node_Z_Alt : ResourceObject_Z // >234
 {
     // ...
 };
+```
+
+```cpp
+//------------------------------------------------
+//--- 010 Editor v11.0.1 Binary Template
+//------------------------------------------------
+
+struct Node_Z_Alt
+{
+    uint32 crc32s[9];
+    float mat0[16];
+    byte unknown0[208];
+    float mat1[16];
+    uint32 unknown2;
+    uint32 unknown3;
+    uint16 unknown4;
+    uint32 unknown5;
+    uint32 unknown6;
+} node;
 ```
