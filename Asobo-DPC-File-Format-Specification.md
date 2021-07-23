@@ -46,9 +46,11 @@ Questions I still want answers to:
   - Other DPCs share the object?
 * Why are there duplicate objects in the pool?
   - Something to do with the references needing continuous intervals
+  - Locality on disk for console BigFiles
 * When does an object reference another?
   - CRC used in objects data?
-  - CRC used in base class object header
+  - CRC used in base class object header?
+  - Whenever LoadLinkID is used to read the field
 * When does an object get compressed?
   - Size?
   - Type?
@@ -59,8 +61,9 @@ Questions I still want answers to:
   - The order is important
   - Evens and odds load in parallel so that's probably related
 * How is the order of objects in a block determined?
-  - Reversing the order causes the game to crash in some units; usually the first unit is most prone to this.
+  - Reversing the order causes the game to crash in some blocks; usually the first block is most prone to this.
   - Certain objects require other objects to be loaded first. TANIM TGAMEOBJ TNODE
+  - Linked objects must occur first
 * How are the associative arrays in the pool manifest generated?
   - Maybe an unordered_map-like container was used and it’s effectively random
 
