@@ -1,11 +1,11 @@
-# Custom LZSS Compression
+# Custom LZRS Compression
 
-FUEL uses a byte-aligned, sliding window Lempel–Ziv–Storer–Szymanski (LZSS) variant with 32 bit control flags.
+FUEL uses a byte-aligned, sliding window Lempel–Ziv-Reed-Solomon (LZRS) variant with 32 bit control flags.
 
 The same compression method is used in most Asobo games. At this time I can confirm it is used in Ratatouille and WALL-E. The WALL-E (Mac) debug symbols use the `UnPack_Z::DecodeRS` and `Pack_Z::EncodeRS` method names for these functions.
 
 ```cpp
-void lzss_fuel_decompress(const std::uint8_t* compressed_buffer_ptr, std::uint32_t compressed_buffer_size, std::uint8_t* decompressed_buffer_ptr, std::uint32_t decompressed_buffer_size, bool is_in_place)
+void lzrs_fuel_decompress(const std::uint8_t* compressed_buffer_ptr, std::uint32_t compressed_buffer_size, std::uint8_t* decompressed_buffer_ptr, std::uint32_t decompressed_buffer_size, bool is_in_place)
 {
     // Magic Numbers
     constexpr std::uint32_t WINDOW_LOG = 0xe;
@@ -305,7 +305,7 @@ std::uint32_t Pack_Z::EncodeRS(const std::uint8_t *uncompressed_buffer, std::uin
 This alternate compression function has a better compression ratio than the original one used by Asobo.
 
 ```cpp
-std::uint32_t lzss_fuel_compress_alternate(const std::uint8_t* decompressed_buffer, std::uint32_t decompressed_buffer_size, std::uint8_t* compressed_buffer, std::uint32_t compressed_buffer_size)
+std::uint32_t lzrs_fuel_compress_alternate(const std::uint8_t* decompressed_buffer, std::uint32_t decompressed_buffer_size, std::uint8_t* compressed_buffer, std::uint32_t compressed_buffer_size)
 {
     constexpr std::uint32_t WINDOW_LOG = 14;
     constexpr std::uint32_t WINDOW_MASK = (1 << WINDOW_LOG) - 1;
