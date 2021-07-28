@@ -88,7 +88,7 @@ struct Match
     }
 };
 
-bool EncodePacket(const std::uint8_t* uncompressed_buffer_ptr, Packet& packet, std::uint32_t window_index, const std::uint8_t* const uncompressed_buffer, const std::uint8_t* const uncompressed_buffer_end, Match* const g_window_buffer)
+bool encode_packet(const std::uint8_t* uncompressed_buffer_ptr, Packet& packet, std::uint32_t window_index, const std::uint8_t* const uncompressed_buffer, const std::uint8_t* const uncompressed_buffer_end, Match* const g_window_buffer)
 {
     std::uint32_t remaining_length = (1 << packet.match_length) + 2;
     std::uint32_t v20 = 0x10000 >> packet.match_length;
@@ -159,7 +159,7 @@ bool EncodePacket(const std::uint8_t* uncompressed_buffer_ptr, Packet& packet, s
     return true;
 }
 
-std::uint32_t EncodeRS(const std::uint8_t* uncompressed_buffer, std::uint8_t* compressed_buffer, std::uint32_t uncompressed_buffer_size, std::uint32_t compressed_buffer_size)
+std::uint32_t lzrs_fuel_compress(const std::uint8_t* uncompressed_buffer, std::uint8_t* compressed_buffer, std::uint32_t uncompressed_buffer_size, std::uint32_t compressed_buffer_size)
 {
     Match* g_window_buffer = new Match[PACKET_SIZE];
     Match* short_lookup = new Match[LOOKUP_TABLE_SIZE];
@@ -203,14 +203,14 @@ std::uint32_t EncodeRS(const std::uint8_t* uncompressed_buffer, std::uint8_t* co
         packets[1].total_length = 0;
         packets[0].total_length = 0;
 
-        if (EncodePacket(uncompressed_buffer_ptr, packets[3], window_index, uncompressed_buffer, uncompressed_buffer_end, g_window_buffer) && packets[3].total_length <= 540)
+        if (encode_packet(uncompressed_buffer_ptr, packets[3], window_index, uncompressed_buffer, uncompressed_buffer_end, g_window_buffer) && packets[3].total_length <= 540)
         {
-            if (EncodePacket(uncompressed_buffer_ptr, packets[2], window_index, uncompressed_buffer, uncompressed_buffer_end, g_window_buffer))
+            if (encode_packet(uncompressed_buffer_ptr, packets[2], window_index, uncompressed_buffer, uncompressed_buffer_end, g_window_buffer))
             {
                 len = (packets[2].total_length <= packets[3].total_length) + 2;
                 if (packets[len].total_length <= 300)
                 {
-                    if (EncodePacket(uncompressed_buffer_ptr, packets[1], window_index, uncompressed_buffer, uncompressed_buffer_end, g_window_buffer))
+                    if (encode_packet(uncompressed_buffer_ptr, packets[1], window_index, uncompressed_buffer, uncompressed_buffer_end, g_window_buffer))
                     {
                         if (packets[1].total_length > packets[len].total_length)
                         {
@@ -219,7 +219,7 @@ std::uint32_t EncodeRS(const std::uint8_t* uncompressed_buffer, std::uint8_t* co
 
                         if (packets[len].total_length <= 180)
                         {
-                            EncodePacket(uncompressed_buffer_ptr, packets[0], window_index, uncompressed_buffer, uncompressed_buffer_end, g_window_buffer);
+                            encode_packet(uncompressed_buffer_ptr, packets[0], window_index, uncompressed_buffer, uncompressed_buffer_end, g_window_buffer);
                             if (packets[0].total_length >= packets[len].total_length)
                             {
                                 len = 0;
