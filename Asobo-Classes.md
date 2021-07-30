@@ -162,3 +162,9 @@ struct Object_Z // > 98
 | [Warp_Z](https://github.com/widberg/fmtk/wiki/Warp_Z) | Solved |
 | [World_Z](https://github.com/widberg/fmtk/wiki/World_Z) | Solvedish |
 | [WorldRef_Z](https://github.com/widberg/fmtk/wiki/WorldRef_Z) | Solvedish |
+
+Status meanings:
+
+* Structured: The format can be read and written to but the field names and purposes are mostly unknown.
+* Solvedish: The format can be read and written to and the field names and purposes are mostly known.
+* Solved: The format can be read and written to and the field names and purposes are all known.
