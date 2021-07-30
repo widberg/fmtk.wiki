@@ -125,40 +125,40 @@ struct Object_Z // > 98
 
 # Classes
 
-| Class Name | Structure | Static Complete | dpc fmt |
-|------------|-----------|----------|---------|
-| [Animation_Z](https://github.com/widberg/fmtk/wiki/Animation_Z) | ✅ |  | ✅ |
-| [Binary_Z](https://github.com/widberg/fmtk/wiki/Binary_Z) | ✅ | ✅ | ✅ |
-| [Bitmap_Z](https://github.com/widberg/fmtk/wiki/Bitmap_Z) | ✅ | ✅ | ✅ |
-| [Camera_Z](https://github.com/widberg/fmtk/wiki/Camera_Z) | ✅ | ✅ | ✅ |
-| [CollisionVol_Z](https://github.com/widberg/fmtk/wiki/CollisionVol_Z) | ✅ | ✅ | ✅ |
-| [Fonts_Z](https://github.com/widberg/fmtk/wiki/Fonts_Z) | ✅ | ✅ | ✅ |
-| [GameObj_Z](https://github.com/widberg/fmtk/wiki/GameObj_Z) | ✅ | ✅ | ✅ |
-| [GenWorld_Z](https://github.com/widberg/fmtk/wiki/GenWorld_Z) | ✅ | ✅ | ✅ |
-| [GwRoad_Z](https://github.com/widberg/fmtk/wiki/GwRoad_Z) | ✅ | ✅ | ✅ |
-| [LightData_Z](https://github.com/widberg/fmtk/wiki/LightData_Z) | ✅ | ✅ | ✅ |
-| [Lod_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | ✅ |  | ✅ |
-| [LodData_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | ✅ |  | ✅ |
-| [Material_Z](https://github.com/widberg/fmtk/wiki/Material_Z) | ✅ | ✅ | ✅ |
-| [MaterialAnim_Z](https://github.com/widberg/fmtk/wiki/MaterialAnim_Z) | ✅ | ✅ | ✅ |
-| [MaterialObj_Z](https://github.com/widberg/fmtk/wiki/MaterialObj_Z) | ✅ | ✅ | ✅ |
-| [Mesh_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | ✅ |  | ✅ |
-| [MeshData_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | ✅ | ✅ | ✅ |
-| [Node_Z](https://github.com/widberg/fmtk/wiki/Node_Z) | ✅ | ✅ | ✅ |
-| [Omni_Z](https://github.com/widberg/fmtk/wiki/Omni_Z) | ✅ | ✅ | ✅ |
-| [Particles_Z](https://github.com/widberg/fmtk/wiki/Particles_Z) | ✅ |  | ✅ |
-| [ParticlesData_Z](https://github.com/widberg/fmtk/wiki/Particles_Z) | ✅ | ✅ | ✅ |
-| [RotShape_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | ✅ | ✅ | ✅ |
-| [RotShapeData_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | ✅ | ✅ | ✅ |
-| [Rtc_Z](https://github.com/widberg/fmtk/wiki/Rtc_Z) | ✅ |  | ✅ |
-| [Skel_Z](https://github.com/widberg/fmtk/wiki/Skel_Z) | ✅ |  | ✅ |
-| [Skin_Z](https://github.com/widberg/fmtk/wiki/Skin_Z) | ✅ | ✅ | ✅ |
-| [Sound_Z](https://github.com/widberg/fmtk/wiki/Sound_Z) | ✅ | ✅ | ✅ |
-| [Spline_Z](https://github.com/widberg/fmtk/wiki/Spline_Z) | ✅ | ✅ | ✅ |
-| [SplineGraph_Z](https://github.com/widberg/fmtk/wiki/SplineGraph_Z) | ✅ | ✅ | ✅ |
-| [Surface_Z](https://github.com/widberg/fmtk/wiki/Surface_Z) | ✅ | ✅ | ✅ |
-| [SurfaceDatas_Z](https://github.com/widberg/fmtk/wiki/Surface_Z) | ✅ | ✅ | ✅ |
-| [UserDefine_Z](https://github.com/widberg/fmtk/wiki/UserDefine_Z) | ✅ | ✅ | ✅ |
-| [Warp_Z](https://github.com/widberg/fmtk/wiki/Warp_Z) | ✅ | ✅ | ✅ |
-| [World_Z](https://github.com/widberg/fmtk/wiki/World_Z) | ✅ | ✅ | ✅ |
-| [WorldRef_Z](https://github.com/widberg/fmtk/wiki/WorldRef_Z) | ✅ | ✅ | ✅ |
+| Class Name | Status |
+|------------|-----------|
+| [Animation_Z](https://github.com/widberg/fmtk/wiki/Animation_Z) | Structured |
+| [Binary_Z](https://github.com/widberg/fmtk/wiki/Binary_Z) | Structured |
+| [Bitmap_Z](https://github.com/widberg/fmtk/wiki/Bitmap_Z) | Structured |
+| [Camera_Z](https://github.com/widberg/fmtk/wiki/Camera_Z) | Structured |
+| [CollisionVol_Z](https://github.com/widberg/fmtk/wiki/CollisionVol_Z) | Structured |
+| [Fonts_Z](https://github.com/widberg/fmtk/wiki/Fonts_Z) | Structured |
+| [GameObj_Z](https://github.com/widberg/fmtk/wiki/GameObj_Z) | Structured |
+| [GenWorld_Z](https://github.com/widberg/fmtk/wiki/GenWorld_Z) | Structured |
+| [GwRoad_Z](https://github.com/widberg/fmtk/wiki/GwRoad_Z) | Structured |
+| [LightData_Z](https://github.com/widberg/fmtk/wiki/LightData_Z) | Structured |
+| [Lod_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | Structured |
+| [LodData_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | Structured |
+| [Material_Z](https://github.com/widberg/fmtk/wiki/Material_Z) | Structured |
+| [MaterialAnim_Z](https://github.com/widberg/fmtk/wiki/MaterialAnim_Z) | Structured |
+| [MaterialObj_Z](https://github.com/widberg/fmtk/wiki/MaterialObj_Z) | Structured |
+| [Mesh_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | Structured |
+| [MeshData_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | Structured |
+| [Node_Z](https://github.com/widberg/fmtk/wiki/Node_Z) | Structured |
+| [Omni_Z](https://github.com/widberg/fmtk/wiki/Omni_Z) | Structured |
+| [Particles_Z](https://github.com/widberg/fmtk/wiki/Particles_Z) | Structured |
+| [ParticlesData_Z](https://github.com/widberg/fmtk/wiki/Particles_Z) | Structured |
+| [RotShape_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | Structured |
+| [RotShapeData_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | Structured |
+| [Rtc_Z](https://github.com/widberg/fmtk/wiki/Rtc_Z) | Structured |
+| [Skel_Z](https://github.com/widberg/fmtk/wiki/Skel_Z) | Structured |
+| [Skin_Z](https://github.com/widberg/fmtk/wiki/Skin_Z) | Structured |
+| [Sound_Z](https://github.com/widberg/fmtk/wiki/Sound_Z) | Structured |
+| [Spline_Z](https://github.com/widberg/fmtk/wiki/Spline_Z) | Structured |
+| [SplineGraph_Z](https://github.com/widberg/fmtk/wiki/SplineGraph_Z) | Structured |
+| [Surface_Z](https://github.com/widberg/fmtk/wiki/Surface_Z) | Structured |
+| [SurfaceDatas_Z](https://github.com/widberg/fmtk/wiki/Surface_Z) | Structured |
+| [UserDefine_Z](https://github.com/widberg/fmtk/wiki/UserDefine_Z) | Structured |
+| [Warp_Z](https://github.com/widberg/fmtk/wiki/Warp_Z) | Structured |
+| [World_Z](https://github.com/widberg/fmtk/wiki/World_Z) | Structured |
+| [WorldRef_Z](https://github.com/widberg/fmtk/wiki/WorldRef_Z) | Structured |
