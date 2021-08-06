@@ -12,7 +12,7 @@ struct GenWorld_Z : Object_Z
     std::uint32_t categoryCount;
     struct Category
     {
-        PascalArray<std::uint8_t> name;
+        PascalStringNULL name;
         PascalArray<PascalArray<std::uint32_t>> nodeCRC32Arrays;
     } categories[unknown7Count];
     std::uint32_t unknown8Count;
@@ -71,8 +71,8 @@ struct GenWorld_Z
     uint32 binaryCRC32[binaryCRC32Count];
     uint32 bitmapCRC32Count;
     uint32 bitmapCRC32s[bitmapCRC32Count];
-    uint32 bitmapCRC32Count;
-    uint32 bitmapCRC32s[bitmapCRC32Count];
+    uint32 materialCRC32Count;
+    uint32 materialCRC32s[materialCRC32Count];
     uint32 unknown6;
     uint32 categoryCount;
     struct Category
