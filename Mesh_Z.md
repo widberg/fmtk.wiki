@@ -697,6 +697,19 @@ struct Mesh_Z_Alt
 } mesh;
 ```
 
+### Vertex Formats
+
+```cpp
+struct Vertex {
+    float position[3];
+    uint16 color[4];
+    float uv0[2];
+    float uv1[2];
+};
+```
+
+## MeshData_Z
+
 ```cpp
 struct MeshData_Z : ResourceObject_Z
 {
