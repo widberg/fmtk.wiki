@@ -703,8 +703,7 @@ struct Mesh_Z_Alt
 struct Vertex {
     float position[3];
     uint16 color[4];
-    float uv0[2];
-    float uv1[2];
+    uint16 uvs[2][4];
 };
 ```
 
