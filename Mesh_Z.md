@@ -38,6 +38,47 @@ struct Mesh_Z_Header : Object_Z
 //--- 010 Editor v11.0.1 Binary Template
 //------------------------------------------------
 
+struct MeshZHeader {
+    struct Object_Z
+    {
+        uint32 friendlyNameCRC32;
+        uint32 dataCRC32;
+        float rot[4];
+        float transform[16];
+        float unknown2;
+        float unknown0;
+        uint16 unknown1;
+    } object;
+    uint32 crc32Count0;
+    uint32 crc32s0[crc32Count0];
+    uint32 unknown0;
+    uint32 unknown1;
+    uint32 unknown2;
+    uint32 unknown3Count;
+    struct Unknown3
+    {
+        uint32 unknown0;
+        uint32 unknown1;
+        uint32 unknown2;
+        uint32 unknown3;
+        uint32 unknown4;
+        uint32 unknown5;
+    } unknown3s[unknown3Count];
+    uint32 unknown4Count;
+    struct Unknown4
+    {
+        byte unknown0s[64];
+        uint32 unknown1;
+        uint32 unknown2;
+    } unknown4s[unknown4Count];
+} meshheader;
+```
+
+```cpp
+//------------------------------------------------
+//--- 010 Editor v11.0.1 Binary Template
+//------------------------------------------------
+
 struct MeshZHeaderAlt {
     struct Object_Z
     {
