@@ -1,5 +1,7 @@
 [Chum World MESH](https://github.com/Jellonator/chum-world/wiki/MESH)
 
+# Mesh_Z_Header
+
 ```cpp
 struct Mesh_Z_Header : Object_Z
 {
@@ -125,10 +127,12 @@ struct MeshZHeaderAlt {
 } meshheader;
 ```
 
+# Mesh_Z
+
 ```cpp
 struct Mesh_Z : Points_Z
 {
-    PascalArray<Vec3f> vecs;
+    PascalArray<Vec3f> stripVertices;
     std::uint32_t unknown0Count;
     struct Unknown0
     {
@@ -137,20 +141,16 @@ struct Mesh_Z : Points_Z
         std::uint32_t unknown2;
         std::uint32_t unknown3;
     } unknown0s[unknown0Count];
-    std::uint32_t unknown1Count;
-    struct Unknown1
+    PascalArray<Vec2f> texcoords;
+    PascalArray<Vec3f> normals;
+    std::uint32_t stripCount;
+    struct Strip
     {
-        std::uint32_t unknown0;
-        std::uint32_t unknown1;
-    } unknown1s[unknown1Count];
-    PascalArray<Vec3f> vertices1;
-    std::uint32_t unknown2Count;
-    struct Unknown2
-    {
-        PascalArray<std::uint16_t> unknown0s;
-        std::uint32_t unknown1;
-        std::uint32_t unknown2;
-    } unknown2s[unknown2Count];
+        PascalArray<std::uint16_t> stripVerticesIndices;
+        std::uint32_t materialCRC32;
+        std::uint32_t triOrder;
+            // 1/2
+    } strips[stripCount];
     // if (objectHeader.unknown1 & 2 != 0)
     // {
     //     PascalArray<std::uint32_t> unknown3s;
@@ -167,18 +167,20 @@ struct Mesh_Z : Points_Z
         } unknown0s[unknown0Count];
     } unknown4s[unknown4Count];
     PascalArray<crc32_t> materialCRC32s;
-    std::uint32_t unknown6Count;
-    struct Unknown6
+    std::uint32_t colBoxCount;
+    struct ColBox
     {
-        std::uint32_t unknown0;
-        std::uint32_t unknown1;
-        std::uint32_t unknown2;
-        std::uint32_t unknown3;
-        std::uint32_t unknown4;
-        std::uint32_t unknown5;
-        std::uint32_t unknown6;
-        std::uint32_t unknown7;
-    } unknown6s[unknown6Count];
+        float unknown0;
+        float unknown1;
+        float unknown2;
+        std::uint16_t unknown30;
+        std::uint16_t unknown31;
+        float unknown4;
+        float unknown5;
+        float unknown6;
+        std::uint16_t unknown70;
+        std::uint16_t unknown71;
+    } colBoxes[colBoxCount];
     std::uint32_t unknown7Count;
     struct Unknown7
     {
@@ -204,14 +206,14 @@ struct Mesh_Z : Points_Z
     {
         std::uint32_t vertexCount;
         std::uint32_t vertexSize;
-        std::uint32_t vertexGroupCRC32;
+        std::uint32_t subMeshID;
         std::uint8_t data[vertexCount * vertexSize];
     } subMeshes[subMeshCount];
     std::uint32_t indicesCount;
     struct Indices
     {
         std::uint32_t indexCount;
-        std::uint32_t vertexGroupCRC32;
+        std::uint32_t subMeshID;
         std::uint16_t data[indexCount];
     } indices[indicesCount];
     std::uint32_t unknown11Count;
@@ -264,24 +266,24 @@ struct Mesh_Z : Points_Z
     std::uint32_t pairCount;
     struct Pair
     {
-        std::uint16_t first;
-        std::uint16_t second;
+        std::uint16_t pairIndex;
+        std::uint16_t unknown15sIndicesIndex;
     } pairs[pairCount];
-    PascalArray<std::uint16_t> unknown18s;
-    std::uint32_t unknown14Count;
-    struct Unknown14
+    PascalArray<std::uint16_t> unknown15sIndices;
+    std::uint32_t morphCount;
+    struct Morph
     {
-        PascalArray<std::uint8_t> name;
-        std::uint32_t unknown1;
-        std::uint16_t unknown2;
-        PascalArray<std::uint16_t> unknown4s;
+        PascalString name;
+        std::uint32_t subMeshID;
+        std::uint16_t subMeshCount;
+        PascalArray<std::uint16_t> unknown15Indicies;
         std::uint32_t unknown15Count;
         struct Unknown15
         {
                 std::uint32_t unknown0;
                 std::uint32_t unknown1;
         } unknown15s[unknown15Count];
-    } unknown14s[unknown14Count];
+    } morphs[morphCount];
     std::uint32_t unknown12Count;
     struct Unknown12
     {
@@ -748,7 +750,7 @@ struct Vertex {
 };
 ```
 
-## MeshData_Z
+# MeshData_Z
 
 ```cpp
 struct MeshData_Z : ResourceObject_Z
