@@ -3,17 +3,18 @@
 ```cpp
 struct LightData_Z : ResourceObject_Z
 {
-    std::uint32_t unknown0;
+    std::uint32_t option;
         // 0/1
+    Vec3f facing;
+        // normalized
     Vec3f color;
-        // normalized rgb
-    Vec3f unknown1;
+        // rgb
         // not normalized
     Vec3i32 unknown2;
         // (-1, -1, -1)/(0, 0, 0)
-    std::uint32_t unknownFlag;
-        // 0x00200000 if unknown0 = 0
-        // 0x00400000 if unknown0 = 1
+    std::uint32_t flag;
+        // 0x00200000 if option = 0
+        // 0x00400000 if option = 1
     Vec3f unknown3;
         // not normalized
 };
