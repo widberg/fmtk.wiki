@@ -40,7 +40,7 @@ struct Skel_Z : ResourceObject_Z
     std::uint32_t boxColBoneCount;
     struct BoxColBone
     {
-        std::uint32_t data[16];
+        Mat4f mat;
         std::uint32_t unknown0;
         std::uint32_t unknown1;
         std::uint32_t unknown2;
