@@ -25,8 +25,8 @@ struct Skel_Z : ResourceObject_Z
     PascalArray<crc32_t> meshDataCRC32s;
     PascalArray<PascalArray<std::uint32_t>> unknown2;
     PascalArray<std::uint32_t> unknown3;
-    std::uint32_t unknown4Count;
-    struct Unknown4
+    std::uint32_t sphereColBones0Count;
+    struct SphereColBone
     {
         std::uint32_t unknown0;
         std::uint32_t unknown1;
@@ -35,15 +35,15 @@ struct Skel_Z : ResourceObject_Z
         std::uint32_t unknown4;
         std::uint32_t unknown5;
         std::uint32_t unknown6;
-    } unknown4s[unknown4Count];
-    PascalArray<Unknown4> unknown1s;
-    std::uint32_t unknown2Count;
-    struct Unknown2
+    } sphereColBones0[sphereColBones0Count];
+    PascalArray<SphereColBone> sphereColBones1;
+    std::uint32_t boxColBoneCount;
+    struct BoxColBone
     {
         std::uint32_t data[16];
         std::uint32_t unknown0;
         std::uint32_t unknown1;
         std::uint32_t unknown2;
-    } unknown2s[unknown2Count];
+    } boxColBones[boxColBoneCount];
 };
 ```
