@@ -161,7 +161,7 @@ struct Object_Z // > 98
 | [UserDefine_Z](https://github.com/widberg/fmtk/wiki/UserDefine_Z) | **Solved**✔️ |
 | [Warp_Z](https://github.com/widberg/fmtk/wiki/Warp_Z) | **Solved**✔️ |
 | [World_Z](https://github.com/widberg/fmtk/wiki/World_Z) | Solvedish |
-| [WorldRef_Z](https://github.com/widberg/fmtk/wiki/WorldRef_Z) | Solvedish |
+| [WorldRef_Z](https://github.com/widberg/fmtk/wiki/WorldRef_Z) | **Solved**✔️ |
 
 Status meanings:
 
