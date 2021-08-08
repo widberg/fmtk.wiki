@@ -130,36 +130,36 @@ struct Object_Z // > 98
 | [Animation_Z](https://github.com/widberg/fmtk/wiki/Animation_Z) | Structured |
 | [Binary_Z](https://github.com/widberg/fmtk/wiki/Binary_Z) | **Solved**✔️ |
 | [Bitmap_Z](https://github.com/widberg/fmtk/wiki/Bitmap_Z) | Solvedish |
-| [Camera_Z](https://github.com/widberg/fmtk/wiki/Camera_Z) | **Solved** |
-| [CollisionVol_Z](https://github.com/widberg/fmtk/wiki/CollisionVol_Z) | **Solved** |
-| [Fonts_Z](https://github.com/widberg/fmtk/wiki/Fonts_Z) | **Solved** |
-| [GameObj_Z](https://github.com/widberg/fmtk/wiki/GameObj_Z) | **Solved** |
+| [Camera_Z](https://github.com/widberg/fmtk/wiki/Camera_Z) | **Solved**✔️ |
+| [CollisionVol_Z](https://github.com/widberg/fmtk/wiki/CollisionVol_Z) | **Solved**✔️ |
+| [Fonts_Z](https://github.com/widberg/fmtk/wiki/Fonts_Z) | **Solved**✔️ |
+| [GameObj_Z](https://github.com/widberg/fmtk/wiki/GameObj_Z) | **Solved**✔️ |
 | [GenWorld_Z](https://github.com/widberg/fmtk/wiki/GenWorld_Z) | Solvedish |
-| [GwRoad_Z](https://github.com/widberg/fmtk/wiki/GwRoad_Z) | **Solved** |
+| [GwRoad_Z](https://github.com/widberg/fmtk/wiki/GwRoad_Z) | **Solved**✔️ |
 | [LightData_Z](https://github.com/widberg/fmtk/wiki/LightData_Z) | Structured |
 | [Lod_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | Structured |
 | [LodData_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | Solvedish |
 | [Material_Z](https://github.com/widberg/fmtk/wiki/Material_Z) | Solvedish |
 | [MaterialAnim_Z](https://github.com/widberg/fmtk/wiki/MaterialAnim_Z) | Solvedish |
-| [MaterialObj_Z](https://github.com/widberg/fmtk/wiki/MaterialObj_Z) | **Solved** |
+| [MaterialObj_Z](https://github.com/widberg/fmtk/wiki/MaterialObj_Z) | **Solved**✔️ |
 | [Mesh_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | Structured |
-| [MeshData_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | **Solved** |
+| [MeshData_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | **Solved**✔️ |
 | [Node_Z](https://github.com/widberg/fmtk/wiki/Node_Z) | Solvedish |
-| [Omni_Z](https://github.com/widberg/fmtk/wiki/Omni_Z) | **Solved** |
+| [Omni_Z](https://github.com/widberg/fmtk/wiki/Omni_Z) | **Solved**✔️ |
 | [Particles_Z](https://github.com/widberg/fmtk/wiki/Particles_Z) | Structured |
 | [ParticlesData_Z](https://github.com/widberg/fmtk/wiki/Particles_Z) | Structured |
-| [RotShape_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | **Solved** |
-| [RotShapeData_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | **Solved** |
+| [RotShape_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | **Solved**✔️ |
+| [RotShapeData_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | **Solved**✔️ |
 | [Rtc_Z](https://github.com/widberg/fmtk/wiki/Rtc_Z) | Structured |
 | [Skel_Z](https://github.com/widberg/fmtk/wiki/Skel_Z) | Structured |
 | [Skin_Z](https://github.com/widberg/fmtk/wiki/Skin_Z) | Solvedish |
-| [Sound_Z](https://github.com/widberg/fmtk/wiki/Sound_Z) | **Solved** |
+| [Sound_Z](https://github.com/widberg/fmtk/wiki/Sound_Z) | **Solved**✔️ |
 | [Spline_Z](https://github.com/widberg/fmtk/wiki/Spline_Z) | Solvedish |
 | [SplineGraph_Z](https://github.com/widberg/fmtk/wiki/SplineGraph_Z) | Structured |
 | [Surface_Z](https://github.com/widberg/fmtk/wiki/Surface_Z) | Solvedish |
-| [SurfaceDatas_Z](https://github.com/widberg/fmtk/wiki/Surface_Z) | **Solved** |
-| [UserDefine_Z](https://github.com/widberg/fmtk/wiki/UserDefine_Z) | **Solved** |
-| [Warp_Z](https://github.com/widberg/fmtk/wiki/Warp_Z) | **Solved** |
+| [SurfaceDatas_Z](https://github.com/widberg/fmtk/wiki/Surface_Z) | **Solved**✔️ |
+| [UserDefine_Z](https://github.com/widberg/fmtk/wiki/UserDefine_Z) | **Solved**✔️ |
+| [Warp_Z](https://github.com/widberg/fmtk/wiki/Warp_Z) | **Solved**✔️ |
 | [World_Z](https://github.com/widberg/fmtk/wiki/World_Z) | Solvedish |
 | [WorldRef_Z](https://github.com/widberg/fmtk/wiki/WorldRef_Z) | Solvedish |
 
@@ -167,4 +167,4 @@ Status meanings:
 
 * Structured: The format can be read and written to but the field names and purposes are mostly unknown.
 * Solvedish: The format can be read and written to and the field names and purposes are mostly known.
-* Solved: The format can be read and written to and the field names and purposes are all known.
+* **Solved**✔️: The format can be read and written to and the field names and purposes are all known.
