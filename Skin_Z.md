@@ -18,11 +18,11 @@ struct Skin_Z : Object_Z
         std::uint32_t skinSubsectionCount;
         struct SkinSubsection
         {
-            crc32_t vertexGroupCRC32;
-            std::uint32_t unknown0;
-            std::uint32_t unknown1;
-            std::uint32_t unknown2;
-            std::uint32_t data[dataCount];
+            crc32_t unknowmCRC320;
+            crc32_t unknowmCRC321;
+            crc32_t unknowmCRC322;
+            crc32_t unknowmCRC323;
+            crc32_t data[dataCount];
         } skinSubsections[skinSubsectionCount];
     } skinSections[skinSectionCount];
 };
