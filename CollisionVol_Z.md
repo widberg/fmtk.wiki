@@ -11,3 +11,19 @@ struct CollisionVol_Z : Object_Z
     std::uint32_t unknown1;
 };
 ```
+
+```cpp
+//------------------------------------------------
+//--- 010 Editor v11.0.1 Binary Template
+//------------------------------------------------
+
+struct CollisionVol_Z
+{
+    uint32 unknown0;
+    float localTransform[16];
+    float localTransformInverse[16];
+    uint32 zeros[28];
+    uint32 volumeType;
+    uint32 unknown1;
+} collisionvol;
+```
