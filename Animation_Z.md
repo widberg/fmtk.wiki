@@ -92,12 +92,7 @@ struct Animation_Z : ResourceObject_Z
        std::uint32_t unknown2;
     } unknown14s[unknown14Count];
     std::uint32_t unknown15Count;
-    struct Unknown15
-    {
-       std::uint32_t unknown0;
-       std::uint32_t unknown1;
-       std::uint32_t unknown2;
-    } unknown14s[unknown15Count];
+    Unknown14 unknown15s[unknown15Count];
 };
 ```
 
