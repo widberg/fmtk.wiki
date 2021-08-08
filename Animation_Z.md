@@ -4,7 +4,8 @@ struct Animation_Z : ResourceObject_Z
     float a;
     float b;
     std::uint16_t c;
-    std::uint16_t d;
+    // AnimationNode
+    std::uint16_t vectorsFlag;
     PascalArray<Vec3f> vectors;
     std::uint32_t unknown0Count;
     struct Unknown0
@@ -37,6 +38,7 @@ struct Animation_Z : ResourceObject_Z
            std::uint32_t unknown4;
         } unknown1s[unknown1Count];
     } unknown4s[unknown4Count];
+    // AnimationMaterial
     std::uint16_t unknown5flag;
     std::uint32_t unknown5Count;
     struct Unknown5
@@ -53,10 +55,13 @@ struct Animation_Z : ResourceObject_Z
     PascalArray<Unknown2> unknown8s;
     std::uint16_t unknown9flag;
     PascalArray<Unknown5> unknown9s;
+    // AnimationMesh
     std::uint16_t unknown10flag;
     PascalArray<Unknown5> unknown10s;
+    // AnimationMorph
     std::uint16_t unknown11flag;
     PascalArray<Unknown5> unknown11s;
+    // End
     std::uint32_t unknown12Count;
     struct Unknown12
     {
