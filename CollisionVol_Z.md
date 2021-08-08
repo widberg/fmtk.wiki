@@ -3,12 +3,12 @@
 ```cpp
 struct CollisionVol_Z : Object_Z
 {
-    std::uint32_t unknown0;
+    std::uint32_t one;
     Mat4f localTransform;
     Mat4f localTransformInverse;
     std::uint32_t zeros[28];
     crc32_t volumeType;
-    std::uint32_t unknown1;
+    std::uint32_t zero;
 };
 ```
 
@@ -19,11 +19,11 @@ struct CollisionVol_Z : Object_Z
 
 struct CollisionVol_Z
 {
-    uint32 unknown0;
+    uint32 one;
     float localTransform[16];
     float localTransformInverse[16];
     uint32 zeros[28];
     uint32 volumeType;
-    uint32 unknown1;
+    uint32 zero;
 } collisionvol;
 ```
