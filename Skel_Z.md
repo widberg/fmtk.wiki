@@ -28,22 +28,16 @@ struct Skel_Z : ResourceObject_Z
     std::uint32_t sphereColBones0Count;
     struct SphereColBone
     {
-        std::uint32_t unknown0;
-        std::uint32_t unknown1;
-        std::uint32_t unknown2;
-        std::uint32_t unknown3;
-        std::uint32_t unknown4;
-        std::uint32_t unknown5;
-        std::uint32_t unknown6;
+        Vec3f position;
+        float radius;
+        Vec3f weight;
     } sphereColBones0[sphereColBones0Count];
     PascalArray<SphereColBone> sphereColBones1;
     std::uint32_t boxColBoneCount;
     struct BoxColBone
     {
         Mat4f mat;
-        std::uint32_t unknown0;
-        std::uint32_t unknown1;
-        std::uint32_t unknown2;
+        Vec3f weight;
     } boxColBones[boxColBoneCount];
 };
 ```
