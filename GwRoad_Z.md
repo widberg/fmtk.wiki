@@ -18,22 +18,24 @@ struct GwRoad_Z : ResourceObject_Z
                 // see decode_vec2f_data below
         } points[pointCount];
     } roadss[roadCount];
-    std::uint32_t unknown5Count;
-    Vec2f unknown5Min;
-    Vec2f unknown5Max;
-    struct Unknown5
+    std::uint32_t unused5Count;
+    Vec2f unused5Min;
+        // (-1, -1)
+    Vec2f unused5Max;
+        // (1, 1)
+    struct Unused5
     {
-        std::uint32_t unknown0;
-        std::uint32_t unknown1;
-        std::uint32_t unknown2;
-        std::uint32_t unknown3;
-        std::uint32_t unknown4;
-        std::uint32_t unknown5;
-        std::uint32_t unknown6;
-        std::uint32_t unknown7;
-        std::uint32_t unknown8s[unknown0 & 0xFFFF];
-    } unknown5s[unknown5Count];
-    crc32_t unknownCRC32;
+        std::uint32_t unused0;
+        std::uint32_t unused1;
+        std::uint32_t unused2;
+        std::uint32_t unused3;
+        std::uint32_t unused4;
+        std::uint32_t unused5;
+        std::uint32_t unused6;
+        std::uint32_t unused7;
+        std::uint32_t unused8s[unused0 & 0xFFFF];
+    } unused5s[unused5Count];
+    crc32_t genWorldCRC32;
 };
 ```
 
