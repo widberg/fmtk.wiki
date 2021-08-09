@@ -4,12 +4,12 @@ struct Rtc_Z : ResourceObject_Z
     float duration;
         // duration of the cinematic?
     std::uint32_t unknown1Count;
-    struct Unknown1
+    struct RtcAnimationNode
     {
         std::uint32_t unknownNodeCRC32;
         std::uint16_t unknown2flag;
         std::uint32_t unknown2Count;
-        struct Unknown2
+        struct KeyframerRot
         {
             std::uint32_t unknown0;
             std::uint32_t unknown1;
@@ -17,7 +17,7 @@ struct Rtc_Z : ResourceObject_Z
         } unknown2s[unknown2Count];
         std::uint16_t unknown3flag;
         std::uint32_t unknown3Count;
-        struct Unknown3
+        struct KeyframerExtVec3f
         {
             struct Unknown
             {
@@ -27,16 +27,9 @@ struct Rtc_Z : ResourceObject_Z
         } unknown3s[unknown3Count];
         std::uint16_t unknown4flag;
         std::uint32_t unknown4Count;
-        struct Unknown4
-        {
-            struct Unknown
-            {
-                std::uint16_t unknown0;
-                std::uint16_t unknown1;
-            } unknowns[5];
-        } unknown4s[unknown4Count];
+        KeyframerExtVec3f unknown4s[unknown4Count];
         std::uint32_t unknown5Count;
-        struct Unknown5
+        struct KeyframerMessage
         {
             std::uint32_t unknown0;
             std::uint32_t unknown1Count;
@@ -51,23 +44,23 @@ struct Rtc_Z : ResourceObject_Z
         } unknown5s[unknown5Count];
     } unknown1s[unknown1Count];
     std::uint32_t unknown2Count;
-    struct Unknown2
+    struct AnimationCamera
     {
         std::uint32_t unknown0;
         std::uint16_t unknown1;
         std::uint16_t unknown2flag;
         std::uint32_t unknown2Count;
-        struct Unknown2
+        struct KeyframerFloatComp
         {
            std::uint32_t unknown0;
            std::uint32_t unknown1;
            std::uint32_t unknown2;
         } unknown2s[unknown2Count];
         std::uint16_t unknown3flag;
-        PascalArray<Unknown2> unknown3s;
+        PascalArray<KeyframerFloatComp> unknown3s;
         std::uint16_t unknown4flag;
         std::uint32_t unknown4Count;
-        struct Unknown4
+        struct KeyframerFloat
         {
            std::uint32_t unknown0;
            std::uint32_t unknown1;
@@ -75,17 +68,17 @@ struct Rtc_Z : ResourceObject_Z
            std::uint32_t unknown3;
         } unknown4s[unknown4Count];
         std::uint16_t unknown5flag;
-        PascalArray<Unknown2> unknown5s;
+        PascalArray<KeyframerFloatComp> unknown5s;
     } unknown2s[unknown2Count];
-    PascalArray<std::uint32_t> unknown3s;
+    PascalArray<crc32_t> unknownCRC32s;
     std::uint32_t unknown4Count;
-    struct Unknown4
+    struct AnimationOmni
     {
         std::uint32_t unknown0;
         std::uint16_t unknown1;
         std::uint16_t unknown5flag;
         std::uint32_t unknown5Count;
-        struct Unknown5
+        struct KeyframerVec3fComp
         {
            struct Unknown
            {
@@ -95,40 +88,40 @@ struct Rtc_Z : ResourceObject_Z
         } unknown5s[unknown5Count];
         std::uint16_t unknown6flag;
         std::uint32_t unknown6Count;
-        struct Unknown6
+        struct KeyframerFloatComp
         {
            std::uint32_t unknown0;
            std::uint32_t unknown1;
            std::uint32_t unknown2;
         } unknown6s[unknown6Count];
         std::uint16_t unknown7flag;
-        PascalArray<Unknown6> unknown7s;
+        PascalArray<KeyframerFloatComp> unknown7s;
     } unknown4s[unknown4Count];
     std::uint32_t unknown8Count;
     struct Unknown8
     {
-        std::uint32_t unknown0;
-        std::uint32_t unknown1;
-        std::uint32_t unknown2;
+        std::uint32_t unknownNameCRC320;
+        std::uint32_t unknownNameCRC321;
+        std::uint32_t unknownNameCRC322;
         std::uint32_t unknown3;
         std::uint8_t unknown4;
-        std::uint32_t unknown5;
-        std::uint32_t unknown6;
+        std::uint32_t unknownCRC320;
+        std::uint32_t unknownCRC321;
     } unknown8s[unknown8Count];
     std::uint32_t unknown9Count;
     struct Unknown9
     {
         std::uint32_t unknown0;
-        std::uint32_t unknown1;
-        std::uint32_t unknown2;
-        std::uint32_t unknown3;
-        std::uint32_t unknown4;
-        std::uint32_t unknown5;
+        std::uint32_t unknownNameCRC320;
+        std::uint32_t unknownNameCRC321;
+        std::uint32_t unknownNameCRC322;
+        std::uint32_t unknownCRC320;
+        std::uint32_t unknownCRC321;
     } unknown9s[unknown9Count];
-    PascalArray<std::uint32_t> unknown10s;
-    PascalArray<std::uint32_t> unknown11s;
+    PascalArray<crc32_t> unknownCRC32s1;
+    PascalArray<crc32_t> unknownCRC32s2;
     std::uint32_t unknown12Count;
-    struct Unknown12
+    struct KeyframerMessage
     {
         std::uint32_t unknown0;
         std::uint32_t unknown1Count;
