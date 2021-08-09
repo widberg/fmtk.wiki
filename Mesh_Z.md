@@ -282,9 +282,13 @@ struct Mesh_Z : Points_Z
         } unknown15s[unknown15Count];
     } morphs[morphCount];
     std::uint32_t unknown12Count;
-    std::uint8_t unknown12s[unknown12Count * 6];
+    struct ShortVecWeird
+    {
+        std::uint16_t x;
+        std::uint16_t y;
+        std::uint16_t z;
+    } unknown12s[unknown12Count];
         // 0x007b3800
-        // crazy misaligned list of vec3 reads ?!
         // multiply every element by 0.0009765625 = 0.5^10
 };
 ```
