@@ -181,26 +181,29 @@ struct Mesh_Z : Points_Z
         std::uint16_t unknown70;
         std::uint16_t unknown71;
     } colBoxes[colBoxCount];
-    std::uint32_t unknown7Count;
-    struct Unknown7
+    struct AABBCol
     {
-        std::uint16_t unknown0;
-        std::uint16_t unknown1;
-        std::uint16_t unknown2;
-        std::uint16_t unknown3;
-    } unknown7s[unknown7Count];
-    std::uint32_t unknown8Count;
-    struct Unknown8
-    {
-        std::uint32_t unknown0;
-        std::uint32_t unknown1;
-        std::uint32_t unknown2;
-        std::uint32_t unknown3;
-        std::uint32_t unknown4;
-        std::uint32_t unknown5;
-        std::uint32_t unknown6;
-        std::uint32_t unknown7;
-    } unknown8s[unknown8Count];
+        std::uint32_t unknown7Count;
+        struct Unknown7
+        {
+            std::uint16_t unknown0;
+            std::uint16_t unknown1;
+            std::uint16_t unknown2;
+            std::uint16_t unknown3;
+        } unknown7s[unknown7Count];
+        std::uint32_t unknown8Count;
+        struct Unknown8
+        {
+            std::uint32_t unknown0;
+            std::uint32_t unknown1;
+            std::uint32_t unknown2;
+            std::uint32_t unknown3;
+            std::uint32_t unknown4;
+            std::uint32_t unknown5;
+            std::uint32_t unknown6;
+            std::uint32_t unknown7;
+        } unknown8s[unknown8Count];
+    } aabbCol;
     std::uint32_t subMeshCount;
     struct SubMesh
     {
