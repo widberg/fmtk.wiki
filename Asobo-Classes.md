@@ -150,7 +150,7 @@ struct Object_Z // > 98
 | [ParticlesData_Z](https://github.com/widberg/fmtk/wiki/Particles_Z#ParticlesData_Z) | **Solved**✔️ |
 | [RotShape_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | **Solved**✔️ |
 | [RotShapeData_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | **Solved**✔️ |
-| [Rtc_Z](https://github.com/widberg/fmtk/wiki/Rtc_Z) | Structured |
+| [Rtc_Z](https://github.com/widberg/fmtk/wiki/Rtc_Z) | Solvedish |
 | [Skel_Z](https://github.com/widberg/fmtk/wiki/Skel_Z) | Solvedish |
 | [Skin_Z](https://github.com/widberg/fmtk/wiki/Skin_Z) | Solvedish |
 | [Sound_Z](https://github.com/widberg/fmtk/wiki/Sound_Z) | **Solved**✔️ |
