@@ -117,24 +117,6 @@ struct Particles_Z
 ```
 
 ```cpp
-struct ParticlesData_Z : ResourceObject_Z
-{
-    std::uint32_t equals257;
-        // Always 257
-    float positionX;
-    float positionY;
-    float positionZ;
-    float velocityX;
-    float velocityY;
-    float velocityZ;
-    std::uint32_t shortsCount;
-    std::uint16_t shorts[shortsCount];
-    std::uint32_t zero;
-        // Always 0
-};
-```
-
-```cpp
 //------------------------------------------------
 //--- 010 Editor v11.0.1 Binary Template
 //------------------------------------------------
@@ -192,4 +174,24 @@ struct Particles_Z_Alt
     uint32 unknown2;
     uint16 unknown3;
 } particles;
+```
+
+# ParticlesData_Z
+
+```cpp
+struct ParticlesData_Z : ResourceObject_Z
+{
+    std::uint32_t equals257;
+        // Always 257
+    float positionX;
+    float positionY;
+    float positionZ;
+    float velocityX;
+    float velocityY;
+    float velocityZ;
+    std::uint32_t shortsCount;
+    std::uint16_t shorts[shortsCount];
+    std::uint32_t zero;
+        // Always 0
+};
 ```
