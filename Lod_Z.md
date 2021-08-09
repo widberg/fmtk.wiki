@@ -3,23 +3,21 @@
 ```cpp
 struct Lod_Z : Object_Z
 {
-    std::uint32_t unknown0Count;
-    struct Unknown0
+    std::uint32_t sphereColNodeCount;
+    struct SphereColNode
     {
-        float a;
-        float b;
-        float c;
-        float d;
-        std::uint32_t e;
-        float f;
-    } unknown0s[unknown0Count];
-    std::uint32_t unknown1Count;
-    struct Unknown1
+        Vec3f center;
+        float radius;
+        std::uint32_t unknownCRC32;
+        float lodDistance;
+    } sphereColNodes[sphereColNodeCount];
+    std::uint32_t boxColCount;
+    struct BoxCol
     {
         Mat4f transformation;
-        std::uint32_t q;
-        float r;
-    } unknown1s[unknown1Count];
+        std::uint32_t unknownCRC32;
+        float lodDistance;
+    } boxCols[boxColCount];
     std::uint32_t unknown2;
     std::uint32_t unknown3;
     float u0;
@@ -41,11 +39,11 @@ struct Lod_Z : Object_Z
         std::uint32_t unknown4Count;
         struct Unknown4
         {
-            std::uint32_t a;
-            std::uint32_t b;
+            std::uint32_t id;
+            std::uint32_t unknownCRC32;
         } unknown4s[unknown4Count];
     }
-    std::uint32_t unknown5;
+    std::uint32_t unknownCRC32LinkId;
 };
 ```
 
