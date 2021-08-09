@@ -142,7 +142,7 @@ struct Object_Z // > 98
 | [Material_Z](https://github.com/widberg/fmtk/wiki/Material_Z) | Solvedish |
 | [MaterialAnim_Z](https://github.com/widberg/fmtk/wiki/MaterialAnim_Z) | Solvedish |
 | [MaterialObj_Z](https://github.com/widberg/fmtk/wiki/MaterialObj_Z) | **Solved**✔️ |
-| [Mesh_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | Structured |
+| [Mesh_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | Solvedish |
 | [MeshData_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | **Solved**✔️ |
 | [Node_Z](https://github.com/widberg/fmtk/wiki/Node_Z) | Solvedish |
 | [Omni_Z](https://github.com/widberg/fmtk/wiki/Omni_Z) | **Solved**✔️ |
