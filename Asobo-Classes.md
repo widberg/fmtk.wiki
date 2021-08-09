@@ -4,7 +4,7 @@ The same warning about accuracy from the [Asobo DPC File Format Specification](h
 
 # Older Versions
 
-While there are some noticeable differences, [the Chum World wiki](https://github.com/Jellonator/chum-world/wiki) is incredibly useful. A number of the file formats are exactly the same and the remaining ones only require minor modifications in most cases. Anyone writing this off as useless is making a huge mistake; that wiki is a goldmine.
+While there are some noticeable differences, [the Chum World wiki](https://github.com/Jellonator/chum-world/wiki) is incredibly useful. A number of the file formats are exactly the same and the remaining ones only require minor modifications in most cases.
 
 # Shared Structure Definitions
 
