@@ -170,13 +170,9 @@ struct Mesh_Z : Points_Z
     std::uint32_t cylindreColCount;
     struct CylindreCol
     {
-        float unknown0;
-        float unknown1;
-        float unknown2;
+        Vec3f vec0;
         float radius0;
-        float unknown4;
-        float unknown5;
-        float unknown6;
+        Vec3f vec1;
         float radius1;
     } cylindreCols[cylindreColCount];
     struct AABBCol
