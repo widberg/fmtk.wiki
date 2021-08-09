@@ -167,20 +167,18 @@ struct Mesh_Z : Points_Z
         } unknown0s[unknown0Count];
     } unknown4s[unknown4Count];
     PascalArray<crc32_t> materialCRC32s;
-    std::uint32_t colBoxCount;
-    struct ColBox
+    std::uint32_t cylindreColCount;
+    struct CylindreCol
     {
         float unknown0;
         float unknown1;
         float unknown2;
-        std::uint16_t unknown30;
-        std::uint16_t unknown31;
+        float radius0;
         float unknown4;
         float unknown5;
         float unknown6;
-        std::uint16_t unknown70;
-        std::uint16_t unknown71;
-    } colBoxes[colBoxCount];
+        float radius1;
+    } cylindreCols[cylindreColCount];
     struct AABBCol
     {
         std::uint32_t unknown7Count;
