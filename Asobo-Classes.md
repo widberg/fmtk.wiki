@@ -127,7 +127,7 @@ struct Object_Z // > 98
 
 | Class Name | Status |
 |------------|-----------|
-| [Animation_Z](https://github.com/widberg/fmtk/wiki/Animation_Z) | Structured |
+| [Animation_Z](https://github.com/widberg/fmtk/wiki/Animation_Z) | Solvedish |
 | [Binary_Z](https://github.com/widberg/fmtk/wiki/Binary_Z) | **Solved**✔️ |
 | [Bitmap_Z](https://github.com/widberg/fmtk/wiki/Bitmap_Z) | Solvedish |
 | [Camera_Z](https://github.com/widberg/fmtk/wiki/Camera_Z) | **Solved**✔️ |
