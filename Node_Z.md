@@ -9,7 +9,7 @@ struct Node_Z : ResourceObject_Z
     crc32_t childNodeCRC322;
     crc32_t lodCRC32;
     crc32_t lodDataCRC32;
-    crc32_t handle0;
+    crc32_t lightDataHandle;
     crc32_t handle1;
     crc32_t handle2;
     crc32_t handle3;
