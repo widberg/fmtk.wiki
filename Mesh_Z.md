@@ -23,7 +23,7 @@ struct Mesh_Z_Header : Object_Z
     std::uint32_t unknown4Count;
     struct Unknown4
     {
-        std::uint8_t unknown0s[64];
+        Mat4 mat;
         std::uint32_t unknown1;
         std::uint32_t unknown2;
     } unknown4s[unknown4Count];
