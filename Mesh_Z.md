@@ -471,7 +471,8 @@ struct Mesh_Z
 } mesh;
 ```
 
-Alt version
+<details><summary>Mesh_Z_Alt</summary>
+<p>
 
 ```cpp
 struct Mesh_Z_Alt : Points_Z
@@ -745,6 +746,9 @@ struct Mesh_Z_Alt
     } unknown12s[unknown12Count];
 } mesh;
 ```
+
+</p>
+</details>
 
 ### Vertex Formats
 
