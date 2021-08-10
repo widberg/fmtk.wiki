@@ -18,7 +18,7 @@ struct Node_Z : ResourceObject_Z
     std::uint32_t flags;
     Mat4f mat0;
     std::int16_t unknown11[17];
-    Mat4f mat1;
+    Mat4f worldTransformMat4;
 };
 ```
 
