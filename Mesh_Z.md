@@ -243,7 +243,20 @@ struct Mesh_Z : Points_Z
         std::uint32_t unknown13Count;
         struct Unknown13
         {
-            std::uint32_t unknown0s[12];
+            std::uint32_t unknown10;
+            std::uint32_t unknown11;
+            std::uint32_t unknown12;
+            std::uint32_t unknown13;
+            std::uint32_t unknown14;
+            std::uint16_t unknown15;
+            std::uint16_t unknown30;
+            std::uint32_t unknown16;
+            std::uint32_t unknown17;
+            std::uint32_t unknown18;
+            std::uint32_t unknown19;
+            std::uint32_t unknown20;
+            std::uint16_t unknown21;
+            std::uint16_t unknown31;
             std::uint32_t unknown1Count;
             struct Unknown1
             {
@@ -419,7 +432,20 @@ struct Mesh_Z
     uint32 unknown13Count;
     struct Unknown13
     {
-        uint32 unknown0s[12];
+        uint32 unknown10;
+        uint32 unknown11;
+        uint32 unknown12;
+        uint32 unknown13;
+        uint32 unknown14;
+        uint16 unknown15;
+        uint16 unknown30;
+        uint32 unknown16;
+        uint32 unknown17;
+        uint32 unknown18;
+        uint32 unknown19;
+        uint32 unknown20;
+        uint16 unknown21;
+        uint16 unknown31;
         uint32 unknown1Count;
         struct Unknown13Unknown1
         {
@@ -472,7 +498,8 @@ struct Mesh_Z
     struct Unknown12
     {
         uint16 u0;
-        uint32 u1;
+        uint16 u1;
+        uint16 u2;
     } unknown12s[unknown12Count];
 } mesh;
 ```
