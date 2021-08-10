@@ -9,19 +9,15 @@ struct Particles_Z : Object_Z
          std::uint32_t unknown1Count;
          struct KeyframerVec2fLinearComp
          {
-             std::uint32_t unknown0;
-             std::uint32_t unknown1;
-             std::uint32_t unknown2;
+             float time;
+             Vec2f data;
          } unknown1s[unknown1Count];
          std::uint16_t unknown2flag;
          std::uint32_t unknown2Count;
          struct KeyframerVec4fLinearComp
          {
-             std::uint32_t unknown0;
-             std::uint32_t unknown1;
-             std::uint32_t unknown2;
-             std::uint32_t unknown3;
-             std::uint32_t unknown4;
+             float time;
+             Vec4f data;
          } unknown2s[unknown2Count];
          std::uint16_t unknown3flag;
          PascalArray<KeyframerVec4fLinearComp> unknown3s;
@@ -29,17 +25,15 @@ struct Particles_Z : Object_Z
          std::uint32_t unknown4Count;
          struct KeyframerFloatLinearComp
          {
-             std::uint32_t unknown0;
-             std::uint32_t unknown1;
+             float time;
+             float data;
          } unknown4s[unknown4Count];
          std::uint16_t unknown5flag;
          std::uint32_t unknown5Count;
          struct KeyframerVec3fLinear
          {
-             std::uint32_t unknown0;
-             std::uint32_t unknown1;
-             std::uint32_t unknown2;
-             std::uint32_t unknown3;
+             float time;
+             Vec3f data;
          } unknown5s[unknown5Count];
          std::uint16_t unknown6flag;
          PascalArray<KeyframerVec3fLinear> unknown6s;
