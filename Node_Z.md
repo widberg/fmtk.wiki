@@ -4,20 +4,20 @@
 struct Node_Z : ResourceObject_Z
 {
     crc32_t parentCRC32;
-    crc32_t someNodeCRC320;
-    crc32_t someNodeCRC321;
-    crc32_t someNodeCRC322;
+    crc32_t childNodeCRC320;
+    crc32_t childNodeCRC321;
+    crc32_t childNodeCRC322;
     crc32_t lodCRC32;
     crc32_t lodDataCRC32;
-    crc32_t unknownCRC320;
-    crc32_t unknownCRC321;
-    crc32_t unknownCRC322;
-    crc32_t unknownCRC323;
+    crc32_t handle0;
+    crc32_t handle1;
+    crc32_t handle2;
+    crc32_t handle3;
     Vec3f translation;
     Quat rotation;
     std::uint32_t flags;
     Mat4f worldTransformMat4;
-    std::int16_t unknown11[17];
+    std::int16_t refs[17];
     Mat4f localTransformMat4;
 };
 ```
@@ -30,20 +30,20 @@ struct Node_Z : ResourceObject_Z
 struct Node_Z
 {
     uint32 parentCRC32;
-    uint32 someNodeCRC320;
-    uint32 someNodeCRC321;
-    uint32 someNodeCRC322;
+    uint32 childNodeCRC320;
+    uint32 childNodeCRC321;
+    uint32 childNodeCRC322;
     uint32 lodCRC32;
     uint32 lodDataCRC32;
-    uint32 unknown6;
-    uint32 unknown7;
-    uint32 unknown8;
-    uint32 unknown9;
+    uint32 handle0;
+    uint32 handle1;
+    uint32 handle2;
+    uint32 handle3;
     float translation[3];
     float rotation[4];
     uint32 flag;
     float worldTransformMat4[16];
-    int16 unknown11[17];
+    int16 refs[17];
     float localTransformMat4[16];
 } node;
 ```
