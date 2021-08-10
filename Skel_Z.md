@@ -15,16 +15,16 @@ struct Skel_Z : ResourceObject_Z
         std::uint32_t unknown1;
         std::uint32_t parentIndex;
         std::uint8_t data[16];
-        std::uint32_t unknown2;
-        std::uint32_t unknown3;
-        std::uint32_t unknown4;
-        std::uint32_t unknown5;
-        std::uint32_t unknown6;
+        std::uint32_t someName0;
+        std::uint32_t someName1;
+        std::uint32_t someName2;
+        std::uint32_t someName3;
+        std::uint32_t someName4;
     } bones[boneCount];
     PascalArray<crc32_t> materialCRC32s;
     PascalArray<crc32_t> meshDataCRC32s;
-    PascalArray<PascalArray<std::uint32_t>> unknown2;
-    PascalArray<std::uint32_t> unknown3;
+    PascalArray<PascalArray<std::uint32_t>> animationNodeNamesArrays;
+    PascalArray<std::uint32_t> someNames;
     std::uint32_t sphereColBones0Count;
     struct SphereColBone
     {
