@@ -18,11 +18,11 @@ struct Lod_Z : Object_Z
         std::uint32_t unknownCRC32;
         float lodDistance;
     } boxCols[boxColCount];
-    std::uint32_t unknown2;
-    std::uint32_t unknown3;
+    float unknown2;
+    float unknown3;
     float u0;
     PascalArray<crc32_t> skinCRC32s;
-    std::uint32_t u1;
+    std::uint32_t unknownCRC320;
     std::uint32_t soundEntriesOption;
     if (soundEntriesOption != 0)
     {
@@ -43,7 +43,7 @@ struct Lod_Z : Object_Z
             std::uint32_t unknownCRC32;
         } unknown4s[unknown4Count];
     }
-    std::uint32_t unknownCRC32LinkId;
+    std::uint32_t unknownCRC321;
 };
 ```
 
