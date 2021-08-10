@@ -12,13 +12,13 @@ struct Node_Z : ResourceObject_Z
     crc32_t unknownCRC320;
     crc32_t unknownCRC321;
     crc32_t unknownCRC322;
-    float unknown9;
+    crc32_t unknownCRC323;
     Vec3f translation;
     Quat rotation;
     std::uint32_t flags;
-    Mat4f mat0;
-    std::int16_t unknown11[17];
     Mat4f worldTransformMat4;
+    std::int16_t unknown11[17];
+    Mat4f localTransformMat4;
 };
 ```
 
@@ -38,13 +38,13 @@ struct Node_Z
     uint32 unknown6;
     uint32 unknown7;
     uint32 unknown8;
-    float unknown9;
+    uint32 unknown9;
     float translation[3];
     float rotation[4];
     uint32 flag;
-    float mat0[16];
-    int16 unknown11[17];
     float worldTransformMat4[16];
+    int16 unknown11[17];
+    float localTransformMat4[16];
 } node;
 ```
 
