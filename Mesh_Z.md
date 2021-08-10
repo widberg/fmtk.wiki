@@ -76,6 +76,7 @@ struct MeshZHeader {
 } meshheader;
 ```
 
+<details><summary>MeshZHeaderAlt</summary>
 ```cpp
 //------------------------------------------------
 //--- 010 Editor v11.0.1 Binary Template
@@ -126,6 +127,7 @@ struct MeshZHeaderAlt {
     } unknown8s[unknown8Count] <optimize=false>;
 } meshheader;
 ```
+</details>
 
 # Mesh_Z
 
