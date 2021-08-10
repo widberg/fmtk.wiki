@@ -99,6 +99,9 @@ struct Lod_Z
 } lod;
 ```
 
+<details><summary>Lod_Z_Alt</summary>
+<p>
+
 ```cpp
 //------------------------------------------------
 //--- 010 Editor v11.0.1 Binary Template
@@ -218,6 +221,9 @@ struct Lod_Z_Alt_Alt
     uint32 unknown5;
 } lod;
 ```
+
+</p>
+</details>
 
 # LodData_Z
 
