@@ -54,7 +54,7 @@ struct MeshZHeader {
     uint32 crc32Count0;
     uint32 crc32s0[crc32Count0];
     uint32 unknown0;
-    uint32 unknown1;
+    float unknown1;
     uint32 unknown2;
     uint32 unknown3Count;
     struct Unknown3
@@ -69,7 +69,7 @@ struct MeshZHeader {
     uint32 unknown4Count;
     struct Unknown4
     {
-        byte unknown0s[64];
+        float unknown0s[16];
         uint32 unknown1;
         uint32 unknown2;
     } unknown4s[unknown4Count];
