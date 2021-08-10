@@ -204,46 +204,25 @@ struct Mesh_Z : Points_Z
             std::uint32_t unknown7;
         } unknown8s[unknown8Count];
     } aabbCol;
-    std::uint32_t subMeshCount;
-    struct SubMesh
+    struct MeshBuffers
     {
-        std::uint32_t vertexCount;
-        std::uint32_t vertexSize;
-        std::uint32_t subMeshID;
-        std::uint8_t data[vertexCount * vertexSize];
-    } subMeshes[subMeshCount];
-    std::uint32_t indicesCount;
-    struct Indices
-    {
-        std::uint32_t indexCount;
-        std::uint32_t subMeshID;
-        std::uint16_t data[indexCount];
-    } indices[indicesCount];
-    std::uint32_t unknown11Count;
-    struct Unknown11
-    {
-        std::uint32_t unknown0;
-        std::uint32_t unknown1;
-        std::uint32_t unknown2;
-        std::uint32_t unknown3;
-        std::uint32_t unknown4;
-        std::uint32_t unknown5;
-        std::uint32_t unknown6;
-        std::uint32_t unknown7;
-        std::uint32_t unknown8;
-        std::uint32_t unknown9;
-        std::uint32_t unknown10;
-        std::uint32_t unknown11;
-        std::uint32_t unknown12;
-        std::uint32_t unknown13;
-        std::uint32_t unknown14;
-    } unknown11s[unknown11Count];
-    std::uint32_t unknown13Count;
-    struct Unknown13
-    {
-        std::uint32_t unknown0s[12];
-        std::uint32_t unknown1Count;
-        struct Unknown1
+        std::uint32_t subMeshCount;
+        struct VertexBufferExt
+        {
+            std::uint32_t vertexCount;
+            std::uint32_t vertexSize;
+            std::uint32_t subMeshID;
+            std::uint8_t data[vertexCount * vertexSize];
+        } subMeshes[subMeshCount];
+        std::uint32_t indicesCount;
+        struct IndexBufferExt
+        {
+            std::uint32_t indexCount;
+            std::uint32_t subMeshID;
+            std::uint16_t data[indexCount];
+        } indices[indicesCount];
+        std::uint32_t unknown11Count;
+        struct Unknown11
         {
             std::uint32_t unknown0;
             std::uint32_t unknown1;
@@ -252,41 +231,68 @@ struct Mesh_Z : Points_Z
             std::uint32_t unknown4;
             std::uint32_t unknown5;
             std::uint32_t unknown6;
-        } unknown1s[unknown1Count];
-    } unknown13s[unknown13Count];
-    std::uint32_t unknown16Count;
-    struct Unknown16
-    {
-        std::uint32_t unknown0;
-        std::uint32_t unknown1;
-        std::uint32_t unknown2;
-        std::uint32_t unknown3;
-        std::uint32_t unknown4;
-        std::uint32_t unknown5;
-        std::uint32_t unknown6;
-        std::uint32_t unknown7;
-    } unknown16s[unknown16Count];
-    std::uint32_t pairCount;
-    struct Pair
-    {
-        std::uint16_t pairIndex;
-        std::uint16_t unknown15sIndicesIndex;
-    } pairs[pairCount];
-    PascalArray<std::uint16_t> unknown15sIndices;
-    std::uint32_t morphCount;
-    struct Morph
-    {
-        PascalString name;
-        std::uint32_t subMeshID;
-        std::uint16_t subMeshCount;
-        PascalArray<std::uint16_t> unknown15Indicies;
-        std::uint32_t unknown15Count;
-        struct Unknown15
+            std::uint32_t unknown7;
+            std::uint32_t unknown8;
+            std::uint32_t unknown9;
+            std::uint32_t unknown10;
+            std::uint32_t unknown11;
+            std::uint32_t unknown12;
+            std::uint32_t unknown13;
+            std::uint32_t unknown14;
+        } unknown11s[unknown11Count];
+        std::uint32_t unknown13Count;
+        struct Unknown13
         {
+            std::uint32_t unknown0s[12];
+            std::uint32_t unknown1Count;
+            struct Unknown1
+            {
                 std::uint32_t unknown0;
                 std::uint32_t unknown1;
-        } unknown15s[unknown15Count];
-    } morphs[morphCount];
+                std::uint32_t unknown2;
+                std::uint32_t unknown3;
+                std::uint32_t unknown4;
+                std::uint32_t unknown5;
+                std::uint32_t unknown6;
+            } unknown1s[unknown1Count];
+        } unknown13s[unknown13Count];
+        struct Morpher
+        {
+            std::uint32_t unknown16Count;
+            struct Unknown16
+            {
+                std::uint32_t unknown0;
+                std::uint32_t unknown1;
+                std::uint32_t unknown2;
+                std::uint32_t unknown3;
+                std::uint32_t unknown4;
+                std::uint32_t unknown5;
+                std::uint32_t unknown6;
+                std::uint32_t unknown7;
+            } unknown16s[unknown16Count];
+            std::uint32_t pairCount;
+            struct Pair
+            {
+                std::uint16_t pairIndex;
+                std::uint16_t unknown15sIndicesIndex;
+            } pairs[pairCount];
+            PascalArray<std::uint16_t> unknown15sIndices;
+            std::uint32_t morphCount;
+            struct MorphTargetDesc
+            {
+                PascalString name;
+                std::uint32_t subMeshID;
+                std::uint16_t subMeshCount;
+                PascalArray<std::uint16_t> unknown15Indicies;
+                std::uint32_t unknown15Count;
+                struct Unknown15
+                {
+                        std::uint32_t unknown0;
+                        std::uint32_t unknown1;
+                } unknown15s[unknown15Count];
+            } morphs[morphCount];
+        } morpher;
+    } meshBuffers;
     std::uint32_t unknown12Count;
     struct ShortVecWeird
     {
