@@ -5,10 +5,10 @@ struct Skin_Z : Object_Z
 {
     PascalArray<crc32_t> meshCRC32s;
         // equals skinSectionCount
-    std::uint32_t unused0;
-    std::uint32_t unused1;
-    std::uint32_t unused2;
-    std::uint32_t unused3;
+    std::uint32_t flags0;
+    std::uint32_t flags1;
+    std::uint32_t flags2;
+    std::uint32_t flags3;
     float oneAndAHalf;
     std::uint32_t dataCount;
     std::uint32_t skinSectionCount;
@@ -18,11 +18,11 @@ struct Skin_Z : Object_Z
         std::uint32_t skinSubsectionCount;
         struct SkinSubsection
         {
-            crc32_t unknowmCRC320;
-            crc32_t unknowmCRC321;
-            crc32_t unknowmCRC322;
-            crc32_t unknowmCRC323;
-            crc32_t data[dataCount];
+            crc32_t animationNodeName0;
+            crc32_t animationNodeName1;
+            crc32_t animationNodeName2;
+            crc32_t animationNodeName3;
+            crc32_t names[dataCount];
         } skinSubsections[skinSubsectionCount];
     } skinSections[skinSectionCount];
 };
