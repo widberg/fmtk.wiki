@@ -173,6 +173,7 @@ struct Mesh_Z : Points_Z
         } unknown0s[unknown0Count];
     } unknown4s[unknown4Count];
     PascalArray<crc32_t> materialCRC32s;
+        // same count as unknown13Count
     std::uint32_t cylindreColCount;
     struct CylindreCol
     {
@@ -241,6 +242,7 @@ struct Mesh_Z : Points_Z
             std::uint32_t unknown14;
         } unknown11s[unknown11Count];
         std::uint32_t unknown13Count;
+            // same as the number of materials
         struct Unknown13
         {
             std::uint32_t unknown10;
@@ -315,6 +317,7 @@ struct Mesh_Z : Points_Z
     } unknown12s[unknown12Count];
         // 0x007b3800
         // multiply every element by 0.0009765625 = 0.5^10
+        // related to the Col structs
 };
 ```
 
