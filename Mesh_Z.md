@@ -8,7 +8,7 @@ struct Mesh_Z_Header : Object_Z
     Object_Z objectHeader;
     PascalArray<crc32_t> crc32s;
     std::uint32_t unknown0;
-    std::uint32_t unknown1;
+    float unknown1;
     std::uint32_t unknown2;
     std::uint32_t unknown3Count;
     struct Unknown3
