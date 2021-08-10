@@ -193,6 +193,7 @@ struct Mesh_Z : Points_Z
             std::uint16_t unknown3;
         } unknown7s[unknown7Count];
         std::uint32_t unknown8Count;
+            // usually 0. always?
         struct Unknown8
         {
             std::uint32_t unknown0;
