@@ -6,68 +6,27 @@ struct Animation_Z : ResourceObject_Z
     std::uint16_t c;
     struct AnimationNode
     {
-        std::uint16_t animationNodeFlag;
-        PascalArray<Vec3f> keyframerRot;
-        std::uint32_t keyframerBezierRotCount;
-        struct KeyframerBezierRot
-        {
-            std::uint8_t data[10][4];
-        } keyframerBezierRot[keyframerBezierRotCount];
-        std::uint16_t keyframerVec3fComps0flag;
-        std::uint32_t keyframerVec3fComps0Count;
-        struct KeyframerVec3fComp
-        {
-           struct Unknown
-           {
-                std::uint32_t unknown0;
-                std::uint32_t unknown1;
-            } unknowns[3];
-        } keyframerVec3fComps0[keyframerVec3fComps0Count];
-        std::uint16_t keyframerVec3fComps1flag;
-        PascalArray<KeyframerVec3fComp> keyframerVec3fComps1;
-        std::uint32_t keyframerMessageCount;
-        struct KeyframerMessage
-        {
-            std::uint32_t unknown0;
-            std::uint32_t unknown1Count;
-            struct Unknown1
-            {
-               std::uint32_t unknown0;
-               std::uint32_t unknown1;
-               std::uint32_t unknown2;
-               std::uint32_t unknown3;
-               std::uint32_t unknown4;
-            } unknown1s[unknown1Count];
-        } keyframerMessages[keyframerMessageCount];
+        KeyframerRot_Z unknown0;
+        KeyframerBezierRot_Z unknown1;
+        KeyframerVec3fComp_Z unknown2;
+        KeyframerVec3fComp_Z unknown3;
+        KeyframerMessage_Z unknown4;
     } animationNode;
     struct AnimationMaterial
     {
-        std::uint16_t keyframerFloatComps0flag;
-        std::uint32_t keyframerFloatComps05Count;
-        struct KeyframerFloatComp
-        {
-           std::uint32_t unknown0;
-           std::uint32_t unknown1;
-           std::uint32_t unknown2;
-        } keyframerFloatComps0[keyframerFloatComps0Count];
-        std::uint16_t keyframerFloatComps1flag;
-        PascalArray<KeyframerFloatComp> keyframerFloatComps1;
-        std::uint16_t keyframerVec3fComps0flag;
-        PascalArray<KeyframerVec3fComp> keyframerVec3fComps0;
-        std::uint16_t keyframerVec3fComps1flag;
-        PascalArray<KeyframerVec3fComp> keyframerVec3fComps1;
-        std::uint16_t keyframerFloatComps2flag;
-        PascalArray<KeyframerFloatComp> keyframerFloatComps2;
+        KeyframerFloatComp_Z unknown0;
+        KeyframerFloatComp_Z unknown1;
+        KeyframerVec3fComp_Z unknown2;
+        KeyframerVec3fComp_Z unknown3;
+        KeyframerFloatComp_Z unknown4;
     } animationMaterial;
     struct AnimationMesh
     {
-        std::uint16_t keyframerFloatCompflag;
-        PascalArray<KeyframerFloatComp> keyframerFloatComp;
+        KeyframerFloatComp_Z unknown;
     } animationMesh;
     struct AnimationMorph
     {
-        std::uint16_t keyframerFloatCompflag;
-        PascalArray<KeyframerFloatComp> keyframerFloatComp;
+        KeyframerFloatComp_Z unknown;
     } animationMorph;
     std::uint32_t unknown12Count;
     struct Unknown12
