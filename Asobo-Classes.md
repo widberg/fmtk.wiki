@@ -268,7 +268,7 @@ struct KeyframerMessage_Z
     std::uint32_t count;
     struct
     {
-        std::uint32_t flags;
+        float time;
         std::uint32_t count;
         struct
         {
