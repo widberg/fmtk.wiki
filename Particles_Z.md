@@ -5,40 +5,13 @@ struct Particles_Z : Object_Z
     struct ParticlesElement
     {
          std::uint32_t data[19];
-         std::uint16_t unknown1flag;
-         std::uint32_t unknown1Count;
-         struct KeyframerVec2fLinearComp
-         {
-             float time;
-             Vec2f data;
-         } unknown1s[unknown1Count];
-         std::uint16_t unknown2flag;
-         std::uint32_t unknown2Count;
-         struct KeyframerVec4fLinearComp
-         {
-             float time;
-             Vec4f data;
-         } unknown2s[unknown2Count];
-         std::uint16_t unknown3flag;
-         PascalArray<KeyframerVec4fLinearComp> unknown3s;
-         std::uint16_t unknown4flag;
-         std::uint32_t unknown4Count;
-         struct KeyframerFloatLinearComp
-         {
-             float time;
-             float data;
-         } unknown4s[unknown4Count];
-         std::uint16_t unknown5flag;
-         std::uint32_t unknown5Count;
-         struct KeyframerVec3fLinear
-         {
-             float time;
-             Vec3f data;
-         } unknown5s[unknown5Count];
-         std::uint16_t unknown6flag;
-         PascalArray<KeyframerVec3fLinear> unknown6s;
-         std::uint16_t unknown7flag;
-         PascalArray<KeyframerFloatLinearComp> unknown7s;
+         KeyframerVec2fLinearComp_Z unknown0;
+         KeyframerVec4fLinearComp_Z unknown1;
+         KeyframerVec4fLinearComp_Z unknown2;
+         KeyframerFloatLinearComp_Z unknown3;
+         KeyframerVec3fLinear_Z unknown4;
+         KeyframerVec3fLinear_Z unknown5;
+         KeyframerFloatLinearComp_Z unknown6;
          crc32_t unknownCRC32;
     } elements[elementCount];
     PascalArray<Mat4f> mats;
