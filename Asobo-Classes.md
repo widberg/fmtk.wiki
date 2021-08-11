@@ -93,7 +93,7 @@ struct KeyframerFloatLinearComp_Z
     } data[count];
 };
 
-struct KeyframerVec2fLinearComp_Z
+struct KeyframerVec2fLinear_Z
 {
     std::uint16_t flags;
     std::uint32_t count;
@@ -101,6 +101,18 @@ struct KeyframerVec2fLinearComp_Z
     {
         float time;
         Vec2f data;
+    } data[count];
+};
+
+struct KeyframerVec2fLinearComp_Z
+{
+    std::uint16_t flags;
+    std::uint32_t count;
+    struct
+    {
+        float time;
+        std::uint16_t a;
+        std::uint16_t b;
     } data[count];
 };
 
