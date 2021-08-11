@@ -179,6 +179,16 @@ struct KeyframerHdl_Z // KeyframerHandle
     } data[count];
 };
 
+struct KeyframerFlag_Z
+{
+    std::uint32_t count;
+    struct
+    {
+        float time;
+        std::uint32_t flag;
+    } data[count];
+};
+
 struct KeyframerRot_Z
 {
     std::uint32_t count;
