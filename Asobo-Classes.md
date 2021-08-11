@@ -67,6 +67,52 @@ struct Mat4f
 };
 ```
 
+```cpp
+struct KeyframerFloatLinearComp_Z
+{
+    std::uint16_t flags;
+    std::uint32_t count;
+    struct
+    {
+        float time;
+        float data;
+    } data[count];
+};
+
+struct KeyframerVec2fLinearComp_Z
+{
+    std::uint16_t flags;
+    std::uint32_t count;
+    struct
+    {
+        float time;
+        Vec2f data;
+    } data[count];
+};
+
+struct KeyframerVec4fLinearComp_Z
+{
+    std::uint16_t flags;
+    std::uint32_t count;
+    struct
+    {
+        float time;
+        Vec4f data;
+    } data[count];
+};
+
+struct KeyframerVec3fLinear_Z
+{
+    std::uint16_t flags;
+    std::uint32_t count;
+    struct
+    {
+        float time;
+        Vec3f data;
+    } data[count];
+};
+```
+
 # Headers
 
 More data may exist after these definitions but it is not read by the game in the general header deserialization functions. It is either unread or read by the classes individually.
