@@ -768,9 +768,8 @@ The `vertexSize` is always a multiple of 12 [0, 60]. The vertex format is the lo
 ```cpp
 struct Vertex {
     float position[3];
-    uint16 color[4];
-    uint16 diffuseUVs[2];
-    uint16 uvs[2][3];
+    // ...
+    Vec2f uvs[2];
     // ...
 };
 ```
