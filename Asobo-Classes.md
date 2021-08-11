@@ -127,6 +127,17 @@ struct KeyframerVec4fLinearComp_Z
     } data[count];
 };
 
+struct KeyframerVec4fLinear_Z
+{
+    std::uint16_t flags;
+    std::uint32_t count;
+    struct
+    {
+        float time;
+        Vec4f data;
+    } data[count];
+};
+
 struct KeyframerVec3fComp_Z
 {
     std::uint16_t flags;
