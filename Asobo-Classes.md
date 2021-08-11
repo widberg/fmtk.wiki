@@ -115,6 +115,26 @@ struct KeyframerVec4fLinearComp_Z
     } data[count];
 };
 
+struct KeyframerVec3fComp_Z
+{
+    std::uint16_t flags;
+    std::uint32_t count;
+    struct
+    {
+        float time;
+        std::uint16_t a;
+        std::uint16_t b;
+        std::uint16_t c;
+        std::uint16_t d;
+        std::uint16_t e;
+        std::uint16_t f;
+        std::uint16_t g;
+        std::uint16_t h;
+        std::uint16_t i;
+        std::uint16_t j;
+    } data[count];
+};
+
 struct KeyframerVec3fLinear_Z
 {
     std::uint16_t flags;
@@ -123,6 +143,33 @@ struct KeyframerVec3fLinear_Z
     {
         float time;
         Vec3f data;
+    } data[count];
+};
+
+struct KeyframerBezierRot_Z
+{
+    std::uint32_t count;
+    struct
+    {
+        float time;
+        std::uint16_t a;
+        std::uint16_t b;
+        std::uint16_t c;
+        std::uint16_t d;
+        std::uint16_t e;
+        std::uint16_t f;
+        std::uint16_t g;
+        std::uint16_t h;
+        std::uint16_t i;
+        std::uint16_t j;
+        std::uint16_t k;
+        std::uint16_t l;
+        std::uint16_t m;
+        std::uint16_t n;
+        std::uint16_t o;
+        std::uint16_t p;
+        std::uint16_t q;
+        std::uint16_t r;
     } data[count];
 };
 ```
