@@ -1,6 +1,6 @@
 # Information
 
-The same warning about accuracy from the [Asobo DPC File Format Specification](https://github.com/widberg/fmtk/wiki/Asobo-DPC-File-Format-Specification) entry applies to this page. I recommend reading that entry first.
+The same warning about accuracy from the [Asobo DPC File Format Specification](https://github.com/widberg/fmtk/wiki/Asobo-DPC-File-Format-Specification) entry applies to this page. I recommend reading that entry first. The class specifications are regarding the serialized format found in BigFiles **NOT** the C++ object structure.
 
 # Older Versions
 
