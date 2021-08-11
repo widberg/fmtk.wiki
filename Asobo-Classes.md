@@ -146,6 +146,16 @@ struct KeyframerVec3fLinear_Z
     } data[count];
 };
 
+struct KeyframerHdl_Z // KeyframerHandle
+{
+    std::uint32_t count;
+    struct
+    {
+        float time;
+        crc32_t crc32;
+    } data[count];
+};
+
 struct KeyframerRot_Z
 {
     std::uint32_t count;
