@@ -146,6 +146,19 @@ struct KeyframerVec3fLinear_Z
     } data[count];
 };
 
+struct KeyframerRot_Z
+{
+    std::uint32_t count;
+    struct
+    {
+        float time;
+        std::uint16_t a;
+        std::uint16_t b;
+        std::uint16_t c;
+        std::uint16_t d;
+    } data[count];
+};
+
 struct KeyframerBezierRot_Z
 {
     std::uint32_t count;
