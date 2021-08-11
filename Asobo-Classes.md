@@ -185,6 +185,24 @@ struct KeyframerBezierRot_Z
         std::uint16_t r;
     } data[count];
 };
+
+struct KeyframerMessage_Z
+{
+    std::uint32_t count;
+    struct
+    {
+        std::uint32_t flags;
+        std::uint32_t count;
+        struct
+        {
+            std::uint32_t name0;
+            std::uint32_t name1;
+            std::uint32_t name2;
+            std::uint32_t name3;
+            std::uint32_t name4;
+        } data[count];
+    } data[count];
+};
 ```
 
 # Headers
