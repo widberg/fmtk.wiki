@@ -68,6 +68,20 @@ struct Mat4f
 ```
 
 ```cpp
+struct KeyframerFloatComp_Z
+{
+    std::uint16_t flags;
+    std::uint32_t count;
+    struct
+    {
+        float time;
+        std::uint16_t a;
+        std::uint16_t b;
+        std::uint16_t c;
+        std::uint16_t d;
+    } data[count];
+};
+
 struct KeyframerFloatLinearComp_Z
 {
     std::uint16_t flags;
