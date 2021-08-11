@@ -763,12 +763,13 @@ struct Mesh_Z_Alt
 
 ### Vertex Formats
 
-The `vertexSize` is always a multiple of 12 [0, 60]. The vertex format is the lower `vertexSize` bytes from the folowing structure.
+The vertex format is the lower `vertexSize` bytes from the folowing structure.
 
 ```cpp
 struct Vertex {
     Vec3f position;
-    // ...
+    std::uint32_t unknown0;
+    std::uint32_t unknown1;
     Vec2f uvs[2];
     // ...
 };
