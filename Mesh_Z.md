@@ -260,6 +260,7 @@ struct Mesh_Z : Points_Z
         } unknown13s[unknown13Count];
             // composes vertex and index buffer
             // when removed the mesh disapears but the game still runs as expected
+            // in wireframe debug view the mesh is not there but that could be a result of no material
             // does NOT contain collision data
         struct Morpher
         {
