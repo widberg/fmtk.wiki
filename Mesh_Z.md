@@ -768,8 +768,10 @@ The vertex format is the lower `vertexSize` bytes from the folowing structure.
 ```cpp
 struct Vertex {
     Vec3f position;
-    std::uint32_t unknown0;
-    std::uint32_t unknown1;
+    std::uint16_t normalI;
+    std::uint16_t normalJ;
+    std::uint16_t normalK;
+    std::uint16_t normalW;
     Vec2f uvs[2];
     // ...
 };
