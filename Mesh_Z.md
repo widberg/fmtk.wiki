@@ -254,6 +254,7 @@ struct Mesh_Z : Points_Z
                 // start index in the index buffer
                 // size of run in the index buffer
                 // material reference
+                // piece ID? this struct represents a unique piece so there probably a way to identify if its a headlight or something?
             std::uint32_t unknown1Count;
             struct Unknown1
             {
@@ -284,6 +285,7 @@ struct Mesh_Z : Points_Z
                 std::uint32_t unknown6;
                 std::uint32_t unknown7;
             } unknown16s[unknown16Count];
+                // removing this has no effect
             std::uint32_t pairCount;
             struct Pair
             {
