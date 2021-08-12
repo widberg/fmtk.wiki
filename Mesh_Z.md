@@ -292,6 +292,7 @@ struct Mesh_Z : Points_Z
                 std::uint16_t pairIndex;
                 std::uint16_t unknown15sIndicesIndex;
             } pairs[pairCount];
+                // removing this causes the game to crash when a collision with a static body occurs
             PascalArray<std::uint16_t> unknown15sIndices;
             std::uint32_t morphCount;
             struct MorphTargetDesc
@@ -307,21 +308,22 @@ struct Mesh_Z : Points_Z
                         std::uint32_t unknown1;
                 } unknown15s[unknown15Count];
             } morphs[morphCount];
+                // no effect when removed
+            std::uint32_t unknown12Count;
+            struct ShortVecWeird
+            {
+                std::uint16_t x;
+                std::uint16_t y;
+                std::uint16_t z;
+            } unknown12s[unknown12Count];
+                // 0x007b3800
+                // multiply every element by 0.0009765625 = 0.5^10
+                // related to the Col structs
+                // game crashes on collision with static body if empty
+                // no effect if same size but 0ed out data
+                // all overlap with various vertices in the last vertex buffer
         } morpher;
     } meshBuffers;
-    std::uint32_t unknown12Count;
-    struct ShortVecWeird
-    {
-        std::uint16_t x;
-        std::uint16_t y;
-        std::uint16_t z;
-    } unknown12s[unknown12Count];
-        // 0x007b3800
-        // multiply every element by 0.0009765625 = 0.5^10
-        // related to the Col structs
-        // game crashes on collision if empty
-        // no effect if same size but 0ed out data
-        // all overlap with various vertices in the last vertex buffer
 };
 ```
 
