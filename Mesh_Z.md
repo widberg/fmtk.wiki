@@ -243,7 +243,6 @@ struct Mesh_Z : Points_Z
             std::uint32_t unknown14;
         } unknown11s[unknown11Count];
         std::uint32_t unknown13Count;
-            // related to the number of materials
         struct Unknown13
         {
             std::uint16_t unknown1s[24];
@@ -259,6 +258,9 @@ struct Mesh_Z : Points_Z
                 std::uint32_t unknown6;
             } unknown1s[unknown1Count];
         } unknown13s[unknown13Count];
+            // composes vertex and index buffer
+            // when removed the mesh disapears but the game still runs as expected
+            // does NOT contain collision data
         struct Morpher
         {
             std::uint32_t unknown16Count;
