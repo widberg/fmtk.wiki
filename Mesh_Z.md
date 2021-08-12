@@ -245,7 +245,9 @@ struct Mesh_Z : Points_Z
         std::uint32_t unknown13Count;
         struct Unknown13
         {
-            std::uint16_t unknown1s[24];
+            std::uint32_t vertexBufferIndex;
+            std::uint32_t indexBufferIndex;
+            std::uint16_t unknown1s[20];
             std::uint32_t unknown1Count;
             struct Unknown1
             {
