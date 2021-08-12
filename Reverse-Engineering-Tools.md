@@ -19,3 +19,4 @@
 * https://www.magnumdb.com/
 * http://aluigi.altervista.org/mytoolz.htm#signsrch
 * https://github.com/frida/frida
+* https://renderdoc.org/
