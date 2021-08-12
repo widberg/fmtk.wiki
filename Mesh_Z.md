@@ -308,6 +308,7 @@ struct Mesh_Z : Points_Z
         // related to the Col structs
         // game crashes on collision if empty
         // no effect if same size but 0ed out data
+        // all overlap with various vertices in the last vertex buffer
 };
 ```
 
