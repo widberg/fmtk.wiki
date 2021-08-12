@@ -248,6 +248,12 @@ struct Mesh_Z : Points_Z
             std::uint32_t vertexBufferIndex;
             std::uint32_t indexBufferIndex;
             std::uint16_t unknown1s[20];
+                // the following are in this array somehow
+                // start index in the vertex buffer
+                // size of run in the vertex buffer
+                // start index in the index buffer
+                // size of run in the index buffer
+                // material reference
             std::uint32_t unknown1Count;
             struct Unknown1
             {
