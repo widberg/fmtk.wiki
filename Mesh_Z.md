@@ -306,6 +306,8 @@ struct Mesh_Z : Points_Z
         // 0x007b3800
         // multiply every element by 0.0009765625 = 0.5^10
         // related to the Col structs
+        // game crashes on collision if empty
+        // no effect if same size but 0ed out data
 };
 ```
 
