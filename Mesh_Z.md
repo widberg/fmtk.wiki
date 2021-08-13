@@ -275,16 +275,19 @@ struct Mesh_Z : Points_Z
             std::uint32_t unknown16Count;
         struct Unknown16
         {
-            std::uint32_t unknown0;
-            std::uint32_t unknown1;
-            std::uint32_t unknown2;
-            std::uint32_t unknown3;
-            std::uint32_t unknown4;
-            std::uint32_t unknown5;
-            std::uint32_t unknown6;
-            std::uint32_t unknown7;
+            float unknown0;
+            float unknown1;
+            float unknown2;
+            std::uint16_t unknown30;
+            std::uint16_t unknown31;
+            float unknown4;
+            float unknown5;
+            float unknown6;
+            std::uint16_t unknown70;
+            std::uint16_t unknown71;
         } unknown16s[unknown16Count];
             // removing this has no effect
+            // relatively small
         struct Morpher
         {
             std::uint32_t pairCount;
@@ -295,6 +298,7 @@ struct Mesh_Z : Points_Z
             } pairs[pairCount];
                 // removing this causes the game to crash when a collision with a static body occurs while MorphTargetDesc exists
             PascalArray<std::uint16_t> unknown15sIndices;
+                // smaller than unknown15s but much larger than any vertex buffer or pairs
             std::uint32_t morphCount;
             struct MorphTargetDesc
             {
@@ -307,10 +311,14 @@ struct Mesh_Z : Points_Z
                 PascalArray<std::uint16_t> unknown15Indicies;
                     // Must be the same size as the base vertex buffer
                 std::uint32_t unknown15Count;
+                    // much larger than any of the vertex buffers
                 struct Unknown15
                 {
-                        std::uint32_t unknown0;
-                        std::uint32_t unknown1;
+                        std::int16_t unknown0;
+                        std::int16_t unknown1;
+                        std::int16_t unknown2;
+                        std::uint16_t unknown15SelfIndex;
+                            // current struct's Unknown15 index
                 } unknown15s[unknown15Count];
             } morphs[morphCount];
                 // the game will run as normal when removed
@@ -447,7 +455,9 @@ struct Mesh_Z
     uint32 unknown13Count;
     struct Unknown13
     {
-        uint16 unknown1s[24];
+        uint32 vertexBufferIndex;
+        uint32 indexBufferIndex;
+        uint16 unknown1s[20];
         uint32 unknown1Count;
         struct Unknown13Unknown1
         {
@@ -463,14 +473,16 @@ struct Mesh_Z
     uint32 unknown16Count;
     struct Unknown16
     {
-        uint32 unknown0;
-        uint32 unknown1;
-        uint32 unknown2;
-        uint32 unknown3;
-        uint32 unknown4;
-        uint32 unknown5;
-        uint32 unknown6;
-        uint32 unknown7;
+        float unknown0;
+        float unknown1;
+        float unknown2;
+        uint16 unknown30;
+        uint16 unknown31;
+        float unknown4;
+        float unknown5;
+        float unknown6;
+        uint16 unknown70;
+        uint16 unknown71;
     } unknown16s[unknown16Count];
     uint32 pairCount;
     struct Pair
@@ -492,8 +504,10 @@ struct Mesh_Z
         uint32 unknown15Count;
         struct Unknown14Unknown15
         {
-                uint32 unknown0;
-                uint32 unknown1;
+                int16 unknown0;
+                int16 unknown1;
+                int16 unknown2;
+                int16 unknown3;
         } unknown15s[unknown15Count];
     } unknown14s[unknown14Count] <optimize=false>;
     uint32 unknown12Count;
