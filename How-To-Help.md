@@ -8,3 +8,4 @@ You can help by...
 * Do network analysis in preparation for the server emulator
 * [Add information to the docs](https://fmtk.rtfd.io/)
 * [Port d912pxy to FMTK](https://github.com/megai2/d912pxy)
+* [Add DirectX 9 support to RenderDoc](https://github.com/baldurk/renderdoc)
