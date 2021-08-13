@@ -299,8 +299,7 @@ struct Mesh_Z : Points_Z
             std::uint32_t pairCount;
             struct Pair
             {
-                std::uint16_t pairIndex;
-                    // maybe unknown12s index?
+                std::uint16_t unknown12sIndex;
                 std::uint16_t unknown15sIndicesIndex;
             } pairs[pairCount];
                 // removing this causes the game to crash when a collision with a static body occurs while MorphTargetDesc exists
@@ -332,21 +331,21 @@ struct Mesh_Z : Points_Z
             } morphs[morphCount];
                 // the game will run as normal when removed
                 // some pieces, as defined in VertexGroup, will be missing
-            std::uint32_t unknown12Count;
-            struct ShortVecWeird
-            {
-                std::int16_t x;
-                std::int16_t y;
-                std::int16_t z;
-            } unknown12s[unknown12Count];
-                // 0x007b3800
-                // multiply every element by 0.0009765625 = 0.5^10
-                // related to the Col structs
-                // game crashes on collision with static body if empty while MorphTargetDesc exists
-                // no effect if same size but 0ed out data
-                // all overlap with various vertices in the last vertex buffer
         } morpher;
     } meshBuffers;
+    std::uint32_t unknown12Count;
+    struct ShortVecWeird
+    {
+        std::int16_t x;
+        std::int16_t y;
+        std::int16_t z;
+    } unknown12s[unknown12Count];
+        // 0x007b3800
+        // multiply every element by 0.0009765625 = 0.5^10
+        // related to the Col structs
+        // game crashes on collision with static body if empty while MorphTargetDesc exists
+        // no effect if same size but 0ed out data
+        // all overlap with various vertices in the last vertex buffer
 };
 ```
 
