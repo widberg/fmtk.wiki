@@ -302,6 +302,7 @@ struct Mesh_Z : Points_Z
             PascalArray<std::uint16_t> unknown15sIndices;
                 // smaller than unknown15s but much larger than any vertex buffer or pairs
             std::uint32_t morphCount;
+                // always 0 or 1 but a loop is used to load it so it is a PascalArray and not an Option
             struct MorphTargetDesc
             {
                 PascalString name;
