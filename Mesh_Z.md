@@ -272,24 +272,21 @@ struct Mesh_Z : Points_Z
             // when removed the mesh disapears but the game still runs as expected
             // in wireframe debug view the mesh is not there but that could be a result of no material
             // does NOT contain collision data
-            std::uint32_t unknown16Count;
-        struct Unknown16
-        {
-            float unknown0;
-            float unknown1;
-            float unknown2;
-            std::uint16_t unknown30;
-            std::uint16_t unknown31;
-            float unknown4;
-            float unknown5;
-            float unknown6;
-            std::uint16_t unknown70;
-            std::uint16_t unknown71;
-        } unknown16s[unknown16Count];
-            // removing this has no effect
-            // relatively small
         struct Morpher
         {
+            std::uint32_t unknown16Count;
+            struct Unknown16
+            {
+                Vec3f unknown0;
+                std::uint16_t unknown16IndexBegin;
+                std::uint16_t unknown16IndexEnd;
+                Vec3f unknown4;
+                std::uint16_t pairIndex;
+                std::uint16_t pieceIndex;
+                    // Unknown13 index assuming 0 is the first one with the right vertex buffer index
+            } unknown16s[unknown16Count];
+                // removing this has no effect
+                // relatively small
             std::uint32_t pairCount;
             struct Pair
             {
