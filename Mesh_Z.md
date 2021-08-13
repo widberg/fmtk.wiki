@@ -808,10 +808,8 @@ The vertex format is the lower `vertexSize` bytes from the folowing structure.
 ```cpp
 struct Vertex {
     Vec3f position;
-    std::uint16_t normalI;
-    std::uint16_t normalJ;
-    std::uint16_t normalK;
-    std::uint16_t normalW;
+    std::uint16_t qTangent[4];
+        // SNORM16 QTangent
     Vec2f uvs[2];
     // ...
 };
