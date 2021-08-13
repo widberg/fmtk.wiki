@@ -271,28 +271,28 @@ struct Mesh_Z : Points_Z
             // when removed the mesh disapears but the game still runs as expected
             // in wireframe debug view the mesh is not there but that could be a result of no material
             // does NOT contain collision data
+            std::uint32_t unknown16Count;
+        struct Unknown16
+        {
+            std::uint32_t unknown0;
+            std::uint32_t unknown1;
+            std::uint32_t unknown2;
+            std::uint32_t unknown3;
+            std::uint32_t unknown4;
+            std::uint32_t unknown5;
+            std::uint32_t unknown6;
+            std::uint32_t unknown7;
+        } unknown16s[unknown16Count];
+            // removing this has no effect
         struct Morpher
         {
-            std::uint32_t unknown16Count;
-            struct Unknown16
-            {
-                std::uint32_t unknown0;
-                std::uint32_t unknown1;
-                std::uint32_t unknown2;
-                std::uint32_t unknown3;
-                std::uint32_t unknown4;
-                std::uint32_t unknown5;
-                std::uint32_t unknown6;
-                std::uint32_t unknown7;
-            } unknown16s[unknown16Count];
-                // removing this has no effect
             std::uint32_t pairCount;
             struct Pair
             {
                 std::uint16_t pairIndex;
                 std::uint16_t unknown15sIndicesIndex;
             } pairs[pairCount];
-                // removing this causes the game to crash when a collision with a static body occurs
+                // removing this causes the game to crash when a collision with a static body occurs while MorphTargetDesc exists
             PascalArray<std::uint16_t> unknown15sIndices;
             std::uint32_t morphCount;
             struct MorphTargetDesc
@@ -319,7 +319,7 @@ struct Mesh_Z : Points_Z
                 // 0x007b3800
                 // multiply every element by 0.0009765625 = 0.5^10
                 // related to the Col structs
-                // game crashes on collision with static body if empty
+                // game crashes on collision with static body if empty while MorphTargetDesc exists
                 // no effect if same size but 0ed out data
                 // all overlap with various vertices in the last vertex buffer
         } morpher;
