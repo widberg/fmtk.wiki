@@ -248,14 +248,20 @@ struct Mesh_Z : Points_Z
         {
             std::uint32_t vertexBufferIndex;
             std::uint32_t indexBufferIndex;
-            std::uint16_t unknown1s[20];
-                // the following are in this array somehow
-                // start index in the vertex buffer
-                // size of run in the vertex buffer
-                // start index in the index buffer
-                // size of run in the index buffer
-                // material reference
-                // piece ID? this struct represents a unique piece so there probably a way to identify if its a headlight or something?
+            std::uint32_t zero;
+            std::uint32_t zero1;
+            std::uint32_t flags;
+                // 0x00000004 - visible
+                // 0x00080000 - has morph
+            std::uint16_t vertexBufferIndexBegin;
+            std::uint16_t vertexBufferIndexEnd;
+            std::uint32_t vertexCount;
+            std::uint32_t indexBufferIndexBegin;
+            std::uint32_t faceCount;
+            std::uint32_t zero2;
+            std::uint32_t zero3;
+            std::uint16_t vertexSize;
+            std::uint16_t materialIndex;
             std::uint32_t unknown1Count;
             struct Unknown1
             {
@@ -457,7 +463,18 @@ struct Mesh_Z
     {
         uint32 vertexBufferIndex;
         uint32 indexBufferIndex;
-        uint16 unknown1s[20];
+        uint32 zero;
+        uint32 zero1;
+        uint32 flags;
+        uint16 vertexBufferIndexBegin;
+        uint16 vertexBufferIndexEnd;
+        uint32 vertexCount;
+        uint32 indexBufferIndexBegin;
+        uint32 faceCount;
+        uint32 zero2;
+        uint32 zero3;
+        uint16 vertexSize;
+        uint16 materialIndex;
         uint32 unknown1Count;
         struct Unknown13Unknown1
         {
