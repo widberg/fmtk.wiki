@@ -186,10 +186,11 @@ struct Mesh_Z : Points_Z
         std::uint32_t unknown7Count;
         struct Unknown7
         {
-            std::uint16_t unknown0;
-            std::uint16_t unknown1;
-            std::uint16_t unknown2;
-            std::uint16_t unknown3;
+            std::uint16_t unknown12Index0;
+            std::uint16_t unknown12Index1;
+            std::uint16_t unknown12Index2;
+            std::uint16_t option;
+                // 0/1
         } unknown7s[unknown7Count];
         std::uint32_t unknown8Count;
             // usually 0. always?
@@ -331,9 +332,9 @@ struct Mesh_Z : Points_Z
             std::uint32_t unknown12Count;
             struct ShortVecWeird
             {
-                std::uint16_t x;
-                std::uint16_t y;
-                std::uint16_t z;
+                std::int16_t x;
+                std::int16_t y;
+                std::int16_t z;
             } unknown12s[unknown12Count];
                 // 0x007b3800
                 // multiply every element by 0.0009765625 = 0.5^10
