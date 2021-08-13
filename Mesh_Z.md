@@ -308,7 +308,8 @@ struct Mesh_Z : Points_Z
                         std::uint32_t unknown1;
                 } unknown15s[unknown15Count];
             } morphs[morphCount];
-                // no effect when removed
+                // the game will run as normal when removed
+                // some pieces, as defined in Unknown13, will be missing
             std::uint32_t unknown12Count;
             struct ShortVecWeird
             {
