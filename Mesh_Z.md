@@ -216,6 +216,7 @@ struct Mesh_Z : Points_Z
             std::uint32_t subMeshID;
             std::uint8_t data[vertexCount * vertexSize];
         } subMeshes[subMeshCount];
+            // If one of the buffers is required by the morpher and it is removed then the game will crash while loading
         std::uint32_t indicesCount;
         struct IndexBufferExt
         {
