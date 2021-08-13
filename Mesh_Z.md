@@ -187,13 +187,13 @@ struct Mesh_Z : Points_Z
     struct AABBCol
     {
         std::uint32_t unknown7Count;
-        struct Unknown7
+        struct CollisionFace
         {
             std::uint16_t unknown12Index0;
             std::uint16_t unknown12Index1;
             std::uint16_t unknown12Index2;
             std::uint16_t option;
-                // 0/1
+                // 0/1 winding order?
         } unknown7s[unknown7Count];
         std::uint32_t unknown8Count;
             // usually 0. always?
