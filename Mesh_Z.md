@@ -294,9 +294,11 @@ struct Mesh_Z : Points_Z
             struct Pair
             {
                 std::uint16_t pairIndex;
+                    // maybe unknown12s index?
                 std::uint16_t unknown15sIndicesIndex;
             } pairs[pairCount];
                 // removing this causes the game to crash when a collision with a static body occurs while MorphTargetDesc exists
+                // one element smaller than unknown12s
             PascalArray<std::uint16_t> unknown15sIndices;
                 // smaller than unknown15s but much larger than any vertex buffer or pairs
             std::uint32_t morphCount;
