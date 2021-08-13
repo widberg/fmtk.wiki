@@ -299,12 +299,13 @@ struct Mesh_Z : Points_Z
             struct MorphTargetDesc
             {
                 PascalString name;
-                std::uint32_t baseVertexBufferIndex;
-                    // The index of the vertex buffer containing the visible mesh vertices
+                std::uint32_t baseVertexBufferId;
+                    // The vertexBufferId of the vertex buffer containing the visible mesh vertices
                 std::uint16_t displacementVertexBufferIndex;
                     // The index of the vertex buffer containing the displacement vectors
                     // Must be the same size as the base vertex buffer
                 PascalArray<std::uint16_t> unknown15Indicies;
+                    // Must be the same size as the base vertex buffer
                 std::uint32_t unknown15Count;
                 struct Unknown15
                 {
