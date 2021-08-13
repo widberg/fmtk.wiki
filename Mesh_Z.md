@@ -173,7 +173,6 @@ struct Mesh_Z : Points_Z
         } unknown0s[unknown0Count];
     } unknown4s[unknown4Count];
     PascalArray<crc32_t> materialCRC32s;
-        // related to unknown13Count
     std::uint32_t cylindreColCount;
     struct CylindreCol
     {
@@ -243,8 +242,8 @@ struct Mesh_Z : Points_Z
             std::uint32_t unknown13;
             std::uint32_t unknown14;
         } unknown11s[unknown11Count];
-        std::uint32_t unknown13Count;
-        struct Unknown13
+        std::uint32_t vertexGroupCount;
+        struct VertexGroup
         {
             std::uint32_t vertexBufferIndex;
             std::uint32_t indexBufferIndex;
@@ -262,18 +261,18 @@ struct Mesh_Z : Points_Z
             std::uint32_t zero3;
             std::uint16_t vertexSize;
             std::uint16_t materialIndex;
-            std::uint32_t unknown1Count;
-            struct Unknown1
+            std::uint32_t unused1Count;
+            struct Unused1
             {
-                std::uint32_t unknown0;
-                std::uint32_t unknown1;
-                std::uint32_t unknown2;
-                std::uint32_t unknown3;
-                std::uint32_t unknown4;
-                std::uint32_t unknown5;
-                std::uint32_t unknown6;
-            } unknown1s[unknown1Count];
-        } unknown13s[unknown13Count];
+                std::uint32_t unused0;
+                std::uint32_t unused1;
+                std::uint32_t unused2;
+                std::uint32_t unused3;
+                std::uint32_t unused4;
+                std::uint32_t unused5;
+                std::uint32_t unused6;
+            } unused1s[unused1Count];
+        } vertexGroups[vertexGroupCount];
             // composes vertex and index buffer
             // when removed the mesh disapears but the game still runs as expected
             // in wireframe debug view the mesh is not there but that could be a result of no material
@@ -289,7 +288,7 @@ struct Mesh_Z : Points_Z
                 Vec3f unknown4;
                 std::uint16_t pairIndex;
                 std::uint16_t pieceIndex;
-                    // Unknown13 index assuming 0 is the first one with the right vertex buffer index
+                    // VertexGroup index assuming 0 is the first one with the right vertex buffer index
             } unknown16s[unknown16Count];
                 // removing this has no effect
                 // relatively small
@@ -328,7 +327,7 @@ struct Mesh_Z : Points_Z
                 } unknown15s[unknown15Count];
             } morphs[morphCount];
                 // the game will run as normal when removed
-                // some pieces, as defined in Unknown13, will be missing
+                // some pieces, as defined in VertexGroup, will be missing
             std::uint32_t unknown12Count;
             struct ShortVecWeird
             {
