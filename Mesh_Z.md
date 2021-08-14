@@ -193,7 +193,9 @@ struct Mesh_Z : Points_Z
             std::uint16_t unknown12Index1;
             std::uint16_t unknown12Index2;
             std::uint16_t option;
-                // 0/1 winding order?
+                // 0/1
+                // not winding order
+                // double sided?
         } unknown7s[unknown7Count];
         std::uint32_t unknown8Count;
             // usually 0. always?
