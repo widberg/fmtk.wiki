@@ -242,21 +242,11 @@ struct Mesh_Z : Points_Z
         std::uint32_t unknown11Count;
         struct Unknown11
         {
-            std::uint32_t unknown0;
-            std::uint32_t unknown1;
-            std::uint32_t unknown2;
-            std::uint32_t unknown3;
-            std::uint32_t unknown4;
-            std::uint32_t unknown5;
-            std::uint32_t unknown6;
-            std::uint32_t unknown7;
-            std::uint32_t unknown8;
-            std::uint32_t unknown9;
-            std::uint32_t unknown10;
-            std::uint32_t unknown11;
-            std::uint32_t unknown12;
-            std::uint32_t unknown13;
-            std::uint32_t unknown14;
+            Vec3f vertex0;
+            Vec3f vertex1;
+            Vec3f vertex2;
+            Vec3f vertex3;
+            Vec3f facing;
         } unknown11s[unknown11Count];
         std::uint32_t vertexGroupCount;
         struct VertexGroup
