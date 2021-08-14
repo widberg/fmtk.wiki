@@ -176,10 +176,10 @@ struct Mesh_Z : Points_Z
     std::uint32_t cylindreColCount;
     struct CylindreCol
     {
-        Vec3f vec0;
+        Vec3f min;
         std::uint16_t cylindreColsIndexBegin;
         std::uint16_t cylindreColsIndexEnd;
-        Vec3f vec1;
+        Vec3f max;
         std::uint16_t unknown7sIndex;
         std::uint16_t unknown7sIndicesCount;
             // may be 0
@@ -288,10 +288,10 @@ struct Mesh_Z : Points_Z
             std::uint32_t unknown16Count;
             struct Unknown16
             {
-                Vec3f unknown0;
+                Vec3f min;
                 std::uint16_t unknown16IndexBegin;
                 std::uint16_t unknown16IndexEnd;
-                Vec3f unknown4;
+                Vec3f max;
                 std::uint16_t pairIndex;
                 std::uint16_t pairsIndicesCount;
                     // may be 0
