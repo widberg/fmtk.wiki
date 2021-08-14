@@ -139,17 +139,23 @@ struct MeshZHeaderAlt {
 struct Mesh_Z : Points_Z
 {
     PascalArray<Vec3f> stripVertices;
-    std::uint32_t unknown0Count;
-    struct Unknown0
+        // always empty
+    std::uint32_t unused0Count;
+        // always 0
+    struct Unused0
     {
         std::uint32_t unknown0;
         std::uint32_t unknown1;
         std::uint32_t unknown2;
         std::uint32_t unknown3;
-    } unknown0s[unknown0Count];
+    } unused0s[unused0Count];
+        // always empty
     PascalArray<Vec2f> texcoords;
+        // always empty
     PascalArray<Vec3f> normals;
+        // always empty
     std::uint32_t stripCount;
+        // always 0
     struct Strip
     {
         PascalArray<std::uint16_t> stripVerticesIndices;
@@ -157,21 +163,24 @@ struct Mesh_Z : Points_Z
         std::uint32_t triOrder;
             // 1/2
     } strips[stripCount];
+        // always empty
     // if (objectHeader.unknown1 & 2 != 0)
     // {
     //     PascalArray<std::uint32_t> unknown3s;
     // }
         // This condition is never true
-    std::uint32_t unknown4Count;
-    struct Unknown4
+    std::uint32_t unused4Count;
+        // always 0
+    struct Unused4
     {
-        std::uint32_t unknown0Count;
-        struct Unknown0
+        std::uint32_t unused0Count;
+        struct Unused0
         {
-            std::uint32_t unknown0;
-            std::uint32_t unknown1;
-        } unknown0s[unknown0Count];
-    } unknown4s[unknown4Count];
+            std::uint32_t unused0;
+            std::uint32_t unused1;
+        } unused0s[unused0Count];
+    } unused4s[unused4Count];
+        // always empty
     PascalArray<crc32_t> materialCRC32s;
     std::uint32_t cylindreColCount;
     struct CylindreCol
@@ -197,19 +206,20 @@ struct Mesh_Z : Points_Z
                 // not winding order
                 // double sided?
         } unknown7s[unknown7Count];
-        std::uint32_t unknown8Count;
-            // usually 0. always?
-        struct Unknown8
+        std::uint32_t unused8Count;
+            // always 0
+        struct Unused8
         {
-            std::uint32_t unknown0;
-            std::uint32_t unknown1;
-            std::uint32_t unknown2;
-            std::uint32_t unknown3;
-            std::uint32_t unknown4;
-            std::uint32_t unknown5;
-            std::uint32_t unknown6;
-            std::uint32_t unknown7;
-        } unknown8s[unknown8Count];
+            std::uint32_t unused0;
+            std::uint32_t unused1;
+            std::uint32_t unused2;
+            std::uint32_t unused3;
+            std::uint32_t unused4;
+            std::uint32_t unused5;
+            std::uint32_t unused6;
+            std::uint32_t unused7;
+        } unused8s[unused8Count];
+            // always empty
     } aabbCol;
     struct MeshBuffers
     {
