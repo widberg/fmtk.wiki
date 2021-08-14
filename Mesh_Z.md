@@ -181,8 +181,8 @@ struct Mesh_Z : Points_Z
         std::uint16_t cylindreColsIndexEnd;
         Vec3f vec1;
         std::uint16_t unknown7sIndex;
-        std::uint16_t unknown;
-            // 0-7
+        std::uint16_t unknown7sIndicesCount;
+            // may be 0
     } cylindreCols[cylindreColCount];
     struct AABBCol
     {
@@ -293,8 +293,8 @@ struct Mesh_Z : Points_Z
                 std::uint16_t unknown16IndexEnd;
                 Vec3f unknown4;
                 std::uint16_t pairIndex;
-                std::uint16_t unknown;
-                    // 0-7
+                std::uint16_t pairsIndicesCount;
+                    // may be 0
             } unknown16s[unknown16Count];
                 // removing this has no effect
                 // relatively small
