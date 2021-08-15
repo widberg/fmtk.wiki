@@ -328,6 +328,7 @@ struct Mesh_Z : Points_Z
                         std::uint16_t unknown15SelfIndex;
                             // current struct's Unknown15 index
                 } unknown15s[unknown15Count];
+                    // zeroing this array will make it so the deformation never happens
             } morphs[morphCount];
                 // the game will run as normal when removed
                 // some pieces, as defined in VertexGroup, will be missing
