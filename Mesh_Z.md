@@ -318,6 +318,7 @@ struct Mesh_Z : Points_Z
                     // Must be the same size as the base vertex buffer
                 PascalArray<std::uint16_t> unknown15Indicies;
                     // Must be the same size as the base vertex buffer
+                    // Zeroing array doesnt look like it does anything
                 std::uint32_t unknown15Count;
                     // much larger than any of the vertex buffers
                 struct Unknown15
