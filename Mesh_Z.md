@@ -237,7 +237,7 @@ struct Mesh_Z : Points_Z
             std::uint16_t data[indexCount];
         } indices[indicesCount];
         std::uint32_t unknown11Count;
-        struct Unknown11
+        struct WeirdQuad
         {
             Vec3f vertex0;
             Vec3f vertex1;
@@ -245,6 +245,7 @@ struct Mesh_Z : Points_Z
             Vec3f vertex3;
             Vec3f facing;
         } unknown11s[unknown11Count];
+            // Occlusion test quad?
         std::uint32_t vertexGroupCount;
         struct VertexGroup
         {
