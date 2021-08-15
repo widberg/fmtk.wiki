@@ -316,6 +316,7 @@ struct Mesh_Z : Points_Z
                 std::uint16_t displacementVertexBufferIndex;
                     // The index of the vertex buffer containing the displacement vectors
                     // Must be the same size as the base vertex buffer
+                    // Editing this buffer doesnt seem to do anything
                 PascalArray<std::uint16_t> unknown15Indicies;
                     // Must be the same size as the base vertex buffer
                     // maps vertices in the base vertex buffer to displacement vectors
