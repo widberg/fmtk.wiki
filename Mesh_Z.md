@@ -183,7 +183,7 @@ struct Mesh_Z : Points_Z
         // always empty
     PascalArray<crc32_t> materialCRC32s;
     std::uint32_t cylindreColCount;
-    struct CylindreCol
+    struct AABBCol
     {
         Vec3f min;
         std::uint16_t cylindreColsIndexBegin;
@@ -193,34 +193,31 @@ struct Mesh_Z : Points_Z
         std::uint16_t unknown7sIndicesCount;
             // may be 0
     } cylindreCols[cylindreColCount];
-    struct AABBCol
+    std::uint32_t unknown7Count;
+    struct CollisionFace
     {
-        std::uint32_t unknown7Count;
-        struct CollisionFace
-        {
-            std::uint16_t unknown12Index0;
-            std::uint16_t unknown12Index1;
-            std::uint16_t unknown12Index2;
-            std::uint16_t option;
-                // 0/1
-                // not winding order
-                // double sided?
-        } unknown7s[unknown7Count];
-        std::uint32_t unused8Count;
-            // always 0
-        struct Unused8
-        {
-            std::uint32_t unused0;
-            std::uint32_t unused1;
-            std::uint32_t unused2;
-            std::uint32_t unused3;
-            std::uint32_t unused4;
-            std::uint32_t unused5;
-            std::uint32_t unused6;
-            std::uint32_t unused7;
-        } unused8s[unused8Count];
-            // always empty
-    } aabbCol;
+        std::uint16_t unknown12Index0;
+        std::uint16_t unknown12Index1;
+        std::uint16_t unknown12Index2;
+        std::uint16_t option;
+            // 0/1
+            // not winding order
+            // double sided?
+    } unknown7s[unknown7Count];
+    std::uint32_t unused8Count;
+        // always 0
+    struct Unused8
+    {
+        std::uint32_t unused0;
+        std::uint32_t unused1;
+        std::uint32_t unused2;
+        std::uint32_t unused3;
+        std::uint32_t unused4;
+        std::uint32_t unused5;
+        std::uint32_t unused6;
+        std::uint32_t unused7;
+    } unused8s[unused8Count];
+        // always empty
     struct MeshBuffers
     {
         std::uint32_t subMeshCount;
@@ -286,7 +283,7 @@ struct Mesh_Z : Points_Z
         struct Morpher
         {
             std::uint32_t unknown16Count;
-            struct Unknown16
+            struct AABBMorphTrigger
             {
                 Vec3f min;
                 std::uint16_t unknown16IndexBegin;
