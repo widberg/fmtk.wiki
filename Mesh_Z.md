@@ -318,18 +318,22 @@ struct Mesh_Z : Points_Z
                     // Must be the same size as the base vertex buffer
                 PascalArray<std::uint16_t> unknown15Indicies;
                     // Must be the same size as the base vertex buffer
-                    // Zeroing array doesnt look like it does anything
+                    // maps vertices in the base vertex buffer to displacement vectors
                 std::uint32_t unknown15Count;
                     // much larger than any of the vertex buffers
-                struct Unknown15
+                struct DisplacementVector
                 {
-                        std::int16_t unknown0;
-                        std::int16_t unknown1;
-                        std::int16_t unknown2;
+                        std::int16_t x;
+                            // multiply by 0.0009765625 = 0.5^10
+                        std::int16_t y;
+                            // multiply by 0.0009765625 = 0.5^10
+                        std::int16_t z;
+                            // multiply by 0.0009765625 = 0.5^10
                         std::uint16_t unknown15SelfIndex;
                             // current struct's Unknown15 index
                 } unknown15s[unknown15Count];
                     // zeroing this array will make it so the deformation never happens
+                    // This array contains displacements
             } morphs[morphCount];
                 // the game will run as normal when removed
                 // some pieces, as defined in VertexGroup, will be missing
