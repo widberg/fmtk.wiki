@@ -188,10 +188,12 @@ struct Mesh_Z : Points_Z
         Vec3f min;
         std::uint16_t cylindreColsIndexBegin;
         std::uint16_t cylindreColsIndexEnd;
+            // range of AABBs contained directly by this one
         Vec3f max;
         std::uint16_t unknown7sIndex;
         std::uint16_t unknown7sIndicesCount;
-            // may be 0
+            // 0 if this AABB only contains other AABB and no faces
+            // range of CollisionFaces contained directly by this AABB
     } cylindreCols[cylindreColCount];
     std::uint32_t unknown7Count;
     struct CollisionFace
@@ -199,6 +201,7 @@ struct Mesh_Z : Points_Z
         std::uint16_t unknown12Index0;
         std::uint16_t unknown12Index1;
         std::uint16_t unknown12Index2;
+            // Indices that make up the tri face
         std::uint16_t option;
             // 0/1
             // not winding order
@@ -243,6 +246,8 @@ struct Mesh_Z : Points_Z
             Vec3f vertex1;
             Vec3f vertex2;
             Vec3f vertex3;
+                // Vertices that make up the quad face
+                // duplicated in unknown12s for some reason
             Vec3f facing;
         } unknown11s[unknown11Count];
             // Occlusion test quad?
@@ -289,10 +294,12 @@ struct Mesh_Z : Points_Z
                 Vec3f min;
                 std::uint16_t unknown16IndexBegin;
                 std::uint16_t unknown16IndexEnd;
+                    // range of AABBMorphTriggers contained directly by this one
                 Vec3f max;
                 std::uint16_t pairIndex;
                 std::uint16_t pairsIndicesCount;
-                    // may be 0
+                    // 0 if this AABBMorphTrigger only contains other AABBMorphTriggers and no pairs
+                    // range of pairs contained by this AABBMorphTrigger
             } unknown16s[unknown16Count];
                 // removing this has no effect
                 // relatively small
