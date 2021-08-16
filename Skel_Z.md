@@ -9,7 +9,7 @@ struct Skel_Z : ResourceObject_Z
     std::uint32_t boneCount;
     struct Bone
     {
-        std::uint32_t unknown0;
+        std::uint32_t userDefineCRC32;
         std::uint8_t data[136];
         Mat4f transformation;
         std::uint32_t unknown1;
