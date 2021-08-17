@@ -41,3 +41,63 @@ struct Skel_Z : ResourceObject_Z
     } boxColBones[boxColBoneCount];
 };
 ```
+
+```cpp
+//------------------------------------------------
+//--- 010 Editor v11.0.1 Binary Template
+//------------------------------------------------
+
+struct Skel_Z
+{
+    uint32 u0;
+    float u1;
+    float u2;
+    float u3;
+    float u4;
+    uint32 boneCount;
+    struct Bone
+    {
+        uint32 userDefineCRC32;
+        float quat[4];
+        float vec0[3];
+        uint32 boneFlags;
+        float vec1[3];
+        uint32 childBonesBegin;
+        float vec2[3];
+        byte unknowns[100];
+        float transformation[16];
+        int32 parentIndex;
+        int32 childBonesIndexBegin;
+        int32 childBonesIndexEnd;
+        int32 someBoneIndex;
+        uint32 someBoneName;
+    } bones[boneCount];
+    uint32 materialCRC32Count;
+    uint32 materialCRC32s[materialCRC32Count];
+    uint32 meshDataCRC32Count;
+    uint32 meshDataCRC32s[meshDataCRC32Count];
+    uint32 unknown0Count;
+    struct Unknown0
+    {
+        uint32 animationNodeNamesArrayCount;
+        uint32 animationNodeNamesArrays[animationNodeNamesArrayCount];
+    } unknown0s[unknown0Count] <optimize=false>;
+    uint32 someNameCount;
+    uint32 someNames[someNameCount];
+    uint32 sphereColBones0Count;
+    struct SphereColBone
+    {
+        float position[3];
+        float radius;
+        float weight[3];
+    } sphereColBones0[sphereColBones0Count];
+    uint32 sphereColBones1Count;
+    SphereColBone sphereColBones1[sphereColBones1Count];
+    uint32 boxColBoneCount;
+    struct BoxColBone
+    {
+        float mat[16];
+        float weight[3];
+    } boxColBones[boxColBoneCount];
+} skel;
+```
