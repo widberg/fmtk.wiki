@@ -4,7 +4,26 @@ struct Particles_Z : Object_Z
     std::uint32_t elementCount;
     struct ParticlesElement
     {
-         std::uint32_t data[19];
+         std::uint16_t unknown00;
+         std::uint16_t unknown01;
+         float unknown1;
+         float unknown2;
+         float unknown3;
+         float unknown4;
+         float unknown5;
+         float unknown6;
+         float unknown7;
+         float unknown8;
+         float unknown9;
+         float unknown10;
+         float unknown11;
+         float unknown12;
+         float unknown13;
+         float unknown14;
+         float unknown15;
+         float unknown16;
+         float unknown17;
+         std::uint32 unknownFlags;
          KeyframerVec2fLinearComp_Z unknown0;
          KeyframerVec4fLinearComp_Z unknown1;
          KeyframerVec4fLinearComp_Z unknown2;
@@ -12,10 +31,10 @@ struct Particles_Z : Object_Z
          KeyframerVec3fLinear_Z unknown4;
          KeyframerVec3fLinear_Z unknown5;
          KeyframerFloatLinearComp_Z unknown6;
-         crc32_t unknownCRC32;
+         crc32_t materialAnimCRC32;
     } elements[elementCount];
     PascalArray<Mat4f> mats;
-    std::uint32_t unknown2;
+    float unknown2;
     std::uint16_t unknown3;
 };
 ```
@@ -30,7 +49,26 @@ struct Particles_Z
     uint32 unknown0Count;
     struct Unknown0
     {
-         uint32 data[19];
+         uint16 unknown00;
+         uint16 unknown01;
+         float unknown1;
+         float unknown2;
+         float unknown3;
+         float unknown4;
+         float unknown5;
+         float unknown6;
+         float unknown7;
+         float unknown8;
+         float unknown9;
+         float unknown10;
+         float unknown11;
+         float unknown12;
+         float unknown13;
+         float unknown14;
+         float unknown15;
+         float unknown16;
+         float unknown17;
+         uint32 unknownFlags;
          uint16 unknown1flag;
          uint32 unknown1Count;
          struct Unknown1
@@ -74,71 +112,11 @@ struct Particles_Z
          uint16 unknown7flag;
          uint32 unknown7Count;
          Unknown4 unknown7s[unknown7Count];
-         uint32 unknown8;
-    } unknown0s[unknown0Count];
+         uint32 materialAnimCRC32;
+    } unknown0s[unknown0Count] <optimize=false>;
     uint32 matCount;
     float mats[matCount * 16];
-    uint32 unknown2;
-    uint16 unknown3;
-} particles;
-```
-
-```cpp
-//------------------------------------------------
-//--- 010 Editor v11.0.1 Binary Template
-//------------------------------------------------
-
-struct Particles_Z_Alt
-{
-    uint32 elementCount;
-    struct ParticlesElement
-    {
-         byte unknown[76];
-         uint16 unknown1flag;
-         uint32 unknown1Count;
-         struct Unknown1
-         {
-             uint32 unknown0;
-             uint32 unknown1;
-         } unknown1s[unknown1Count];
-         uint16 unknown2flag;
-         uint32 unknown2Count;
-         struct Unknown2
-         {
-             uint32 unknown0;
-             uint32 unknown1;
-             uint32 unknown2;
-         } unknown2s[unknown2Count];
-         uint16 unknown3flag;
-         uint32 unknown3Count;
-         Unknown2 unknown3s[unknown3Count];
-         uint16 unknown4flag;
-         uint32 unknown4Count;
-         struct Unknown4
-         {
-             uint32 unknown0;
-             uint32 unknown1;
-         } unknown4s[unknown4Count];
-         uint16 unknown5flag;
-         uint32 unknown5Count;
-         struct Unknown5
-         {
-             uint32 unknown0;
-             uint32 unknown1;
-             uint32 unknown2;
-             uint32 unknown3;
-         } unknown5s[unknown5Count];
-         uint16 unknown6flag;
-         uint32 unknown6Count;
-         Unknown5 unknown6s[unknown6Count];
-         uint16 unknown7flag;
-         uint32 unknown7Count;
-         Unknown4 unknown7s[unknown7Count];
-         uint32 unknown8;
-    } elements[elementCount];
-    uint32 matCount;
-    float mats[matCount * 16];
-    uint32 unknown2;
+    float unknown2;
     uint16 unknown3;
 } particles;
 ```
