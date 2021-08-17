@@ -54,7 +54,7 @@ Questions I still want answers to:
 * When does an object get compressed?
   - Size?
   - Type?
-  - Ratio? - anything bellow 20% is not compressed
+  - Ratio? - anything bellow 25% is not compressed floor the ratio before the comparison
   - The first object in a block is rarely compressed. This is to minimize the offset.
 * How is the number of blocks determined?
 * How is the order of blocks determined?
