@@ -9,8 +9,11 @@ struct Mesh_Z_Header : Object_Z
     PascalArray<crc32_t> crc32s;
         // all the material crc32s followed by the mesh data crc32
     float unknown0;
+        // almost always 0
     float unknown1;
+        // almost always 1.5
     float unknown2;
+        // almost always 0
     std::uint32_t namedPointCount;
     struct NamedPoint
     {
