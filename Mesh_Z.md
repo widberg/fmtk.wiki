@@ -15,11 +15,11 @@ struct Mesh_Z_Header : Object_Z
     struct Unknown3
     {
         std::uint32_t unknown0;
-        std::uint32_t unknown1;
-        std::uint32_t unknown2;
-        std::uint32_t unknown3;
+        float unknown1;
+        float unknown2;
+        float unknown3;
         std::uint32_t unknown4;
-        std::uint32_t unknown5;
+        float unknown5;
     } unknown3s[unknown3Count];
     std::uint32_t unknown4Count;
     struct Unknown4
