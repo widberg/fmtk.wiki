@@ -203,7 +203,7 @@ struct Mesh_Z : Points_Z
             // 1/2
     } strips[stripCount];
         // always empty
-    // if (objectHeader.unknown1 & 2 != 0)
+    // if (objectHeader.unknown0 & 2 != 0)
     // {
     //     PascalArray<std::uint32_t> unknown3s;
     // }
