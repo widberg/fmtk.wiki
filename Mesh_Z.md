@@ -81,6 +81,22 @@ struct Mesh_Z_Header : Object_Z
             //   * SFX_EXHAUST16 - 1040576688
             //   * DURL - 2234468230
             //   * DYN_DAMAGE - 917337438
+            //   * DYN_XFILTER - 3491467995
+            //   * DYN_YFILTER - 1699973321
+            //   * DYN_ZFILTER - 354920422
+            //   * DYN_TENSION - 1676256635
+            //   * DYN_VCOL - 1062800321
+            //   * DYN_WINDPOW - 795155901
+            //   * DYN_EXTPOW - 318847781
+            //   * DYN_MVRATIO - 3678433905
+            //   * DYN_VISCOSITY - 3134916619
+            //   * DYN_STATICROTATION - 1081475432
+            //   * DYN_R - 320233663
+            //   * DYN_L - 1669929925
+            //   * DYN_BR - 2360085526
+            //   * DYN_FR - 2821249261
+            //   * DYN_BL - 4231231340
+            //   * DYN_FL - 3635913623
     } sfxVolumes[sfxVolumeCount];
         // read only when spawning model into the world
         // if removed the model doesnt show up but the game still runs
