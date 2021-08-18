@@ -28,7 +28,7 @@ struct Mesh_Z_Header : Object_Z
             // unused?
         std::uint32_t unknown;
             // unused?
-            // usually 7
+            // usually 7 or 0
         std::uint32_t nameCRC32;
             // Possible values:
             //   * LOCAL_LOOKAT - 3243480878
@@ -42,7 +42,7 @@ struct Mesh_Z_Header : Object_Z
         Mat4 mat;
         std::uint32_t unknown;
             // unused?
-            // usually 7
+            // usually 7 or 0
         std::uint32_t nameCRC32;
             // Possible values:
             //   * SFX_FIRE1 - 4217370453
