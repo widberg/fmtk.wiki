@@ -20,8 +20,8 @@ struct Mesh_Z_Header : Object_Z
     float closeY;
         // how close the camera is allowed to get to the mesh on the Y axis before it pops out
         // if closeX or closeY are 0 then the mesh will never pop out
-    std::uint32_t namedPointCount;
-    struct NamedPoint
+    std::uint32_t dynPointCount;
+    struct DynPoint
     {
         Vec3f position;
         float radius;
@@ -34,7 +34,24 @@ struct Mesh_Z_Header : Object_Z
             //   * LOCAL_LOOKAT - 3243480878
             //   * LOCAL_ATTACH - 3355622209
             //   * LOCAL_LIMIT - 3448189790
-    } namedPoints[namedPointCount];
+            //   * DYN_POINT1 - 1178470142
+            //   * DYN_POINT2 - 1266491431
+            //   * DYN_POINT3 - 1337736592
+            //   * DYN_POINT4 - 1375432085
+            //   * DYN_POINT5 - 1429893154
+            //   * DYN_POINT6 - 1484347131
+            //   * DYN_POINT7 - 1555581772
+            //   * DYN_POINT8 - 4092384112
+            //   * DYN_POINT9 - 1614211910
+            //   * DYN_POINT10 - 1631719061
+            //   * DYN_POINT11 - 1703088930
+            //   * DYN_POINT12 - 1757427195
+            //   * DYN_POINT13 - 1812015180
+            //   * DYN_POINT14 - 1917220937
+            //   * DYN_POINT15 - 1988584958
+            //   * DYN_POINT16 - 2076459815
+    } dynPoints[dynPointCount];
+        // May be referenced in UserDefines
         // LOCAL_LOOKAT is required on vehicle chassis
     std::uint32_t sfxVolumeCount;
     struct SFXVolume
@@ -62,6 +79,9 @@ struct Mesh_Z_Header : Object_Z
             //   * SFX_EXHAUST14 - 931646430
             //   * SFX_EXHAUST15 - 860280425
             //   * SFX_EXHAUST16 - 1040576688
+            //   *               - 2234468230
+            //   *               - 917337438
+            //   *               - 2234468230
     } sfxVolumes[sfxVolumeCount];
         // read only when spawning model into the world
         // if removed the model doesnt show up but the game still runs
