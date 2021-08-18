@@ -53,8 +53,8 @@ struct Mesh_Z_Header : Object_Z
     } dynPoints[dynPointCount];
         // May be referenced in UserDefines
         // LOCAL_LOOKAT is required on vehicle chassis
-    std::uint32_t sfxVolumeCount;
-    struct SFXVolume
+    std::uint32_t dynBoxCount;
+    struct DynBox
     {
         Mat4 mat;
         std::uint32_t unknown;
@@ -97,10 +97,8 @@ struct Mesh_Z_Header : Object_Z
             //   * DYN_FR - 2821249261
             //   * DYN_BL - 4231231340
             //   * DYN_FL - 3635913623
-    } sfxVolumes[sfxVolumeCount];
+    } dynBoxes[dynBoxCount];
         // read only when spawning model into the world
-        // if removed the model doesnt show up but the game still runs
-        // Named SFX volume
 // The following fields only appear in the CHALGE versions
     std::uint32_t zero0;
     std::uint32_t zero1;
