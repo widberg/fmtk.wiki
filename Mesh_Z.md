@@ -79,9 +79,8 @@ struct Mesh_Z_Header : Object_Z
             //   * SFX_EXHAUST14 - 931646430
             //   * SFX_EXHAUST15 - 860280425
             //   * SFX_EXHAUST16 - 1040576688
-            //   *               - 2234468230
-            //   *               - 917337438
-            //   *               - 2234468230
+            //   * DURL - 2234468230
+            //   * DYN_DAMAGE - 917337438
     } sfxVolumes[sfxVolumeCount];
         // read only when spawning model into the world
         // if removed the model doesnt show up but the game still runs
