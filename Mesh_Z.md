@@ -26,10 +26,7 @@ struct Mesh_Z_Header : Object_Z
             //   * LOCAL_ATTACH - 3355622209
             //   * LOCAL_LIMIT - 3448189790
     } namedPoints[namedPointCount];
-        // UserDefine related
-        // Named points
-        // read just for showing model
-        // if removed the model doesnt show up but the game still runs
+        // LOCAL_LOOKAT is required on vehicle chassis
     std::uint32_t sfxVolumeCount;
     struct SFXVolume
     {
