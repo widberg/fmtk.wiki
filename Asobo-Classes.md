@@ -323,6 +323,7 @@ struct Object_Z // 98
         // particles also use this
     std::uint32_t flags;
         // 0x2 - mesh load additional field
+        // 0x4 - set in a mesh but never checked
     std::uint16_t type;
         // Possible values:
         //   * 6 - Mesh_Z
