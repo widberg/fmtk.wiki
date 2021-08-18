@@ -21,6 +21,7 @@ struct Mesh_Z_Header : Object_Z
     } unknown3s[unknown3Count];
         // UserDefine related
         // mount points?
+        // read just for showing model
     std::uint32_t unknown4Count;
     struct Unknown4
     {
@@ -28,6 +29,7 @@ struct Mesh_Z_Header : Object_Z
         std::uint32_t unknown1;
         std::uint32_t unknown2;
     } unknown4s[unknown4Count];
+        // read only when spawning model into the world
 // The following fields only appear in the CHALGE versions
     std::uint32_t zero0;
     std::uint32_t zero1;
