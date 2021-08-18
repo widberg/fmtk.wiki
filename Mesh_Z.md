@@ -8,12 +8,18 @@ struct Mesh_Z_Header : Object_Z
     Object_Z objectHeader;
     PascalArray<crc32_t> crc32s;
         // all the material crc32s followed by the mesh data crc32
-    float unknown0;
-        // almost always 0
-    float unknown1;
-        // almost always 1.5
-    float unknown2;
-        // almost always 0
+    float closeX;
+        // how close the camera is allowed to get to the mesh on the X axis before it pops out
+        // if closeX or closeY are 0 then the mesh will never pop out
+    float closeZ;
+        // Unused
+        // Usually 1.5
+        // no effect
+        // the closeZ value is never used, instead the allowable closeZ is calculated from closeX and closeY
+        // how close the camera is allowed to get to the mesh on the Z axis before it pops out
+    float closeY;
+        // how close the camera is allowed to get to the mesh on the Y axis before it pops out
+        // if closeX or closeY are 0 then the mesh will never pop out
     std::uint32_t namedPointCount;
     struct NamedPoint
     {
