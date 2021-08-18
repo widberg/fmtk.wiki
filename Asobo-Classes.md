@@ -315,10 +315,21 @@ struct Object_Z // 98
         // The associated data object for this object or 0 if there is none
     Quat rot;
     Mat4f transform;
-    float unknown2;
-        // 0, 99.99999
-    float unknown0;
-    std::uint16_t unknown1;
+    float radius;
+        // radius of the object
+        // meshes use this in the close calculations
+        //   if 0 then the object will never pop out
+        //   how close the camera is allowed to get to the object before it pops out
+        // particles also use this
+    std::uint32_t flags;
+        // 0x2 - mesh load additional field
+    std::uint16_t type;
+        // Possible values:
+        //   * 6 - Mesh_Z
+        //   * 12
+        //   * 13
+        //   * 16
+        //   * 26
 };
 ```
 
