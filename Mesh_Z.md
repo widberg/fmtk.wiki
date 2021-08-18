@@ -30,7 +30,7 @@ struct Mesh_Z_Header : Object_Z
             // unused?
             // usually 7 or 0
         std::uint32_t nameCRC32;
-            // Possible values:
+            // Observed values:
             //   * LOCAL_LOOKAT - 3243480878
             //   * LOCAL_ATTACH - 3355622209
             //   * LOCAL_LIMIT - 3448189790
@@ -61,7 +61,7 @@ struct Mesh_Z_Header : Object_Z
             // unused?
             // usually 7 or 0
         std::uint32_t nameCRC32;
-            // Possible values:
+            // Observed values:
             //   * SFX_FIRE1 - 4217370453
             //   * SFX_EXHAUST1 - 342724588
             //   * SFX_EXHAUST2 - 422488373
