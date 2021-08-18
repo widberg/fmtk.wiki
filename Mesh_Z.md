@@ -14,13 +14,13 @@ struct Mesh_Z_Header : Object_Z
     std::uint32_t unknown3Count;
     struct Unknown3
     {
-        std::uint32_t unknown0;
-        float unknown1;
-        float unknown2;
+        Vec3f position;
         float unknown3;
         std::uint32_t unknown4;
-        float unknown5;
+        std::uint32_t nameCRC32;
     } unknown3s[unknown3Count];
+        // UserDefine related
+        // mount points?
     std::uint32_t unknown4Count;
     struct Unknown4
     {
