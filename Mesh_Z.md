@@ -11,13 +11,13 @@ struct Mesh_Z_Header : Object_Z
     std::uint32_t unknown0;
     float unknown1;
     std::uint32_t unknown2;
-    std::uint32_t unknown3Count;
-    struct Unknown3
+    std::uint32_t namedPointCount;
+    struct NamedPoint
     {
         Vec3f position;
         float radius;
             // unused?
-        std::uint32_t unknown4;
+        std::uint32_t unknown;
             // unused?
             // usually 7
         std::uint32_t nameCRC32;
@@ -25,16 +25,18 @@ struct Mesh_Z_Header : Object_Z
             //   * LOCAL_LOOKAT - 3243480878
             //   * LOCAL_ATTACH - 3355622209
             //   * LOCAL_LIMIT - 3448189790
-    } unknown3s[unknown3Count];
+    } namedPoints[namedPointCount];
         // UserDefine related
         // Named points
         // read just for showing model
         // if removed the model doesnt show up but the game still runs
-    std::uint32_t unknown4Count;
-    struct Unknown4
+    std::uint32_t sfxVolumeCount;
+    struct SFXVolume
     {
         Mat4 mat;
-        std::uint32_t unknown1;
+        std::uint32_t unknown;
+            // unused?
+            // usually 7
         std::uint32_t nameCRC32;
             // Possible values:
             //   * SFX_FIRE1 - 4217370453
@@ -54,10 +56,10 @@ struct Mesh_Z_Header : Object_Z
             //   * SFX_EXHAUST14 - 931646430
             //   * SFX_EXHAUST15 - 860280425
             //   * SFX_EXHAUST16 - 1040576688
-    } unknown4s[unknown4Count];
+    } sfxVolumes[sfxVolumeCount];
         // read only when spawning model into the world
         // if removed the model doesnt show up but the game still runs
-        // Named volume
+        // Named SFX volume
 // The following fields only appear in the CHALGE versions
     std::uint32_t zero0;
     std::uint32_t zero1;
