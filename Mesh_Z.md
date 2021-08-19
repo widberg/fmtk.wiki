@@ -26,14 +26,13 @@ struct Mesh_Z_Header : Object_Z
         Vec3f position;
         float radius;
             // unused?
-        std::uint16_t unknown;
-            // always 7 or 0
-        std::uint16_t flags;
-            // 0x1000 - 
-            // 0x0800 - 
-            // 0x0400 - 
-            // 0x0100 - 
-            // 0x0001 - 
+        std::uint32_t flags;
+            // 0x10000000 - 
+            // 0x08000000 - 
+            // 0x04000000 - 
+            // 0x01000000 - 
+            // 0x00010000 - 
+            // 0x00000007 - 
         std::uint32_t nameCRC32;
             // Observed values:
             //   * LOCAL_LOOKAT - 3243480878
@@ -62,14 +61,13 @@ struct Mesh_Z_Header : Object_Z
     struct DynBox
     {
         Mat4 mat;
-        std::uint16_t unknown;
-            // always 7 or 0
-        std::uint16_t flags;
-            // 0x1000 - 
-            // 0x0800 - 
-            // 0x0400 - 
-            // 0x0100 - 
-            // 0x0001 - 
+        std::uint32_t flags;
+            // 0x10000000 - 
+            // 0x08000000 - 
+            // 0x04000000 - 
+            // 0x01000000 - 
+            // 0x00010000 - 
+            // 0x00000007 - 
         std::uint32_t nameCRC32;
             // Observed values:
             //   * SFX_FIRE1 - 4217370453
