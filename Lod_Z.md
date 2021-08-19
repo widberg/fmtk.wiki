@@ -18,9 +18,12 @@ struct Lod_Z : Object_Z
         std::uint32_t flags;
         std::uint32_t someNameCRC321;
     } boxCols[boxColCount];
-    std::uint32_t zero0;
-    std::uint32_t zero1;
-    float mass;
+    float unknown0;
+        // always 0 except for 3 times where its either 100 or 1000
+        // reminds me of the close stuff from the mesh header
+    std::uint32_t zero;
+        // always 0
+    float unknown1;
     PascalArray<crc32_t> skinCRC32s;
     std::uint32_t zero2;
     std::uint32_t soundEntriesOption;
