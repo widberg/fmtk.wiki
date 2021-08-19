@@ -22,7 +22,7 @@ struct Lod_Z : Object_Z
     float unknown3;
     float u0;
     PascalArray<crc32_t> skinCRC32s;
-    std::uint32_t unknownCRC320;
+    std::uint32_t zero;
     std::uint32_t soundEntriesOption;
     if (soundEntriesOption != 0)
     {
@@ -33,17 +33,17 @@ struct Lod_Z : Object_Z
             std::uint32_t soundCRC32;
         } soundEntries[soundEntryCount];
     }
-    std::uint32_t unknown4Option;
-    if (unknown4Option != 0)
+    std::uint32_t soundEntries1Option;
+    if (soundEntries1Option != 0)
     {
-        std::uint32_t unknown4Count;
-        struct Unknown4
+        std::uint32_t soundEntry1Count;
+        struct SoundEntry1
         {
             std::uint32_t id;
-            std::uint32_t unknownCRC32;
-        } unknown4s[unknown4Count];
+            std::uint32_t soundCRC32;
+        } soundEntries1[soundEntry1Count];
     }
-    std::uint32_t unknownCRC321;
+    std::uint32_t userDefineCRC321;
 };
 ```
 
