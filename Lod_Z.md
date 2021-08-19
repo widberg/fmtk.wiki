@@ -8,21 +8,21 @@ struct Lod_Z : Object_Z
     {
         Vec3f center;
         float radius;
-        std::uint32_t unknownCRC32;
-        float lodDistance;
+        std::uint32_t flags;
+        std::uint32_t someNameCRC321;
     } sphereColNodes[sphereColNodeCount];
     std::uint32_t boxColCount;
     struct BoxCol
     {
         Mat4f transformation;
-        std::uint32_t unknownCRC32;
-        float lodDistance;
+        std::uint32_t flags;
+        std::uint32_t someNameCRC321;
     } boxCols[boxColCount];
-    float unknown2;
-    float unknown3;
-    float u0;
+    std::uint32_t zero0;
+    std::uint32_t zero1;
+    float unknown0;
     PascalArray<crc32_t> skinCRC32s;
-    std::uint32_t zero;
+    std::uint32_t zero2;
     std::uint32_t soundEntriesOption;
     if (soundEntriesOption != 0)
     {
