@@ -20,7 +20,7 @@ struct Lod_Z : Object_Z
     } boxCols[boxColCount];
     std::uint32_t zero0;
     std::uint32_t zero1;
-    float unknown0;
+    float mass;
     PascalArray<crc32_t> skinCRC32s;
     std::uint32_t zero2;
     std::uint32_t soundEntriesOption;
