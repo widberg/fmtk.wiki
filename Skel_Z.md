@@ -4,10 +4,8 @@ struct Skel_Z : ResourceObject_Z
     std::uint32_t flags;
         // ObjectDatas_Z
         // same flags as LodData_Z
-    float u1;
-    float u2;
-    float u3;
-    float u4;
+    Vec3f boundingSphereCenter
+    float boundingSphereRadius;
     std::uint32_t boneCount;
     struct Bone
     {
