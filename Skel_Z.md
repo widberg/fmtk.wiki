@@ -2,6 +2,7 @@
 struct Skel_Z : ResourceObject_Z
 {
     std::uint32_t flags;
+        // ObjectDatas_Z
         // same flags as LodData_Z
     float u1;
     float u2;
