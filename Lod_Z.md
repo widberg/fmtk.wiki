@@ -258,8 +258,11 @@ struct LodData_Z : ResourceObject_Z
         std::uint32_t zero4;
             // always 0
         float scaleX;
+            // always 1.0
         float scaleY;
+            // always 1.0
         float scaleZ;
+            // always 1.0
         std::uint32_t zero5;
             // always 0
         std::uint32_t zero6;
