@@ -278,3 +278,42 @@ struct LodData_Z : ResourceObject_Z
     }
 };
 ```
+
+```cpp
+//------------------------------------------------
+//--- 010 Editor v11.0.1 Binary Template
+//------------------------------------------------
+
+struct LodData_Z
+{
+    byte unknown0;
+    byte unknown1;
+    uint16 pad;
+    uint32 meshDataCRC32Count;
+    uint32 meshDataCRC32s[meshDataCRC32Count];
+    uint32 zero0;
+    byte hasMore;
+    if (hasMore)
+    {
+        byte padding[24];
+            // 0xFF
+        uint32 u1;
+        uint32 zero1;
+        uint32 u2;
+        uint32 zero2;
+        uint32 zero3;
+        uint32 zero4;
+        float scaleX;
+        float scaleY;
+        float scaleZ;
+        uint32 zero5;
+        uint32 zero6;
+        uint32 zero7;
+        uint32 u6;
+        uint32 zero8;
+        uint32 zero9;
+        uint32 zero10;
+        uint32 zero11;
+    }
+} loddata;
+```
