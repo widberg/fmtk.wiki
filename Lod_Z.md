@@ -252,8 +252,9 @@ struct LodData_Z : ResourceObject_Z
     {
         std::uint8_t padding[24];
             // 0xFF
-        std::uint32_t equals0x009FFC70;
+        std::uint32_t flags1;
             // 0x009FFC70
+            // 0x009FFE70
         std::uint32_t zero1;
             // always 0
         std::uint32_t equals0x004000000;
