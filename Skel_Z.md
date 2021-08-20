@@ -33,7 +33,7 @@ struct Skel_Z : ResourceObject_Z
         std::int32_t childBonesIndex0;
         std::int32_t childBonesIndex1;
         std::int32_t someBoneIndex;
-        std::uint32_t someBoneName;
+        std::uint32_t boneName;
     } bones[boneCount];
     PascalArray<crc32_t> materialCRC32s;
     PascalArray<crc32_t> meshDataCRC32s;
