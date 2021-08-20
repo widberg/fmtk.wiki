@@ -234,10 +234,15 @@ struct Lod_Z_Alt_Alt
 ```cpp
 struct LodData_Z : ResourceObject_Z
 {
-    std::uint8_t unknown0;
-    std::uint8_t unknown1;
-    std::uint16_t padding;
-        // always 0
+    std::uint32_t flags;
+        // 0x01000000 - 
+        // 0x00000002 - 
+        // 0x00004000 - 
+        // 0x00003FFF - 
+        // 0xFFFFFFFE - 
+        // 0x000000FF - 
+        // 0xFF000000 - 
+        // 0x00001000 - 
     std::uint32_t meshDataCRC32Count;
     std::uint32_t meshDataCRC32s[meshDataCRC32Count];
     std::uint32_t zero0;
@@ -292,9 +297,7 @@ struct LodData_Z : ResourceObject_Z
 
 struct LodData_Z
 {
-    byte unknown0;
-    byte unknown1;
-    uint16 pad;
+    uint32 flags;
     uint32 meshDataCRC32Count;
     uint32 meshDataCRC32s[meshDataCRC32Count];
     uint32 zero0;
