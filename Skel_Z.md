@@ -114,7 +114,7 @@ struct Skel_Z
     {
         float position[3];
         float radius;
-        float weight[3];
+        std::uint32_t names[3];
     } sphereColBones0[sphereColBones0Count];
     uint32 sphereColBones1Count;
     SphereColBone sphereColBones1[sphereColBones1Count];
@@ -122,7 +122,7 @@ struct Skel_Z
     struct BoxColBone
     {
         float mat[16];
-        float weight[3];
+        std::uint32_t names[3];
     } boxColBones[boxColBoneCount];
 } skel;
 ```
