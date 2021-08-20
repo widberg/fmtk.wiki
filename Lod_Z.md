@@ -18,12 +18,13 @@ struct Lod_Z : Object_Z
         std::uint32_t flags;
         std::uint32_t someNameCRC321;
     } boxCols[boxColCount];
-    float unknown0;
-        // always 0 except for 3 times where its either 100 or 1000
-        // reminds me of the close stuff from the mesh header
-    std::uint32_t zero;
+    float closeX;
+        // gets fed to the same close function as in mesh
+    float closeY;
+        // gets fed to the same close function as in mesh
         // always 0
-    float unknown1;
+    float radius;
+        // bounding sphere radius
     PascalArray<crc32_t> skinCRC32s;
     std::uint32_t zero2;
     std::uint32_t soundEntriesOption;
