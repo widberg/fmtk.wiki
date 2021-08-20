@@ -235,9 +235,13 @@ struct Lod_Z_Alt_Alt
 struct LodData_Z : ResourceObject_Z
 {
     std::uint8_t unknown0;
+    std::uint8_t unknown1;
+    std::uint16_t padding;
+        // always 0
     std::uint32_t meshDataCRC32Count;
     std::uint32_t meshDataCRC32s[meshDataCRC32Count];
     std::uint32_t zero0;
+        // always 0
     std::uint8_t hasMore;
     if (hasMore)
     {
@@ -245,21 +249,32 @@ struct LodData_Z : ResourceObject_Z
             // 0xFF
         std::uint32_t u1;
         std::uint32_t zero1;
+            // always 0
         std::uint32_t u2;
         std::uint32_t zero2;
+            // always 0
         std::uint32_t zero3;
+            // always 0
         std::uint32_t zero4;
+            // always 0
         float scaleX;
         float scaleY;
         float scaleZ;
         std::uint32_t zero5;
+            // always 0
         std::uint32_t zero6;
+            // always 0
         std::uint32_t zero7;
+            // always 0
         std::uint32_t u6;
         std::uint32_t zero8;
+            // always 0
         std::uint32_t zero9;
+            // always 0
         std::uint32_t zero10;
+            // always 0
         std::uint32_t zero11;
+            // always 0
     }
 };
 ```
