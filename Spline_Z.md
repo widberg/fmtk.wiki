@@ -11,7 +11,7 @@ struct Spline_Z : Object_Z
         std::uint16_t p2;
         std::uint16_t p1_t;
         std::uint16_t p2_t;
-        std::uint32_t unknown0;
+        std::uint32_t flags;
         float length;
         struct SplineSubsection
         {
@@ -20,7 +20,8 @@ struct Spline_Z : Object_Z
             float length;
         } splineSubsections[8];
     } splineSections[splineSectionCount];
-    float unknown0[4];
+    Vec4f vec;
+        // (1, 0, 0, 1)
     float length;
 };
 ```
