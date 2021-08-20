@@ -18,12 +18,12 @@ The follow projects may be useful in and of themselves or the source code may be
 
 My projects:
 
-* [FMTK](https://github.com/widberg/fmtk) - Mod loader that hooks functions
 * [dpc](https://github.com/widberg/dpc) - Tar analogous utility to work with the DPC file format
 * [fuel-brute](https://github.com/widberg/fuel-brute) - CRC32 Brute Force Solver For FUEL
-* [fuel-map](https://github.com/widberg/fuel-map) - It's just information about the FUEL map
-* [fmt_fuel](https://github.com/widberg/fmt_fuel) - Noesis scripts for object formats in FUEL
-* [atk](https://github.com/widberg/atk) - Frida agent for asobo games (Ratatouille, WALL-E, FUEL)
+* [fuel-map](https://github.com/widberg/fuel-map) - It's just information about the map
+* ~~[fmt_fuel](https://github.com/widberg/fmt_fuel) - Noesis scripts for object formats~~ replaced with blender_fuel
+* [blender_fuel](https://github.com/widberg/blender_fuel) - Blender scripts for object formats
+* [atk](https://github.com/widberg/atk) - Frida agent for asobo games
 
 Other projects:
 
