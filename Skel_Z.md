@@ -1,7 +1,8 @@
 ```cpp
 struct Skel_Z : ResourceObject_Z
 {
-    std::uint32_t u0;
+    std::uint32_t flags;
+        // same flags as LodData_Z
     float u1;
     float u2;
     float u3;
