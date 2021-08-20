@@ -365,7 +365,7 @@ struct Object_Z // > 98
 | [GwRoad_Z](https://github.com/widberg/fmtk/wiki/GwRoad_Z) | **Solved**✔️ |
 | [LightData_Z](https://github.com/widberg/fmtk/wiki/LightData_Z) | **Solved**✔️ |
 | [Lod_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | **Solved**✔️ |
-| [LodData_Z](https://github.com/widberg/fmtk/wiki/Lod_Z#loddata_z) | Solvedish |
+| [LodData_Z](https://github.com/widberg/fmtk/wiki/Lod_Z#loddata_z) | **Solved**✔️ |
 | [Material_Z](https://github.com/widberg/fmtk/wiki/Material_Z) | Solvedish |
 | [MaterialAnim_Z](https://github.com/widberg/fmtk/wiki/MaterialAnim_Z) | Solvedish |
 | [MaterialObj_Z](https://github.com/widberg/fmtk/wiki/MaterialObj_Z) | **Solved**✔️ |
