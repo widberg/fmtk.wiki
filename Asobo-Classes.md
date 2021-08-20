@@ -381,7 +381,7 @@ struct Object_Z // > 98
 | [Skel_Z](https://github.com/widberg/fmtk/wiki/Skel_Z) | Solvedish |
 | [Skin_Z](https://github.com/widberg/fmtk/wiki/Skin_Z) | **Solved**✔️ |
 | [Sound_Z](https://github.com/widberg/fmtk/wiki/Sound_Z) | **Solved**✔️ |
-| [Spline_Z](https://github.com/widberg/fmtk/wiki/Spline_Z) | Solvedish |
+| [Spline_Z](https://github.com/widberg/fmtk/wiki/Spline_Z) | **Solved**✔️ |
 | [SplineGraph_Z](https://github.com/widberg/fmtk/wiki/SplineGraph_Z) | Structured |
 | [Surface_Z](https://github.com/widberg/fmtk/wiki/Surface_Z) | Solvedish |
 | [SurfaceDatas_Z](https://github.com/widberg/fmtk/wiki/Surface_Z) | **Solved**✔️ |
