@@ -378,7 +378,7 @@ struct Object_Z // > 98
 | [RotShape_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | **Solved**✔️ |
 | [RotShapeData_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | **Solved**✔️ |
 | [Rtc_Z](https://github.com/widberg/fmtk/wiki/Rtc_Z) | Solvedish |
-| [Skel_Z](https://github.com/widberg/fmtk/wiki/Skel_Z) | Solvedish |
+| [Skel_Z](https://github.com/widberg/fmtk/wiki/Skel_Z) | **Solved**✔️ |
 | [Skin_Z](https://github.com/widberg/fmtk/wiki/Skin_Z) | **Solved**✔️ |
 | [Sound_Z](https://github.com/widberg/fmtk/wiki/Sound_Z) | **Solved**✔️ |
 | [Spline_Z](https://github.com/widberg/fmtk/wiki/Spline_Z) | **Solved**✔️ |
