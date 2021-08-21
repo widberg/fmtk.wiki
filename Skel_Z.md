@@ -22,11 +22,17 @@ struct Skel_Z : ResourceObject_Z
         Vec3f vec4;
         std::uint32_t someMatPro2;
         Quat quat1;
-        Veci32 vec4;
+        Veci32 placeholderVec0;
+            // (-1, -1, -1) on latest
+            // (0, 0, 0) on p_moto and traffic_tm
         std::uint32_t parentBonePtr;
-        Veci32 vec4;
+        Veci32 placeholderVec1;
+            // (-1, -1, -1) on latest
+            // (0, 0, 0) on p_moto and traffic_tm
         std::uint32_t someBonePtr;
-        Veci32 vec4;
+        Veci32 placeholderVec2;
+            // (-1, -1, -1) on latest
+            // (0, 0, 0) on p_moto and traffic_tm
         std::uint32_t childBonePtr;
         Mat4f transformation;
         std::int32_t parentIndex;
