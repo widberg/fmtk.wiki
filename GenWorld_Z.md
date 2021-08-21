@@ -18,20 +18,20 @@ struct GenWorld_Z : Object_Z
     std::uint32_t unknown8Count;
     struct Unknown8
     {
-        std::uint32_t zero;
+        std::uint32_t zero0;
             // always zero?
         Mat4f mat;
         Quat quat;
         Vec3f vec;
         float unknown1;
-        std::uint32_t unknown3;
-        std::uint32_t unknown5;
-        std::uint32_t unknown6;
-        std::uint32_t unknown7;
-        std::uint32_t unknown8;
-        std::uint32_t unknown9;
-        std::uint32_t unknown4;
-        std::uint32_t unknown10;
+        float unknown3;
+        std::uint32_t zero1;
+        std::uint32_t zero2;
+        std::uint32_t zero3;
+        std::uint32_t zero4;
+        std::int32_t unknown9;
+        std::int32_t unknown4;
+        std::int32_t unknown10;
         std::uint8_t unknown2;
     } unknown8s[unknown8Count];
     PascalArray<Mat4f> mats;
@@ -95,16 +95,16 @@ struct GenWorld_Z
     uint32 unknown8Count;
     struct Unknown8
     {
-        uint32 unknown0;
+        uint32 zero0;
         float mat[16];
         float quat[4];
         float vec[3];
         float unknown1;
-        int32 unknown3;
-        int32 unknown5;
-        int32 unknown6;
-        int32 unknown7;
-        int32 unknown8;
+        float unknown3;
+        uint32 zero1;
+        uint32 zero2;
+        uint32 zero3;
+        uint32 zero4;
         int32 unknown9;
         int16 unknown4;
         int32 unknown10;
