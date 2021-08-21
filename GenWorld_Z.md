@@ -27,6 +27,7 @@ struct GenWorld_Z : Object_Z
         std::int8_t unknown1;
         std::int32_t unknown2;
         std::int16_t unknown3;
+        std::int8_t data[24];
     } unknown8s[unknown8Count];
     PascalArray<Mat4f> mats;
     std::uint32_t unused10Count;
@@ -90,7 +91,14 @@ struct GenWorld_Z
     struct Unknown8
     {
         uint32 unknown0;
-        byte data[127];
+        float mat[16];
+        float quat[4];
+        float vec[3];
+        int32 unknown1;
+        byte unknown2;
+        int32 unknown3;
+        int16 unknown4;
+        byte data[24];
     } unknown8s[unknown8Count];
     uint32 matCount;
     float mats[matCount * 16];
