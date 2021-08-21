@@ -10,18 +10,19 @@ struct Skel_Z : ResourceObject_Z
     struct Bone
     {
         std::uint32_t userDefineCRC32;
-        Quat quat;
-        Vec3f vec0;
+        Quat transformRotationInverse0;
+        Vec3f transformScale;
         std::uint32_t boneFlags;
-        Vec3f vec1;
+        Vec3f transformRow3;
+            // not exactly equal but definitely related
         std::uint32_t childBoneBegin;
-        Vec3f vec2;
+        Vec3f transformRow0;
         std::uint32_t someMatPro0;
-        Vec3f vec3;
+        Vec3f transformRow1;
         std::uint32_t someMatPro1;
-        Vec3f vec4;
+        Vec3f transformRow2;
         std::uint32_t someMatPro2;
-        Quat quat1;
+        Quat transformRotationInverse1;
         Veci32 placeholderVec0;
             // (-1, -1, -1) on latest
             // (0, 0, 0) on p_moto and traffic_tm
