@@ -17,24 +17,29 @@ struct Skel_Z : ResourceObject_Z
             // not exactly equal but definitely related
         std::uint32_t childBoneBegin;
         Vec3f transformRow0;
-        std::uint32_t someMatPro0;
+        std::uint32_t someMatPtr0;
         Vec3f transformRow1;
-        std::uint32_t someMatPro1;
+        std::uint32_t someMatPtr1Placeholder;
+            // placeholder junk pointer from the exporter
         Vec3f transformRow2;
-        std::uint32_t someMatPro2;
+        std::uint32_t someMatPtr2Placeholder;
+            // placeholder junk pointer from the exporter
         Quat transformRotationInverse1;
         Veci32 placeholderVec0;
             // (-1, -1, -1) on latest
             // (0, 0, 0) on p_moto and traffic_tm
-        std::uint32_t parentBonePtr;
+        std::uint32_t parentBonePtrPlaceholder;
+            // placeholder junk pointer from the exporter
         Veci32 placeholderVec1;
             // (-1, -1, -1) on latest
             // (0, 0, 0) on p_moto and traffic_tm
-        std::uint32_t someBonePtr;
+        std::uint32_t someBonePtrPlaceholder;
+            // placeholder junk pointer from the exporter
         Veci32 placeholderVec2;
             // (-1, -1, -1) on latest
             // (0, 0, 0) on p_moto and traffic_tm
-        std::uint32_t childBonePtr;
+        std::uint32_t childBonePtrPlaceholder;
+            // placeholder junk pointer from the exporter
         Mat4f transformation;
         std::int32_t parentIndex;
         std::int32_t childBonesIndex0;
