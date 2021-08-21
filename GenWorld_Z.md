@@ -7,7 +7,7 @@ struct GenWorld_Z : Object_Z
     PascalArray<std::uint32_t> binaryCRC32s;
     PascalArray<std::uint32_t> bitmapCRC32s;
     PascalArray<std::uint32_t> materialCRC32s;
-    std::uint32_t unknown6;
+    std::uint32_t equals41;
         // always 41
     std::uint32_t categoryCount;
     struct Category
