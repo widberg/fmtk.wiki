@@ -17,7 +17,10 @@ struct Skel_Z : ResourceObject_Z
             // not exactly equal but definitely related
         std::uint32_t childBoneBegin;
         Vec3f transformRow0;
-        std::uint32_t someMatPtr0;
+        std::uint16_t somePlaceholder0;
+            // placeholder junk value from the exporter
+        std::uint16_t somePlaceholder1;
+            // placeholder junk value from the exporter
         Vec3f transformRow1;
         std::uint32_t someMatPtr1Placeholder;
             // placeholder junk pointer from the exporter
