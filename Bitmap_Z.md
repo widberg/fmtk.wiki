@@ -43,12 +43,13 @@ struct Bitmap_Z_Header // 32
         // 14 - DXT1
         // 16 - DXT5
         // used as a loop count
-    std::uint8_t u4;
+    std::uint8_t rdrRelated;
+        // material related
         // 0, 1, 2
-        // If 1 some variable is ORed with 0x40
-        // If 2 is ORed with 0x20
+        // If 1 material RdrFlag is ORed with 0x40
+        // If 2 material RdrFlag is ORed with 0x20
         // Else nothing
-        // Masked with 0x1f
+        // material RdrFlag Masked with 0x1f
 };
 ```
 
