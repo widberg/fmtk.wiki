@@ -3,7 +3,7 @@
 Additional reading https://docs.microsoft.com/en-us/windows/win32/direct3ddds/dds-header
 
 ```cpp
-struct Bitmap_Z // 32
+struct Bitmap_Z_Header // 32
 {
     std::uint32_t friendly_name_crc32;
     std::uint16_t dwCaps2;
@@ -46,7 +46,32 @@ struct Bitmap_Z // 32
 ```
 
 ```cpp
-struct Bitmap_Z_Data
+//------------------------------------------------
+//--- 010 Editor v11.0.1 Binary Template
+//------------------------------------------------
+
+struct Bitmap_Z_Header
+{
+    uint32 friendly_name_crc32;
+    uint16 dwCaps2;
+    uint32 width;
+    uint32 height;
+    uint32 dataSize;
+    ubyte u1;
+    ubyte bitmapType;
+    uint16 zero;
+    float u7;
+    ubyte dxtVersion0;
+    ubyte mipMapCount;
+    ubyte u2;
+    ubyte u3;
+    ubyte dxtVersion1;
+    ubyte u4;
+} bitmap;
+```
+
+```cpp
+struct Bitmap_Z
 {
     std::uint8_t data[];
         // DXT1 or DXT5 compressed image data based on dxtVersion0
@@ -56,7 +81,7 @@ struct Bitmap_Z_Data
 Alternate format:
 
 ```cpp
-struct Bitmap_Z // 13
+struct Bitmap_Z_Header_Alt // 13
 {
     std::uint32_t friendly_name_crc32;
     std::uint32_t zero0;
@@ -71,7 +96,7 @@ struct Bitmap_Z // 13
 ```
 
 ```cpp
-struct Bitmap_Z_Data
+struct Bitmap_Z_Alt
 {
     std::uint32_t width;
     std::uint32_t height;
