@@ -6,8 +6,13 @@ Additional reading https://docs.microsoft.com/en-us/windows/win32/direct3ddds/dd
 struct Bitmap_Z_Header // 32
 {
     std::uint32_t friendly_name_crc32;
-    std::uint16_t dwCaps2;
+    std::uint16_t palSize;
         // Always 0 except for 1 image in SHARED where it's DDSCAPS2_CUBEMAP
+        // used as a loop count
+        // 0, 1, 2
+        // 2 - 6
+        // !2 - 1
+        // only 0 and 2 dont lead to a fail return
     std::uint32_t width;
     std::uint32_t height;
     std::uint32_t dataSize;
@@ -25,6 +30,7 @@ struct Bitmap_Z_Header // 32
     std::uint16_t zero;
         // Always 0
     float u7;
+        // gets added to something
     std::uint8_t dxtVersion0;
         // 14 - DXT1
         // 16 - DXT5
@@ -36,6 +42,7 @@ struct Bitmap_Z_Header // 32
     std::uint8_t dxtVersion1;
         // 14 - DXT1
         // 16 - DXT5
+        // used as a loop count
     std::uint8_t u4;
         // 0, 1, 2
         // If 1 some variable is ORed with 0x40
