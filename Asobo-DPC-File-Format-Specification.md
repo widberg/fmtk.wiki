@@ -286,6 +286,7 @@ struct BlockDescription
         // Indexing data similar to the pool manifest can be found in this space while the last field is processed
         // This may be 0 and contain compressed objects if the compressed data is sufficiently far enough in the block that the space before it is enough to decompress
         // If there is at least one compressed objects then this may be equal to calculatePaddedSize(laregestCompressedObject.objectHeader.decompressedSize - (&laregestCompressedObject.data - &block))
+        // following the previous rule the game will load without crashing although the original value is usually larger
         // Some classes will use this space to perform additional operations
         // Always divisible by 2048
     std::uint32_t crc32;
