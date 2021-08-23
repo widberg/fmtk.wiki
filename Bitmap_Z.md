@@ -36,6 +36,7 @@ struct Bitmap_Z_Header // 32
         // Always 0
     float layer;
         // lower is higher layer
+        // > 0 doesnt get drawn
         // so transparent textures show up on top
         // gets added to something in the renderer
         // usually 0
