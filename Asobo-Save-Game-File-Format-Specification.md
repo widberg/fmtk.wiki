@@ -19,9 +19,10 @@ struct SaveGame
 ```cpp
 struct SaveGameData
 {
-    std::uint32_t dataSize;
-    std::uint8_t data[dataSize - 4];
-        // dataSize is part of the data so we subtract its size from the data array
+    std::uint32_t dataCompressedSize;
+    std::uint32_t dataDecompressedSize;
+    std::uint8_t data[dataCompressedSize - 8];
+        // dataCompressedSize and dataDecompressedSize are part of the compressed data so we subtract their size from the data array
     std::uint8_t zeros[199996 - dataSize - 1];
         // Filled with 0x00
     std::uint8_t equals61;
