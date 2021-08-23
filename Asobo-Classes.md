@@ -356,7 +356,7 @@ struct Object_Z // > 98
 |------------|-----------|
 | [Animation_Z](https://github.com/widberg/fmtk/wiki/Animation_Z) | Solvedish |
 | [Binary_Z](https://github.com/widberg/fmtk/wiki/Binary_Z) | **Solved**✔️ |
-| [Bitmap_Z](https://github.com/widberg/fmtk/wiki/Bitmap_Z) | Solvedish |
+| [Bitmap_Z](https://github.com/widberg/fmtk/wiki/Bitmap_Z) | **Solved**✔️ |
 | [Camera_Z](https://github.com/widberg/fmtk/wiki/Camera_Z) | **Solved**✔️ |
 | [CollisionVol_Z](https://github.com/widberg/fmtk/wiki/CollisionVol_Z) | **Solved**✔️ |
 | [Fonts_Z](https://github.com/widberg/fmtk/wiki/Fonts_Z) | **Solved**✔️ |
