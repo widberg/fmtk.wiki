@@ -27,7 +27,10 @@ struct Bitmap_Z_Header // 32
         //   * 0x1 unused
         // If u1 & 0x4 == 0, then some bools are set
     std::uint8_t bitmapType;
+        // Unused?
+        // Whether a bitmap is a diffuse, normal, specular, etc...
     std::uint16_t zero;
+        // Padding?
         // Always 0
     float u7;
         // gets added to something
@@ -36,8 +39,10 @@ struct Bitmap_Z_Header // 32
         // 16 - DXT5
     std::uint8_t mipMapCount;
     std::uint8_t u2;
+        // Unused?
         // Always 4
     std::uint8_t u3;
+        // Unused?
         // Always 3 except for the SHARED cubmap where it is 0
     std::uint8_t dxtVersion1;
         // 14 - DXT1
