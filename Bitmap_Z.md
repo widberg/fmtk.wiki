@@ -34,11 +34,13 @@ struct Bitmap_Z_Header // 32
     std::uint16_t zero;
         // Padding?
         // Always 0
-    float unknown7;
+    float layer;
+        // lower is higher layer
+        // so transparent textures show up on top
         // gets added to something in the renderer
         // usually 0
-        // sometimes negative
-        // vec.x + vec.y + u7
+        // sometimes -1 or -2
+        // x + y + u7
         // result of addition is often -1.0
     std::uint8_t inputDXTVersion;
         // Unused?
