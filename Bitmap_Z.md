@@ -16,7 +16,7 @@ struct Bitmap_Z_Header // 32
     std::uint32_t width;
     std::uint32_t height;
     std::uint32_t dataSize;
-    std::uint8_t u1;
+    std::uint8_t renderFlags;
         // 0, 53, 60, 181
         // Flag masks:
         //   * 0x80 unused
@@ -25,23 +25,27 @@ struct Bitmap_Z_Header // 32
         //   * 0x8 unused
         //   * 0x4 something
         //   * 0x1 unused
-        // If u1 & 0x4 == 0, then some bools are set
+        // If u1 & 0x4 == 0, then some bools are set in the renderer
     std::uint8_t bitmapType;
         // Unused?
         // Whether a bitmap is a diffuse, normal, specular, etc...
     std::uint16_t zero;
         // Padding?
         // Always 0
-    float u7;
-        // gets added to something
+    float unknown7;
+        // gets added to something in the renderer
+        // sometimes negative
+        // vec.x + vec.y + u7
+        // result of addition is often -1.0
     std::uint8_t dxtVersion0;
+        // Unused?
         // 14 - DXT1
         // 16 - DXT5
     std::uint8_t mipMapCount;
-    std::uint8_t u2;
+    std::uint8_t four;
         // Unused?
         // Always 4
-    std::uint8_t u3;
+    std::uint8_t unused3;
         // Unused?
         // Always 3 except for the SHARED cubmap where it is 0
     std::uint8_t dxtVersion1;
