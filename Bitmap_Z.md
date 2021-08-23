@@ -49,8 +49,10 @@ struct Bitmap_Z_Header // 32
     std::uint8_t four;
         // Unused?
         // Always 4
-    std::uint8_t unused3;
+    std::uint8_t inputUnused3;
         // Unused?
+        // 3 - normal
+        // 0 - multiple input images
         // Always 3 except for the SHARED cubmap where it is 0
     std::uint8_t dxtVersion;
         // 14 - DXT1
