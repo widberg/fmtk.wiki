@@ -40,21 +40,21 @@ Questions I still want answers to:
 * How are the fields with `// NEEDS WORK` calculated?
 * When is an object bumped to the pool?
   - References?
-  - Size?
+  - Size? NO.
   - Type?
   - Is it mandatory or an optimization? It is an optional optimization.
-  - Other DPCs share the object?
+  - Other DPCs share the object? NO.
 * Why are there duplicate objects in the pool?
-  - Something to do with the references needing continuous intervals
+  - Something to do with the references needing continuous intervals ✅
   - Locality on disk for console BigFiles
 * When does an object reference another?
   - CRC used in objects data?
   - CRC used in base class object header?
-  - Whenever LoadLinkID is used to read the field
+  - Whenever LoadLinkID is used to read the field ✅
 * When does an object get compressed?
   - Size?
   - Type?
-  - Ratio? - anything bellow or equal to 25% is not compressed floor the ratio before the comparison
+  - Ratio? - anything bellow or equal to 25% is not compressed floor the ratio before the comparison ✅
   - The first object in a block is rarely compressed. This is to minimize the offset.
 * How is the number of blocks determined?
 * How is the order of blocks determined?
