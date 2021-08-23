@@ -36,6 +36,7 @@ struct Bitmap_Z_Header // 32
         // Always 0
     float unknown7;
         // gets added to something in the renderer
+        // usually 0
         // sometimes negative
         // vec.x + vec.y + u7
         // result of addition is often -1.0
