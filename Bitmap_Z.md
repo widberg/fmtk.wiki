@@ -6,8 +6,10 @@ Additional reading https://docs.microsoft.com/en-us/windows/win32/direct3ddds/dd
 struct Bitmap_Z_Header // 32
 {
     std::uint32_t friendly_name_crc32;
-    std::uint16_t palSize;
-        // Always 0 except for 1 image in SHARED where it's DDSCAPS2_CUBEMAP
+    std::uint16_t multipleImages;
+        // 0 for one image
+        // 2 for 6 image cubemap
+        // Always 0 except for 1 image in SHARED where it's 2
         // used as a loop count
         // 0, 1, 2
         // 2 - 6
@@ -37,10 +39,12 @@ struct Bitmap_Z_Header // 32
         // sometimes negative
         // vec.x + vec.y + u7
         // result of addition is often -1.0
-    std::uint8_t dxtVersion0;
+    std::uint8_t inputDXTVersion;
         // Unused?
         // 14 - DXT1
         // 16 - DXT5
+        // 0 - multiple input files
+        // always matchs dxtVersion1 except for the cube map
     std::uint8_t mipMapCount;
     std::uint8_t four;
         // Unused?
@@ -48,7 +52,7 @@ struct Bitmap_Z_Header // 32
     std::uint8_t unused3;
         // Unused?
         // Always 3 except for the SHARED cubmap where it is 0
-    std::uint8_t dxtVersion1;
+    std::uint8_t dxtVersion;
         // 14 - DXT1
         // 16 - DXT5
         // used as a loop count
@@ -59,6 +63,7 @@ struct Bitmap_Z_Header // 32
         // If 2 material RdrFlag is ORed with 0x20
         // Else nothing
         // material RdrFlag Masked with 0x1f
+        // 0xFF for the cube map texture
 };
 ```
 
