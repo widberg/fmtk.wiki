@@ -23,6 +23,7 @@ struct SaveGameData
     std::uint32_t dataDecompressedSize;
     std::uint8_t data[dataCompressedSize - 8];
         // dataCompressedSize and dataDecompressedSize are part of the compressed data so we subtract their size from the data array
+        // Data is compressed using ArithmeticCoderC
     std::uint8_t zeros[199996 - dataSize - 1];
         // Filled with 0x00
     std::uint8_t equals61;
