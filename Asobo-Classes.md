@@ -284,8 +284,6 @@ struct KeyframerMessage_Z
 
 # Headers
 
-More data may exist after these definitions but it is not read by the game in the general header deserialization functions. It is either unread or read by the classes individually.
-
 ## `ResourceObject_Z : BaseObject_Z`
 
 ```cpp
