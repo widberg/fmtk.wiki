@@ -21,6 +21,7 @@ struct SaveGameData
 {
     std::uint32_t dataCompressedSize;
     std::uint32_t dataDecompressedSize;
+        // Larger than the actual decompressed size but related in some way
     std::uint8_t data[dataCompressedSize - 8];
         // dataCompressedSize and dataDecompressedSize are part of the compressed data so we subtract their size from the data array
         // Data is compressed using ArithmeticCoderC
