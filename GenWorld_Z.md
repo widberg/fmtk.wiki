@@ -30,7 +30,7 @@ struct GenWorld_Z : Object_Z
         std::uint32_t zero3;
         std::uint32_t zero4;
         std::int32_t unknown9;
-        std::int32_t unknown4;
+        std::int16_t unknown4;
         std::int32_t unknown10;
         std::uint8_t unknown2;
     } unknown8s[unknown8Count];
