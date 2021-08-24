@@ -29,7 +29,8 @@ struct GenWorld_Z : Object_Z
         std::uint32_t zero2;
         std::uint32_t zero3;
         std::uint32_t zero4;
-        std::int32_t unknown9;
+        std::int16_t unknown9;
+        std::int16_t unknown90;
         std::uint8_t unknown4;
         std::uint8_t unknown20;
         std::uint8_t unknown21;
