@@ -32,7 +32,10 @@ struct GenWorld_Z : Object_Z
         std::int32_t unknown9;
         std::uint8_t unknown4;
         std::uint8_t unknown20;
-        std::int32_t unknown10;
+        std::uint8_t unknown21;
+        std::uint8_t unknown22;
+        std::uint8_t unknown23;
+        std::uint8_t unknown24;
         std::uint8_t unknown2;
     } unknown8s[unknown8Count];
     PascalArray<Mat4f> mats;
