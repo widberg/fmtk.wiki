@@ -1,7 +1,7 @@
 ```cpp
 struct SaveGame
 {
-    std::uint32_t four;
+    std::uint32_t xliveHeaderSize;
         // Always 4
         // Written by xlive
     std::uint32_t bufferCRC32Checksum0;
