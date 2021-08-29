@@ -5,3 +5,8 @@ Regardless of the SFX Volume and Music Volume settings there will be some short 
 ## VSync Settings Not Honored Consistently
 
 
+## Weird Driver Model Pose On Spawn
+
+
+## Alt-Tab Unload Behavior
+
