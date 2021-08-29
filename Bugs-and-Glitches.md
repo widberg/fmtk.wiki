@@ -10,3 +10,6 @@ Regardless of the SFX Volume and Music Volume settings there will be some short 
 
 ## Alt-Tab Unload Behavior
 
+
+## Camp Menu Text Replacement When Exiting With GFWL
+
