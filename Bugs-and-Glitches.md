@@ -13,3 +13,5 @@ Regardless of the SFX Volume and Music Volume settings there will be some short 
 
 ## Camp Menu Text Replacement When Exiting With GFWL
 
+
+## DirectInput Support Is Broken
