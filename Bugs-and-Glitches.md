@@ -4,6 +4,7 @@ Regardless of the SFX Volume and Music Volume settings there will be some short 
 
 ## VSync Settings Not Honored Consistently
 
+When launching the game with `DisableMOvie` so that the intro video is never played, the framerate will be locked ~65 fps. After enabling movies again and playing one, the framerate will be unlocked.
 
 ## Weird Driver Model Pose On Spawn
 
