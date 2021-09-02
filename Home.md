@@ -12,4 +12,5 @@ Welcome to the FMTK wiki!
 [Asobo LZ Compression](https://github.com/widberg/fmtk/wiki/Asobo-LZ-Compression)  
 [Asobo File Format Idioms](https://github.com/widberg/fmtk/wiki/Asobo-File-Format-Idioms)  
 [Asobo Save Game File Format Specification](https://github.com/widberg/fmtk/wiki/Asobo-Save-Game-File-Format-Specification)  
+[Bugs and Glitches](https://github.com/widberg/fmtk/wiki/Bugs-and-Glitches)  
 [Reverse Engineering Tools](https://github.com/widberg/fmtk/wiki/Reverse-Engineering-Tools)  
