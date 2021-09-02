@@ -12,15 +12,19 @@ When launching the game with `DisableMOvie` so that the intro video is never pla
 
 ## Weird Driver Model Pose On Spawn
 
+Sometimes when the driver respawns after a crash, the mount points will be in the right place but the other parts of the mesh will be in weird positions.
 
 ## Alt-Tab Unload Behavior
 
+When alt-tabing out of the game in full screen mode, all world objects will unload and slowly load back in when the window gains focus. This has the side effect of disabling collision with most things while the game is minimized.
 
 ## Camp Menu Text Replacement When Exiting With GFWL
 
 
 ## DirectInput Support Is Broken
 
+Only the XInput support is fully functional.
 
 ## Ghost Barn
 
+One of the barn meshes doesn't have collision.
