@@ -20,3 +20,4 @@
 * http://aluigi.altervista.org/mytoolz.htm#signsrch
 * https://github.com/frida/frida
 * https://renderdoc.org/
+* http://www.angusj.com/resourcehacker/
