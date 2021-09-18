@@ -210,19 +210,18 @@ struct PrimaryHeader
     std::uint32_t poolManifestUnused0;
         // NEEDS WORK
         // Unused
-        // This field are copied to the internal DPC header representation but that copy does not *appear* to be used
+        // This field is copied to the internal DPC header representation but that copy does not *appear* to be used
         // Always equals poolManifestUnused1
         // Equals 0 when there is no pool manifest
     std::uint32_t poolManifestUnused1;
         // NEEDS WORK
         // Unused
-        // This field are copied to the internal DPC header representation but that copy does not *appear* to be used
+        // This field is copied to the internal DPC header representation but that copy does not *appear* to be used
         // Always equals poolManifestUnused0
         // Equals 0 when there is no pool manifest
     std::uint32_t poolObjectDecompressionBufferCapacity;
         // Always equals calculatePaddedSize(max(poolObjects.decompressedSize)) >> 11
         // Regardless of whether the object is compresssed
-        // Always less than poolManifestUnused0 and poolManifestUnused1
         // If this value is larger than the existing pool object decompression buffer, the buffer is resized to poolObjectDecompressionBufferCapacity << 11 bytes
         // Equals 0 when there is no pool manifest
     std::uint32_t blockSectorPaddingSize;
