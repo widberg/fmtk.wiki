@@ -63,6 +63,7 @@ Questions I still want answers to:
 * How is the order of objects in a block determined?
   - The objects may occur in any order so long as the block offset is appropriate. ✔️
   - Maybe be related to the lexicographical order of the path strings before hashing?
+  - Maybe ordered to reduce the block offset?
 * How are the associative arrays in the pool manifest generated?
   - Maybe an unordered_map-like container was used and it’s effectively random?
   - Maybe be related to the lexicographical order of the path strings before hashing?
