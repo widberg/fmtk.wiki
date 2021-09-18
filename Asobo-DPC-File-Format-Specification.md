@@ -58,10 +58,10 @@ Questions I still want answers to:
   - The first object in a block is rarely compressed. This is to minimize the offset.
 * How is the number of blocks determined?
 * How is the order of blocks determined?
-  - The blocks may occur in any order so long as blockWorkingBufferCapacityEven and blockWorkingBufferCapacityOdd are appropriate.
+  - The blocks may occur in any order so long as blockWorkingBufferCapacityEven and blockWorkingBufferCapacityOdd are appropriate. ✔️
   - Maybe be related to the lexicographical order of the path strings before hashing?
 * How is the order of objects in a block determined?
-  - The objects may occur in any order so long as the block offset is appropriate.
+  - The objects may occur in any order so long as the block offset is appropriate. ✔️
   - Maybe be related to the lexicographical order of the path strings before hashing?
 * How are the associative arrays in the pool manifest generated?
   - Maybe an unordered_map-like container was used and it’s effectively random?
