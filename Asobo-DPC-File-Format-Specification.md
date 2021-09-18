@@ -61,11 +61,11 @@ Questions I still want answers to:
   - The order is important
   - Evens and odds load in parallel so that's probably related
 * How is the order of objects in a block determined?
-  - Reversing the order causes the game to crash in some blocks; usually the first block is most prone to this.
-  - Certain objects require other objects to be loaded first. TANIM TGAMEOBJ TNODE
-  - Linked objects must occur first
+  - The objects may occur in any order so long as the block offset is appropriate.
+  - Maybe be related to the lexicographical order of the path strings before hashing?
 * How are the associative arrays in the pool manifest generated?
-  - Maybe an unordered_map-like container was used and it’s effectively random
+  - Maybe an unordered_map-like container was used and it’s effectively random?
+  - Maybe be related to the lexicographical order of the path strings before hashing?
 
 ## Uniform Object Locator
 
