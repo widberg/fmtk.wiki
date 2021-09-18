@@ -57,6 +57,7 @@ Questions I still want answers to:
   - Ratio? - anything bellow or equal to 25% is not compressed floor the ratio before the comparison ✅
   - The first object in a block is rarely compressed. This is to minimize the offset.
 * How is the number of blocks determined?
+  - All of the objects may safely be placed into a single block or moved between any number of blocks. ✔️
 * How is the order of blocks determined?
   - The blocks may occur in any order so long as blockWorkingBufferCapacityEven and blockWorkingBufferCapacityOdd are appropriate. ✔️
   - Maybe be related to the lexicographical order of the path strings before hashing?
