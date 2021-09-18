@@ -66,6 +66,8 @@ Questions I still want answers to:
   - Maybe be related to the lexicographical order of the path strings before hashing?
   - Maybe ordered to reduce the block offset?
   - Maybe ordered by dependency excluding duplicates?
+  - Maybe an unordered_map-like container was used and it’s effectively random?
+  - Maybe ordered by the hash value signed/unsigned/string? NO.
   - In P_MOTO.DPC and P_BUGGY.DPC the objects are ordered by dependency with the root of the dependency graph being first.
 * How are the associative arrays in the pool manifest generated?
   - Maybe an unordered_map-like container was used and it’s effectively random?
