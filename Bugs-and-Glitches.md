@@ -28,3 +28,7 @@ Only the XInput support is fully functional.
 ## Ghost Barn
 
 One of the barn meshes doesn't have collision.
+
+## Invisible FUEL Barrels
+
+Sometimes the FUEL Barrels will turn invisible.
