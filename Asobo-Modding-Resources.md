@@ -12,6 +12,10 @@ The resources on this page may be more or less relevant depending on the game. Y
 * [The Story of Totem: How a Cancelled Dreamcast Game Became Flight Simulator 2020](https://www.youtube.com/watch?v=OhZpn6ui2c4)
 * [The True Story of BigSky Interactive - Revenge of the Flying Dutchman](https://www.youtube.com/watch?v=xCECvC3iaVo)
 
+## Tutorials
+
+* [Reverse Engineering/Game Patching Tutorial: Full Res Roller Coaster Tycoon with Ghidra+x64dbg+Python](https://www.youtube.com/watch?v=cwBoUuy4nGc)
+
 ## Projects
 
 The follow projects may be useful in and of themselves or the source code may be useful in developing the tool you need.
