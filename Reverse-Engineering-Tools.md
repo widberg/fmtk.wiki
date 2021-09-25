@@ -21,3 +21,4 @@
 * https://github.com/frida/frida
 * https://renderdoc.org/
 * http://www.angusj.com/resourcehacker/
+* https://www.guru3d.com/files-details/rtss-rivatuner-statistics-server-download.html
