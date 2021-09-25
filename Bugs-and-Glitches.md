@@ -32,3 +32,7 @@ One of the barn meshes doesn't have collision.
 ## Invisible FUEL Barrels
 
 Sometimes the FUEL Barrels will turn invisible.
+
+## Memory Leaks
+
+Performance decreases dramatically as the game runs and memory usage increases.
