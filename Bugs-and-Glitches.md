@@ -12,7 +12,7 @@ When launching the game with `DisableMOvie` so that the intro video is never pla
 
 ## Weird Driver Model Pose On Spawn
 
-Sometimes when the driver respawns after a crash, the mount points will be in the right place but the other parts of the mesh will be in weird positions.
+Sometimes when the driver respawns after a crash, the mount points will be in the right place but the other parts of the mesh will be in weird positions. This bug appears to go away when the fps is locked to 60.
 
 ## Alt-Tab Unload Behavior
 
