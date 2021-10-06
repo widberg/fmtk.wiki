@@ -1,7 +1,12 @@
 ## 2001
 
-* Jimmy Neutron Boy Genius - BigSky
+* Jimmy Neutron: Boy Genius - BigSky
   - [Chum World](https://github.com/Jellonator/chum-world)
+  - GameCube version has debug symbols
+    - [gcit](http://www.wiibackupmanager.co.uk/gcit.html)
+    - [Ghidra](https://ghidra-sre.org/)
+    - [Ghidra GameCube Loader](https://github.com/Cuyler36/Ghidra-GameCube-Loader)
+    - [ghidra-gekko-broadway-lang](https://github.com/aldelaro5/ghidra-gekko-broadway-lang)
 
 ## 2002
 
