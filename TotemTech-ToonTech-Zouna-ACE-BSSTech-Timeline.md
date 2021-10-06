@@ -16,6 +16,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 ## 2003
 
 * Super Farm - Asobo
+  - PC (Microsoft Store) version has names and layouts
 * Spirits & Spells (Castleween) - Wanadoo
 
 ## 2004
