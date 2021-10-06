@@ -16,17 +16,22 @@
 ## 2004
 
 * Sitting Ducks - Asobo
+  - [atk](https://github.com/widberg/atk)
 * The Mummy: The Animated Series - Asobo
+  - [atk](https://github.com/widberg/atk)
 
 ## 2005
 
 * CT Special Forces: Fire for effect (Nemesis Strike) - Asobo
+  - [atk](https://github.com/widberg/atk)
 
 ## 2006
 
 * Garfield: A Tail of Two Kitties (Garfield 2) - Asobo
   - PC version has names and layouts
+  - [atk](https://github.com/widberg/atk)
 * Championsheep Rally - Black Sheep
+  - [Championsheep Rally v1.0 SHEEP EDITOR v0.01](https://www.gamecopyworld.com/games/pc_championsheep_rally.shtml#Championsheep%20Rally%20v1.0%20SHEEP%20EDITOR%20v0.01)
 
 ## 2007
 
@@ -54,6 +59,7 @@
   - [fmtk](https://github.com/widberg/fmtk)
   - [atk](https://github.com/widberg/atk)
 * Up - Asobo
+  - [atk](https://github.com/widberg/atk)
 
 ## 2010
 
@@ -73,6 +79,7 @@
 
 * A Plague Tale: Innocence - Asobo
   - [A Plague Tale: Innocence Tool](https://forum.xentax.com/viewtopic.php?t=20481) - source code lost :(
+  - [atk](https://github.com/widberg/atk)
 
 ## 2020
 
