@@ -60,6 +60,7 @@ Not every platform for every game uses TotemTech but at least one platform for e
   - [atk](https://github.com/widberg/atk)
 * The Magic Roundabout - Black Sheep
 * Shaun White Snowboarding - Ubisoft Montreal
+* Shaun White Snowboarding: Road Trip - Ubisoft Montreal
 
 ## 2009
 
@@ -72,6 +73,7 @@ Not every platform for every game uses TotemTech but at least one platform for e
 ## 2010
 
 * Toy Story 3 - Asobo
+* Racket Sports - Asobo
 * Racket Sports Party - Asobo
 
 ## 2012
