@@ -50,6 +50,7 @@ Not every platform for every game uses TotemTech but at least one platform for e
     - [Ghidra GameCube Loader](https://github.com/Cuyler36/Ghidra-GameCube-Loader)
     - [ghidra-gekko-broadway-lang](https://github.com/aldelaro5/ghidra-gekko-broadway-lang)
   - [atk](https://github.com/widberg/atk)
+  - [dpc](https://github.com/widberg/dpc)
 * The Ugly Duckling and Me - Black Sheep
 
 ## 2008
@@ -58,6 +59,7 @@ Not every platform for every game uses TotemTech but at least one platform for e
   - Mac version has debug symbols
   - PSP version has names and layouts
   - [atk](https://github.com/widberg/atk)
+  - [dpc](https://github.com/widberg/dpc)
 * The Magic Roundabout - Black Sheep
 * Shaun White Snowboarding - Ubisoft Montreal
 * Shaun White Snowboarding: Road Trip - Ubisoft Montreal
@@ -67,12 +69,15 @@ Not every platform for every game uses TotemTech but at least one platform for e
 * Fuel - Asobo
   - [fmtk](https://github.com/widberg/fmtk)
   - [atk](https://github.com/widberg/atk)
+  - [dpc](https://github.com/widberg/dpc)
 * Up - Asobo
   - [atk](https://github.com/widberg/atk)
+  - [dpc](https://github.com/widberg/dpc)
 
 ## 2010
 
 * Toy Story 3 - Asobo
+  - [dpc](https://github.com/widberg/dpc)
 * Racket Sports - Asobo
 * Racket Sports Party - Asobo
 
