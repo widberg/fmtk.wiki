@@ -1,3 +1,5 @@
+Not every platform for every game uses TotemTech but at least one platform for each game does.
+
 ## 2001
 
 * Jimmy Neutron: Boy Genius - BigSky
