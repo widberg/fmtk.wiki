@@ -80,6 +80,10 @@
 * Monopoly Plus - Asobo
   - PC version has names and layouts
 
+## 2015
+
+* The Mighty Quest for Epic Loot - Ubisoft Montreal
+
 ## 2019
 
 * A Plague Tale: Innocence - Asobo
