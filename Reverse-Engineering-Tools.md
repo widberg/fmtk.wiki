@@ -22,3 +22,21 @@
 * https://renderdoc.org/
 * http://www.angusj.com/resourcehacker/
 * https://www.guru3d.com/files-details/rtss-rivatuner-statistics-server-download.html
+
+Tools for GameCube games
+  * [gcit](http://www.wiibackupmanager.co.uk/gcit.html)
+  * [Ghidra](https://ghidra-sre.org/)
+  * [Ghidra GameCube Loader](https://github.com/Cuyler36/Ghidra-GameCube-Loader)
+  * [ghidra-gekko-broadway-lang](https://github.com/aldelaro5/ghidra-gekko-broadway-lang)
+
+Tools for Wii games
+  * [NKit + Wii Partitions](https://vimm.net/vault/?p=nkit)
+  * [wit](https://wit.wiimm.de/wit/)
+  * [Ghidra](https://ghidra-sre.org/)
+  * [Ghidra GameCube Loader](https://github.com/Cuyler36/Ghidra-GameCube-Loader)
+  * [ghidra-gekko-broadway-lang](https://github.com/aldelaro5/ghidra-gekko-broadway-lang)
+
+Tools for PlayStation/PlayStation 2/PlayStation 3/PlayStation Portable games
+  * [7zip](https://www.7-zip.org/) or any tool capable of opening ISO files
+  * [Ghidra](https://ghidra-sre.org/)
+  * [ghidra_psx_ldr](https://github.com/lab313ru/ghidra_psx_ldr)
