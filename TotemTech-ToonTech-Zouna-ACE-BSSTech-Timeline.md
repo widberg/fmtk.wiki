@@ -1,14 +1,12 @@
 Not every platform for every game uses TotemTech but at least one platform for each game does.
 
+See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Reverse-Engineering-Tools) for a list of tools for GameCube, Wii, PlayStation, PlayStation 2, PlayStation 3, and PlayStation Portable games
+
 ## 2001
 
 * Jimmy Neutron: Boy Genius - BigSky
   - [Chum World](https://github.com/Jellonator/chum-world)
   - GameCube version has debug symbols
-    - [gcit](http://www.wiibackupmanager.co.uk/gcit.html)
-    - [Ghidra](https://ghidra-sre.org/)
-    - [Ghidra GameCube Loader](https://github.com/Cuyler36/Ghidra-GameCube-Loader)
-    - [ghidra-gekko-broadway-lang](https://github.com/aldelaro5/ghidra-gekko-broadway-lang)
 
 ## 2002
 
@@ -45,10 +43,6 @@ Not every platform for every game uses TotemTech but at least one platform for e
 * Ratatouille - Asobo
   - [QuickBMS](https://aluigi.altervista.org/quickbms.htm#others) - Asobo Ratatouille
   - GameCube version has debug symbols
-    - [gcit](http://www.wiibackupmanager.co.uk/gcit.html)
-    - [Ghidra](https://ghidra-sre.org/)
-    - [Ghidra GameCube Loader](https://github.com/Cuyler36/Ghidra-GameCube-Loader)
-    - [ghidra-gekko-broadway-lang](https://github.com/aldelaro5/ghidra-gekko-broadway-lang)
   - [atk](https://github.com/widberg/atk)
   - [dpc](https://github.com/widberg/dpc)
 * The Ugly Duckling and Me - Black Sheep
