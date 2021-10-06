@@ -1,23 +1,28 @@
-* http://lukestackwalker.sourceforge.net/
+Tools for general use
+
 * http://richwhitehouse.com/index.php?content=inc_projects.php
 * https://ghidra-sre.org/
-* https://x64dbg.com/#start
 * https://gchq.github.io/CyberChef/
-* https://apitrace.github.io/
 * https://www.sweetscape.com/010editor/
 * https://forum.xentax.com/viewtopic.php?t=15540
 * http://aluigi.altervista.org/quickbms.htm
 * http://mr.game-viewer.org/
-* https://gamebanana.com/tools/5638
-* http://www.dependencywalker.com/
-* https://docs.microsoft.com/en-us/sysinternals/downloads/procmon
 * https://forum.xentax.com/viewtopic.php?t=16461
-* https://github.com/x64dbg/ScyllaHide
 * https://github.com/bootleg/ret-sync
 * https://docs.microsoft.com/en-us/sysinternals/downloads/strings
 * https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/findstr
 * https://www.magnumdb.com/
 * http://aluigi.altervista.org/mytoolz.htm#signsrch
+
+Tools for PC games
+
+* http://lukestackwalker.sourceforge.net/
+* https://x64dbg.com/#start
+* https://apitrace.github.io/
+* https://gamebanana.com/tools/5638
+* http://www.dependencywalker.com/
+* https://docs.microsoft.com/en-us/sysinternals/downloads/procmon
+* https://github.com/x64dbg/ScyllaHide
 * https://github.com/frida/frida
 * https://renderdoc.org/
 * http://www.angusj.com/resourcehacker/
