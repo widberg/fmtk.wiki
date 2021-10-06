@@ -78,6 +78,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 ## 2012
 
 * Kinect Rush: A Disney-Pixar Adventure - Asobo
+  - PC version has names and layouts
 
 ## 2014
 
