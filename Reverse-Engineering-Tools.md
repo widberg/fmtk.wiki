@@ -29,6 +29,7 @@ Tools for PC games
 * https://github.com/bootleg/ret-sync
 * https://github.com/0xnobody/vmpdump
 * https://www.ollydbg.de/
+* http://odbgscript.sourceforge.net/
 * https://github.com/ThomasThelen/OllyDbg-Scripts/blob/master/VMProtect/VMProtect%202.0x%20Unpacker%20v1.0.txt
 * http://split-code.com/processdump.html
 
