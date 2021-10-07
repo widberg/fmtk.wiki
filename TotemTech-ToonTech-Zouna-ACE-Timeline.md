@@ -1,1 +1,1 @@
-This page has moved to [TotemTech ToonTech Zouna ACE BSSTech Timeline](https://github.com/widberg/fmtk/wiki/TotemTech-ToonTech-Zouna-ACE-BSSTech-Timeline).
+This page has moved to [TotemTech ToonTech Zouna ACE BSSTech Opal Timeline](https://github.com/widberg/fmtk/wiki/TotemTech-ToonTech-Zouna-ACE-BSSTech-Opal-Timeline).
