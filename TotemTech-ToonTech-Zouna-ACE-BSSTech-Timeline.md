@@ -59,8 +59,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
   - [dpc](https://github.com/widberg/dpc)
 * The Magic Roundabout - Black Sheep
   - PC version has names
-* Shaun White Snowboarding - Ubisoft Montreal
-* Shaun White Snowboarding: Road Trip - Ubisoft Montreal
+* Shaun White Snowboarding/Shaun White Snowboarding: Road Trip - Ubisoft Montreal
 
 ## 2009
 
