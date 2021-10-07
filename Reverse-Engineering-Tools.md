@@ -16,6 +16,7 @@ Tools for general use
 
 Tools for PC games
 
+* https://ghidra-sre.org/
 * http://lukestackwalker.sourceforge.net/
 * https://x64dbg.com/#start
 * https://apitrace.github.io/
