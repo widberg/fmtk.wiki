@@ -83,7 +83,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 
 ## 2014
 
-* Monopoly Plus - Asobo
+* Monopoly Plus/Monopoly Deal - Asobo
   - PC, XBox 360, and Switch versions have names and layouts
 
 ## 2015
