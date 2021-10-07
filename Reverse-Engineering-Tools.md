@@ -27,6 +27,7 @@ Tools for PC games
 * http://www.angusj.com/resourcehacker/
 * https://www.guru3d.com/files-details/rtss-rivatuner-statistics-server-download.html
 * https://github.com/bootleg/ret-sync
+* https://github.com/0xnobody/vmpdump
 
 Tools for GameCube games
 
