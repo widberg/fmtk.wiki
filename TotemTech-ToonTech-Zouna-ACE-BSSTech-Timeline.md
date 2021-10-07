@@ -12,6 +12,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 ## 2002
 
 * SpongeBob SquarePants: Revenge of the Flying Dutchman - BigSky
+  - GameCube and PlayStation 2 versions have names
   - [Chum World](https://github.com/Jellonator/chum-world)
 
 ## 2003
