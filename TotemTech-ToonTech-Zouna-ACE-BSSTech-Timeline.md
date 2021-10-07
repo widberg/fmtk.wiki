@@ -43,8 +43,8 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 ## 2007
 
 * Ratatouille - Asobo
-  - [QuickBMS](https://aluigi.altervista.org/quickbms.htm#others) - Asobo Ratatouille
   - GameCube version has debug symbols
+  - [QuickBMS](https://aluigi.altervista.org/quickbms.htm#others) - Asobo Ratatouille
   - [atk](https://github.com/widberg/atk)
   - [dpc](https://github.com/widberg/dpc)
 * The Ugly Duckling and Me - Black Sheep
