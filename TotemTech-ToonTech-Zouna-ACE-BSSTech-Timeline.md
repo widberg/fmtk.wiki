@@ -7,6 +7,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 * Jimmy Neutron: Boy Genius - BigSky
   - [Chum World](https://github.com/Jellonator/chum-world)
   - GameCube version has debug symbols
+  - GameCube and PlayStation 2 versions have names
 
 ## 2002
 
@@ -56,6 +57,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
   - [atk](https://github.com/widberg/atk)
   - [dpc](https://github.com/widberg/dpc)
 * The Magic Roundabout - Black Sheep
+  - PC version has names
 * Shaun White Snowboarding - Ubisoft Montreal
 * Shaun White Snowboarding: Road Trip - Ubisoft Montreal
 
