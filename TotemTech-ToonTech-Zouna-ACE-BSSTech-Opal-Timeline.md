@@ -1,0 +1,104 @@
+Not every platform for every game uses TotemTech but at least one platform for each game does.
+
+See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Reverse-Engineering-Tools) for a list of tools for PC, GameCube, Wii, PlayStation, PlayStation 2, PlayStation 3, PlayStation Portable, and XBox 360 games
+
+## 2001
+
+* Jimmy Neutron: Boy Genius - BigSky
+  - GameCube version has debug symbols
+  - GameCube and PlayStation 2 versions have names
+  - [Chum World](https://github.com/Jellonator/chum-world)
+
+## 2002
+
+* SpongeBob SquarePants: Revenge of the Flying Dutchman - BigSky
+  - GameCube and PlayStation 2 versions have names
+  - [Chum World](https://github.com/Jellonator/chum-world)
+
+## 2003
+
+* Super Farm - Asobo
+  - PC (Microsoft Store) version has names and layouts
+* Spirits & Spells (Castleween) - Wanadoo
+
+## 2004
+
+* Sitting Ducks - Asobo
+  - [atk](https://github.com/widberg/atk)
+* The Mummy: The Animated Series - Asobo
+  - [atk](https://github.com/widberg/atk)
+
+## 2005
+
+* CT Special Forces: Fire for effect (Nemesis Strike) - Asobo
+  - [atk](https://github.com/widberg/atk)
+
+## 2006
+
+* Garfield: A Tail of Two Kitties (Garfield 2) - Asobo
+  - PC version has names and layouts
+  - [atk](https://github.com/widberg/atk)
+* Championsheep Rally - Black Sheep
+  - [Championsheep Rally v1.0 SHEEP EDITOR v0.01](https://www.gamecopyworld.com/games/pc_championsheep_rally.shtml#Championsheep%20Rally%20v1.0%20SHEEP%20EDITOR%20v0.01)
+
+## 2007
+
+* Ratatouille - Asobo
+  - GameCube version has debug symbols
+  - [QuickBMS](https://aluigi.altervista.org/quickbms.htm#others) - Asobo Ratatouille
+  - [atk](https://github.com/widberg/atk)
+  - [dpc](https://github.com/widberg/dpc)
+* The Ugly Duckling and Me - Black Sheep
+
+## 2008
+
+* WALL-E - Asobo
+  - Mac version has debug symbols
+  - PSP version has names and layouts
+  - [atk](https://github.com/widberg/atk)
+  - [dpc](https://github.com/widberg/dpc)
+* The Magic Roundabout - Black Sheep
+  - PC version has names
+* Shaun White Snowboarding/Shaun White Snowboarding: Road Trip - Ubisoft Montreal
+
+## 2009
+
+* Fuel - Asobo
+  - [fmtk](https://github.com/widberg/fmtk)
+  - [atk](https://github.com/widberg/atk)
+  - [dpc](https://github.com/widberg/dpc)
+* Up - Asobo
+  - [atk](https://github.com/widberg/atk)
+  - [dpc](https://github.com/widberg/dpc)
+* Shaun White Snowboarding: World Stage - Ubisoft Montreal
+
+## 2010
+
+* Toy Story 3 - Asobo
+  - [dpc](https://github.com/widberg/dpc)
+* Racket Sports/Racket Sports Party - Asobo
+
+## 2012
+
+* Kinect Rush: A Disney-Pixar Adventure - Asobo
+  - PC version has names and layouts
+
+## 2014
+
+* Monopoly Plus/Monopoly Deal - Asobo
+  - PC, XBox 360, and Switch versions have names and layouts
+
+## 2015
+
+* The Mighty Quest for Epic Loot - Ubisoft Montreal
+
+## 2019
+
+* A Plague Tale: Innocence - Asobo
+  - [A Plague Tale: Innocence Tool](https://forum.xentax.com/viewtopic.php?t=20481) - source code lost :(
+  - [atk](https://github.com/widberg/atk)
+
+## 2020
+
+* Microsoft Flight Simulator - Asobo
+  - [FSDeveloper Forum](https://fsdeveloper.com/forum/)
