@@ -12,7 +12,7 @@ Each project has a `README.md` file with usage instructions and links to further
 
 ## I want to mod `X` TotemTech game.
 
-Read the [Asobo Modding Resources](https://github.com/widberg/fmtk/wiki/Asobo-Modding-Resources) entry.
+Read the [TotemTech Modding Resources](https://github.com/widberg/fmtk/wiki/TotemTech-Modding-Resources) entry.
 
 ## What is the difference between the Read the Docs and FMTK Wiki?
 
