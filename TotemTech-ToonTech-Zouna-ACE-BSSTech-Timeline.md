@@ -76,8 +76,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 
 * Toy Story 3 - Asobo
   - [dpc](https://github.com/widberg/dpc)
-* Racket Sports - Asobo
-* Racket Sports Party - Asobo
+* Racket Sports/Racket Sports Party - Asobo
 
 ## 2012
 
