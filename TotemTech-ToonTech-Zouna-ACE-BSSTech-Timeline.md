@@ -5,9 +5,9 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 ## 2001
 
 * Jimmy Neutron: Boy Genius - BigSky
-  - [Chum World](https://github.com/Jellonator/chum-world)
   - GameCube version has debug symbols
   - GameCube and PlayStation 2 versions have names
+  - [Chum World](https://github.com/Jellonator/chum-world)
 
 ## 2002
 
