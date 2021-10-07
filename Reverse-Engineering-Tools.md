@@ -8,7 +8,6 @@ Tools for general use
 * http://aluigi.altervista.org/quickbms.htm
 * http://mr.game-viewer.org/
 * https://forum.xentax.com/viewtopic.php?t=16461
-* https://github.com/bootleg/ret-sync
 * https://docs.microsoft.com/en-us/sysinternals/downloads/strings
 * https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/findstr
 * https://www.magnumdb.com/
@@ -27,6 +26,7 @@ Tools for PC games
 * https://renderdoc.org/
 * http://www.angusj.com/resourcehacker/
 * https://www.guru3d.com/files-details/rtss-rivatuner-statistics-server-download.html
+* https://github.com/bootleg/ret-sync
 
 Tools for GameCube games
 
