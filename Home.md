@@ -1,5 +1,7 @@
 Welcome to the FMTK wiki!
 
+[FAQ](https://github.com/widberg/fmtk/wiki/FAQ)
+
 ### For FMTK Users and Mod Developers
 
 [Read the Docs](https://fmtk.rtfd.io)
