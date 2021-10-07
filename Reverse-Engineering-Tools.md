@@ -28,6 +28,9 @@ Tools for PC games
 * https://www.guru3d.com/files-details/rtss-rivatuner-statistics-server-download.html
 * https://github.com/bootleg/ret-sync
 * https://github.com/0xnobody/vmpdump
+* https://www.ollydbg.de/
+* https://github.com/ThomasThelen/OllyDbg-Scripts/blob/master/VMProtect/VMProtect%202.0x%20Unpacker%20v1.0.txt
+* http://split-code.com/processdump.html
 
 Tools for GameCube games
 
