@@ -6,12 +6,15 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 
 * Jimmy Neutron: Boy Genius - BigSky
   - GameCube version has debug symbols
+  - GameCube version has some C++ headers with enums
   - GameCube and PlayStation 2 versions have names
+  - Prototype build (PS2) is available
   - [Chum World](https://github.com/Jellonator/chum-world)
 
 ## 2002
 
 * SpongeBob SquarePants: Revenge of the Flying Dutchman - BigSky
+  - GameCube version has some C++ headers with enums
   - GameCube and PlayStation 2 versions have names
   - [Chum World](https://github.com/Jellonator/chum-world)
 
@@ -37,6 +40,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 
 * Garfield: A Tail of Two Kitties (Garfield 2) - Asobo
   - PC version has names and layouts
+  - PC version has pp001.tsc source spreadsheet
   - [atk](https://github.com/widberg/atk)
 * Championsheep Rally - Black Sheep
   - [Championsheep Rally v1.0 SHEEP EDITOR v0.01](https://www.gamecopyworld.com/games/pc_championsheep_rally.shtml#Championsheep%20Rally%20v1.0%20SHEEP%20EDITOR%20v0.01)
@@ -82,11 +86,15 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 
 * Kinect Rush: A Disney-Pixar Adventure - Asobo
   - PC version has names and layouts
+  - PC version has pp001.tsc source spreadsheet
+  - PC version has Curves.tsc source spreadsheet
 
 ## 2014
 
 * Monopoly Plus/Monopoly Deal - Asobo
   - PC, XBox 360, and Switch versions have names and layouts
+  - XBox 360 version has pp001.tsc source spreadsheet
+  - Prototype build (XBox 360) is available
 
 ## 2015
 
