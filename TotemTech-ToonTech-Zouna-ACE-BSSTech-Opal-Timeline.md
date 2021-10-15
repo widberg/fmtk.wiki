@@ -5,7 +5,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 ## 2001
 
 * Jimmy Neutron: Boy Genius - BigSky
-  - GameCube version has debug symbols
+  - Playstation 2 version has debug symbols
   - GameCube version has some C++ headers with enums
   - GameCube and PlayStation 2 versions have names
   - Prototype build (PS2) is available
