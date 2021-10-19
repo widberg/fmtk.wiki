@@ -36,3 +36,7 @@ Sometimes the FUEL Barrels will turn invisible.
 ## Memory Leaks
 
 Performance decreases dramatically as the game runs and memory usage increases.
+
+## Collision Crash
+
+The game will crash during a physics collision very rarely.
