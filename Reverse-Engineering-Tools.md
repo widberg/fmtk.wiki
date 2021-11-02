@@ -54,4 +54,5 @@ Tools for PlayStation/PlayStation 2/PlayStation 3/PlayStation Portable games
 Tools for XBox 360 games
 
 * [Xbox 360 Image Browser](https://digiex.net/threads/xbox-360-image-browser-2-9-0-350-xiso-browser-and-extractor.3136/)
+* [extract-xiso](https://github.com/XboxDev/extract-xiso)
 * [XEXLoaderWV](https://github.com/zeroKilo/XEXLoaderWV)
