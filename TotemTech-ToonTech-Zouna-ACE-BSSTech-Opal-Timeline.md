@@ -68,6 +68,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 ## 2009
 
 * Fuel - Asobo
+  - Press Release Build is available
   - [fmtk](https://github.com/widberg/fmtk)
   - [atk](https://github.com/widberg/atk)
   - [dpc](https://github.com/widberg/dpc)
