@@ -29,9 +29,9 @@ Only the XInput support is fully functional.
 
 One of the barn meshes doesn't have collision.
 
-## Invisible FUEL Barrels
+## Invisible/Disappearing FUEL Barrels
 
-Sometimes the FUEL Barrels will turn invisible.
+Sometimes the FUEL Barrels will disappear while on screen.
 
 ## Memory Leaks
 
