@@ -39,4 +39,8 @@ Performance decreases dramatically as the game runs and memory usage increases.
 
 ## Collision Crash
 
-The game will crash during a physics collision very rarely.
+The game will crash during a physics collision very rarely. Although if you play for a long enough time it will happen eventually. It can also happen only 1-2 hours into playing.
+
+## Tree Missing Face
+
+One of the "ramp trees" is missing a face on the underside of the ramp part.
