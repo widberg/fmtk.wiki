@@ -15,23 +15,23 @@ Tools for general use
 
 Tools for PC games
 
-* http://lukestackwalker.sourceforge.net/
-* https://x64dbg.com/#start
-* https://apitrace.github.io/
-* https://gamebanana.com/tools/5638
-* http://www.dependencywalker.com/
-* https://docs.microsoft.com/en-us/sysinternals/downloads/procmon
-* https://github.com/x64dbg/ScyllaHide
-* https://github.com/frida/frida
-* https://renderdoc.org/
-* http://www.angusj.com/resourcehacker/
-* https://www.guru3d.com/files-details/rtss-rivatuner-statistics-server-download.html
-* https://github.com/bootleg/ret-sync
-* https://github.com/0xnobody/vmpdump
-* https://www.ollydbg.de/
-* http://odbgscript.sourceforge.net/
-* https://github.com/ThomasThelen/OllyDbg-Scripts/blob/master/VMProtect/VMProtect%202.0x%20Unpacker%20v1.0.txt
-* http://split-code.com/processdump.html
+* [Luke Stackwalker](http://lukestackwalker.sourceforge.net/)
+* [x64dbg](https://x64dbg.com/#start)
+* [apitrace](https://apitrace.github.io/)
+* [Ninja Ripper](https://gamebanana.com/tools/5638)
+* [Dependency Walker](http://www.dependencywalker.com/)
+* [Process Monitor](https://docs.microsoft.com/en-us/sysinternals/downloads/procmon)
+* [ScyllaHide](https://github.com/x64dbg/ScyllaHide)
+* [Frida](https://github.com/frida/frida)
+* [RenderDoc](https://renderdoc.org/)
+* [Resource Hacker](http://www.angusj.com/resourcehacker/)
+* [Rivatuner Statistics Server](https://www.guru3d.com/files-details/rtss-rivatuner-statistics-server-download.html)
+* [ret-sync](https://github.com/bootleg/ret-sync)
+* [VMPDump](https://github.com/0xnobody/vmpdump)
+* [OllyDbg](https://www.ollydbg.de/)
+* [ODbgScript](http://odbgscript.sourceforge.net/)
+* [VMProtect 2.0x Unpacker v1.0.txt](https://github.com/ThomasThelen/OllyDbg-Scripts/blob/master/VMProtect/VMProtect%202.0x%20Unpacker%20v1.0.txt)
+* [Process Dump](http://split-code.com/processdump.html)
 
 Tools for GameCube games
 
