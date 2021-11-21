@@ -1,17 +1,17 @@
 Tools for general use
 
-* http://richwhitehouse.com/index.php?content=inc_projects.php
-* https://ghidra-sre.org/
-* https://gchq.github.io/CyberChef/
-* https://www.sweetscape.com/010editor/
-* https://forum.xentax.com/viewtopic.php?t=15540
-* http://aluigi.altervista.org/quickbms.htm
-* http://mr.game-viewer.org/
-* https://forum.xentax.com/viewtopic.php?t=16461
-* https://docs.microsoft.com/en-us/sysinternals/downloads/strings
-* https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/findstr
-* https://www.magnumdb.com/
-* http://aluigi.altervista.org/mytoolz.htm#signsrch
+* [Noesis](http://richwhitehouse.com/index.php?content=inc_projects.php&showproject=91)
+* [Ghidra](https://ghidra-sre.org/)
+* [CyberChef](https://gchq.github.io/CyberChef/)
+* [010 Editor](https://www.sweetscape.com/010editor/)
+* [Graphics/Texture finders and viewers](https://forum.xentax.com/viewtopic.php?t=15540)
+* [QuickBMS](http://aluigi.altervista.org/quickbms.htm)
+* [3D Model Researcher](http://mr.game-viewer.org/)
+* [Raw texture previewer/converter](https://forum.xentax.com/viewtopic.php?t=16461)
+* [Windows Sysinternals Strings](https://docs.microsoft.com/en-us/sysinternals/downloads/strings)
+* [findstr](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/findstr)
+* [MagNumDB](https://www.magnumdb.com/)
+* [Signsrch](http://aluigi.altervista.org/mytoolz.htm#signsrch)
 
 Tools for PC games
 
