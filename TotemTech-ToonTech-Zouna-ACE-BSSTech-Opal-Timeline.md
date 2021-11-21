@@ -44,6 +44,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
   - [atk](https://github.com/widberg/atk)
 * Championsheep Rally - Black Sheep
   - [Championsheep Rally v1.0 SHEEP EDITOR v0.01](https://www.gamecopyworld.com/games/pc_championsheep_rally.shtml#Championsheep%20Rally%20v1.0%20SHEEP%20EDITOR%20v0.01)
+  - [atk](https://github.com/widberg/atk)
 
 ## 2007
 
@@ -53,6 +54,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
   - [atk](https://github.com/widberg/atk)
   - [dpc](https://github.com/widberg/dpc)
 * The Ugly Duckling and Me - Black Sheep
+  - [atk](https://github.com/widberg/atk)
 
 ## 2008
 
@@ -63,6 +65,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
   - [dpc](https://github.com/widberg/dpc)
 * The Magic Roundabout - Black Sheep
   - PC version has names
+  - [atk](https://github.com/widberg/atk)
 * Shaun White Snowboarding/Shaun White Snowboarding: Road Trip - Ubisoft Montreal
 
 ## 2009
