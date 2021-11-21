@@ -85,6 +85,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 * Toy Story 3 - Asobo
   - [dpc](https://github.com/widberg/dpc)
 * Racket Sports/Racket Sports Party - Asobo
+* Happy Neuron Academy - Black Sheep
 
 ## 2012
 
