@@ -44,3 +44,7 @@ The game will crash during a physics collision very rarely. Although if you play
 ## Tree Missing Face
 
 One of the "ramp trees" is missing a face on the underside of the ramp part.
+
+## Select any Car Glitch
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=408757353
