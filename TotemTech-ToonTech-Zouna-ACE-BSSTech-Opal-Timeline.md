@@ -40,7 +40,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
   - PC version has pp001.tsc source spreadsheet
   - [atk](https://github.com/widberg/atk)
 * Championsheep Rally - Black Sheep
-  - [Championsheep Rally v1.0 SHEEP EDITOR v0.01](https://www.gamecopyworld.com/games/pc_championsheep_rally.shtml#Championsheep%20Rally%20v1.0%20SHEEP%20EDITOR%20v0.01)
+  - [Championsheep Rally v1.0 SHEEP EDITOR v0.01](https://www.gamecopyworld.com/games/pc_championsheep_rally.shtml#Championsheep%20Rally%20v1.0%20SHEEP%20EDITOR%20v0.01) (use an ad blocker)
   - [atk](https://github.com/widberg/atk)
 
 ## 2007
