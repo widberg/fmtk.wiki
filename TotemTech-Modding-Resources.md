@@ -11,6 +11,8 @@ The resources on this page may be more or less relevant depending on the game. Y
 
 * [The Story of Totem: How a Cancelled Dreamcast Game Became Flight Simulator 2020](https://www.youtube.com/watch?v=OhZpn6ui2c4)
 * [The True Story of BigSky Interactive - Revenge of the Flying Dutchman](https://www.youtube.com/watch?v=xCECvC3iaVo)
+* [Inside Microsoft Flight Simulator - Xbox Ports, Performance, PC Optimisations - The Asobo Breakdown!
+](https://www.youtube.com/watch?v=32abllGf77g)
 
 ## Tutorials
 
