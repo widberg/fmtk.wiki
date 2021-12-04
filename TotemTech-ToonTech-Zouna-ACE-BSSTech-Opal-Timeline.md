@@ -58,6 +58,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 * WALL-E - Asobo
   - Mac version has debug symbols
   - PSP version has names and layouts
+  - UK PC version has TrText source spreadsheet
   - [atk](https://github.com/widberg/atk)
   - [dpc](https://github.com/widberg/dpc)
 * The Magic Roundabout - Black Sheep
