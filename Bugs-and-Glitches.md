@@ -18,6 +18,10 @@ Sometimes when the driver respawns after a crash, the mount points will be in th
 
 When alt-tabing out of the game in full screen mode, all world objects will unload and slowly load back in when the window gains focus. This has the side effect of disabling collision with most things while the game is minimized.
 
+## Alt-Tab Soft Lock
+
+If you alt-tab fast enough the screen will go black and lock until the process is killed.
+
 ## Camp Menu Text Replacement When Exiting With GFWL
 
 
