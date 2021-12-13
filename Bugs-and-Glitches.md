@@ -52,3 +52,7 @@ One of the "ramp trees" is missing a face on the underside of the ramp part.
 ## Select any Car Glitch
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=408757353
+
+## Respawn in Ground
+
+If a respawn point is recorded on a steep slope and you are oriented perpendicular to the slope, there is a chance you will respawn with half of the vehicle embedded in the slope.
