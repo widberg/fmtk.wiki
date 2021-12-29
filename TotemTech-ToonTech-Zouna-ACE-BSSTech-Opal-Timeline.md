@@ -17,6 +17,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
   - GameCube and PlayStation 2 versions have names
   - [Chum World](https://github.com/Jellonator/chum-world)
 * Spirits & Spells (Castleween) - Wanadoo
+  - Only PS2/GCN use TotemTech
 
 ## 2003
 
@@ -26,6 +27,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 ## 2004
 
 * Sitting Ducks - Asobo
+  - Only PS2/PC use TotemTech
   - [atk](https://github.com/widberg/atk)
 * The Mummy: The Animated Series - Asobo
   - [atk](https://github.com/widberg/atk)
@@ -38,6 +40,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 ## 2006
 
 * Garfield: A Tail of Two Kitties (Garfield 2) - Asobo
+  - Only PS2/PC use TotemTech
   - PC version has names and layouts
   - PC version has pp001.tsc source spreadsheet
   - [atk](https://github.com/widberg/atk)
@@ -48,6 +51,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 ## 2007
 
 * Ratatouille - Asobo
+  - Only PC/Mac/Xbox/PS2/GCN/Wii use TotemTech
   - GameCube version has debug symbols
   - [QuickBMS](https://aluigi.altervista.org/quickbms.htm#others) - Asobo Ratatouille
   - [atk](https://github.com/widberg/atk)
@@ -58,6 +62,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 ## 2008
 
 * WALL-E - Asobo
+  - Only PC/Mac/PS2/PSP use TotemTech
   - Mac version has debug symbols
   - PSP version has names and layouts
   - UK PC version has TrText source spreadsheet
@@ -80,6 +85,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
   - [atk](https://github.com/widberg/atk)
   - [dpc](https://github.com/widberg/dpc)
 * Up - Asobo
+  - Only PC/Mac/PS2/PSP use TotemTech
   - [atk](https://github.com/widberg/atk)
   - [dpc](https://github.com/widberg/dpc)
 * Shaun White Snowboarding: World Stage - Ubisoft Montreal
@@ -87,6 +93,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 ## 2010
 
 * Toy Story 3 - Asobo
+  - Only PS2/PSP use TotemTech
   - [dpc](https://github.com/widberg/dpc)
 * Racket Sports/Racket Sports Party - Asobo
 * Happy Neuron Academy - Black Sheep
@@ -100,7 +107,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 
 ## 2014
 
-* Monopoly Plus/Monopoly Deal - Asobo
+* Monopoly Plus/Monopoly Deal/Monopoly for Nintendo Switch - Asobo
   - PC, XBox 360, and Switch versions have names and layouts
   - XBox 360 version has pp001.tsc source spreadsheet
   - Prototype build (XBox 360) is available
