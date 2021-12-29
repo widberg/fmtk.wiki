@@ -5,12 +5,14 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 ## 2002
 
 * Jimmy Neutron: Boy Genius - BigSky
+  - Only PS2/GCN use TotemTech
   - Playstation 2 version has debug symbols
   - GameCube version has some C++ headers with enums
   - GameCube and PlayStation 2 versions have names
   - Prototype build (PS2) is available
   - [Chum World](https://github.com/Jellonator/chum-world)
 * SpongeBob SquarePants: Revenge of the Flying Dutchman - BigSky
+  - Only PS2/GCN use TotemTech
   - GameCube version has some C++ headers with enums
   - GameCube and PlayStation 2 versions have names
   - [Chum World](https://github.com/Jellonator/chum-world)
@@ -65,8 +67,10 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
   - PC version has names
   - [atk](https://github.com/widberg/atk)
 * Shaun White Snowboarding/Shaun White Snowboarding: Road Trip - Ubisoft Montreal
+  - Only PS2/PSP/Wii use TotemTech
   - PS2 Version has names and layouts
 * Warning: Code De La Route - Black Sheep
+  - Only Wii uses TotemTech
 
 ## 2009
 
@@ -104,6 +108,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 ## 2015
 
 * The Mighty Quest for Epic Loot - Ubisoft Montreal
+  - Only PC uses TotemTech
 
 ## 2019
 
