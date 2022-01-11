@@ -117,6 +117,15 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 * The Mighty Quest for Epic Loot - Ubisoft Montreal
   - Only PC uses TotemTech
 
+## 2016
+
+* Young Conker - Asobo
+  - PC version has names and layouts
+  - PC version has pp001.tsc and Curves.tsc source spreadsheet
+* Fragments - Asobo
+  - PC version has names and layouts
+  - PC version has pp001.tsc and Curves.tsc source spreadsheet
+
 ## 2019
 
 * A Plague Tale: Innocence - Asobo
