@@ -102,8 +102,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 
 * Kinect Rush: A Disney-Pixar Adventure - Asobo
   - PC version has names and layouts
-  - PC version has pp001.tsc source spreadsheet
-  - PC version has Curves.tsc source spreadsheet
+  - PC version has pp001.tsc and Curves.tsc source spreadsheets
 
 ## 2014
 
@@ -121,10 +120,10 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 
 * Young Conker - Asobo
   - PC version has names and layouts
-  - PC version has pp001.tsc and Curves.tsc source spreadsheet
+  - PC version has pp001.tsc and Curves.tsc source spreadsheets
 * Fragments - Asobo
   - PC version has names and layouts
-  - PC version has pp001.tsc and Curves.tsc source spreadsheet
+  - PC version has pp001.tsc and Curves.tsc source spreadsheets
 
 ## 2019
 
