@@ -56,3 +56,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=408757353
 ## Respawn in Ground
 
 If a respawn point is recorded on a steep slope and you are oriented perpendicular to the slope, there is a chance you will respawn with half of the vehicle embedded in the slope.
+
+## Flickering
+
+I don't think this is related to fps. Looks like really fast scanlines. Most noticeable in snowy areas.
