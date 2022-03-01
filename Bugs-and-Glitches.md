@@ -60,3 +60,7 @@ If a respawn point is recorded on a steep slope and you are oriented perpendicul
 ## Flickering
 
 I don't think this is related to fps. Looks like really fast scanlines. Most noticeable in snowy areas.
+
+## Transparent Terrain
+
+Sometimes when returning from Alt-Tab certain models like trees will be visible thought the terrain.
