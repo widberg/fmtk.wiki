@@ -139,7 +139,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 ## Lost cancelled games that are confirmed to use TotemTech:
 * Totem - Kalisto
 * Fury of the Furries 3D - Kalisto
-* A demo made by Kalisto for Square
+* Silent Chaos - A demo made by Kalisto for Square - [Trailer]((https://www.youtube.com/watch?v=6aEdToNfYU8))
 
 ## These games may or may not use TotemTech - we weren't able to obtain those to verify them personally:
 * The Last Frontier - Asobo
