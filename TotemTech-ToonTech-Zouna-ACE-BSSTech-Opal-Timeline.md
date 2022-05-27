@@ -16,7 +16,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
   - GameCube version has some C++ headers with enums
   - GameCube and PlayStation 2 versions have names
   - [Chum World](https://github.com/Jellonator/chum-world)
-* Spirits & Spells (Castleween) - Wanadoo
+* Spirits & Spells (Castleween) (Mahou no Pumpkin) - Wanadoo
   - Only PS2/GCN use TotemTech
 
 ## 2003
