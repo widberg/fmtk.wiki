@@ -140,8 +140,8 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 * Totem - Kalisto
 * Fury of the Furries 3D - Kalisto
 * Silent Chaos - A demo made by Kalisto for Square - [Trailer](https://www.youtube.com/watch?v=6aEdToNfYU8)
+* The Last Frontier - Asobo
 
 ## These games may or may not use TotemTech - we weren't able to obtain those to verify them personally:
-* The Last Frontier - Asobo
 * En Taxi avec Oui-Oui - Black Sheep (2007)
 * PC version of Warning: Code de la Route
