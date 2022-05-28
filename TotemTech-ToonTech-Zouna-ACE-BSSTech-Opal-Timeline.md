@@ -53,6 +53,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 * Ratatouille - Asobo
   - Only PC/Mac/Xbox/PS2/GCN/Wii use TotemTech
   - GameCube version has debug symbols
+  - GameCube prototype available
   - [QuickBMS](https://aluigi.altervista.org/quickbms.htm#others) - Asobo Ratatouille
   - [atk](https://github.com/widberg/atk)
   - [dpc](https://github.com/widberg/dpc)
@@ -115,6 +116,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 
 * The Mighty Quest for Epic Loot - Ubisoft Montreal
   - Only PC uses TotemTech
+* The Last Frontier - Asobo
 
 ## 2016
 
@@ -140,7 +142,6 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 * Totem - Kalisto
 * Fury of the Furries 3D - Kalisto
 * Silent Chaos - A demo made by Kalisto for Square - [Trailer](https://www.youtube.com/watch?v=6aEdToNfYU8)
-* The Last Frontier - Asobo
 
 ## These games may or may not use TotemTech - we weren't able to obtain those to verify them personally:
 * En Taxi avec Oui-Oui - Black Sheep (2007)
