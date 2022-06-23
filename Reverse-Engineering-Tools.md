@@ -12,6 +12,7 @@ Tools for general use
 * [findstr](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/findstr)
 * [MagNumDB](https://www.magnumdb.com/)
 * [Signsrch](http://aluigi.altervista.org/mytoolz.htm#signsrch)
+* [Kuriimu2](https://github.com/FanTranslatorsInternational/Kuriimu2)
 
 Tools for PC games
 
