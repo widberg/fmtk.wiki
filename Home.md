@@ -2,7 +2,7 @@ Welcome to the FMTK wiki!
 
 [TotemTech Underground Discord](https://discord.gg/CQgMNbYeUR) - Community for modding Asobo and other games  
 [Unofficial FUEL Discord](https://discord.gg/8uJVY9mWZT) - Community for FUEL  
-[FAQ](https://github.com/widberg/fmtk/wiki/FAQ)
+[FAQ](https://github.com/widberg/fmtk/wiki/FAQ) - Frequently Asked Questions
 
 ### For FMTK Users and Mod Developers
 
