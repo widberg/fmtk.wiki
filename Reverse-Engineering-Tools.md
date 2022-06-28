@@ -2,6 +2,7 @@ Tools for general use
 
 * [Noesis](http://richwhitehouse.com/index.php?content=inc_projects.php&showproject=91)
 * [Ghidra](https://ghidra-sre.org/)
+* [Cutter](https://cutter.re/)
 * [CyberChef](https://gchq.github.io/CyberChef/)
 * [010 Editor](https://www.sweetscape.com/010editor/)
 * [Graphics/Texture finders and viewers](https://forum.xentax.com/viewtopic.php?t=15540)
