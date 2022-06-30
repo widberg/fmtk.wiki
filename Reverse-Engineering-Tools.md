@@ -14,6 +14,7 @@ Tools for general use
 * [MagNumDB](https://www.magnumdb.com/)
 * [Signsrch](http://aluigi.altervista.org/mytoolz.htm#signsrch)
 * [Kuriimu2](https://github.com/FanTranslatorsInternational/Kuriimu2)
+* [ReClassEx](https://github.com/ajkhoury/ReClassEx)
 
 Tools for PC games
 
