@@ -15,6 +15,7 @@ Tools for general use
 * [Signsrch](http://aluigi.altervista.org/mytoolz.htm#signsrch)
 * [Kuriimu2](https://github.com/FanTranslatorsInternational/Kuriimu2)
 * [ReClassEx](https://github.com/ajkhoury/ReClassEx)
+* [Detect It Easy](https://github.com/horsicq/Detect-It-Easy)
 
 Tools for PC games
 
