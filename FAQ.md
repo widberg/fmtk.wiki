@@ -24,4 +24,8 @@ This endeavor started as, and continues as, a learning exercise for me. If I stu
 
 ## Why did you wait 11 years to start modding this game?
 
-I was 8 years old when this game was released and did not have the required dedication or skill to do what I have done now.
+I was 8 years old when this game was released and did not have the required dedication or skill to do what I have done now. :) All joking aside, I simply was not always as interested in reverse engineering as I am now.
+
+## What's the story behind the logo?
+
+Read the [Logo Lore](https://github.com/widberg/fmtk/wiki/Logo-Lore) entry.
