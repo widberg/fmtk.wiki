@@ -1,0 +1,1 @@
+When viewing icons embedded in an executable using Ghidra, they can sometimes be displayed with the red and blue channels swapped. I'm not sure why this happens but I feel that the blue logo is a good choice for FMTK.
