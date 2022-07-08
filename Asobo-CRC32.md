@@ -56,7 +56,7 @@ std::uint32_t crc32(const std::string& str, std::uint32_t hash = 0)
 In addition to the above function, previous games are known to have used an alternate implementation. I do not believe that FUEL uses this implementation anywhere but it is included here for completeness.
 
 ```cpp
-std::uint32_t crc32(const std::string& str, std::uint32_t hash = 0)
+std::uint32_t crc32_alternate(const std::string& str, std::uint32_t hash = 0)
 {
     for (char c : str)
     {
