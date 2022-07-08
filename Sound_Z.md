@@ -14,7 +14,7 @@ struct Sound_Z_Header : ResourceObject_Z
         //   * 3
         //   * 5
         //   * 7
-// optional
+// optional padding
     std::uint16_t zero;
 };
 ```
