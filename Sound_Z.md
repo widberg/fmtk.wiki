@@ -5,11 +5,11 @@ struct Sound_Z_Header : ResourceObject_Z
 {
     std::uint32_t crc32;
     std::uint32_t sampleRate;
-// the following fields only exist if sample rate > 0
+// The following fields only exist if sample rate > 0
     std::uint32_t dataSize;
         // Size of the data
     std::uint16_t soundType;
-        // potentially flags
+        // Potentially flags
         // Values used in FUEL:
         //   * 1
         //   * 3
