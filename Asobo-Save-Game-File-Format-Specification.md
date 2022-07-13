@@ -10,8 +10,8 @@ struct SaveGame
         // Written by xlive
     SaveGameData data;
         // 199996 bytes
-    std::uint32_t bufferCRC32Checksum1;
-        // CRC-32 Checksum of the buffer
+    std::uint32_t dataCRC32Checksum1;
+        // CRC-32 Checksum of the data
         // Equals bufferCRC32Checksum0
 };
 ```
