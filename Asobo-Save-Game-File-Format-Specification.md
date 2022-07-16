@@ -27,7 +27,7 @@ struct SaveGameData
         // Data is compressed using Order 1 Arithmetic Coding
         // RTTI indicates that the implementation is a modification of the one presented at the end of
         // https://www.researchgate.net/publication/236980434_Arithmetic_Coding_revealed_-_A_guided_tour_from_theory_to_praxis#pf2f
-    std::uint8_t zeros[199996 - 4 - 4 - dataCompressedSize - 1];
+    std::uint8_t zeros[199996 - dataCompressedSize - 1];
         // Filled with 0x00
         // Used to pad the SaveGameData structure size to 199996 bytes
     std::uint8_t version;
