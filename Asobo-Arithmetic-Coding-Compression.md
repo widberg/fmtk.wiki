@@ -6,7 +6,7 @@ The last byte written to the output when compressing is uninitialized garbage. T
 
 ## Implementation
 
-This section will contain a link to a GitHub repository containing a minimal C++ implementation of Asobo's Arithmetic Coding Compression in the future.
+The [widberg/Asobo-ArithmeticCoderC](https://github.com/widberg/Asobo-ArithmeticCoderC) repository contains a minimal C++ implementation of Asobo's Arithmetic Coding Compression.
 
 ## References
 
