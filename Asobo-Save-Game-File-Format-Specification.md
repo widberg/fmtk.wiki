@@ -5,9 +5,20 @@ struct SaveGame
         // Always 4
         // Written by xlive
     std::uint32_t saveGameDataCRC32Checksum0;
-        // CRC-32 Checksum of the decompressed data
+        // CRC-32 Checksum of the compressed saveGameData
         // Equals bufferCRC32Checksum1
         // Written by xlive
+    SaveGameData saveGameData;
+        // 199996 byte buffer
+    std::uint32_t saveGameDataCRC32Checksum1;
+        // CRC-32 Checksum of the compressed saveGameData
+        // Equals bufferCRC32Checksum0
+};
+```
+
+```cpp
+struct SaveGameData 
+{
     std::uint32_t dataCompressedSize;
     std::uint32_t dataDecompressedSize;
     std::uint8_t data[dataCompressedSize - 4 - 4];
@@ -19,8 +30,5 @@ struct SaveGame
         // Filled with 0x00
     std::uint8_t version;
         // Always equals 61
-    std::uint32_t saveGameDataCRC32Checksum1;
-        // CRC-32 Checksum of the decompressed data
-        // Equals bufferCRC32Checksum0
 };
 ```
