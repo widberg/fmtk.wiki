@@ -1,3 +1,5 @@
+This is the save game format used in FUEL. Saves are located in `%USERPROFILE%\Documents\My Games\FUEL` this directory contains one subdirectory for each GFWL profile name. Each of these subdirectories contains a single `FUEL_SAVE_V14.sav` file which is the save game. Other games have different formats.
+
 ```cpp
 struct SaveGame
 {
