@@ -5,13 +5,13 @@ struct SaveGame
         // Always 4
         // Written by xlive
     std::uint32_t saveGameDataCRC32Checksum0;
-        // Alternate CRC-32 Checksum of saveGameData taken as a raw byte array
+        // Alternate CRC-32 Checksum of saveGameData taken as a raw byte buffer
         // Equals saveGameDataCRC32Checksum1
         // Written by xlive
     SaveGameData saveGameData;
-        // 199996 byte buffer
+        // 199996 bytes
     std::uint32_t saveGameDataCRC32Checksum1;
-        // Alternate CRC-32 Checksum of saveGameData taken as a raw byte array
+        // Alternate CRC-32 Checksum of saveGameData taken as a raw byte buffer
         // Equals saveGameDataCRC32Checksum0
 };
 ```
@@ -20,6 +20,7 @@ struct SaveGame
 struct SaveGameData 
 {
     std::uint32_t dataCompressedSize;
+        // Includes the sizes of dataCompressedSize and dataDecompressedSize
     std::uint32_t dataDecompressedSize;
     std::uint8_t data[dataCompressedSize - 4 - 4];
         // dataCompressedSize and dataDecompressedSize are part of the compressed data so we subtract their size from the data array
@@ -28,6 +29,7 @@ struct SaveGameData
         // https://www.researchgate.net/publication/236980434_Arithmetic_Coding_revealed_-_A_guided_tour_from_theory_to_praxis#pf2f
     std::uint8_t zeros[199996 - 4 - 4 - dataCompressedSize - 1];
         // Filled with 0x00
+        // Used to pad the SaveGameData structure size to 199996 bytes
     std::uint8_t version;
         // Always equals 61
 };
