@@ -5,13 +5,13 @@ struct SaveGame
         // Always 4
         // Written by xlive
     std::uint32_t saveGameDataCRC32Checksum0;
-        // Alternate CRC-32 Checksum of the compressed saveGameData
+        // Alternate CRC-32 Checksum of saveGameData taken as a raw byte array
         // Equals saveGameDataCRC32Checksum1
         // Written by xlive
     SaveGameData saveGameData;
         // 199996 byte buffer
     std::uint32_t saveGameDataCRC32Checksum1;
-        // Alternate CRC-32 Checksum of the compressed saveGameData
+        // Alternate CRC-32 Checksum of saveGameData taken as a raw byte array
         // Equals saveGameDataCRC32Checksum0
 };
 ```
