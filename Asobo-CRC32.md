@@ -1,6 +1,8 @@
-This version of the 32-bit Cyclic Redundancy Check hashing function is not unique to Asobo but is notable in that it differs from [the standard set by IEEE 802.3](https://www.xilinx.com/support/documentation/application_notes/xapp209.pdf).
+The versions of the 32-bit Cyclic Redundancy Check hashing function on this page are not unique to Asobo but are notable in that they differ from [the standard set by IEEE 802.3](https://www.xilinx.com/support/documentation/application_notes/xapp209.pdf).
 
-The code below is one of many possible implementations of Asobo’s 32-bit Cyclic Redundancy Check hashing function. The function in FUEL uses a C-style string but I prefer the readability of the range-based for loop so I used a C++ standard library string in my implementation. This implementation will be referred to as "CRC-32" in the documentation as this is the primary implementation and is used in all cases except save game checksums.
+## Primary CRC-32
+
+The code below is one of many possible implementations of Asobo’s primary 32-bit Cyclic Redundancy Check hashing function. The function in FUEL uses a C-style string but I prefer the readability of the range-based for loop so I used a C++ standard library string in my implementation. This implementation will be referred to as "CRC-32" in the documentation as this is the primary implementation and is used in all cases except save game checksums.
 
 A program that can brute force a list of possible inputs for a given output is being developed in the [fuel-brute repository](https://github.com/widberg/fuel-brute).
 
@@ -53,7 +55,9 @@ std::uint32_t crc32(const std::string& str, std::uint32_t hash = 0)
 }
 ```
 
-In addition to the above function, FUEL uses an alternate implementation for save game checksums. This implementation will be referred to as "Alternate CRC-32" in the documentation for the purposes of distinguishing it from the primary implementation.
+## Alertnate CRC-32
+
+In addition to the above function, FUEL uses an alternate implementation for save game checksums. This implementation will be referred to as "Alternate CRC-32" in the documentation for the purposes of distinguishing it from the primary implementation. This implementation uses the same `crc32_table` as the primary implementation.
 
 ```cpp
 std::uint32_t crc32_alternate(const std::string& str, std::uint32_t hash = 0)
@@ -66,6 +70,8 @@ std::uint32_t crc32_alternate(const std::string& str, std::uint32_t hash = 0)
     return hash;
 }
 ```
+
+## Utility Script
 
 A simple python script to calculate the hash of a slice of a file is provided below.
 
