@@ -10,4 +10,8 @@ Find the "Latest stable version" of [foobar2000](https://www.foobar2000.org/) fo
 
 ### Step 2: Install the vgmstream component to foobar2000
 
-Find the "foobar2000 component" of [vgmstream](https://vgmstream.org/) under Windows on the [downloads page on their website](https://vgmstream.org/downloads/). Download the component. The component can be installed to foobar2000 one of two ways. The first way is to double-click on the downloaded component file if foobar2000 is set up to recognize the extension. The alternative way is to open foobar2000 normally and then navigate to the `Preferences` window. This can be opened from `File -> Preferences` or by pressing `Ctrl-P` on your keyboard. Finally, select the `Components` tab, click the `Install...` button and select the downloaded component file.
+Find the "foobar2000 component" of [vgmstream](https://vgmstream.org/) under Windows on the [downloads page on their website](https://vgmstream.org/downloads/). Download the component. The component can be installed to foobar2000 one of two ways. The first way is to double-click on the downloaded component file if foobar2000 is set up to recognize the extension. The alternative way is to open foobar2000 normally and then navigate to the `Preferences` window. This can be opened from `File -> Preferences` or by pressing `Ctrl-P` on your keyboard. Finally, select the `Components` tab, click the `Install...` button and select the downloaded component file. You will now need to restart foobar2000.
+
+### Step 3: Download the vgmstream TXTH file
+
+This step is only required to open `.sdx` files not `.aif` files. Download the [`.vgmstream.txth`](https://gist.githubusercontent.com/widberg/2d1ef750dd43a20c1e3c8ba2ae0ef2c0/raw/473ddd97620f20c6c6e61df15bfdc89e2f06fd6b/.vgmstream.txth) file to the directory containing the `.sdx` files. Make sure the files name is `.vgmstream.txth`; the leading period is important.
