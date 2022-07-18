@@ -18,7 +18,7 @@ Find the "foobar2000 component" of [vgmstream](https://vgmstream.org/) under Win
 
 ### Step 3: Download the vgmstream TXTH file
 
-This step is only required to open `.sdx` files not `.aif` files. Download the [`.vgmstream.txth`](https://gist.githubusercontent.com/widberg/2d1ef750dd43a20c1e3c8ba2ae0ef2c0/raw/473ddd97620f20c6c6e61df15bfdc89e2f06fd6b/.vgmstream.txth) file to the directory containing the `.sdx` files. Make sure the file's name is `.vgmstream.txth`; the leading period is important, browsers like to remove that period when you download it.
+This step is only required to open `.sdx` files not `.aif` files. Download the [`.vgmstream.txth` file](https://gist.githubusercontent.com/widberg/2d1ef750dd43a20c1e3c8ba2ae0ef2c0/raw/473ddd97620f20c6c6e61df15bfdc89e2f06fd6b/.vgmstream.txth) to the directory containing the `.sdx` files. Make sure the file's name is `.vgmstream.txth`; the leading period is important, browsers like to remove that period when you download it.
 
 ### Step 4: Open the files in foobar2000
 
