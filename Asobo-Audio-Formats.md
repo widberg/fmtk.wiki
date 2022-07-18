@@ -1,4 +1,6 @@
-In addition to the [Sound_Z DPC Objects](https://github.com/widberg/fmtk/wiki/Sound_Z), there are a number of other audio formats supported by FUEL and other Asobo games. The first and least interesting is the `.wav` Waveform Audio File Format. This format can be read by any standard audio playback tool. The second and considerably more interesting format is the `.aif` Asobo Interchange Format (presumably this is the meaning). Finally and most interestingly, there is the `.sdx` Sound Archive (also a guess). Instructions on how to open the latter two formats are supplied below.
+In addition to the [Sound_Z DPC Objects](https://github.com/widberg/fmtk/wiki/Sound_Z), there are a number of other audio formats supported by FUEL and other Asobo games. The first and least interesting is the `.wav` Waveform Audio File Format. This format can be read by any standard audio playback tool. The second and considerably more interesting format is the `.aif` Audio Interchange Format (presumably this is the meaning). Finally and most interestingly, there is the `.sdx` Sound Archive (also a guess). Instructions on how to open the latter two formats are supplied below.
+
+It is worth noting that the `.aif` file extension is not unique to Asobo. There is an existing popular audio format developed by Apple in 1988 that uses the extensions `.aif`, `.aiff`, and `.aifc`. The Apple format is distinct from the Asobo format and the two are not interchangeable. This may lead to confusion when researching the format so I wanted to make note of that early on.
 
 An important note is that when a game tries to load an `.aif` file and the file does not exist, it will fall back to the `.wav` file with the same name. If neither file exists the sound is not found. This makes audio modding easy since to replace a sound file one does not need to reverse engineer the `.aif` format. They must only remove/rename the `.aif` file and replace it with a `.wav` file with the same name and the game will load that file instead. Since WAVE is a well-known format this is a trivial task.
 
@@ -20,7 +22,7 @@ This step is only required to open `.sdx` files not `.aif` files. Download the [
 
 #### `.aif`
 
-To open an `.aif` file in foobar2000 you must change the extension from `.aif` to `.laif` this is because there is another audio format with the extension `.aif` and foobar2000 needs the hint to use the Asobo format and not the existing format. Once renamed you can drag and drop the file into foobar2000 to load and play it.
+To open an `.aif` file in foobar2000 you must change the extension from `.aif` to `.laif` this is because there is another audio format with the extension `.aif`, as described in the introduction to this entry, and foobar2000 needs the hint to use the Asobo format and not the existing format. Once renamed you can drag and drop the file into foobar2000 to load and play it.
 
 #### `.sdx`
 
