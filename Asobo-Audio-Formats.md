@@ -4,6 +4,8 @@ It is worth noting that the `.aif` file extension is not unique to Asobo. There 
 
 An important note is that when a game tries to load an `.aif` file and the file does not exist, it will fall back to the `.wav` file with the same name. If neither file exists the sound is not found. This makes audio modding easy since to replace a sound file one does not need to reverse engineer the `.aif` format. They must only remove/rename the `.aif` file and replace it with a `.wav` file with the same name and the game will load that file instead. Since WAVE is a well-known format this is a trivial task.
 
+Finally, FUEL only actually uses the `.wav` format of the three formats listed above. There are no `.aif` files supplied with the game; however, the game does initially look for the `.aif` version of each of the `.wav` files shipped with the game before falling back to the `.wav` version as described above. There are several `.sdx` files located in the `MUSIC\DIALOG` directory. These files contain dialogue from a previous Asobo game, "Sitting Ducks", and are not related to FUEL. Despite the lack of used `.aif` and `.sdx` files, the game still appears to have the necessary functionality to load these formats. Because of this, I believe that it is appropriate to document the formats here.
+
 ## How to play `.aif` and `.sdk` files
 
 ### Step 1: Install foobar2000
