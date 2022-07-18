@@ -6,8 +6,8 @@ An important note is that when a game tries to load an `.aif` file and the file 
 
 ### Step 1: Install foobar2000
 
-Find the "Latest stable version" of [foobar2000](https://www.foobar2000.org/) for Windows under the [downloads page on their website](https://www.foobar2000.org/download). Download and run the installer.
+Find the "Latest stable version" of [foobar2000](https://www.foobar2000.org/) for Windows under the [downloads page on their website](https://www.foobar2000.org/download). Download and run the installer. Default settings should be fine.
 
 ### Step 2: Install the vgmstream component to foobar2000
 
-Find the "foobar2000 component" of [vgmstream](https://vgmstream.org/) under Windows on the [downloads page on their website](https://vgmstream.org/downloads/). 
+Find the "foobar2000 component" of [vgmstream](https://vgmstream.org/) under Windows on the [downloads page on their website](https://vgmstream.org/downloads/). Download the component. The component can be installed to foobar2000 one of two ways. The first way is to double-click on the downloaded component file if foobar2000 is set up to recognize the extension. The alternative way is to open foobar2000 normally and then navigate to the `Preferences` window. This can be opened from `File -> Preferences` or by pressing `Ctrl-P` on your keyboard. Finally, select the `Components` tab, click the `Install...` button and select the downloaded component file.
