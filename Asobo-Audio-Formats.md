@@ -14,4 +14,14 @@ Find the "foobar2000 component" of [vgmstream](https://vgmstream.org/) under Win
 
 ### Step 3: Download the vgmstream TXTH file
 
-This step is only required to open `.sdx` files not `.aif` files. Download the [`.vgmstream.txth`](https://gist.githubusercontent.com/widberg/2d1ef750dd43a20c1e3c8ba2ae0ef2c0/raw/473ddd97620f20c6c6e61df15bfdc89e2f06fd6b/.vgmstream.txth) file to the directory containing the `.sdx` files. Make sure the files name is `.vgmstream.txth`; the leading period is important.
+This step is only required to open `.sdx` files not `.aif` files. Download the [`.vgmstream.txth`](https://gist.githubusercontent.com/widberg/2d1ef750dd43a20c1e3c8ba2ae0ef2c0/raw/473ddd97620f20c6c6e61df15bfdc89e2f06fd6b/.vgmstream.txth) file to the directory containing the `.sdx` files. Make sure the file's name is `.vgmstream.txth`; the leading period is important, browsers like to remove that period when you download it.
+
+### Step 4: Open the files in foobar2000
+
+#### `.aif`
+
+To open an `.aif` file in foobar2000 you must change the extension from `.aif` to `.laif` this is because there is another audio format with the extension `.aif` and foobar2000 needs the hint to use the Asobo format and not the existing format. Once renamed you can drag and drop the file into foobar2000 to load and play it.
+
+#### `.sdx`
+
+To open an `.sdx` file in foobar2000 you must change the extension from `.sdx` to `.vgmstream` this is because foobar2000 does not recognize the `.sdx` extension but the vgmstream component will load the file with our TXTH file if we rename it. Once renamed you can drag and drop the file into foobar2000 and it will add all of the sounds in the sound archive to the current playlist. This can get confusing quickly so I recommend creating different playlists to separate the `.sdx` files.
