@@ -20,7 +20,7 @@ The resources on this page may be more or less relevant depending on the game. Y
 
 ## Projects
 
-The follow projects may be useful in and of themselves or the source code may be useful in developing the tool you need.
+The following projects may be useful in and of themselves or the source code may be useful in developing the tool you need.
 
 My projects:
 
@@ -30,6 +30,7 @@ My projects:
 * ~~[fmt_fuel](https://github.com/widberg/fmt_fuel) - Noesis scripts for object formats~~ replaced with blender_fuel
 * [blender_fuel](https://github.com/widberg/blender_fuel) - Blender scripts for object formats
 * [atk](https://github.com/widberg/atk) - Frida agent for asobo games
+* [fuel-save-editor](https://github.com/widberg/fuel-save-editor) - Save editor for Asobo's FUEL
 
 Other projects:
 
