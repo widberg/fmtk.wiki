@@ -4,7 +4,7 @@ There are several major differences between Asobo's implementation and the one p
 
 The last byte written to the output when compressing is uninitialized garbage. Therefore, the compression algorithm is nondeterministic. i.e. decompressing and recompressing the same file may yield different results due to this last byte being garbage. This is due to an off-by-one error. The size of the output buffer should be the size of the compressed data plus 8 to accommodate the size information prefix. However, it is actually the size of the compressed data plus 9. When copying the compressed data into this buffer the number of bytes copied is the size of the output buffer minus 8 which should be the size of the compressed data. However, it is actually the size of the compressed data plus 1 due to the previous error. This leads to an out-of-bounds read of uninitialized data. Additionally, the error was perpetuated in the loader which expects this extra byte to be there but does not care about its value. It is unclear if this was intentional, but since there is an out-of-bounds read, I am content with calling it an error. The reference implementations append a null byte to the end of the output instead of a garbage value. This does not affect the game's ability to load the save file since it is truly a garbage byte.
 
-## Reference Implementation
+## Reference Implementations
 
 The [Asobo-ArithmeticCoderC](https://github.com/widberg/Asobo-ArithmeticCoderC) repository contains a minimal C++ implementation of Asobo's Arithmetic Coding Compression. The [fuel-save-editor](https://github.com/widberg/fuel-save-editor) repository contains a Nim implementation of the algorithm as part of the save editing functionality.
 
