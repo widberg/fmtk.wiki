@@ -34,3 +34,253 @@ struct SaveGameData
         // Always equals 61
 };
 ```
+
+The following is an 010 Editor template for the decompressed save data.
+
+```cpp
+struct AlignedCString
+{
+    local int len = ReadStringLength(FTell());
+    char str[len];
+
+    local int a = 4;
+    local int x = FTell() + 1;
+    local int r = x % a;
+    FSeek(r ? x + (a - r) : x);
+};
+
+struct
+{
+    AlignedCString SectionName;
+    uint32 unk0;
+    byte x[66];
+    uint32 fuel;
+    uint32 total_fuel_drums_found;
+    uint32 camera_distance;
+    uint32 y;
+    uint32 hub_index;
+    int32 yy;
+    uint32 selected_vehicle_index;
+    int32 unk2;
+    uint32 head_type_index;
+    uint32 chest_type_index;
+    uint32 legs_type_index;
+    uint32 head_livery_index;
+    uint32 chest_livery_index;
+    uint32 legs_livery_index;
+    uint32 body_livery_index;
+    uint32 body_color_index;
+    byte race_info;
+    byte ranking_info;
+    byte gps;
+    byte speed_meter;
+    byte length_uint; // miles = 1, km = 0
+    byte brightness; // 1 = changed, 0 = default
+    byte padding[2];
+    float xxx;
+    float yyy;
+    float zzz;
+    uint32 h;
+    uint32 distance_covered_in_free_ride_km;
+    float distance_covered_in_free_ride_m;
+    uint32 distance_covered_in_race_ride_km;
+    float distance_covered_in_race_ride_m;
+    uint32 distance_covered_on_road_km;
+    float distance_covered_on_road_m;
+    uint32 distance_covered_off_road_km;
+    float distance_covered_off_road_m;
+    float longest_jump;
+    float unk3;
+    uint32 unk4;
+    uint32 developer_flags; // 0x1 on = hide huds
+    byte z[12];
+    uint32 sessions_played_and_finished;
+    uint32 sessions_ranked_1st;
+    byte zz[12];
+    float max_time_spent_in_air;
+    float peak_speed; // stored as m/s which is 0.277778 * km/h
+    uint32 number_of_times_heliports_used;
+    uint32 time_played; // milliseconds
+    byte ww[8];
+    float brightness;
+    uint32 o;
+    uint32 music_volume; // [0-16]
+    uint32 sfx_volume; // [0-16]
+    byte g[21];
+    byte x_axis; // 1 = inverted, 0 = normal
+    ushort vibrations;
+    byte b[16];
+    uint32 y_axis;
+} SECTION_SAVESTRUCT_INFOS;
+
+struct
+{
+    AlignedCString SectionName;
+    int unk1;
+    int unk2ssize;
+    struct
+    {
+        uint32 vehicle_crc32;
+        byte unlocked;
+        byte owned;
+        byte pad0;
+        byte pad1;
+        float distance;
+    } unk2s[unk2ssize];
+} SECTION_VEHICLES_INFOS;
+
+struct
+{
+    AlignedCString SectionName;
+    uint32 unk0;
+    uint32 datasizebytes;
+    // data begins
+    uint32 datassize;
+    struct
+    {
+        uint32 unk1ssize;
+        struct
+        {
+            uint32 a;
+            uint32 b;
+            uint32 c;
+        } unk1s[unk1ssize] <optimize=false>;
+    } datas[datassize] <optimize=false>;
+    // data ends
+} SECTION_INPUT;
+
+struct
+{
+    AlignedCString SectionName;
+    int unk1;
+    int actionsSize;
+    struct
+    {
+        int index;
+        byte unlocked;
+        byte completed;
+    } actions[actionsSize];
+} SECTION_TUTORIAL;
+
+struct
+{
+    AlignedCString SectionName;
+    int unk1;
+    int unlockedSize;
+    struct
+    {
+        byte unk1;
+        byte unk2;
+    } unlocked[unlockedSize] <optimize=false>;
+} SECTION_HUB_INFOS;
+
+struct
+{
+    AlignedCString SectionName;
+    int unk1;
+    int zonesSize;
+    struct
+    {
+        int unlockedSize;
+        short unlocked[unlockedSize] <optimize=false>;
+    } zones[zonesSize] <optimize=false>;
+} SECTION_VISTAPOINT_INFOS;
+
+struct
+{
+    AlignedCString SectionName;
+    int unk1;
+    local int editedRacesSize = 10;
+    struct
+    {
+        uint32 b;
+        uint32 c;
+        uint32 d;
+        uint32 e;
+        uint32 numUsedCheckpoints;
+        local int numCheckpoints = 32;
+        struct
+        {
+            float x;
+            float z;
+            float y;
+            uint32 a;
+            uint32 b;
+            uint32 c;
+            float d;
+            uint32 e;
+            uint32 f;
+        } checkpoints[numCheckpoints];
+    } editedRaces[editedRacesSize] <optimize=true>;
+} SECTION_EDITEDRACE_INFOS;
+
+struct
+{
+    AlignedCString SectionName;
+    uint32 unk0;
+    uint32 unk1ssize;
+    struct
+    {
+        uint32 hub_index;
+        uint32 unk3;
+        uint32 unk4ssize;
+        struct
+        {
+            byte x[40];
+        } unk4s[unk4ssize] <optimize=false>;
+        uint32 unk5ssize;
+        struct
+        {
+            byte x[40];
+        } unk5s[unk5ssize] <optimize=false>;
+    } unk1s[unk1ssize] <optimize=false>;
+} SECTION_MISSION_INFOS;
+
+struct
+{
+    AlignedCString SectionName;
+    uint32 unk0;
+    uint32 unk1ssize;
+    struct
+    {
+        uint32 unk2ssize;
+        struct
+        {
+            uint32 crc32;
+            byte spotted;
+            byte found;
+        } unk2s[unk2ssize] <optimize=false>;
+    } unk1s[unk1ssize] <optimize=false>;
+} SECTION_TRAFFIC_INFOS;
+
+struct
+{
+    AlignedCString SectionName;
+    uint32 unk0;
+    uint32 unk1ssize;
+    struct
+    {
+        uint32 unk2ssize;
+        struct
+        {
+            uint32 crc32;
+            byte spotted;
+            byte found;
+        } unk2s[unk2ssize] <optimize=false>;
+    } unk1s[unk1ssize] <optimize=false>;
+} SECTION_VEHICLES_LIVERIES_INFOS;
+
+struct
+{
+    AlignedCString SectionName;
+    int unk1;
+    int unlockedSize;
+    byte unlocked[unlockedSize];
+    int selectedSize;
+    struct
+    {
+        uint32 slot_crc32;
+        int32 item_index;
+    } selected[selectedSize];
+} SECTION_PILOT_LIVERIES_INFOS;
+```
