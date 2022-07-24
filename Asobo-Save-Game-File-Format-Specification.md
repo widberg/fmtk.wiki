@@ -172,12 +172,12 @@ struct
 {
     AlignedCString SectionName;
     uint32 version; // always 84
-    int unlockedSize;
+    int unlockeds_size;
     struct
     {
         byte unk1;
         byte unk2;
-    } unlocked[unlockedSize] <optimize=false>;
+    } unlockeds[unlockeds_size] <optimize=false>;
 } SECTION_HUB_INFOS;
 
 struct
@@ -202,7 +202,10 @@ struct
         uint32 b;
         uint32 c;
         uint32 d;
-        uint32 e;
+        byte e;
+        byte f;
+        byte g; // 1 if used, 0 otherwise
+        byte h; // -1 if slot unused
         uint32 numUsedCheckpoints;
         local int numCheckpoints = 32;
         struct
@@ -280,8 +283,8 @@ struct
 {
     AlignedCString SectionName;
     uint32 version; // always 508
-    int unlockedSize;
-    byte unlocked[unlockedSize];
+    int unlockeds_size;
+    byte unlockeds[unlockeds_size];
     int selected_size;
     struct
     {
