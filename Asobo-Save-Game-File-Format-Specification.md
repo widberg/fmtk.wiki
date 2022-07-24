@@ -54,7 +54,7 @@ struct
     AlignedCString SectionName;
     uint32 unk0;
     byte x[66];
-    uint32 fuel;
+    int32 fuel;
     uint32 total_fuel_drums_found;
     uint32 camera_distance;
     uint32 y;
@@ -117,7 +117,7 @@ struct
 {
     AlignedCString SectionName;
     int unk1;
-    int unk2ssize;
+    int vehicles_size;
     struct
     {
         uint32 vehicle_crc32;
@@ -126,7 +126,7 @@ struct
         byte pad0;
         byte pad1;
         float distance;
-    } unk2s[unk2ssize];
+    } vehicles[vehicles_size];
 } SECTION_VEHICLES_INFOS;
 
 struct
@@ -135,17 +135,19 @@ struct
     uint32 unk0;
     uint32 datasizebytes;
     // data begins
-    uint32 datassize;
+    uint32 schemes_size;
     struct
     {
-        uint32 unk1ssize;
+        uint32 bindings_size;
         struct
         {
-            uint32 a;
-            uint32 b;
-            uint32 c;
-        } unk1s[unk1ssize] <optimize=false>;
-    } datas[datassize] <optimize=false>;
+            short a;
+            short key_code;
+            short c;
+            short d;
+            int32 e;
+        } bindings[bindings_size] <optimize=false>;
+    } schemes[schemes_size] <optimize=false>;
     // data ends
 } SECTION_INPUT;
 
@@ -178,12 +180,12 @@ struct
 {
     AlignedCString SectionName;
     int unk1;
-    int zonesSize;
+    int hubs_size;
     struct
     {
-        int unlockedSize;
-        short unlocked[unlockedSize] <optimize=false>;
-    } zones[zonesSize] <optimize=false>;
+        int unlockeds_size;
+        short unlockeds[unlockeds_size] <optimize=false>;
+    } hubs[hubs_size] <optimize=false>;
 } SECTION_VISTAPOINT_INFOS;
 
 struct
@@ -218,56 +220,56 @@ struct
 {
     AlignedCString SectionName;
     uint32 unk0;
-    uint32 unk1ssize;
+    uint32 hubs_ssize;
     struct
     {
         uint32 hub_index;
         uint32 unk3;
-        uint32 unk4ssize;
+        uint32 careers_ssize;
         struct
         {
             byte x[40];
-        } unk4s[unk4ssize] <optimize=false>;
-        uint32 unk5ssize;
+        } careers[careers_ssize] <optimize=false>;
+        uint32 challenges_size;
         struct
         {
             byte x[40];
-        } unk5s[unk5ssize] <optimize=false>;
-    } unk1s[unk1ssize] <optimize=false>;
+        } challenges[challenges_size] <optimize=false>;
+    } hubs[hubs_ssize] <optimize=false>;
 } SECTION_MISSION_INFOS;
 
 struct
 {
     AlignedCString SectionName;
     uint32 unk0;
-    uint32 unk1ssize;
+    uint32 hubs_size;
     struct
     {
-        uint32 unk2ssize;
+        uint32 traffics_size;
         struct
         {
             uint32 crc32;
             byte spotted;
             byte found;
-        } unk2s[unk2ssize] <optimize=false>;
-    } unk1s[unk1ssize] <optimize=false>;
+        } traffics[traffics_size] <optimize=false>;
+    } hubs[hubs_size] <optimize=false>;
 } SECTION_TRAFFIC_INFOS;
 
 struct
 {
     AlignedCString SectionName;
     uint32 unk0;
-    uint32 unk1ssize;
+    uint32 hubs_size;
     struct
     {
-        uint32 unk2ssize;
+        uint32 liveries_size;
         struct
         {
             uint32 crc32;
             byte spotted;
             byte found;
-        } unk2s[unk2ssize] <optimize=false>;
-    } unk1s[unk1ssize] <optimize=false>;
+        } liveries[liveries_size] <optimize=false>;
+    } hubs[hubs_size] <optimize=false>;
 } SECTION_VEHICLES_LIVERIES_INFOS;
 
 struct
@@ -276,11 +278,11 @@ struct
     int unk1;
     int unlockedSize;
     byte unlocked[unlockedSize];
-    int selectedSize;
+    int selected_size;
     struct
     {
         uint32 slot_crc32;
         int32 item_index;
-    } selected[selectedSize];
+    } selected[selected_size];
 } SECTION_PILOT_LIVERIES_INFOS;
 ```
