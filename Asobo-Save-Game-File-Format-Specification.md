@@ -1,5 +1,7 @@
 This is the save game format used in FUEL. Other games have different formats. Saves are located in `%USERPROFILE%\Documents\My Games\FUEL` this directory contains one subdirectory for each GFWL profile name, where the name of the subdirectory is the same as the name of the profile. Each of these subdirectories contains a single `FUEL_SAVE_V14.sav` file which is the save game for that profile. Note that save games use the [Alternate CRC-32 algorithm](https://github.com/widberg/fmtk/wiki/Asobo-CRC32#alertnate-crc-32) and not the primary one. For more information about the compression used, see the [Asobo Arithmetic Coding Compression entry](https://github.com/widberg/fmtk/wiki/Asobo-Arithmetic-Coding-Compression).
 
+The [fuel-save-editor](https://github.com/widberg/fuel-save-editor) repository contains a tool for unpacking and packing FUEL save files.
+
 ```cpp
 struct SaveGame
 {
