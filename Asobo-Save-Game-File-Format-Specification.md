@@ -52,71 +52,75 @@ struct AlignedCString
 struct
 {
     AlignedCString SectionName;
-    uint32 unk0;
+    uint32 version; // always 636
     byte x[66];
     int32 fuel;
-    uint32 total_fuel_drums_found;
-    uint32 camera_distance;
-    uint32 y;
-    uint32 hub_index;
+    int32 total_fuel_drums_found;
+    int32 camera_distance;
+    int32 y;
+    int32 hub_index;
     int32 yy;
-    uint32 selected_vehicle_index;
+    int32 selected_vehicle_index;
     int32 unk2;
-    uint32 head_type_index;
-    uint32 chest_type_index;
-    uint32 legs_type_index;
-    uint32 head_livery_index;
-    uint32 chest_livery_index;
-    uint32 legs_livery_index;
-    uint32 body_livery_index;
-    uint32 body_color_index;
+    int32 head_type_index;
+    int32 chest_type_index;
+    int32 legs_type_index;
+    int32 head_livery_index;
+    int32 chest_livery_index;
+    int32 legs_livery_index;
+    int32 body_livery_index;
+    int32 body_color_index;
     byte race_info;
     byte ranking_info;
-    byte gps;
     byte speed_meter;
+    byte gps;
     byte length_uint; // miles = 1, km = 0
     byte brightness; // 1 = changed, 0 = default
     byte padding[2];
-    float xxx;
-    float yyy;
-    float zzz;
-    uint32 h;
-    uint32 distance_covered_in_free_ride_km;
+    float xxx; // always 1
+    float yyy; // always 0.25
+    float zzz; // always 1
+    int32 h; // always 5
+    int32 distance_covered_in_free_ride_km;
     float distance_covered_in_free_ride_m;
-    uint32 distance_covered_in_race_ride_km;
+    int32 distance_covered_in_race_ride_km;
     float distance_covered_in_race_ride_m;
-    uint32 distance_covered_on_road_km;
+    int32 distance_covered_on_road_km;
     float distance_covered_on_road_m;
-    uint32 distance_covered_off_road_km;
+    int32 distance_covered_off_road_km;
     float distance_covered_off_road_m;
     float longest_jump;
-    float unk3;
-    uint32 unk4;
+    float highest_jump;
+    int32 unk4;
     uint32 developer_flags; // 0x1 on = hide huds
-    byte z[12];
-    uint32 sessions_played_and_finished;
-    uint32 sessions_ranked_1st;
+    int32 z;
+    int32 zzzzz;
+    int32 zzzz;
+    int32 sessions_played_and_finished;
+    int32 sessions_ranked_1st;
     byte zz[12];
     float max_time_spent_in_air;
     float peak_speed; // stored as m/s which is 0.277778 * km/h
-    uint32 number_of_times_heliports_used;
-    uint32 time_played; // milliseconds
-    byte ww[8];
+    int32 number_of_times_heliports_used;
+    int32 time_played; // milliseconds
+    int32 ww;
+    int32 www;
     float brightness;
-    uint32 o;
-    uint32 music_volume; // [0-16]
-    uint32 sfx_volume; // [0-16]
+    int32 o;
+    int32 music_volume; // [0-16]
+    int32 sfx_volume; // [0-16]
     byte g[21];
     byte x_axis; // 1 = inverted, 0 = normal
-    ushort vibrations;
-    byte b[16];
-    uint32 y_axis;
+    short vibrations;
+    int32 bbbb;
+    byte b[12];
+    int32 y_axis;
 } SECTION_SAVESTRUCT_INFOS;
 
 struct
 {
     AlignedCString SectionName;
-    int unk1;
+    uint32 version; // always 2000
     int vehicles_size;
     struct
     {
@@ -132,7 +136,7 @@ struct
 struct
 {
     AlignedCString SectionName;
-    uint32 unk0;
+    uint32 version; // always 2344
     uint32 datasizebytes;
     // data begins
     uint32 schemes_size;
@@ -154,7 +158,7 @@ struct
 struct
 {
     AlignedCString SectionName;
-    int unk1;
+    uint32 version; // always 200
     int actionsSize;
     struct
     {
@@ -167,7 +171,7 @@ struct
 struct
 {
     AlignedCString SectionName;
-    int unk1;
+    uint32 version; // always 84
     int unlockedSize;
     struct
     {
@@ -179,7 +183,7 @@ struct
 struct
 {
     AlignedCString SectionName;
-    int unk1;
+    uint32 version; // always 540
     int hubs_size;
     struct
     {
@@ -191,7 +195,7 @@ struct
 struct
 {
     AlignedCString SectionName;
-    int unk1;
+    uint32 version; // always 23440
     local int editedRacesSize = 10;
     struct
     {
@@ -219,7 +223,7 @@ struct
 struct
 {
     AlignedCString SectionName;
-    uint32 unk0;
+    uint32 version; // always 21576
     uint32 hubs_ssize;
     struct
     {
@@ -241,7 +245,7 @@ struct
 struct
 {
     AlignedCString SectionName;
-    uint32 unk0;
+    uint32 version; // always 1024
     uint32 hubs_size;
     struct
     {
@@ -258,7 +262,7 @@ struct
 struct
 {
     AlignedCString SectionName;
-    uint32 unk0;
+    uint32 version; // always 2884
     uint32 hubs_size;
     struct
     {
@@ -275,7 +279,7 @@ struct
 struct
 {
     AlignedCString SectionName;
-    int unk1;
+    uint32 version; // always 508
     int unlockedSize;
     byte unlocked[unlockedSize];
     int selected_size;
