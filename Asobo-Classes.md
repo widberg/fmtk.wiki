@@ -289,14 +289,14 @@ struct KeyframerMessage_Z
 ```cpp
 struct ResourceObject_Z : BaseObject_Z // 4
 {
-    crc32_t friendlyNameCRC32;
+    crc32_t linkCRC32;
 };
 ```
 
 ```cpp
 struct ResourceObject_Z : BaseObject_Z // > 4
 {
-    crc32_t friendlyNameCRC32;
+    crc32_t linkCRC32;
     PascalArray<crc32_t> crc32s;
 };
 ```
@@ -308,7 +308,7 @@ struct ResourceObject_Z : BaseObject_Z // > 4
 ```cpp
 struct Object_Z // 98
 {
-    crc32_t friendlyNameCRC32;
+    crc32_t linkCRC32;
     crc32_t dataCRC32;
         // The associated data object for this object or 0 if there is none
     Quat rot;
@@ -335,7 +335,7 @@ struct Object_Z // 98
 ```cpp
 struct Object_Z // > 98
 {
-    crc32_t friendlyNameCRC32;
+    crc32_t linkCRC32;
     PascalArray<crc32_t> crc32s;
     crc32_t dataCRC32;
         // The associated data object for this object or 0 if there is none
