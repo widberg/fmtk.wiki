@@ -4,8 +4,8 @@
 struct Node_Z : ResourceObject_Z
 {
     crc32_t parentCRC32;
-    crc32_t childNodeCRC320;
-    crc32_t childNodeCRC321;
+    crc32_t prevSibling ;
+    crc32_t nextSibling;
     crc32_t childNodeCRC322;
     crc32_t lodCRC32;
     crc32_t lodDataCRC32;
