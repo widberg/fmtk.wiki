@@ -919,8 +919,14 @@ The vertex format is the lower `vertexSize` bytes from the folowing structure.
 ```cpp
 struct Vertex {
     Vec3f position;
-    std::uint16_t qTangent[4];
-        // SNORM16 QTangent
+    std::uint8_t normal[3];
+        // Each byte is transformed to float via
+        // (normal[i] / 255.0) * 2.0 - 1.0
+    std::uint8_t normalPadding;
+    std::uint8_t tangent[3];
+        // Each byte is transformed to float via
+        // (normal[i] / 255.0) * 2.0 - 1.0
+    std::uint8_t tangentPadding;
     Vec2f uvs[2];
     // ...
 };
