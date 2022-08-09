@@ -526,7 +526,20 @@ struct Mesh_Z
         uint32 vertexCount;
         uint32 vertexSize;
         uint32 vertexGroupCRC32;
-        byte data[vertexCount * vertexSize];
+        struct
+        {
+            float pos[3];
+            ubyte normx<read=byteToFloat,optimize=false>;
+            ubyte normy<read=byteToFloat,optimize=false>;
+            ubyte normz<read=byteToFloat,optimize=false>;
+            ubyte normp;
+            ubyte tanx<read=byteToFloat,optimize=false>;
+            ubyte tany<read=byteToFloat,optimize=false>;
+            ubyte tanz<read=byteToFloat,optimize=false>;
+            ubyte tanp;
+            float uvs[2];
+            ubyte x[vertexSize - 12 - 4 - 4 - 8];
+        } data[vertexCount];
     } subMeshes[subMeshCount] <optimize=false>;
     uint32 indicesCount;
     struct Indices
@@ -631,6 +644,16 @@ struct Mesh_Z
         uint16 u2;
     } unknown12s[unknown12Count];
 } mesh;
+
+string byteToFloat(ubyte& value )
+{
+    local string str = "";
+    local float normalByteToD3DColorComponent = ((value/255.0));
+    local float normalByteToFloat = ((normalByteToD3DColorComponent * 2) - 1);
+    SPrintf(str, "%f",normalByteToFloat);
+
+    return str;
+}
 ```
 
 <details><summary>Mesh_Z_Alt</summary>
@@ -923,10 +946,13 @@ struct Vertex {
         // Each byte is transformed to float via
         // (normal[i] / 255.0) * 2.0 - 1.0
     std::uint8_t normalPadding;
+        // Always? 255
     std::uint8_t tangent[3];
         // Each byte is transformed to float via
         // (normal[i] / 255.0) * 2.0 - 1.0
+        // Always orthogonal to normal i.e. normal dot tangent == 0 aprox
     std::uint8_t tangentPadding;
+        // Always? 255
     Vec2f uvs[2];
     // ...
 };
