@@ -9,14 +9,14 @@ struct Lod_Z : Object_Z
         Vec3f center;
         float radius;
         std::uint32_t flags;
-        std::uint32_t someNameCRC321;
+        std::uint32_t linkCRC321;
     } sphereColNodes[sphereColNodeCount];
     std::uint32_t boxColCount;
     struct BoxCol
     {
         Mat4f transformation;
         std::uint32_t flags;
-        std::uint32_t someNameCRC321;
+        std::uint32_t linkCRC321;
     } boxCols[boxColCount];
     float closeX;
         // gets fed to the same close function as in mesh
