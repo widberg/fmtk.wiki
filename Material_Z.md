@@ -14,13 +14,9 @@ struct Material_Z : ResourceObject_Z // 172
         // Can be -1
     std::uint32_t flags1;
     Vec2f tMatrixBottomRight;
-    std::uint8_t enabledBitmaps;
+    std::uint16_t enabledBitmaps;
         // Bit flags representing which bitmap fields are enabled
         // Least significant bit represents the first field
-        // Most significant bit represents the last field
-    std::uint8_t unknown1;
-        // 0 when only diffuse bitmap
-        // 1 otherwise?
     std::uint16_t zero;
         // Padding
     std::uint32_t RdrFlag;
