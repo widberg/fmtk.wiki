@@ -43,11 +43,16 @@ struct Material_Z : ResourceObject_Z // 172
     std::uint32_t diffuseBitmapCRC32;
     std::uint32_t unknownBitmapCRC320;
     std::uint32_t specularBitmapCRC32;
-    std::uint32_t unknownBitmapCRC321;
+    std::uint32_t otherNormalBitmapCRC321;
+        // Rarely set
+        // Very green
+        // When this is set the other normal bitmap is 0
+        // Could be sNormalLocal or sAddNormalLocal from the shader source
     std::uint32_t occlusionBitmapCRC32;
     std::uint32_t normalBitmapCRC32;
     std::uint32_t dirtBitmapCRC32;
     std::uint32_t differentNormalBitmapCRC32;
+        // Rarely set
         // When this is set the other normal bitmap is 0
         // Could be sNormalLocal or sAddNormalLocal from the shader source
     std::uint32_t unknown2;
