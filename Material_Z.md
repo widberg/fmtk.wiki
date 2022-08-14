@@ -21,8 +21,8 @@ struct Material_Z : ResourceObject_Z // 172
     std::uint8_t unknown1;
         // 0 when only diffuse bitmap
         // 1 otherwise?
-    std::uint8_t zero0;
-    std::uint8_t zero1;
+    std::uint16_t zero;
+        // Padding
     std::uint32_t RdrFlag;
     Vec2f tMatrixOffset;
     float tMatrixScale;
