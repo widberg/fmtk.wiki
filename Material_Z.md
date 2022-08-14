@@ -10,16 +10,23 @@ struct Material_Z : ResourceObject_Z // 172
     Vec3f emission;
     std::int32_t unknown0;
     Vec2f tMatrixTopLeft;
+        // Over written by the following when updated
+        // (tRotation.z * cos(tAngle), tRotation.z * sin(tAngle))
     std::int32_t someNumber;
         // Can be -1
     std::uint32_t flags1;
     Vec2f tMatrixBottomRight;
+        // Over written by the following when updated
+        // (-tRotation.w * sin(tAngle), tRotation.w * cos(tAngle))
     std::uint32_t enabledBitmaps;
         // Bit flags representing which bitmap fields are enabled
         // Least significant bit represents the first field
         // Sometimes the 9th bit is enabled even when the bitmap is 0
     std::uint32_t RdrFlag;
     Vec2f tMatrixOffset;
+        // Over written by the following when updated
+        // (tRotation.x - (tMatrixTopLeft.x + tMatrixTopLeft.y) * 0.5 + 0.5,
+        //  tRotation.y - (tMatrixBottomRight.x + tMatrixBottomRight.y) * 0.5 + 0.5)
     float tMatrixScale;
     float tAngle;
     Vec3f uOffset;
