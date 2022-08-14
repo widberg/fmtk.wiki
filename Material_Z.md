@@ -36,7 +36,6 @@ struct Material_Z : ResourceObject_Z // 172
     float param2;
     float param3;
     float param4;
-    float param5;
     Quat tRotation;
     std::uint32_t sDiffuseBitmapCRC32;
     std::uint32_t unknownBitmapCRC320;
