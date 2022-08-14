@@ -42,7 +42,7 @@ struct Material_Z : ResourceObject_Z // 172
     float param13;
     std::uint32_t diffuseBitmapCRC32;
     std::uint32_t unknownBitmapCRC320;
-    std::uint32_t metalBitmapCRC32;
+    std::uint32_t specularBitmapCRC32;
     std::uint32_t unknownBitmapCRC321;
     std::uint32_t occlusionBitmapCRC32;
     std::uint32_t normalBitmapCRC32;
