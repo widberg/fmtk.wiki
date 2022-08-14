@@ -28,7 +28,8 @@ struct Material_Z : ResourceObject_Z // 172
         //  tRotation.y - (tMatrixBottomRight.x + tMatrixBottomRight.y) * 0.5 + 0.5)
     float tMatrixScale;
     float tAngle;
-    Vec3f uOffset;
+    Vec3f someVec;
+        // All 3 components are equal?
     float param0;
     float param1;
     float param2;
