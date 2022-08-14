@@ -19,7 +19,7 @@ struct Material_Z : ResourceObject_Z // 172
     std::uint32_t enabledBitmaps;
         // Bit flags representing which bitmap fields are enabled
         // Least significant bit represents the first field
-        // Sometimes the 9th bit is enabled even when the bitmap is 0
+        // If somethingBitmapRelated.x + somethingBitmapRelated.y != 0 then 0x100 is set
     std::uint32_t RdrFlag;
         // 0x20 is set if color.w < 1
     Vec2f tMatrixOffset;
@@ -35,8 +35,7 @@ struct Material_Z : ResourceObject_Z // 172
     float param3;
     float param4;
     Quat tRotation;
-    float param5;
-    float param6;
+    Vec2f somethingBitmapRelated;
     std::uint32_t sDiffuseBitmapCRC32;
     std::uint32_t unknownBitmapCRC320;
         // Always 0?
