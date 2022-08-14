@@ -18,6 +18,8 @@ struct Material_Z : ResourceObject_Z // 172
         // Least significant bit represents the first field
         // Most significant bit represents the last field
     std::uint8_t unknown1;
+        // 1 when only diffuse bitmap
+        // 0 otherwise?
     std::uint8_t zero0;
     std::uint8_t zero1;
     std::uint32_t RdrFlag;
