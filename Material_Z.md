@@ -23,6 +23,7 @@ struct Material_Z : ResourceObject_Z // 172
         // Least significant bit represents the first field
         // Sometimes the 9th bit is enabled even when the bitmap is 0
     std::uint32_t RdrFlag;
+        // 0x20 is set if color.w < 1
     Vec2f tMatrixOffset;
         // Over written by the following when updated
         // (tRotation.x - (tMatrixTopLeft.x + tMatrixTopLeft.y) * 0.5 + 0.5,
