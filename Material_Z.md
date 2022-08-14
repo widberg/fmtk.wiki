@@ -43,6 +43,7 @@ struct Material_Z : ResourceObject_Z // 172
     float param13;
     std::uint32_t sDiffuseBitmapCRC32;
     std::uint32_t unknownBitmapCRC320;
+        // Always 0?
     std::uint32_t sSpecularBitmapCRC32;
     std::uint32_t sAddNormalLocalBitmapCRC321;
         // Rarely set
@@ -55,6 +56,7 @@ struct Material_Z : ResourceObject_Z // 172
         // Rarely set
         // When this is set the other normal bitmap is 0
     std::uint32_t unknownBitmapCRC321;
+        // Always 0?
         // Since enabledBitmaps only has 8 bits it is unlikely this is a bitmap
         // However, it is loaded with the others in a loop so it probably is
 };
