@@ -1,7 +1,5 @@
 [Chum World MATERIAL](https://github.com/Jellonator/chum-world/wiki/MATERIAL)
 
-https://docs.microsoft.com/en-us/windows/win32/api/d3d9helper/nf-d3d9helper-idirect3ddevice9-setvertexshaderconstantf
-
 ```cpp
 struct Material_Z : ResourceObject_Z // 172
 {
