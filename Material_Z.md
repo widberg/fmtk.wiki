@@ -22,20 +22,14 @@ struct Material_Z : ResourceObject_Z // 172
     Vec2f tMatrixOffset;
     float tMatrixScale;
     float tAngle;
+    Vec3f uOffset;
     float param0;
     float param1;
     float param2;
     float param3;
     float param4;
     float param5;
-    float param6;
-    float param7;
-    float param8;
-    float param9;
-    float param10;
-    float param11;
-    float param12;
-    float param13;
+    Quat tRotation;
     std::uint32_t sDiffuseBitmapCRC32;
     std::uint32_t unknownBitmapCRC320;
         // Always 0?
