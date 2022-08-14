@@ -10,7 +10,8 @@ struct Material_Z : ResourceObject_Z // 172
     Vec3f emission;
     std::int32_t unknown0;
     Vec2f tMatrixTopLeft;
-    std::uint32_t flags0;
+    std::int32_t someNumber;
+        // Can be -1
     std::uint32_t flags1;
     Vec2f tMatrixBottomRight;
     std::uint8_t enabledBitmaps;
