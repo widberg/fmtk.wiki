@@ -13,7 +13,13 @@ struct Material_Z : ResourceObject_Z // 172
     std::uint32_t flags0;
     std::uint32_t flags1;
     Vec2f tMatrixBottomRight;
-    std::uint32_t enabledBitmaps;
+    std::uint8_t enabledBitmaps;
+        // Bit flags representing which bitmap fields are enabled
+        // Least significant bit represents the first field
+        // Most significant bit represents the last field
+    std::uint8_t unknown1;
+    std::uint8_t zero0;
+    std::uint8_t zero1;
     std::uint32_t RdrFlag;
     Vec2f tMatrixOffset;
     float tMatrixScale;
@@ -40,7 +46,8 @@ struct Material_Z : ResourceObject_Z // 172
     std::uint32_t normalBitmapCRC32;
     std::uint32_t dirtBitmapCRC32;
     std::uint32_t unknownBitmapCRC322;
-    std::uint32_t unknownBitmapCRC323;
+    std::uint32_t unknown2;
+        // Since enabledBitmaps only has 8 bits it is unlikely this is a bitmap
 };
 ```
 
