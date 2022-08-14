@@ -49,7 +49,7 @@ struct Material_Z : ResourceObject_Z // 172
     std::uint32_t dirtBitmapCRC32;
     std::uint32_t differentNormalBitmapCRC32;
         // When this is set the other normal bitmap is 0
-        // Could be bNormalLocal or bAddNormalLocal from the shader source
+        // Could be sNormalLocal or sAddNormalLocal from the shader source
     std::uint32_t unknown2;
         // Since enabledBitmaps only has 8 bits it is unlikely this is a bitmap
 };
