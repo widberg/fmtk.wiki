@@ -1,3 +1,7 @@
+# Out-of-line HookCash
+
+# In-line HookCash
+
 # Directives
 
 ## Module
