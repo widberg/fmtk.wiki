@@ -26,8 +26,8 @@ Operator precedence is the same as in C, assuming Pattern Match has the same pre
 
 Searches for the first occurrence of the pattern in the module text segment and evaluates to the address of the first byte of the matched pattern. A `byte_pattern` is described as follows.
 
-`XX` where each `X` is either a hexadecimal digit or a `?`.  
-`XX:YY` where each `X` is a hexadecimal digit and each `Y` is a hexadecimal digit.
+`XX` where each `X` is either a hexadecimal digit or a `?`. `X` symbolizes the value and `?` symbolizes a wildcard.  
+`XX:YY` where each `X` is a hexadecimal digit and each `Y` is a hexadecimal digit. Here, `X` symbolizes the value and `Y` symbolizes the mask. The mask is applied to the searched byte, then it is compared to the value.
 
 ## Dereference
 
