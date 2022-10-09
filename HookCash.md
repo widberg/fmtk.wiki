@@ -24,7 +24,10 @@ Operator precedence is the same as in C, assuming Pattern Match has the same pre
 
 `[ byte_pattern ... ]`
 
-Searches for the first occurrence of the pattern in the module text segment and evaluates to the address of the first byte of the matched pattern. The expression inside the square bracket must follow Frida's pattern matching syntax.
+Searches for the first occurrence of the pattern in the module text segment and evaluates to the address of the first byte of the matched pattern. A `byte_pattern` is described as follows.
+
+`XX` where each `X` is either a hexadecimal digit or a `?`.
+`XX:YY` where each `X` is a hexadecimal digit and each `Y` is a hexadecimal digit.
 
 ## Dereference
 
