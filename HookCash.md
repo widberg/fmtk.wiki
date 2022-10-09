@@ -33,7 +33,7 @@ Searches for the first occurrence of the pattern in the module text segment and 
 
 `*expression`
 
-The expression to be dereferenced will be treated as a `void**`, this the result of the dereference operation will be an address.
+The expression to be dereferenced will be treated as a `void**`, the result of the dereference operation will be an address.
 
 ## Mathematical Operations
 
