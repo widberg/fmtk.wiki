@@ -1,6 +1,10 @@
 # Out-of-line HookCash
 
+HookCash can be written in a separate file with the `.hc` extension.
+
 # In-line HookCash
+
+HookCash can be written alongside source code in the same file where lines to be evaluated as HookCash begin with `//$`. Only whitespace is allowed before this token.
 
 # Directives
 
@@ -20,7 +24,7 @@ Operator precedence is the same as in C, assuming Pattern Match has the same pre
 
 `[]`
 
-Searches for the first occurrence of the pattern in the module text segment and evaluates to the address of the first bytes of the matched pattern.
+Searches for the first occurrence of the pattern in the module text segment and evaluates to the address of the first bytes of the matched pattern. The expression inside the square bracket must follow Frida's pattern matching syntax.
 
 ## Dereference
 
