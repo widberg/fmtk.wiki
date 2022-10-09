@@ -24,13 +24,13 @@ Operator precedence is the same as in C, assuming Pattern Match has the same pre
 
 `[ byte_pattern ... ]`
 
-Searches for the first occurrence of the pattern in the module text segment and evaluates to the address of the first bytes of the matched pattern. The expression inside the square bracket must follow Frida's pattern matching syntax.
+Searches for the first occurrence of the pattern in the module text segment and evaluates to the address of the first byte of the matched pattern. The expression inside the square bracket must follow Frida's pattern matching syntax.
 
 ## Dereference
 
 `*expression`
 
-The dereferenced expression will be treated as a `void**`.
+The expression to be dereferenced will be treated as a `void**`, this the result of the dereference operation will be an address.
 
 ## Mathematical Operations
 
