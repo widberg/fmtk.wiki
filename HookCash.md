@@ -26,7 +26,7 @@ Operator precedence is the same as in C, assuming Pattern Match has the same pre
 
 Searches for the first occurrence of the pattern in the module text segment and evaluates to the address of the first byte of the matched pattern. A `byte_pattern` is described as follows.
 
-`literal` where the literal is a valid unsigned byte value. The search byte must equal this value.  
+`XX` where `XX` is a hexadecimal byte value with no prefix. The search byte must equal this value.  
 `??` the search byte may be equal to any value.
 
 ## Dereference
