@@ -22,18 +22,20 @@ Operator precedence is the same as in C, assuming Pattern Match has the same pre
 
 ## Pattern Match
 
-`[]`
+`[ byte_pattern ... ]`
 
 Searches for the first occurrence of the pattern in the module text segment and evaluates to the address of the first bytes of the matched pattern. The expression inside the square bracket must follow Frida's pattern matching syntax.
 
 ## Dereference
 
-`*`
+`*expression`
 
 The dereferenced expression will be treated as a `void**`.
 
 ## Mathematical Operations
 
-`+-*`
+`expression + expression`  
+`expression - expression`  
+`expression * expression`
 
 Mathematical operations are applied as if the expressions are integers; there is no pointer arithmetic in HookCash.
