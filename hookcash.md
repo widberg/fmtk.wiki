@@ -1,18 +1,17 @@
-## Directives
+# Directives
 
-### Module
+## Module
 
-### Version 
+## Version
 
-### Symbol
+## Symbol
 
-### Address 
+## Address
 
-## Operations
+# Operations
 
-### Pattern Match
+## Pattern Match
 
-### Dereference
+## Dereference
 
-### Mathematical Operations
-
+## Mathematical Operations
