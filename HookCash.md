@@ -26,7 +26,7 @@ Searches for the first occurrence of the pattern in the module text segment and 
 
 `*`
 
-The dereferenced term will be treated as a `void**`.
+The dereferenced expression will be treated as a `void**`.
 
 ## Mathematical Operations
 
