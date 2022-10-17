@@ -138,6 +138,10 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 * Microsoft Flight Simulator - Asobo
   - [FSDeveloper Forum](https://fsdeveloper.com/forum/)
 
+## 2022
+
+* A Plague Tale: Requiem - Asobo
+
 ## Lost cancelled games that are confirmed to use TotemTech:
 * Totem - Kalisto
 * Fury of the Furries 3D - Kalisto
