@@ -54,6 +54,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
   - Only PC/Mac/Xbox/PS2/GCN/Wii use TotemTech
   - GameCube version has debug symbols
   - GameCube prototype available
+    - [ratprotoext](https://github.com/SamuraiOndo/ratprotoext) - Prototype DGC extractor
   - [QuickBMS](https://aluigi.altervista.org/quickbms.htm#others) - Asobo Ratatouille
   - [atk](https://github.com/widberg/atk)
   - [dpc](https://github.com/widberg/dpc)
