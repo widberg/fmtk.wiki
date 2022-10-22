@@ -1,8 +1,8 @@
 # Custom LZRS Compression
 
-FUEL uses a byte-aligned, sliding window Lempel–Ziv-Reed-Solomon (LZRS) variant with 32 bit control flags.
+FUEL uses a byte-aligned, sliding window Lempel–Ziv-Reed-Solomon (LZRS) variant with 32-bit control flags.
 
-The same compression method is used in most Asobo games. At this time I can confirm it is used in Ratatouille and WALL-E. The WALL-E (Mac) debug symbols use the `UnPack_Z::DecodeRS` and `Pack_Z::EncodeRS` method names for these functions.
+The same compression method is used in most Asobo games. At this time I can confirm it is used in Ratatouille and WALL-E. The WALL-E (Mac) debug symbols use the `UnPack_Z::DecodeRS` and `Pack_Z::EncodeRS` method names for these functions. Future games may use different methods, for example, A Plague Tale games use LZ4. A Python implementation of the decompression method is available in the [fmt_fuel](https://github.com/widberg/fmt_fuel/blob/master/inc_fuel.py#L18) repository. A Rust implementation of the decompression and compression methods is available in the [dpc](https://github.com/widberg/dpc/blob/master/src/lz.rs#L22) repository.
 
 ```cpp
 void lzrs_fuel_decompress(const std::uint8_t* compressed_buffer_ptr, std::uint32_t compressed_buffer_size, std::uint8_t* decompressed_buffer_ptr, std::uint32_t decompressed_buffer_size, bool is_in_place)
