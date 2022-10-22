@@ -132,6 +132,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 * A Plague Tale: Innocence - Asobo
   - [A Plague Tale: Innocence Tool](https://forum.xentax.com/viewtopic.php?t=20481) - source code lost :(
   - [atk](https://github.com/widberg/atk)
+  - [APT_DPC_Tool](https://github.com/amrshaheen61/APT_DPC_Tool) - A Plague Tale: Innocence/Requiem DPC tool
 
 ## 2020
 
@@ -141,6 +142,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 ## 2022
 
 * A Plague Tale: Requiem - Asobo
+  - [APT_DPC_Tool](https://github.com/amrshaheen61/APT_DPC_Tool) - A Plague Tale: Innocence/Requiem DPC tool
 
 ## Lost cancelled games that are confirmed to use TotemTech:
 * Totem - Kalisto
