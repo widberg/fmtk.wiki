@@ -6,23 +6,45 @@ Instrument Windows binaries hook, line, and sinker at runtime with this convenie
 
 Sinker DSL can be written out-of-line in a separate file with the `.skr` extension. It can also be written inline alongside source code in the same file where lines to be evaluated as Sinker DSL begin with `//$`. Only whitespace is allowed before this token on a line. Any file with an extension other than `.skr` is assumed to be a source code file.
 
+### Types
+
+#### Directive
+
+#### Identifier
+
+#### Integer Literal
+
+#### String Literal
+
+#### Boolean Literal
+
+#### Expression
+
 ### Directives
 
 #### Module
 
 A module corresponds to a target PE file, `.exe` or `.dll`, loaded into the injected process's memory space.
 
-#### Version
+`module <module_name:identifier> <lpModuleName:string>;`
 
-A version corresponds to a known distribution of a target PE file, identified by its hash. This makes it easier to provide known addresses for each binary version.
+#### Variant
+
+A variant corresponds to a known distribution of a target PE file, identified by its hash. This makes it easier to provide known addresses for each binary variant.
+
+`variant <module_name:identifier> <variant_name:identifier> <sha256_hash:string>;`
 
 #### Symbol
 
-A symbol is a version-agnostic representation of an address in a binary. After a symbol has been successfully calculated using its Address directives, it can be used.
+A symbol is a variant-agnostic representation of an address in a binary. After a symbol has been successfully calculated using its Address directives, it can be used.
+
+`symbol <module_name:identifier> <symbol_name:identifier> <required:boolean> <type:string>;`
 
 #### Address
 
-An address provides instructions on how to calculate the address for a symbol based on its version. These calculations are done using the set of [Sinker DSL Operations](#Operations).
+An address provides instructions on how to calculate the address for a symbol based on its variant. These calculations are done using the set of [Sinker DSL Operations](#Operations).
+
+`address <module_name:identifier> <symbol_name:identifier> <variant_name:identifier> <expression:expression>;`
 
 ### Operations
 
