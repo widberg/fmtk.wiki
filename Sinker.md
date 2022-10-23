@@ -24,9 +24,9 @@ An integer literal is a decimal or hexadecimal, prefixed with `0x`, integer.
 
 A string literal is any sequence of characters enclosed in quotes. There are no escape sequences.
 
-#### Boolean Literal
+#### Required-Boolean Literal
 
-A boolean literal is either `true` or `false`;
+A boolean literal is either `required` or `optional`;
 
 #### Expression
 
@@ -38,25 +38,25 @@ An expression is a sequence of integer literals and/or [Sinker DSL Operations](#
 
 A module corresponds to a target PE file, `.exe` or `.dll`, loaded into the injected process's memory space.
 
-`module <module_name:identifier> <lpModuleName:string>;`
+`module <module_name:identifier>, <lpModuleName:string>;`
 
 #### Variant
 
 A variant corresponds to a known distribution of a target PE file, identified by its hash. This makes it easier to provide known addresses for each binary variant.
 
-`variant <module_name:identifier> <variant_name:identifier> <sha256_hash:string>;`
+`variant <module_name:identifier>, <variant_name:identifier>, <sha256_hash:string>;`
 
 #### Symbol
 
 A symbol is a variant-agnostic representation of an address in a binary. After a symbol has been successfully calculated using its Address directives, it can be used.
 
-`symbol <module_name:identifier> <symbol_name:identifier> <required:boolean> <type:string>;`
+`symbol <module_name:identifier>, <symbol_name:identifier>, <required:boolean>, <type:string>;`
 
 #### Address
 
 An address provides instructions on how to calculate the address for a symbol based on its variant. These calculations are done using the set of [Sinker DSL Operations](#Operations).
 
-`address <module_name:identifier> <symbol_name:identifier> <variant_name:identifier> <expression:expression>;`
+`address <module_name:identifier>, <symbol_name:identifier>, <variant_name:identifier>, <expression:expression>;`
 
 ### Operations
 
