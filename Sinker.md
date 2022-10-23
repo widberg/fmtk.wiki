@@ -87,4 +87,8 @@ Mathematical operations are applied as if the expressions are integers; there is
 
 ## Sinker Compiler
 
+The Sinker Compiler can be used to condense multiple Sinker DSL files into one file. It can also be used to generate a `.def` header file that can be included in C/C++ source code with useful macros and boilerplate code for the Sinker Runtime Library.
+
+The compiler accepts a list of positional input source file paths that will be evaluated in the order the arguments are specified. The `-o <amalgamated_file_path>` option can be used to specify where the output file should go. If this option is missing, the output file will be called `a.skr` and located in the compiler's working directory. Finally, the `-d <def_file_path>` can be used to specify where the `.def` file should go. If this option is missing, then no `.def` file will be output.
+
 ## Sinker Runtime Library
