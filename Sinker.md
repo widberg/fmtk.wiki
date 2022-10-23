@@ -10,15 +10,27 @@ Sinker DSL can be written out-of-line in a separate file with the `.skr` extensi
 
 #### Directive
 
+Every Sinker DSL statement starts with a [Directive](#Directives).
+
 #### Identifier
+
+An identifier is a token matching the Regex `[a-zA-Z_$][a-zA-Z0-9_$]*` that does not already have a meaning in Sinker DSL.
 
 #### Integer Literal
 
+An integer literal is a decimal or hexadecimal, prefixed with `0x`, integer.
+
 #### String Literal
+
+A string literal is any sequence of characters enclosed in quotes. There are no escape sequences.
 
 #### Boolean Literal
 
+A boolean literal is either `true` or `false`;
+
 #### Expression
+
+An expression is a sequence of integer literals and/or [Sinker DSL Operations](#Operations).
 
 ### Directives
 
