@@ -48,7 +48,7 @@ A variant corresponds to a known distribution of a target PE file, identified by
 
 #### Symbol
 
-A symbol is a variant-agnostic representation of an address in a binary. After a symbol has been successfully calculated using its Address directives, it can be used.
+A symbol is a variant-agnostic representation of an address in a binary. After a symbol has been successfully calculated using its Address directives, it can be used. If a `required` symbol is unresolved then an error will be raised by the runtime and instrumentation will fail.
 
 `symbol <module_name:identifier>, <symbol_name:identifier>, <required:boolean>, <type:string>;`
 
