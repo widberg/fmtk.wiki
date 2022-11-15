@@ -26,7 +26,7 @@ A string literal is any sequence of characters enclosed in quotes. There are no 
 
 #### Required-Boolean Literal
 
-A boolean literal is either `required` or `optional`;
+A required-boolean literal is either `required` or `optional`. This type is used by the [Symbol directive](#Symbol) to indicate if a symbol is required.
 
 #### Expression
 
