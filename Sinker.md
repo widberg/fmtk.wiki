@@ -78,6 +78,20 @@ An address provides instructions on how to calculate the address for a symbol ba
 
 Operator precedence is the same as in C, assuming Pattern Match has the same precedence as a function call. Parentheses can be used to change the sequence of evaluation.
 
+#### Identifier
+
+`module_name`
+
+A module's name will be evaluated as its base address.
+
+`symbol_name`
+
+A symbol's name will be evaluated as its calculated address.
+
+`class_name`
+
+A class's name will be evaluated as its calculated vtable address.
+
 #### Pattern Match
 
 `{ byte_pattern ... }`
@@ -93,6 +107,12 @@ Searches for the first occurrence of the pattern in the module text segment and 
 
 The expression to be dereferenced will be treated as a `void**`, the result of the dereference operation will be an address, `void*`. System endianness will be used.
 
+#### General Dereference
+
+`expression[index]`
+
+Equivalent to `*(expression + index * sizeof(void*))` where `sizeof(void*)` is the size, in bytes, of a pointer; note that `sizeof(void*)` is purely demonstrative of the behavior of the operation and not valid Sinker DSL.
+
 #### Mathematical Operations
 
 `expression + expression`  
@@ -100,10 +120,6 @@ The expression to be dereferenced will be treated as a `void**`, the result of t
 `expression * expression`
 
 Mathematical operations are applied as if the expressions are integers; there is no pointer arithmetic in Sinker DSL.
-
-#### Virtual Table Lookup
-
-`class_name[vtable_index]`
 
 ## Sinker Compiler
 
