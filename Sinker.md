@@ -34,6 +34,10 @@ An expression is a sequence of integer literals and/or [Sinker DSL Operations](#
 
 ### Directives
 
+#### Set
+
+`set <module_name:identifier>, <attribute_name:identifier>, <value:boolean>;`
+
 #### Module
 
 A module corresponds to a target PE file, `.exe` or `.dll`, loaded into the injected process's memory space.
@@ -48,15 +52,27 @@ A variant corresponds to a known distribution of a target PE file, identified by
 
 #### Symbol
 
-A symbol is a variant-agnostic representation of an address in a binary. After a symbol has been successfully calculated using its Address directives, it can be used. If a `required` symbol is unresolved then an error will be raised by the runtime and instrumentation will fail.
+A symbol is a variant-agnostic representation of an address in a binary. After a symbol has been successfully calculated using its Address directives, it can be used.
 
-`symbol <module_name:identifier>::<symbol_name:identifier>, <type:string>;`
+If a `required` symbol is unresolved then an error will be raised by the runtime and instrumentation will fail. TODO: `virtual`
+
+`symbol <module_name:identifier>::<symbol_name:identifier>, <type:string>;`  
+`symbol <module_name:identifier>::<class_name:identifier>::<symbol_name:identifier>, <type:string>;`
 
 #### Address
 
 An address provides instructions on how to calculate the address for a symbol based on its variant. These calculations are done using the set of [Sinker DSL Operations](#Operations).
 
-`address <module_name:identifier>::<symbol_name:identifier>, <variant_name:identifier>, <expression:expression>;`
+`address <module_name:identifier>::<symbol_name:identifier>, <variant_name:identifier>, <expression:expression>;`  
+`address <module_name:identifier>::<class_name:identifier>::<symbol_name:identifier>, <variant_name:identifier>, <expression:expression>;`
+
+#### Class
+
+`class <module_name:identifier>::<class_name:identifier>;`
+
+#### Virtual Table
+
+`vtable <module_name:identifier>::<class_name:identifier>, <variant_name:identifier>, <expression:expression>;`
 
 ### Operations
 
@@ -84,6 +100,10 @@ The expression to be dereferenced will be treated as a `void**`, the result of t
 `expression * expression`
 
 Mathematical operations are applied as if the expressions are integers; there is no pointer arithmetic in Sinker DSL.
+
+#### Virtual Table Lookup
+
+`class_name[vtable_index]`
 
 ## Sinker Compiler
 
