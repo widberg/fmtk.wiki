@@ -26,7 +26,7 @@ A string literal is any sequence of characters enclosed in quotes. There are no 
 
 #### Boolean Literal
 
-A required-boolean literal is either `true` or `false`.
+A boolean literal is either `true` or `false`.
 
 #### Expression
 
