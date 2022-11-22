@@ -82,7 +82,7 @@ Operator precedence is the same as in C, assuming Pattern Match has the same pre
 
 `module_name`
 
-A module's name will be evaluated as its base address.
+A module's name will be evaluated as its calculated base address.
 
 `symbol_name`
 
@@ -109,9 +109,9 @@ The expression to be dereferenced will be treated as a `void**`, the result of t
 
 #### General Dereference
 
-`expression[index]`
+`expression1[expression2]`
 
-Equivalent to `*(expression + index * sizeof(void*))` where `sizeof(void*)` is the size, in bytes, of a pointer; note that `sizeof(void*)` is purely demonstrative of the behavior of the operation and not valid Sinker DSL.
+Equivalent to `*(expression1 + expression2 * sizeof(void*))` where `sizeof(void*)` is the size, in bytes, of a pointer; note that `sizeof(void*)` is purely demonstrative of the behavior of the operation and not valid Sinker DSL.
 
 #### Mathematical Operations
 
