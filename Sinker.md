@@ -24,9 +24,9 @@ An integer literal is a decimal or hexadecimal, prefixed with `0x`, integer.
 
 A string literal is any sequence of characters enclosed in quotes. There are no escape sequences.
 
-#### Required-Boolean Literal
+#### Boolean Literal
 
-A required-boolean literal is either `required` or `optional`. This type is used by the [Symbol directive](#Symbol) to indicate if a symbol is required.
+A required-boolean literal is either `true` or `false`.
 
 #### Expression
 
@@ -50,13 +50,13 @@ A variant corresponds to a known distribution of a target PE file, identified by
 
 A symbol is a variant-agnostic representation of an address in a binary. After a symbol has been successfully calculated using its Address directives, it can be used. If a `required` symbol is unresolved then an error will be raised by the runtime and instrumentation will fail.
 
-`symbol <module_name:identifier>, <symbol_name:identifier>, <required:boolean>, <type:string>;`
+`symbol <module_name:identifier>::<symbol_name:identifier>, <type:string>;`
 
 #### Address
 
 An address provides instructions on how to calculate the address for a symbol based on its variant. These calculations are done using the set of [Sinker DSL Operations](#Operations).
 
-`address <module_name:identifier>, <symbol_name:identifier>, <variant_name:identifier>, <expression:expression>;`
+`address <module_name:identifier>::<symbol_name:identifier>, <variant_name:identifier>, <expression:expression>;`
 
 ### Operations
 
@@ -64,7 +64,7 @@ Operator precedence is the same as in C, assuming Pattern Match has the same pre
 
 #### Pattern Match
 
-`[ byte_pattern ... ]`
+`{ byte_pattern ... }`
 
 Searches for the first occurrence of the pattern in the module text segment and evaluates to the address of the first byte of the matched pattern. A `byte_pattern` is described as follows.
 
