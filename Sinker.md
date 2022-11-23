@@ -52,7 +52,7 @@ A variant corresponds to a known distribution of a target PE file, identified by
 
 #### Symbol
 
-A symbol is a variant-agnostic representation of an address in a binary.
+A symbol is a variant-agnostic representation of an address in a binary. A symbol can be pretty much anything: function, vtable, global data, etc. As you will soon see, Sinker is very versatile.
 
 `symbol <module_name:identifier>::<symbol_name:identifier>, <symbol_type:string>;`
 
