@@ -78,15 +78,7 @@ Any operation with an unresolved operand will evaluate as unresolved; or, in oth
 
 `(expression)`
 
-Parentheses can be used to change the sequence of evaluation
-
-#### Mathematical Operations
-
-`expression + expression`  
-`expression - expression`  
-`expression * expression`
-
-Mathematical operations are applied as if the expressions are integers; there is no pointer arithmetic in Sinker DSL.
+Parentheses can be used to change the sequence of evaluation.
 
 #### Integer Literal
 
@@ -103,6 +95,14 @@ A module's name will be evaluated as its relocated base address or unresolved.
 `module_name::symbol_name`
 
 A symbol's name will be evaluated as its calculated address or unresolved.
+
+#### Mathematical Operations
+
+`expression + expression`  
+`expression - expression`  
+`expression * expression`
+
+Mathematical operations are applied as if the expressions are integers; there is no pointer arithmetic in Sinker DSL.
 
 #### Pattern Match
 
