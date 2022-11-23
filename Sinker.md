@@ -72,7 +72,7 @@ A module or symbol can have arbitrary user-defined attributes associated with th
 
 ### Operations
 
-Operator precedence is the same as in C, assuming Pattern Match and Relocate have the same precedence as a function call. Any operation with an unresolved operand will evaluate as unresolved; or, in other words, if any part of an expression is unresolved then the whole expression is unresolved.
+Operator precedence is the same as in C, assuming Pattern Match, Relocate, and Null Check have the same precedence as a function call. Any operation with an unresolved operand will evaluate as unresolved; or, in other words, if any part of an expression is unresolved then the whole expression is unresolved.
 
 #### Parentheses
 
@@ -129,6 +129,12 @@ Equivalent to `*(expression1 + expression2 * sizeof(void*))` where `sizeof(void*
 `@expression`
 
 This will subtract the symbol's module's preferred base address from the expression and then add the symbol's module's relocated base address to the expression.
+
+#### Null Check
+
+`?expression`
+
+If the value of the expression is `NULL` then this evaluates to unresolved. This is a good way to stop evaluating an expression before dereferencing a null pointer when that is a possibility.
 
 ## Sinker Compiler
 
