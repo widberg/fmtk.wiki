@@ -1,6 +1,6 @@
 # Sinker
 
-Instrument Windows binaries hook, line, and sinker at runtime with this convenient all-in-one hook specification and instantiation suite. Sinker DSL is a simple domain-specific language for specifying addresses in a loaded module programmatically. The Sinker Compiler makes it easy to amalgamate many Sinker DSL files and produce `.def` headers for easy use of the Sinker Runtime Library from C++. The Sinker Runtime Library uses [PolyHook_2_0](https://github.com/stevemk14ebr/PolyHook_2_0) to install the specified hooks into a module at runtime.
+Instrument Windows binaries hook, line, and sinker at runtime with this convenient all-in-one hook specification and instantiation suite. [Sinker DSL](#sinker-dsl) is a simple domain-specific language for specifying addresses in a loaded module programmatically. The [Sinker Compiler](##sinker-compiler) makes it easy to amalgamate many Sinker DSL files and produce `.def` headers for easy use of the Sinker Runtime Library from C++. The [Sinker Runtime Library](#sinker-runtime-library) uses [PolyHook_2_0](https://github.com/stevemk14ebr/PolyHook_2_0) to install the specified hooks into a module at runtime.
 
 ## Sinker DSL
 
