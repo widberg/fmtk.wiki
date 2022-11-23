@@ -54,7 +54,7 @@ A variant corresponds to a known distribution of a target PE file, identified by
 
 A symbol is a variant-agnostic representation of an address in a binary.
 
-`symbol <module_name:identifier>::<symbol_name:identifier>, <type:string>;`
+`symbol <module_name:identifier>::<symbol_name:identifier>, <symbol_type:string>;`
 
 #### Address
 
@@ -142,5 +142,38 @@ If the value of the expression is `NULL` then this evaluates to unresolved. This
 The Sinker Compiler can be used to condense multiple Sinker DSL files into one file. It can also be used to generate a `.def` header file that can be included in C++ source code with useful macros and boilerplate code for the Sinker Runtime Library.
 
 The compiler accepts a list of positional input source file paths that will be evaluated in the order the arguments are specified. The `-o <amalgamated_file_path>` option can be used to specify where the output file should go. If this option is missing, the output file will be called `a.skr` and located in the compiler's working directory. Finally, the `-d <def_file_path>` can be used to specify where the `.def` file should go. If this option is missing, then no `.def` file will be output.
+
+### `.def`
+
+The `.def` file will contain the following:
+
+```cpp
+#ifndef SINKER_MODULE
+#define SINKER_MODULE(module_name)
+#endif
+#ifndef SINKER_SYMBOL
+#define SINKER_SYMBOL(module_name, symbol_name, symbol_type)
+#endif
+
+// Example data
+SINKER_MODULE(crackme)
+SINKER_SYMBOL(crackme, check_flag, bool(*)(char const * flag))
+
+#undef SINKER_MODULE
+#undef SINKER_SYMBOL
+```
+
+and it can be used like the following simple example:
+
+```cpp
+#include <stdio.h>
+void print_modules() {
+#define SINKER_MODULE(module_name) \
+    puts(#module_name);
+#include "a.def"
+}
+```
+
+The macros can be defined and the `.def` can be included as many times as necessary.
 
 ## Sinker Runtime Library
