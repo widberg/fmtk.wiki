@@ -74,6 +74,14 @@ A module or symbol can have arbitrary user-defined attributes associated with th
 
 Operator precedence is the same as in C, assuming Pattern Match and Relocate have the same precedence as a function call. Parentheses can be used to change the sequence of evaluation. Any operation with an unresolved operand will evaluate as unresolved; or, in other words, if any part of an expression is unresolved then the whole expression is unresolved.
 
+#### Mathematical Operations
+
+`expression + expression`  
+`expression - expression`  
+`expression * expression`
+
+Mathematical operations are applied as if the expressions are integers; there is no pointer arithmetic in Sinker DSL.
+
 #### Identifier
 
 `module_name`
@@ -109,14 +117,6 @@ Equivalent to `*(expression1 + expression2 * sizeof(void*))` where `sizeof(void*
 `@expression`
 
 This will subtract the symbol's module's preferred base address from the expression and then add the symbol's module's relocated base address to the expression.
-
-#### Mathematical Operations
-
-`expression + expression`  
-`expression - expression`  
-`expression * expression`
-
-Mathematical operations are applied as if the expressions are integers; there is no pointer arithmetic in Sinker DSL.
 
 ## Sinker Compiler
 
