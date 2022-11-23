@@ -67,7 +67,7 @@ An address provides instructions on how to calculate the address for a symbol ba
 
 ### Operations
 
-Operator precedence is the same as in C, assuming Pattern Match has the same precedence as a function call. Parentheses can be used to change the sequence of evaluation.
+Operator precedence is the same as in C, assuming Pattern Match and Relocate have the same precedence as a function call. Parentheses can be used to change the sequence of evaluation.
 
 #### Identifier
 
