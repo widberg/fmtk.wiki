@@ -72,7 +72,7 @@ An address provides instructions on how to calculate the address for a symbol ba
 
 ### Operations
 
-Operator precedence is the same as in C, assuming Pattern Match and Relocate have the same precedence as a function call. Parentheses can be used to change the sequence of evaluation. Any operation with an unresolved operand will evaluate as unresolved.
+Operator precedence is the same as in C, assuming Pattern Match and Relocate have the same precedence as a function call. Parentheses can be used to change the sequence of evaluation. Any operation with an unresolved operand will evaluate as unresolved; or, in other words, if any part of an expression is unresolved then the whole expression is unresolved.
 
 #### Identifier
 
