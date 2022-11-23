@@ -1,6 +1,6 @@
 # Sinker
 
-Instrument Windows binaries hook, line, and sinker at runtime with this convenient all-in-one hook specification and instantiation suite. Sinker DSL is a simple domain-specific language for specifying addresses in a loaded module programmatically. The Sinker Compiler makes it easy to amalgamate many Sinker DSL files and produce `.def` headers for easy use of the Sinker Runtime Library from C/C++. The Sinker Runtime Library uses [PolyHook_2_0](https://github.com/stevemk14ebr/PolyHook_2_0) to install the specified hooks into a module at runtime.
+Instrument Windows binaries hook, line, and sinker at runtime with this convenient all-in-one hook specification and instantiation suite. Sinker DSL is a simple domain-specific language for specifying addresses in a loaded module programmatically. The Sinker Compiler makes it easy to amalgamate many Sinker DSL files and produce `.def` headers for easy use of the Sinker Runtime Library from C++. The Sinker Runtime Library uses [PolyHook_2_0](https://github.com/stevemk14ebr/PolyHook_2_0) to install the specified hooks into a module at runtime.
 
 ## Sinker DSL
 
@@ -36,13 +36,14 @@ An expression is a sequence of integer literals and/or [Sinker DSL Operations](#
 
 #### Set
 
-`set <module_name:identifier>, <attribute_name:identifier>, <value:boolean>;`
+`set <module_name:identifier>, <attribute_name:identifier>, <value:boolean|integer|string>;`  
+`set <module_name:identifier>::<symbol_name:identifier>, <attribute_name:identifier>, <value:boolean|integer|string>;`
 
 #### Module
 
 A module corresponds to a target PE file, `.exe` or `.dll`, loaded into the injected process's memory space.
 
-`module <module_name:identifier>, <lpModuleName:string>;`
+`module <module_name:identifier>, <lpModuleName:string>, <base_address:integer>;`
 
 #### Variant
 
@@ -54,25 +55,13 @@ A variant corresponds to a known distribution of a target PE file, identified by
 
 A symbol is a variant-agnostic representation of an address in a binary. After a symbol has been successfully calculated using its Address directives, it can be used.
 
-If a `required` symbol is unresolved then an error will be raised by the runtime and instrumentation will fail. TODO: `virtual`
-
-`symbol <module_name:identifier>::<symbol_name:identifier>, <type:string>;`  
-`symbol <module_name:identifier>::<class_name:identifier>::<symbol_name:identifier>, <type:string>;`
+`symbol <module_name:identifier>::<symbol_name:identifier>, <type:string>;`
 
 #### Address
 
 An address provides instructions on how to calculate the address for a symbol based on its variant. These calculations are done using the set of [Sinker DSL Operations](#Operations).
 
-`address <module_name:identifier>::<symbol_name:identifier>, <variant_name:identifier>, <expression:expression>;`  
-`address <module_name:identifier>::<class_name:identifier>::<symbol_name:identifier>, <variant_name:identifier>, <expression:expression>;`
-
-#### Class
-
-`class <module_name:identifier>::<class_name:identifier>;`
-
-#### Virtual Table
-
-`vtable <module_name:identifier>::<class_name:identifier>, <variant_name:identifier>, <expression:expression>;`
+`address <module_name:identifier>::<symbol_name:identifier>, <variant_name:identifier>, <expression:expression>;`
 
 ### Operations
 
@@ -87,10 +76,6 @@ A module's name will be evaluated as its calculated base address.
 `symbol_name`
 
 A symbol's name will be evaluated as its calculated address.
-
-`class_name`
-
-A class's name will be evaluated as its calculated vtable address.
 
 #### Pattern Match
 
@@ -123,7 +108,7 @@ Mathematical operations are applied as if the expressions are integers; there is
 
 ## Sinker Compiler
 
-The Sinker Compiler can be used to condense multiple Sinker DSL files into one file. It can also be used to generate a `.def` header file that can be included in C/C++ source code with useful macros and boilerplate code for the Sinker Runtime Library.
+The Sinker Compiler can be used to condense multiple Sinker DSL files into one file. It can also be used to generate a `.def` header file that can be included in C++ source code with useful macros and boilerplate code for the Sinker Runtime Library.
 
 The compiler accepts a list of positional input source file paths that will be evaluated in the order the arguments are specified. The `-o <amalgamated_file_path>` option can be used to specify where the output file should go. If this option is missing, the output file will be called `a.skr` and located in the compiler's working directory. Finally, the `-d <def_file_path>` can be used to specify where the `.def` file should go. If this option is missing, then no `.def` file will be output.
 
