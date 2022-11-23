@@ -144,7 +144,7 @@ Adapted from [C Operator Precedence](https://en.cppreference.com/w/c/language/op
 
 | Precedence | Operator | Description | Associativity |
 |------------|----------|-------------|---------------|
-| 1 | {}<br />[] | Pattern Match<br />Array subscripting | Left-to-right |
+| 1 | {}<br />[] | Pattern Match<br />Array Subscripting | Left-to-right |
 | 2 | *<br />@<br />? | Indirection (dereference)<br />Relocate<br />Null Check | Right-to-left |
 | 3 | * | Multiplication | Left-to-right |
 | 4 | +<br />- | Addition<br />Subtraction | Left-to-right |
