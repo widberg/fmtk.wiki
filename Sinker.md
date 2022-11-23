@@ -55,7 +55,7 @@ A variant corresponds to a known distribution of a target PE file, identified by
 
 #### Symbol
 
-A symbol is a variant-agnostic representation of an address in a binary. After a symbol has been successfully calculated using its Address directives, it can be used.
+A symbol is a variant-agnostic representation of an address in a binary.
 
 `symbol <module_name:identifier>::<symbol_name:identifier>, <type:string>;`
 
