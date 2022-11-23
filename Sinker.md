@@ -36,6 +36,8 @@ An expression is a sequence of integer literals and/or [Sinker DSL Operations](#
 
 #### Set
 
+A module or symbol can have arbitrary user-defined attributes associated with them. This can be used to mark a symbol as "required" and check at runtime if all "required" symbols have been resolved.
+
 `set <module_name:identifier>, <attribute_name:identifier>, <value:boolean|integer|string>;`  
 `set <module_name:identifier>::<symbol_name:identifier>, <attribute_name:identifier>, <value:boolean|integer|string>;`
 
