@@ -111,7 +111,8 @@ A symbol's name will be evaluated as its calculated address or unresolved.
 Searches for the first occurrence of the pattern in the module text segment and evaluates to the address of the first byte of the matched pattern. If no match is found, the pattern match evaluates to unresolved. A `byte_pattern` is described as follows:  
 `XX` where `XX` is a hexadecimal byte value with no prefix. The search byte must equal this value.  
 `??` the search byte may be equal to any value.  
-Arbitrarily masked matching may be added in the future.
+Arbitrarily masked matching may be added in the future.  
+Inspired by [Frida's JavaScript API's Memory.scan](https://frida.re/docs/javascript-api/#memory).
 
 #### Dereference
 
