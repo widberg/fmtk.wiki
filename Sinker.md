@@ -100,6 +100,12 @@ The expression to be dereferenced will be treated as a `void**`, the result of t
 
 Equivalent to `*(expression1 + expression2 * sizeof(void*))` where `sizeof(void*)` is the size, in bytes, of a pointer; note that `sizeof(void*)` is purely demonstrative of the behavior of the operation and not valid Sinker DSL.
 
+#### Relocate
+
+`@expression`
+
+This will subtract the symbol's module's preferred base address from the expression and then add the symbol's module's relocated base address to the expression.
+
 #### Mathematical Operations
 
 `expression + expression`  
