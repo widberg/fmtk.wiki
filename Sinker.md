@@ -72,7 +72,7 @@ A module or symbol can have arbitrary user-defined attributes associated with th
 
 ### Operations
 
-Operator precedence is the same as in C, assuming Pattern Match, Relocate, and Null Check have the same precedence as a function call. Any operation with an unresolved operand will evaluate as unresolved; or, in other words, if any part of an expression is unresolved then the whole expression is unresolved.
+Operator precedence is the same as in C, assuming Pattern Match has the same precedence as a function call and Relocate and Null Check have the same precedence as indirection. Any operation with an unresolved operand will evaluate as unresolved; or, in other words, if any part of an expression is unresolved then the whole expression is unresolved.
 
 #### Parentheses
 
@@ -114,7 +114,7 @@ Searches for the first occurrence of the pattern in the module text segment and 
 Arbitrarily masked matching may be added in the future.  
 Inspired by [Frida's JavaScript API's Memory.scan](https://frida.re/docs/javascript-api/#memory).
 
-#### Dereference
+#### Indirection (dereference)
 
 `*expression`
 
@@ -136,7 +136,7 @@ This will subtract the symbol's module's preferred base address from the express
 
 `?expression`
 
-If the value of the expression is `NULL` then this evaluates to unresolved. This is a good way to stop evaluating an expression before dereferencing a null pointer when that is a possibility.
+If the value of the expression is `NULL` then this evaluates to unresolved. This is a good way to stop evaluating an expression before dereferencing a null pointer when that is a possibility. From this definition of the Null Check operator, an easy way to raise an unresolved value arises, `?0`.
 
 ## Sinker Compiler
 
