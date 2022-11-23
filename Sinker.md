@@ -168,8 +168,12 @@ The `.def` file will contain the following:
 #endif
 
 // Example data
+#ifndef SINKER_crackme_SYMBOL
+#define SINKER_crackme_SYMBOL(symbol_name, symbol_type)
+#endif
 SINKER_MODULE(crackme)
 SINKER_SYMBOL(crackme, check_flag, bool(*)(char const * flag))
+SINKER_crackme_SYMBOL(check_flag, bool(*)(char const * flag))
 
 #undef SINKER_MODULE
 #undef SINKER_SYMBOL
