@@ -174,6 +174,8 @@ void print_modules() {
 }
 ```
 
-The macros can be defined and the `.def` can be included as many times as necessary.
+The macros can be redefined and the `.def` can be included as many times as necessary.
 
 ## Sinker Runtime Library
+
+TODO
