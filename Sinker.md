@@ -65,7 +65,7 @@ A symbol is a variant-agnostic representation of an address in a binary.
 
 #### Address
 
-An address provides instructions on how to calculate the address for a symbol based on its variant. These calculations are done using the set of [Sinker DSL Operations](#Operations). Address directives for each symbol are evaluated in the order they are declared. For each address directive where the `variant_name` matches the current module's variant or is excluded, the expression is evaluated. The first expression that is resolved will be the calculated address of the symbol. If all expressions are unresolved, then the symbol is unresolved.
+An address provides instructions on how to calculate the address for a symbol based on its variant. These calculations are done using the set of [Sinker DSL Operations](#Operations). Address directives for each symbol are evaluated in the order they are declared. For each address directive where the `variant_name` matches the current module's variant or is excluded, the expression is evaluated. The first expression that is resolved will be the calculated address of the symbol. If all expressions are unresolved, the symbol is unresolved.
 
 `address <module_name:identifier>::<symbol_name:identifier>, <variant_name:identifier>, <expression:expression>;`
 `address <module_name:identifier>::<symbol_name:identifier>, <expression:expression>;`
@@ -88,8 +88,7 @@ A symbol's name will be evaluated as its calculated address.
 
 `{ byte_pattern ... }`
 
-Searches for the first occurrence of the pattern in the module text segment and evaluates to the address of the first byte of the matched pattern. A `byte_pattern` is described as follows.
-
+Searches for the first occurrence of the pattern in the module text segment and evaluates to the address of the first byte of the matched pattern. If no match is found, the pattern match evaluates to unresolved. A `byte_pattern` is described as follows:  
 `XX` where `XX` is a hexadecimal byte value with no prefix. The search byte must equal this value.  
 `??` the search byte may be equal to any value.
 
