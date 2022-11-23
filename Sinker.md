@@ -197,7 +197,7 @@ The macros can be redefined and the `.def` can be included as many times as nece
 
 ## Sinker Runtime Library
 
-Rough sketch of the runtime library API.
+Rough sketch of the runtime library API. WIP.
 
 ```cpp
 class Attributable {
