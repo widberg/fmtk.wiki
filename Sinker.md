@@ -203,7 +203,7 @@ Rough sketch of the runtime library API.
 class Attributable {
 public:
     template<typename T>
-    std::optional<T> get_attribute(name);
+    std::optional<T> get_attribute_value(std::string const& attribute_name) const;
 };
 
 class Symbol : Attributable {
@@ -216,14 +216,14 @@ class Module : Attributable {
 public:
     std::string const& get_name() const;
     std::vector<Symbol> get_symbols() const;
-    std::optional<Symbol> get_symbol(name) const;
+    std::optional<Symbol> get_symbol(std::string const& symbol_name) const;
 };
 
-class SinkerContext {
+class Context {
 public:
-    void interpret(stream);
-    void dump(stream);
-    std::vector<Module> get_modules();
-    std::optional<Module> get_module(name);
+    void interpret(std::istream& in);
+    void dump(std::ostream& out) const;
+    std::vector<Module> get_modules() const;
+    std::optional<Module> get_module(std::string const& module_name) const;
 };
 ```
