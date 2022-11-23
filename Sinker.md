@@ -72,7 +72,7 @@ A module or symbol can have arbitrary user-defined attributes associated with th
 
 ### Operations
 
-Operator precedence is the same as in C, assuming Pattern Match has the same precedence as a function call and Relocate and Null Check have the same precedence as indirection. Any operation with an unresolved operand will evaluate as unresolved; or, in other words, if any part of an expression is unresolved then the whole expression is unresolved.
+Any operation with an unresolved operand will evaluate as unresolved; or, in other words, if any part of an expression is unresolved then the whole expression is unresolved.
 
 #### Parentheses
 
@@ -120,7 +120,7 @@ Inspired by [Frida's JavaScript API's Memory.scan](https://frida.re/docs/javascr
 
 The expression to be dereferenced will be treated as a `void**`, the result of the dereference operation will be an address, `void*`. System endianness will be used.
 
-#### General Dereference
+#### Array Subscripting
 
 `expression1[expression2]`
 
@@ -137,6 +137,17 @@ This will subtract the symbol's module's preferred base address from the express
 `?expression`
 
 If the value of the expression is `NULL` then this evaluates to unresolved. This is a good way to stop evaluating an expression before dereferencing a null pointer when that is a possibility. From this definition of the Null Check operator, an easy way to raise an unresolved value arises, `?0`.
+
+#### Operator Precedence
+
+Adapted from [C Operator Precedence](https://en.cppreference.com/w/c/language/operator_precedence).
+
+| Precedence | Operator | Description | Associativity |
+|------------|----------|-------------|---------------|
+| 1 | {}<br />[] | Pattern Match<br />Array subscripting | Left-to-right |
+| 2 | *<br />@<br />? | Indirection (dereference)<br />Relocate<br />Null Check | Right-to-left |
+| 3 | * | Multiplication | Left-to-right |
+| 4 | +<br />- | Addition<br />Subtraction | Left-to-right |
 
 ## Sinker Compiler
 
