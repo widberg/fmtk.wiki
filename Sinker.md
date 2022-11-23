@@ -75,7 +75,7 @@ Operator precedence is the same as in C, assuming Pattern Match and Relocate hav
 
 A module's name will be evaluated as its relocated base address.
 
-`symbol_name`
+`module_name::symbol_name`
 
 A symbol's name will be evaluated as its calculated address.
 
