@@ -174,6 +174,7 @@ The `.def` file will contain the following:
 SINKER_MODULE(crackme)
 SINKER_SYMBOL(crackme, check_flag, bool(*)(char const * flag))
 SINKER_crackme_SYMBOL(check_flag, bool(*)(char const * flag))
+#undef SINKER_crackme_SYMBOL
 
 #undef SINKER_MODULE
 #undef SINKER_SYMBOL
