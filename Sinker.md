@@ -30,7 +30,7 @@ A boolean literal is either `true` or `false`.
 
 #### Expression
 
-An expression is a sequence of integer literals and/or [Sinker DSL Operations](#Operations).
+An expression is a sequence of [Sinker DSL Operations](#Operations).
 
 ### Comments
 
@@ -72,7 +72,13 @@ A module or symbol can have arbitrary user-defined attributes associated with th
 
 ### Operations
 
-Operator precedence is the same as in C, assuming Pattern Match and Relocate have the same precedence as a function call. Parentheses can be used to change the sequence of evaluation. Any operation with an unresolved operand will evaluate as unresolved; or, in other words, if any part of an expression is unresolved then the whole expression is unresolved.
+Operator precedence is the same as in C, assuming Pattern Match and Relocate have the same precedence as a function call. Any operation with an unresolved operand will evaluate as unresolved; or, in other words, if any part of an expression is unresolved then the whole expression is unresolved.
+
+#### Parentheses
+
+`(expression)`
+
+Parentheses can be used to change the sequence of evaluation
 
 #### Mathematical Operations
 
@@ -81,6 +87,12 @@ Operator precedence is the same as in C, assuming Pattern Match and Relocate hav
 `expression * expression`
 
 Mathematical operations are applied as if the expressions are integers; there is no pointer arithmetic in Sinker DSL.
+
+#### Integer Literal
+
+`integer`
+
+An integer literal will be evaluated as its numeric value.
 
 #### Identifier
 
