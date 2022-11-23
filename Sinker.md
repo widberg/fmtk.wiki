@@ -43,9 +43,9 @@ A module or symbol can have arbitrary user-defined attributes associated with th
 
 #### Module
 
-A module corresponds to a target PE file, `.exe` or `.dll`, loaded into the injected process's memory space.
+A module corresponds to a target PE file, `.exe` or `.dll`, loaded into the injected process's memory space. The `lpModuleName` is the argument passed to `GetModuleHandle`; use the empty string for this argument to pass `NULL` to `GetModuleHandle`.
 
-`module <module_name:identifier>, <lpModuleName:string>, <base_address:integer>;`
+`module <module_name:identifier>, <lpModuleName:string>, <prefered_base_address:integer>;`
 
 #### Variant
 
@@ -73,7 +73,7 @@ Operator precedence is the same as in C, assuming Pattern Match has the same pre
 
 `module_name`
 
-A module's name will be evaluated as its calculated base address.
+A module's name will be evaluated as its relocated base address.
 
 `symbol_name`
 
