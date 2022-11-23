@@ -38,13 +38,6 @@ Any characters between the sequence `//` and the end of a line will be ignored i
 
 ### Directives
 
-#### Set
-
-A module or symbol can have arbitrary user-defined attributes associated with them. This can be used to mark a symbol as "required" and check at runtime if all "required" symbols have been resolved.
-
-`set <module_name:identifier>, <attribute_name:identifier>, <value:boolean|integer|string>;`  
-`set <module_name:identifier>::<symbol_name:identifier>, <attribute_name:identifier>, <value:boolean|integer|string>;`
-
 #### Module
 
 A module corresponds to a target PE file, `.exe` or `.dll`, loaded into the injected process's memory space. The `lpModuleName` is the argument passed to `GetModuleHandle`; use the empty string for this argument to pass `NULL` to `GetModuleHandle`.
@@ -69,6 +62,13 @@ An address provides instructions on how to calculate the address for a symbol ba
 
 `address <module_name:identifier>::<symbol_name:identifier>, <variant_name:identifier>, <expression:expression>;`
 `address <module_name:identifier>::<symbol_name:identifier>, <expression:expression>;`
+
+#### Set
+
+A module or symbol can have arbitrary user-defined attributes associated with them. This can be used to mark a symbol as "required" and check at runtime if all "required" symbols have been resolved.
+
+`set <module_name:identifier>, <attribute_name:identifier>, <value:boolean|integer|string>;`  
+`set <module_name:identifier>::<symbol_name:identifier>, <attribute_name:identifier>, <value:boolean|integer|string>;`
 
 ### Operations
 
