@@ -32,6 +32,10 @@ A boolean literal is either `true` or `false`.
 
 An expression is a sequence of integer literals and/or [Sinker DSL Operations](#Operations).
 
+### Comments
+
+Any characters between the sequence `//` and the end of a line will be ignored in Sinker DSL.
+
 ### Directives
 
 #### Set
