@@ -203,13 +203,14 @@ Rough sketch of the runtime library API.
 class Attributable {
 public:
     template<typename T>
-    std::optional<T> get_attribute_value(std::string const& attribute_name) const;
+    std::optional<T> get_attribute(std::string const& attribute_name) const;
 };
 
 class Symbol : Attributable {
 public:
     std::string const& get_name() const;
-    std::optional<void *> resolve_address();
+    std::optional<void *> calculate_address();
+    std::optional<void *> get_cached_address() const;
 };
 
 class Module : Attributable {
@@ -221,6 +222,7 @@ public:
 
 class Context {
 public:
+    Context();
     void interpret(std::istream& in);
     void dump(std::ostream& out) const;
     std::vector<Module> get_modules() const;
