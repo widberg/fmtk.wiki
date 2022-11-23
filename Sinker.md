@@ -197,4 +197,33 @@ The macros can be redefined and the `.def` can be included as many times as nece
 
 ## Sinker Runtime Library
 
-TODO
+Rough sketch of the runtime library API.
+
+```cpp
+class Attributable {
+public:
+    template<typename T>
+    std::optional<T> get_attribute(name);
+};
+
+class Symbol : Attributable {
+public:
+    std::string const& get_name() const;
+    std::optional<void *> resolve_address();
+};
+
+class Module : Attributable {
+public:
+    std::string const& get_name() const;
+    std::vector<Symbol> get_symbols() const;
+    std::optional<Symbol> get_symbol(name) const;
+};
+
+class SinkerContext {
+public:
+    void interpret(stream);
+    void dump(stream);
+    std::vector<Module> get_modules();
+    std::optional<Module> get_module(name);
+};
+```
