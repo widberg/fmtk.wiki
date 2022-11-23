@@ -65,13 +65,14 @@ A symbol is a variant-agnostic representation of an address in a binary.
 
 #### Address
 
-An address provides instructions on how to calculate the address for a symbol based on its variant. These calculations are done using the set of [Sinker DSL Operations](#Operations).
+An address provides instructions on how to calculate the address for a symbol based on its variant. These calculations are done using the set of [Sinker DSL Operations](#Operations). Address directives for each symbol are evaluated in the order they are declared. For each address directive where the `variant_name` matches the current module's variant or is excluded, the expression is evaluated. The first expression that is resolved will be the calculated address of the symbol. If all expressions are unresolved, then the symbol is unresolved.
 
 `address <module_name:identifier>::<symbol_name:identifier>, <variant_name:identifier>, <expression:expression>;`
+`address <module_name:identifier>::<symbol_name:identifier>, <expression:expression>;`
 
 ### Operations
 
-Operator precedence is the same as in C, assuming Pattern Match and Relocate have the same precedence as a function call. Parentheses can be used to change the sequence of evaluation.
+Operator precedence is the same as in C, assuming Pattern Match and Relocate have the same precedence as a function call. Parentheses can be used to change the sequence of evaluation. Any operation with an unresolved operand will evaluate as unresolved.
 
 #### Identifier
 
