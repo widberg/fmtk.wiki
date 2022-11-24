@@ -201,7 +201,7 @@ The macros can be redefined and the `.def` can be included as many times as nece
 
 ## Sinker Runtime Library
 
-Rough sketch of the runtime library API. I’m debating whether the runtime library should have hooking functionality itself or provide the freedom to use the calculated addresses with any hooking library the end user chooses. Providing the functionality would seem to violate the lowest common denominator philosophy expressed in the introduction. While not providing it seems to violate the all-in-one promise.
+Rough sketch of the runtime library API. I’m debating whether the runtime library should have hooking functionality itself or provide the freedom to use the calculated addresses with any hooking library the end user chooses. Providing the functionality would seem to violate the lowest common denominator philosophy expressed in the introduction. While not providing it seems to violate the all-in-one promise. I'm leaning towards a small but capable hook instantiation component. If someone needs a really complicated one they can use it, but Sinker should provide enough for most use cases.
 
 ```cpp
 class Attributable {
