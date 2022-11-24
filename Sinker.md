@@ -216,14 +216,14 @@ class Symbol : Attributable {
 public:
     std::string const& get_name() const;
     std::optional<void *> calculate_address();
-    std::optional<void *> get_cached_address() const;
+    std::optional<void *> get_calculated_address() const;
     Module const& get_module() const;
 };
 
 class Module : Attributable {
 public:
     std::string const& get_name() const;
-    std::vector<Symbol const&> const& get_symbols() const;
+    std::vector<Symbol const> const& get_symbols() const;
     std::optional<Symbol const&> get_symbol(std::string const& symbol_name) const;
 };
 
@@ -232,7 +232,7 @@ public:
     Context();
     void interpret(std::istream& in);
     void dump(std::ostream& out) const;
-    std::vector<Module const&> const& get_modules() const;
+    std::vector<Module const> const& get_modules() const;
     std::optional<Module const&> get_module(std::string const& module_name) const;
 };
 ```
