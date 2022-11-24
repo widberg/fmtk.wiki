@@ -1,6 +1,6 @@
 # Sinker
 
-Instrument Windows binaries hook, line, and sinker at runtime with this convenient all-in-one hook specification and instantiation suite. [Sinker DSL](#sinker-dsl) is a simple domain-specific language for specifying addresses in a loaded module programmatically. The [Sinker Compiler](#sinker-compiler) makes it easy to amalgamate many Sinker DSL files and produce `.def` headers for easy use of the Sinker Runtime Library from C++. The [Sinker Runtime Library](#sinker-runtime-library) works with [PolyHook_2_0](https://github.com/stevemk14ebr/PolyHook_2_0), or another hooking library depending on your needs, to install the specified hooks into a module at runtime.
+Instrument Windows binaries hook, line, and sinker at runtime with this convenient hook specification suite. [Sinker DSL](#sinker-dsl) is a simple domain-specific language for specifying addresses in a loaded module programmatically. The [Sinker Compiler](#sinker-compiler) makes it easy to amalgamate many Sinker DSL files and produce `.def` headers for easy use of the Sinker Runtime Library from C++. The [Sinker Runtime Library](#sinker-runtime-library) works with a hooking library of your choice to install the specified hooks into a module at runtime.
 
 This project spawned from my desire for a more expressive way of declaring addresses across variants of modules. My goal for this suite is to target the lowest common denominator of functionality required to instrument different binaries. That is to say, if you need some very specific functionality for a binary you are working with, implement it on top of Sinker, rather than complicating Sinker with additional features that are only useful in specific cases. The restriction to Windows and C++ is rather arbitrary, that's the platform and language I intend to use this suite for. It should be possible to add support for additional platforms and/or languages, albeit not trivial.
 
@@ -201,7 +201,7 @@ The macros can be redefined and the `.def` can be included as many times as nece
 
 ## Sinker Runtime Library
 
-Rough sketch of the runtime library API. I’m debating whether the runtime library should have hooking functionality itself or provide the freedom to use the calculated addresses with any hooking library the end user chooses. Providing the functionality would seem to violate the lowest common denominator philosophy expressed in the introduction. While not providing it seems to violate the all-in-one promise. I'm leaning towards a small but capable hook instantiation component. If someone needs a really complicated one they can use it, but Sinker should provide enough for most use cases.
+Rough sketch of the runtime library API. I've decided that the runtime library should not provide the hook instantiation functionality. Instead a separate hooking library of the end users choosing should be used. The wealth of hooking libraries proves that there is no way to satisfy everyone in this regard.
 
 ```cpp
 class Attributable {
