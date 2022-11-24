@@ -210,18 +210,21 @@ public:
     std::optional<T> get_attribute(std::string const& attribute_name) const;
 };
 
+class Module;
+
 class Symbol : Attributable {
 public:
     std::string const& get_name() const;
     std::optional<void *> calculate_address();
     std::optional<void *> get_cached_address() const;
+    Module const& get_module() const;
 };
 
 class Module : Attributable {
 public:
     std::string const& get_name() const;
-    std::vector<Symbol> get_symbols() const;
-    std::optional<Symbol> get_symbol(std::string const& symbol_name) const;
+    std::vector<Symbol const&> const& get_symbols() const;
+    std::optional<Symbol const&> get_symbol(std::string const& symbol_name) const;
 };
 
 class Context {
@@ -229,7 +232,7 @@ public:
     Context();
     void interpret(std::istream& in);
     void dump(std::ostream& out) const;
-    std::vector<Module> get_modules() const;
-    std::optional<Module> get_module(std::string const& module_name) const;
+    std::vector<Module const&> const& get_modules() const;
+    std::optional<Module const&> get_module(std::string const& module_name) const;
 };
 ```
