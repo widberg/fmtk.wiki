@@ -275,6 +275,6 @@ public:
 class StackCanary {
 public:
     StackCanary();
-    bool good();
+    bool good() const;
 };
 ```
