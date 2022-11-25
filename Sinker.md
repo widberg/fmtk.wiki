@@ -1,6 +1,6 @@
 # Sinker
 
-Instrument Windows binaries hook, line, and sinker at runtime with this convenient hook specification suite. [Sinker DSL](#sinker-dsl) is a simple domain-specific language for specifying addresses in a loaded module programmatically. The [Sinker Compiler](#sinker-compiler) makes it easy to amalgamate many Sinker DSL files and produce `.def` headers for easy use of the Sinker Runtime Library from C++. The [Sinker Runtime Library](#sinker-runtime-library) works with a hooking library of your choice to install the specified hooks into a module at runtime.
+Instrument Windows binaries hook, line, and sinker at runtime with this convenient all-in-one hook specification and installation suite. [Sinker DSL](#sinker-dsl) is a simple domain-specific language for specifying addresses in a loaded module programmatically. The [Sinker Compiler](#sinker-compiler) makes it easy to amalgamate many Sinker DSL files and produce `.def` headers for easy use of the Sinker Runtime Library from C++. The [Sinker Runtime Library](#sinker-runtime-library) installs the specified hooks into a module at runtime.
 
 This project spawned from my desire for a more expressive way of declaring addresses across variants of modules. My goal for this suite is to target the lowest common denominator of functionality required to instrument different binaries. That is to say, if you need some very specific functionality for a binary you are working with, implement it on top of Sinker, rather than complicating Sinker with additional features that are only useful in specific cases. The restriction to Windows and C++ is rather arbitrary, that's the platform and language I intend to use this suite for. It should be possible to add support for additional platforms and/or languages, albeit not trivial.
 
@@ -42,9 +42,10 @@ Any characters between the sequence `//` and the end of a line will be ignored i
 
 #### Module
 
-A module corresponds to a target PE file, `.exe` or `.dll`, loaded into the injected process's memory space. The `lpModuleName` is the argument passed to `GetModuleHandle`; use the empty string for this argument to pass `NULL` to `GetModuleHandle`.
+A module corresponds to a target PE file, `.exe` or `.dll`, loaded into the injected process's memory space. The `lpModuleName` is the argument passed to `GetModuleHandle`; exclude this argument to pass `NULL` to `GetModuleHandle`.
 
-`module <module_name:identifier>, <lpModuleName:string>, <prefered_base_address:integer>;`
+`module <module_name:identifier>, <lpModuleName:string>, <prefered_base_address:integer>;`  
+`module <module_name:identifier>, <prefered_base_address:integer>;`
 
 #### Variant
 
@@ -201,8 +202,6 @@ The macros can be redefined and the `.def` can be included as many times as nece
 
 ## Sinker Runtime Library
 
-Rough sketch of the runtime library API. I've decided that the runtime library should not provide the hook instantiation functionality. Instead a separate hooking library of the end users choosing should be used. The wealth of hooking libraries proves that there is no way to satisfy everyone in this regard.
-
 ```cpp
 class Attributable {
 public:
@@ -234,5 +233,28 @@ public:
     void dump(std::ostream& out) const;
     std::vector<Module const> const& get_modules() const;
     std::optional<Module const&> get_module(std::string const& module_name) const;
+};
+
+class Installable {
+public:
+    virtual void install();
+};
+
+class Detour : Installable {
+public:
+    Detour(void *original, void *detour);
+};
+
+class VTable {
+public:
+    VTable(void **vtable, size_t size);
+};
+
+class Transaction {
+public:
+    Transaction ();
+    void add(Installable const& installable);
+    void commit();
+    void abort();
 };
 ```
