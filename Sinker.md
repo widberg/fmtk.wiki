@@ -241,9 +241,10 @@ public:
     virtual void uninstall();
 };
 
+template<typename T>
 class Detour : Installable {
 public:
-    Detour(void *&original, void *detour);
+    Detour(T& original, T detour);
 };
 
 template<typename T>
