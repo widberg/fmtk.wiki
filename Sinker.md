@@ -238,6 +238,7 @@ public:
 class Installable {
 public:
     virtual void install();
+    virtual void uninstall();
 };
 
 class Detour : Installable {
