@@ -257,7 +257,7 @@ class Transaction {
 public:
     Transaction();
     Transaction(Installable& installable);
-    void add(Installable& installable);
+    void push_back(Installable& installable);
     void commit();
     void abort();
 };
@@ -270,8 +270,8 @@ public:
 
 class Process {
 public:
-    Process(std::string_view path);
-    void add_dll(std::string_view path);
+    Process(std::string_view path, std::vector<std::string_view> const& argv, std::vector<std::pair<std::string_view, std::string_view>> const& env);
+    void push_back_dll(std::string_view path);
     void execute();
     int wait();
 };
