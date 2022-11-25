@@ -246,18 +246,6 @@ public:
     Detour(void *&original, void *detour);
 };
 
-class VTable {
-public:
-    VTable();
-    VTable(VTable const& vtable);
-    VTable(void **vtable, size_t size);
-};
-
-class VTableDeepCopy : Installable {
-public:
-    VTableDeepCopy(VTable& dst, VTable& src);
-};
-
 template<typename T>
 class Patch : Installable {
 public:
