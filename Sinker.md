@@ -243,12 +243,18 @@ public:
 
 class Detour : Installable {
 public:
-    Detour(void *original, void *detour);
+    Detour(void *&original, void *detour);
 };
 
 class VTable {
 public:
-    VTable(void **vtable, size_t size);
+    VTable();
+};
+
+class VTableView {
+public:
+    VTableView(VTable const& vtable);
+    VTableView(void **vtable, size_t size);
 };
 
 class Transaction {
