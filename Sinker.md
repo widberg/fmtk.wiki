@@ -256,6 +256,7 @@ public:
 class Transaction {
 public:
     Transaction();
+    Transaction(Installable& installable);
     void add(Installable& installable);
     void commit();
     void abort();
@@ -265,5 +266,13 @@ class StackCanary {
 public:
     StackCanary();
     bool good() const;
+};
+
+class Process {
+public:
+    Process(std::string_view path);
+    void add_dll(std::string_view path);
+    void execute();
+    int wait();
 };
 ```
