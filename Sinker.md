@@ -206,7 +206,7 @@ The macros can be redefined and the `.def` can be included as many times as nece
 class Attributable {
 public:
     template<typename T>
-    std::optional<T> get_attribute(std::string const& attribute_name) const;
+    std::optional<T> get_attribute(std::string_view attribute_name) const;
 };
 
 class Module;
@@ -223,7 +223,7 @@ class Module : Attributable {
 public:
     std::string const& get_name() const;
     std::vector<Symbol const> const& get_symbols() const;
-    std::optional<Symbol const&> get_symbol(std::string const& symbol_name) const;
+    std::optional<Symbol const&> get_symbol(std::string_view symbol_name) const;
 };
 
 class Context {
@@ -232,7 +232,7 @@ public:
     void interpret(std::istream& in);
     void dump(std::ostream& out) const;
     std::vector<Module const> const& get_modules() const;
-    std::optional<Module const&> get_module(std::string const& module_name) const;
+    std::optional<Module const&> get_module(std::string_view module_name) const;
 };
 
 class Installable {
@@ -248,13 +248,8 @@ public:
 
 class VTable {
 public:
-    VTable();
-};
-
-class VTableView {
-public:
-    VTableView(VTable const& vtable);
-    VTableView(void **vtable, size_t size);
+    VTable(VTable const& vtable);
+    VTable(void **vtable, size_t size);
 };
 
 class Transaction {
