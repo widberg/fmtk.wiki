@@ -214,8 +214,10 @@ class Module;
 class Symbol : Attributable {
 public:
     std::string const& get_name() const;
-    std::optional<void *> calculate_address();
-    std::optional<void *> get_calculated_address() const;
+    template<typename T>
+    std::optional<T> calculate_address();
+    template<typename T>
+    std::optional<T> get_cached_calculated_address() const;
     Module const& get_module() const;
 };
 
@@ -262,9 +264,9 @@ public:
     void abort();
 };
 
-class StackCanary {
+class StackCheck {
 public:
-    StackCanary();
+    StackCheck();
     bool good() const;
 };
 
