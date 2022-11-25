@@ -248,6 +248,7 @@ public:
 
 class VTable {
 public:
+    VTable();
     VTable(VTable const& vtable);
     VTable(void **vtable, size_t size);
 };
@@ -258,5 +259,11 @@ public:
     void add(Installable const& installable);
     void commit();
     void abort();
+};
+
+class StackCanary {
+public:
+    StackCanary();
+    bool good();
 };
 ```
