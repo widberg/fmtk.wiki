@@ -267,7 +267,7 @@ public:
 class Transaction {
 public:
     Transaction();
-    void add(Installable const& installable);
+    void add(Installable& installable);
     void commit();
     void abort();
 };
