@@ -253,6 +253,11 @@ public:
     VTable(void **vtable, size_t size);
 };
 
+class VTableDeepCopy : Installable {
+public:
+    VTableDeepCopy(VTable& dst, VTable& src);
+};
+
 class Transaction {
 public:
     Transaction();
