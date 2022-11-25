@@ -258,6 +258,12 @@ public:
     VTableDeepCopy(VTable& dst, VTable& src);
 };
 
+template<typename T>
+class Patch : Installable {
+public:
+    Patch(T *dst, T *src);
+};
+
 class Transaction {
 public:
     Transaction();
