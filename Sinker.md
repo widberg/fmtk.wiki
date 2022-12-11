@@ -103,6 +103,12 @@ A module's name will be evaluated as its relocated base address or unresolved.
 
 A symbol's name will be evaluated as its calculated address or unresolved.
 
+#### GetProcAddress
+
+`!module_name::lpProcName`
+
+Use `GetProcAddress` to find `lpProcName` in `module_name`.
+
 #### Mathematical Operations
 
 `expression + expression`  
@@ -152,7 +158,7 @@ Adapted from [C Operator Precedence](https://en.cppreference.com/w/c/language/op
 | Precedence | Operator | Description | Associativity |
 |------------|----------|-------------|---------------|
 | 1 | {}<br />[] | Pattern Match<br />Array Subscripting | Left-to-right |
-| 2 | *<br />@<br />? | Indirection (dereference)<br />Relocate<br />Null Check | Right-to-left |
+| 2 | !<br />*<br />@<br />? | GetProcAddress<br />Indirection (dereference)<br />Relocate<br />Null Check | Right-to-left |
 | 3 | * | Multiplication | Left-to-right |
 | 4 | +<br />- | Addition<br />Subtraction | Left-to-right |
 
