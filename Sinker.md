@@ -107,7 +107,7 @@ A symbol's name will be evaluated as its calculated address or unresolved.
 
 `!module_name::lpProcName`
 
-Use `GetProcAddress` to find `lpProcName` in `module_name`.
+Use `GetProcAddress` to find `lpProcName` in `module_name`. If found this evaluates to the returned address, otherwise unresolved.
 
 #### Mathematical Operations
 
