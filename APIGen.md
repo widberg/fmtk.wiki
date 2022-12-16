@@ -12,6 +12,18 @@
 
 ## string
 
+# Enums
+
+```plaintext
+enum enum_name
+    [| "enum_docstring"]
+{
+    member0_name [= member0_value]
+        [| "member0_docstring"],
+    ...
+};
+```
+
 # Structs
 
 ```plaintext
