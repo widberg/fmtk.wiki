@@ -46,11 +46,21 @@ struct struct_name
 
 ```plaintext
 fn [function_name]
-     [{ "function_docstring" }]
+    [{ "function_docstring" }]
 (
     [arg0_name:] arg0_type
         [{ "arg0_docstring" }],
     ...
 ) -> [return_name:] return_type
     [{ "return_docstring" }];
+```
+
+# Namespace
+
+```plaintext
+namespace namespace_name
+    [{ "namespace_docstring" }]
+{
+    ...
+};
 ```
