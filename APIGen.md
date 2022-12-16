@@ -10,13 +10,19 @@
 
 ### f32/f64
 
-## string
+## String
 
-## variable length array
+`string`
+
+## Variable Length Array
 
 `type[]`
 
 lowers to a pointer to data and length argument in languages without first-class variable length array support.
+
+## Optional
+
+`?type`
 
 # Enums
 
