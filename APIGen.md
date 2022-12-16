@@ -14,11 +14,13 @@
 
 `string`
 
+Lowers to a pointer to char data and length argument in languages without first-class string support.
+
 ## Variable Length Array
 
 `type[]`
 
-lowers to a pointer to data and length argument in languages without first-class variable length array support.
+Lowers to a pointer to data and length argument in languages without first-class variable length array support.
 
 ## Optional
 
