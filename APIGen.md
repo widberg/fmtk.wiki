@@ -24,7 +24,7 @@ struct struct_name
 };
 ```
 
-# Endpoints
+# Functions
 
 ```plaintext
 fn function_name
@@ -35,4 +35,14 @@ fn function_name
     ...
 ) -> [return_name:] return_type
     [| "return_docstring"];
+```
+
+# Typedef
+
+`old_type as new_type`
+
+# Endpoint
+
+```plaintext
+export function_type;
 ```
