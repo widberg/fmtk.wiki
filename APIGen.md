@@ -39,7 +39,7 @@ fn function_name
 
 # Typedef
 
-`old_type as new_type`
+`old_type as new_type;`
 
 # Endpoint
 
