@@ -39,10 +39,12 @@ fn function_name
 
 # Typedef
 
-`old_type as new_type;`
+```plaintext
+old_type as new_type;
+```
 
 # Endpoint
 
 ```plaintext
-export function_type;
+export function;
 ```
