@@ -55,6 +55,8 @@ fn [function_name]
     [{ "return_docstring" }];
 ```
 
+A function without a name is a function type.
+
 # Namespace
 
 ```plaintext
