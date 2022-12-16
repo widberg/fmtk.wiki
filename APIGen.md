@@ -45,7 +45,7 @@ struct struct_name
 # Functions
 
 ```plaintext
-fn [function_name]
+fn function_name
     [{ "function_docstring" }]
 (
     [arg0_name:] arg0_type
@@ -55,7 +55,7 @@ fn [function_name]
     [{ "return_docstring" }];
 ```
 
-A function without a name is a function type.
+In a parameter list, the function name is the argument name.
 
 # Namespace
 
