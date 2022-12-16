@@ -63,7 +63,7 @@ fn function_name
     [{ "return_docstring" }];
 ```
 
-In a parameter list, the function name is the argument name.
+In a parameter list, the function name is the argument name. Struct return values are lowered to an output argument pointer to a caller-owned struct which is filled in by the function.
 
 # Namespace
 
