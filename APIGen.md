@@ -45,7 +45,7 @@ struct struct_name
 # Functions
 
 ```plaintext
-fn function_name
+fn [function_name]
      [{ "function_docstring" }]
 (
     [arg0_name:] arg0_type
@@ -53,12 +53,4 @@ fn function_name
     ...
 ) -> [return_name:] return_type
     [{ "return_docstring" }];
-```
-
-A functions name can be used as a type.
-
-# Endpoint
-
-```plaintext
-export function_name;
 ```
