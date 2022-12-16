@@ -16,6 +16,8 @@
 
 `type[]`
 
+lowers to a pointer to data and length argument in languages without first-class variable length array support.
+
 # Enums
 
 ```plaintext
@@ -43,7 +45,7 @@ struct struct_name
 # Functions
 
 ```plaintext
-fn [function_name]
+fn function_name
      [{ "function_docstring" }]
 (
     [arg0_name:] arg0_type
@@ -53,18 +55,10 @@ fn [function_name]
     [{ "return_docstring" }];
 ```
 
-A function declaration is a type. Use a typedef to name the type.
-
-# Typedef
-
-```plaintext
-old_type as new_type;
-```
+A functions name can be used as a type.
 
 # Endpoint
 
 ```plaintext
-export function;
+export function_name;
 ```
-
-Exported functions must have a name.
