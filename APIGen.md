@@ -12,6 +12,10 @@
 
 ## string
 
+## variable length array
+
+`type[]`
+
 # Enums
 
 ```plaintext
