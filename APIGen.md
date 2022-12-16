@@ -6,10 +6,10 @@
 
 ```plaintext
 struct struct_name
-    [|"struct_docstring"]
+    [| "struct_docstring"]
 {
     [member0_name:] member0_type
-        [|"member0_docstring"],
+        [| "member0_docstring"],
     ...
 };
 ```
@@ -18,11 +18,11 @@ struct struct_name
 
 ```plaintext
 fn function_name
-     [|"function_docstring"]
+     [| "function_docstring"]
 (
     [arg0_name:] arg0_type
-        [|"arg0_docstring"],
+        [| "arg0_docstring"],
     ...
 ) -> [return_name:] return_type
-    [|"return_docstring"];
+    [| "return_docstring"];
 ```
