@@ -49,7 +49,7 @@ fn [function_name]
     [{ "return_docstring" }];
 ```
 
-A function definition is a type.
+A function declaration is a type. Use a typedef to name the type.
 
 # Typedef
 
@@ -62,3 +62,5 @@ old_type as new_type;
 ```plaintext
 export function;
 ```
+
+Exported functions must have a name.
