@@ -1,3 +1,5 @@
+`.api`
+
 # Types
 
 ## Integral Types
@@ -14,7 +16,7 @@
 
 `string`
 
-Lowers to a pointer to char data and length argument in languages without first-class string support.
+Lowers to a pointer to null-terminated char data in languages without first-class string support.
 
 ## Variable Length Array
 
