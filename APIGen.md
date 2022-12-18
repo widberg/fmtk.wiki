@@ -30,6 +30,10 @@ Lowers to a pointer to data and length argument in languages without first-class
 
 `?type`
 
+# Typedef
+
+`use type0 as type1;`
+
 # Enums
 
 ```plaintext
