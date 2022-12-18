@@ -1,10 +1,8 @@
+Generate a C API and bindings for other languages from a simple specification.
+
 `.api`
 
-C++ is the "canonical" implementation.
-
 Alternative names Babel, ...
-
-API style C, CPP, ... determines which interface struct is passed to the initialization function.
 
 # Types
 
@@ -17,6 +15,12 @@ API style C, CPP, ... determines which interface struct is passed to the initial
 ## Floating point types
 
 ### f32/f64
+
+## Handle
+
+`handle`
+
+A `void*`-backed opaque type.
 
 ## String
 
