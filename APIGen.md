@@ -1,5 +1,7 @@
 `.api`
 
+C++ is the "canonical" implementation.
+
 # Types
 
 ## Integral Types
@@ -78,6 +80,8 @@ namespace namespace_name
 ```
 
 # Documentation Specification
+
+`docspec`
 
 ```plaintext
 [| brief: "brief_docstring" ]
