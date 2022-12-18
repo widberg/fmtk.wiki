@@ -4,6 +4,8 @@ C++ is the "canonical" implementation.
 
 Alternative names Babel, ...
 
+API style C, CPP, ... determines which interface struct is passed to the initialization function.
+
 # Types
 
 ## Integral Types
