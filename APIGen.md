@@ -32,10 +32,10 @@ Lowers to a pointer to data and length argument in languages without first-class
 
 ```plaintext
 enum enum_name
-    [{ "enum_docstring" }]
+    [ docspec ]
 {
     member0_name [= member0_value]
-        [{ "member0_docstring" }],
+        [ docspec ]
     ...
 };
 ```
@@ -44,10 +44,10 @@ enum enum_name
 
 ```plaintext
 struct struct_name
-    [{ "struct_docstring" }]
+    [ docspec ]
 {
     [member0_name:] member0_type
-        [{ "member0_docstring" }],
+        [ docspec ],
     ...
 };
 ```
@@ -56,13 +56,13 @@ struct struct_name
 
 ```plaintext
 fn function_name
-    [{ "function_docstring" }]
+    [ docspec ]
 (
     [arg0_name:] arg0_type
-        [{ "arg0_docstring" }],
+        [ docspec ],
     ...
 ) -> [return_name:] return_type
-    [{ "return_docstring" }];
+    [ docspec ];
 ```
 
 In a parameter list, the function name is the argument name. Struct return values are lowered to an output argument pointer to a caller-owned struct which is filled in by the function. Optional return values are lowered to an output argument pointer to a pointer to the underlying type which the function can dereference and set to null. Likewise, optional parameters are a pointer to the underlying type which may be null.
@@ -71,8 +71,16 @@ In a parameter list, the function name is the argument name. Struct return value
 
 ```plaintext
 namespace namespace_name
-    [{ "namespace_docstring" }]
+    [ docspec ]
 {
     ...
 };
+```
+
+# Documentation Specification
+
+```plaintext
+[| brief: "brief_docstring" ]
+[| detailed: "detailed_docstring" ]
+[| deprecated ]
 ```
