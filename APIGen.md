@@ -41,7 +41,7 @@ enum enum_name
     [ docspec ]
 {
     member0_name [= member0_value]
-        [ docspec ]
+        [ docspec ],
     ...
 };
 ```
