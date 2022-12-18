@@ -2,6 +2,8 @@
 
 C++ is the "canonical" implementation.
 
+Alternative names Babel, ...
+
 # Types
 
 ## Integral Types
