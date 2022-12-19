@@ -10,3 +10,4 @@ You can help by...
 * [Adding DirectX 9 support to RenderDoc](https://github.com/baldurk/renderdoc)
 * Document and open source a SecuRom crack for FUEL 
   - Razor 1911 crack works but is closed source and invasive
+* [Implement serialization for Kaitai Struct](https://github.com/kaitai-io/kaitai_struct/issues/27)
