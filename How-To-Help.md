@@ -8,3 +8,4 @@ You can help by...
 * [Adding information to the docs](https://fmtk.rtfd.io/)
 * [Porting d912pxy to FMTK](https://github.com/megai2/d912pxy)
 * [Adding DirectX 9 support to RenderDoc](https://github.com/baldurk/renderdoc)
+* Document and open source a SecuRom crack for FUEL (Razor 1911 crack works but is closed source and invasive)
