@@ -76,13 +76,15 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 * Shaun White Snowboarding/Shaun White Snowboarding: Road Trip - Ubisoft Montreal
   - Only PS2/PSP/Wii use TotemTech
   - PS2 Version has names and layouts
+  - [Wii prototype available](https://archive.org/details/ShaunWhiteSnowboardingRoadTripPrototype)
 * Warning: Code De La Route - Black Sheep
   - Only Wii uses TotemTech
 
 ## 2009
 
 * Fuel - Asobo
-  - Press Release XBox 360 build is available
+  - Press Release XBox 360 build exists
+  - [April 1, 2009 XBox 360 prototype is available](https://archive.org/details/FuelApr12009prototype)
   - [fmtk](https://github.com/widberg/fmtk)
   - [atk](https://github.com/widberg/atk)
   - [dpc](https://github.com/widberg/dpc)
