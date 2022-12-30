@@ -2,7 +2,7 @@ Generate a C API and bindings for other languages from a simple specification.
 
 `.api`
 
-Alternative names Babel, ...
+Alternative names Babel, Rosseta, ...
 
 # Types
 
