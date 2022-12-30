@@ -99,5 +99,5 @@ namespace namespace_name
 ```plaintext
 [| brief: "brief_docstring" ]
 [| detailed: "detailed_docstring" ]
-[| deprecated ]
+[| deprecated[: "use_instead"]]
 ```
