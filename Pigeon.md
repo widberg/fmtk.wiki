@@ -44,7 +44,7 @@ Lowers to a pointer to data and length argument in languages without first-class
 
 # Typedef
 
-`use type0 as type1;`
+`use type0 as type1 [docspec];`
 
 # Enums
 
