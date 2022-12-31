@@ -6,6 +6,10 @@ API generator, APIGEN, APIGEoN, Pigeon.
 
 # Types
 
+## Boolean Type
+
+`bool`
+
 ## Integral Types
 
 ### i8/i16/i32/i64
@@ -60,7 +64,7 @@ enum enum_name
 struct struct_name
     [ docspec ]
 {
-    [member0_name:] member0_type
+    member0_name: member0_type
         [ docspec ],
     ...
 };
