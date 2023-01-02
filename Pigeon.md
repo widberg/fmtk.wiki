@@ -8,7 +8,7 @@ API generator, APIGEN, APIGEoN, Pigeon.
 
 ## Boolean Type
 
-`bool`
+### bool
 
 ## Integral Types
 
@@ -20,9 +20,9 @@ API generator, APIGEN, APIGEoN, Pigeon.
 
 ### f32/f64
 
-## Handle
+## Handle Typw
 
-`handle`
+### handle
 
 A `void*`-backed opaque type.
 
