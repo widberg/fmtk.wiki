@@ -42,6 +42,20 @@ Lowers to a pointer to data and length argument in languages without first-class
 
 `?type`
 
+## Function Type
+
+```plaintext
+(
+    arg0_name: arg0_type
+        [ docspec ],
+    ...
+) -> ([return0_name:] return0_type
+         [ docspec ],
+     ...)
+```
+
+Struct return values are lowered to an output argument pointer to a caller-owned struct which is filled in by the function. Optional return values are lowered to an output argument pointer to a pointer to the underlying type which the function can dereference and set to null. Likewise, optional parameters are a pointer to the underlying type which may be null. The first return will be the return value in languages with only one return value, the others will be out parameters. Parentheses around return type are only required for multiple return values.
+
 # Typedef
 
 `use type0 as type1 [docspec];`
@@ -70,22 +84,6 @@ struct struct_name
 };
 ```
 
-# Functions
-
-```plaintext
-fn function_name
-    [ docspec ]
-(
-    [arg0_name:] arg0_type
-        [ docspec ],
-    ...
-) -> ([return0_name:] return0_type
-         [ docspec ],
-     ...);
-```
-
-In a parameter list, the function name is the argument name. Struct return values are lowered to an output argument pointer to a caller-owned struct which is filled in by the function. Optional return values are lowered to an output argument pointer to a pointer to the underlying type which the function can dereference and set to null. Likewise, optional parameters are a pointer to the underlying type which may be null. The first return will be the return value in languages with only one return value, the others will be out parameters. Parentheses around return type are only required for multiple return values.
-
 # Namespace
 
 ```plaintext
@@ -105,3 +103,9 @@ namespace namespace_name
 [| detailed: "detailed_docstring" ]
 [| deprecated[: "use_instead"]]
 ```
+
+# Export
+
+`export_name: export_type;`
+
+Export type will usually be a function type.
