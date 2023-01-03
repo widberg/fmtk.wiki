@@ -20,7 +20,7 @@ API generator, APIGEN, APIGEoN, Pigeon.
 
 ### f32/f64
 
-## Handle Typw
+## Handle Type
 
 ### handle
 
@@ -40,7 +40,7 @@ Lowers to a pointer to data and length argument in languages without first-class
 
 ## Optional
 
-`?type`
+`type?`
 
 ## Function Type
 
