@@ -49,7 +49,7 @@ Lowers to a pointer to data and length argument in languages without first-class
     arg0_name: arg0_type
         [ docspec ],
     ...
-) -> ([return0_name:] return0_type
+) -> (return0_name: return0_type
          [ docspec ],
      ...)
 ```
