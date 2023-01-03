@@ -99,10 +99,14 @@ namespace namespace_name
 `docspec`
 
 ```plaintext
-[| brief: "brief_docstring" ]
-[| detailed: "detailed_docstring" ]
-[| deprecated[: "use_instead"]]
+[| docstring ]
+[| detailed: docstring ]
+[| deprecated[: docstring]]
 ```
+
+`docstring`
+
+Sequence of strings, export names, and type names.
 
 # Export
 
