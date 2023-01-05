@@ -118,4 +118,4 @@ Export type will usually be a function type.
 
 `.history.api`
 
-The previous version of the API file to verify backward compatibility between changes.
+The previous version of the API file to verify backward compatibility between changes. Option to generate new history file from old history file and new version.
