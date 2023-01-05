@@ -110,7 +110,7 @@ Sequence of strings, export names, and type names.
 
 # Export
 
-`export_name: export_type;`
+`export_name: export_type docspec;`
 
 Export type will usually be a function type.
 
