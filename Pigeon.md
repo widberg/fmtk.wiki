@@ -113,3 +113,9 @@ Sequence of strings, export names, and type names.
 `export_name: export_type;`
 
 Export type will usually be a function type.
+
+# History
+
+`.history.api`
+
+The previous version of the API file to verify backward compatibility between changes.
