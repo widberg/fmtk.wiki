@@ -44,8 +44,8 @@ Any characters between the sequence `//` and the end of a line will be ignored i
 
 A module corresponds to a target PE file, `.exe` or `.dll`, loaded into the injected process's memory space. The `lpModuleName` is the argument passed to `GetModuleHandle`; exclude this argument to pass `NULL` to `GetModuleHandle`.
 
-`module <module_name:identifier>, <lpModuleName:string>, <prefered_base_address:integer>;`  
-`module <module_name:identifier>, <prefered_base_address:integer>;`
+`module <module_name:identifier>, <lpModuleName:string>;`  
+`module <module_name:identifier>;`
 
 #### Variant
 
