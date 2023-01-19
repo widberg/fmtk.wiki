@@ -6,7 +6,7 @@ This project spawned from my desire for a more expressive way of declaring addre
 
 ## Sinker DSL
 
-Sinker DSL can be written out-of-line in a separate file with the `.skr` extension. It can also be written inline alongside source code in the same file where lines to be evaluated as Sinker DSL begin with `//$`; the "$" is for the "S" in "Sinker", I'm too clever for my own good. Only whitespace is allowed before this token on a line. Any file with an extension other than `.skr` is assumed to be a source code file.
+Sinker DSL can be written out-of-line in a separate file with the `.skr` extension. It can also be written inline alongside source code in the same file where lines to be evaluated as Sinker DSL begin with `//$`; the "$" is for the "S" in "Sinker", I'm too clever for my own good. Only whitespace is allowed before this token on a line, not unlike the C preprocessor. Any file with an extension other than `.skr` is assumed to be a source code file.
 
 ### Types
 
