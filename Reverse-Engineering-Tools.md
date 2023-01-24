@@ -16,6 +16,7 @@ Tools for general use
 * [Kuriimu2](https://github.com/FanTranslatorsInternational/Kuriimu2)
 * [ReClassEx](https://github.com/ajkhoury/ReClassEx)
 * [Detect It Easy](https://github.com/horsicq/Detect-It-Easy)
+* [debugging.games](https://debugging.games)
 
 Tools for PC games
 
