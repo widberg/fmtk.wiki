@@ -20,7 +20,7 @@ An identifier is a token matching the Regex `[a-zA-Z_$][a-zA-Z0-9_$]*` that does
 
 #### Integer Literal
 
-An integer literal is a decimal or hexadecimal, prefixed with `0x`, integer.
+An integer literal is a decimal, hexadecimal, prefixed with `0x`, or octal, prefixed with `0`, integer.
 
 #### String Literal
 
