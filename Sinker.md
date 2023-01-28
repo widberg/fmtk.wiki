@@ -77,6 +77,13 @@ A module or symbol can have arbitrary user-defined attributes associated with th
 `set <module_name:identifier>, <attribute_name:identifier>, <value:boolean|integer|string>;`  
 `set <module_name:identifier>::<symbol_name:identifier>, <attribute_name:identifier>, <value:boolean|integer|string>;`
 
+#### Tag
+
+Modules or symbols can be grouped by arbitrary user-defined tags. This can be used, for example, to mark symbols as "hookable" and generate code to hook them at compile-time. Tags cannot have values and are accessible at compile-time, unlike attributes. Tags and attributes can be combined to generate code for all "hookable" symbols at compile time and then only hook the "enabled" symbols at runtime for example.
+
+`tag <module_name:identifier>, <tag_name:identifier>;`  
+`tag <module_name:identifier>::<symbol_name:identifier>, <tag_name:identifier>;`
+
 ### Operations
 
 Any operation with an unresolved operand will evaluate as unresolved; or, in other words, if any part of an expression is unresolved then the whole expression is unresolved.
