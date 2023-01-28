@@ -177,6 +177,14 @@ The compiler accepts a list of positional input source file paths that will be e
 
 ### `.def`
 
+For the following `.skr` file
+
+```plaintext
+module crackme;
+symbol check_flag, "bool(*)(char const * flag)";
+tag crackme::check_flag, hook;
+```
+
 The `.def` file will contain the following:
 
 ```cpp
@@ -190,7 +198,6 @@ The `.def` file will contain the following:
 #define SINKER_TAG_hook_SYMBOL(module_name, symbol_name, symbol_type)
 #endif
 
-// Example data
 #ifndef SINKER_crackme_SYMBOL
 #define SINKER_crackme_SYMBOL(symbol_name, symbol_type)
 #endif
