@@ -187,7 +187,7 @@ module crackme;
 variant crackme, v1_0_0, "deadbeefdeadbeefdeadbeefdeadbeef"
 symbol check_flag, "bool(*)(char const * flag)";
 tag crackme::check_flag, hook;
-address crackme::check_flag, v1_0_0, @c0dec0de;
+address crackme::check_flag, v1_0_0, @0xc0dec0de;
 ```
 
 The `.def` file will contain the following:
