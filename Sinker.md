@@ -226,6 +226,12 @@ void print_modules() {
     puts(#module_name);
 #include "a.def"
 }
+
+void print_symbols() {
+#define SINKER_SYMBOL(module_name, symbol_name, symbol_type) \
+    puts(#symbol_name);
+#include "a.def"
+}
 ```
 
 The macros can be redefined and the `.def` can be included as many times as necessary.
