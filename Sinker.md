@@ -67,9 +67,7 @@ Address directives for each symbol are evaluated in the order they are declared.
 
 It is generally advisable to declare at least one address declaration where the variant is excluded. This is so that if a module does not have a variant name, due to no hashes matching or lack of variant declarations, there is still an opportunity to resolve an address for the symbol.
 
-`address <module_name:identifier>::<symbol_name:identifier>, [<variant_name:identifier>...,] <expression:expression>;`  
-`address <module_name:identifier>::<symbol_name:identifier>, <variant_name:identifier>, <expression:expression>;`  
-`address <module_name:identifier>::<symbol_name:identifier>, <expression:expression>;`
+`address <module_name:identifier>::<symbol_name:identifier>, [<variant_name:identifier>...,] <expression:expression>;`
 
 #### Set
 
