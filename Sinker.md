@@ -79,7 +79,7 @@ A module or symbol can have arbitrary user-defined attributes associated with th
 
 #### Tag
 
-Modules or symbols can be grouped by arbitrary user-defined tags. This can be used, for example, to mark symbols as "hookable" and generate code to hook them at compile-time. Tags cannot have values and are accessible at compile-time, unlike attributes. Tags and attributes can be combined to generate code for all "hookable" symbols at compile time and then only hook the "enabled" symbols at runtime for example.
+Modules or symbols can be grouped by arbitrary user-defined tags. These can be used, for example, to mark symbols as "hookable" and generate code to hook them at compile-time. Tags cannot have values and are accessible at compile-time, unlike attributes. Tags and attributes can be combined to generate code for all "hookable" symbols at compile time and then only hook the "enabled" symbols at runtime for example.
 
 `tag <module_name:identifier>, <tag_name:identifier>;`  
 `tag <module_name:identifier>::<symbol_name:identifier>, <tag_name:identifier>;`
@@ -186,16 +186,26 @@ The `.def` file will contain the following:
 #ifndef SINKER_SYMBOL
 #define SINKER_SYMBOL(module_name, symbol_name, symbol_type)
 #endif
+#ifndef SINKER_TAG_hook_SYMBOL
+#define SINKER_TAG_hook_SYMBOL(module_name, symbol_name, symbol_type)
+#endif
 
 // Example data
 #ifndef SINKER_crackme_SYMBOL
 #define SINKER_crackme_SYMBOL(symbol_name, symbol_type)
 #endif
+#ifndef SINKER_crackme_TAG_hook_SYMBOL
+#define SINKER_crackme_TAG_hook_SYMBOL(symbol_name, symbol_type)
+#endif
 SINKER_MODULE(crackme)
 SINKER_SYMBOL(crackme, check_flag, bool(*)(char const * flag))
+SINKER_TAG_hook_SYMBOL(crackme, check_flag, bool(*)(char const * flag))
 SINKER_crackme_SYMBOL(check_flag, bool(*)(char const * flag))
+SINKER_crackme_TAG_hook_SYMBOL(check_flag, bool(*)(char const * flag))
+#undef SINKER_crackme_TAG_hook_SYMBOL
 #undef SINKER_crackme_SYMBOL
 
+#undef SINKER_TAG_hook_SYMBOL
 #undef SINKER_MODULE
 #undef SINKER_SYMBOL
 ```
