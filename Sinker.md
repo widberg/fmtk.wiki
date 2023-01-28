@@ -24,7 +24,7 @@ An integer literal is a decimal or hexadecimal, prefixed with `0x`, integer.
 
 #### String Literal
 
-A string literal is any sequence of characters enclosed in quotes. There are no escape sequences.
+A string literal is any sequence of characters enclosed in quotes. There are no escape sequences. String literals may span across multiple lines.
 
 #### Boolean Literal
 
