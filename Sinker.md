@@ -20,7 +20,7 @@ An identifier is a token matching the Regex `[a-zA-Z_$][a-zA-Z0-9_$]*` that does
 
 #### Identifier Set
 
-A comma-separated list of identifiers surrounded by square brackets.
+A non-empty comma-separated list of identifiers surrounded by square brackets or an asterisk surrounded by square brackets, a wildcard representing all variants.
 
 #### Integer Literal
 
@@ -67,7 +67,7 @@ A symbol is a variant-agnostic representation of an address in a binary. A symbo
 
 An address provides instructions on how to calculate the address for a symbol based on its variant. These calculations are done using the set of [Sinker DSL Operations](#Operations).
 
-Address directives for each symbol are evaluated in the order they are declared. For each address directive where a `variant_name` in the set matches the current module's variant or the list is empty, the expression is evaluated. The first expression that is resolved will be the calculated address of the symbol. If all expressions are unresolved, the symbol is unresolved.
+Address directives for each symbol are evaluated in the order they are declared. For each address directive where a `variant_name` in the set matches the current module's variant or the wildcard is used, the expression is evaluated. The first expression that is resolved will be the calculated address of the symbol. If all expressions are unresolved, the symbol is unresolved.
 
 It is generally advisable to declare at least one address declaration where the variant is excluded. This is so that if a module does not have a variant name, due to no hashes matching or lack of variant declarations, there is still an opportunity to resolve an address for the symbol.
 
