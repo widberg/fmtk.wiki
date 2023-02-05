@@ -73,7 +73,7 @@ struct GwRoad_Z
             uint32 encodedVec2hf;
             byte a;
         } points[pointCount];
-    }roads[roadCount] <optimize=false>;
+    } roads[roadCount] <optimize=false>;
     uint32 unknown5Count;
     float unknown5Min[2];
     float unknown5Max[2];
