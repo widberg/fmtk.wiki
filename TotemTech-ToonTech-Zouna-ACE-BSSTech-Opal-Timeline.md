@@ -36,6 +36,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 
 * CT Special Forces: Fire for effect (Nemesis Strike) - Asobo
   - [atk](https://github.com/widberg/atk)
+  - [ratprotoext](https://github.com/SamuraiOndo/ratprotoext) - Prototype DGC extractor
 
 ## 2006
 
@@ -44,6 +45,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
   - PC version has names and layouts
   - PC version has pp001.tsc source spreadsheet
   - [atk](https://github.com/widberg/atk)
+  - [ratprotoext](https://github.com/SamuraiOndo/ratprotoext) - Prototype DGC extractor
 * Championsheep Rally - Black Sheep
   - [Championsheep Rally v1.0 SHEEP EDITOR v0.01](https://www.gamecopyworld.com/games/pc_championsheep_rally.shtml#Championsheep%20Rally%20v1.0%20SHEEP%20EDITOR%20v0.01) (use an ad blocker)
   - [atk](https://github.com/widberg/atk)
