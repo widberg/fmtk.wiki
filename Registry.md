@@ -8,7 +8,7 @@ It is unclear how the `Version` key's value is determined. The value does not ap
 
 ### VideoResolution
 
-The `VideoResolution` registry key is encoded as `(height << 16) | width`, that is, the height component is the upper 16 bits of the 32-bit REG_DWORD value and the width component is the lower 16 bits. So `width=1920=0x0780, height=1080=0x0438` becomes `VideoResolution=0x04380780`.
+The `VideoResolution` registry key is encoded as [`(height << 16) | width`](https://steamcommunity.com/sharedfiles/filedetails/?id=1165389489), that is, the height component is the upper 16 bits of the 32-bit REG_DWORD value and the width component is the lower 16 bits. So `width=1920=0x0780, height=1080=0x0438` becomes `VideoResolution=0x04380780`.
 
 ## Registry Contents
 
