@@ -1,3 +1,5 @@
+See the [config.opt entry](https://github.com/widberg/fmtk/wiki/config.opt) for related information.
+
 ## Keys
 
 ### Version
