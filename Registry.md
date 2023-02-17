@@ -1,6 +1,6 @@
-See the [config.opt entry](https://github.com/widberg/fmtk/wiki/config.opt) for related information.
-
 ## Keys
+
+Certain values in the registry are able to be overridden by the [config.opt file](https://github.com/widberg/fmtk/wiki/config.opt).
 
 ### Version
 
