@@ -1,4 +1,4 @@
-There exists a string in the binary `"PATCH_FLAGS_p_D_b_l"` that controls some bits in a global flags variable. A lowercase letter means the option is disabled and an uppercase letter means the option is enabled. The corresponding mask for each letter is bitwise or'd together with the default flags variable value if that letter is enabled.
+There exists a string in the binary `"PATCH_FLAGS_p_D_b_l"` that controls some bits in a global flags variable. A lowercase letter means the option is disabled and an uppercase letter means the option is enabled. The corresponding mask for each letter is bitwise or'd together with the default flags variable value if that letter is enabled. As indicated by the string, the `D` letter is capitalized in the string found in the game, and therefore enabled by default. The string is a global constant and cannot be modified without patching the binary/debugging.
 
 ## Default
 
@@ -13,7 +13,7 @@ By default, the flags variable is set to `0x6D800`. Since the letters are bitwis
 
 ### D
 
-`0x00002000` - unused?  
+`0x00002000` - unused?, enabled by default
 
 ### B
 
