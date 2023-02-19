@@ -303,7 +303,8 @@ struct ResourceObject_Z : BaseObject_Z // > 4
 
 ## `Object_Z : ResourceObject_Z`
 
-[Chum World TransformationHeader](https://github.com/Jellonator/chum-world/wiki#transformation-header)
+[Chum World TransformationHeader](https://github.com/Jellonator/chum-world/wiki#transformation-header)  
+[zouna-templates-docs rat/GameObj_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/GameObj_Z.bt)
 
 ```cpp
 struct Object_Z // 98
