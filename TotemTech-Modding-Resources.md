@@ -37,3 +37,4 @@ Other projects:
 * [Chum World](https://github.com/Jellonator/chum-world) - BigFile and object format unpacker for BigSky TotemTech games
 * [QuickBMS - Asobo Ratatouille script](https://aluigi.altervista.org/quickbms.htm#others) - Semi-functional DPC unpacker for Ratatouille
 * [APT_DPC_Tool](https://github.com/amrshaheen61/APT_DPC_Tool) - A Plague Tale: Innocence/Requiem DPC tool
+* [zouna-templates-docs](https://github.com/CMebaS/zouna-templates-docs) - 010 Editor templates for Asobo formats
