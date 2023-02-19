@@ -9,7 +9,7 @@ struct WorldRef_Z : Object_Z
     std::uint32_t gameObjCRC32;
     std::uint32_t unused14;
     std::uint32_t genWorldCRC32;
-    std::uint32_t nodeCRC32;
+    std::uint32_t nodeCRC322;
     PascallArray<std::uint32_t> unused17s;
     PascalArray<std::uint8_t> unuseds;
     PascalArray<Mat4f> mats;
