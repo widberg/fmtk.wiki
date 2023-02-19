@@ -1,3 +1,5 @@
+See also: [IWR File Format](https://github.com/widberg/fmtk/wiki/Asobo-DPC-File-Format-Specification#iwr)
+
 ```cpp
 struct WorldRef_Z : Object_Z
 {
