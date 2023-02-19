@@ -1,4 +1,5 @@
-[Chum World SURFACE](https://github.com/Jellonator/chum-world/wiki/SURFACE)
+[Chum World SURFACE](https://github.com/Jellonator/chum-world/wiki/SURFACE)  
+[zouna-templates-docs rat/Surface_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Surface_Z.bt)
 
 ```cpp
 struct Surface_Z : Object_Z
