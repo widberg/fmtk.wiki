@@ -1,4 +1,5 @@
-[Chum World USERDEFINE](https://github.com/Jellonator/chum-world/wiki/USERDEFINE)
+[Chum World USERDEFINE](https://github.com/Jellonator/chum-world/wiki/USERDEFINE)  
+[zouna-templates-docs rat/UserDefine_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/UserDefine_Z.bt)
 
 ```cpp
 struct UserDefine_Z : ResourceObject_Z
