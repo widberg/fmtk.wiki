@@ -1,4 +1,4 @@
-[zouna-templates-docs Animation_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Animation_Z.bt)
+[zouna-templates-docs rat/Animation_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Animation_Z.bt)
 
 ```cpp
 struct Animation_Z : ResourceObject_Z
