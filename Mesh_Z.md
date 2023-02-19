@@ -1,4 +1,5 @@
-[Chum World MESH](https://github.com/Jellonator/chum-world/wiki/MESH)
+[Chum World MESH](https://github.com/Jellonator/chum-world/wiki/MESH)  
+[zouna-templates-docs rat/MeshPc_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/MeshPc_Z.bt)
 
 # Mesh_Z_Header
 
