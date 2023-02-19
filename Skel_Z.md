@@ -1,3 +1,5 @@
+[zouna-templates-docs rat/Skel_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Skel_Z.bt)
+
 ```cpp
 struct Skel_Z : ResourceObject_Z
 {
