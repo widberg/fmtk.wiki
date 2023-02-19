@@ -1,4 +1,5 @@
-[Chum World NODE](https://github.com/Jellonator/chum-world/wiki/NODE)
+[Chum World NODE](https://github.com/Jellonator/chum-world/wiki/NODE)  
+[zouna-templates-docs rat/Node_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Node_Z.bt)
 
 ```cpp
 struct Node_Z : ResourceObject_Z
