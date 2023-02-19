@@ -1,4 +1,5 @@
-[Chum World SKIN](https://github.com/Jellonator/chum-world/wiki/SKIN)
+[Chum World SKIN](https://github.com/Jellonator/chum-world/wiki/SKIN)  
+[zouna-templates-docs rat/SkinPc_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/SkinPc_Z.bt)
 
 ```cpp
 struct Skin_Z : Object_Z
