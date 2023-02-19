@@ -1,4 +1,5 @@
-[Chum World LOD](https://github.com/Jellonator/chum-world/wiki/LOD)
+[Chum World LOD](https://github.com/Jellonator/chum-world/wiki/LOD)  
+[zouna-templates-docs rat/Lod_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Lod_Z.bt)
 
 ```cpp
 struct Lod_Z : Object_Z
