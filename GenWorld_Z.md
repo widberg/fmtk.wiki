@@ -14,7 +14,7 @@ struct GenWorld_Z : Object_Z
     {
         PascalStringNULL name;
         PascalArray<PascalArray<std::uint32_t>> nodeCRC32Arrays;
-    } categories[unknown7Count];
+    } categories[categoryCount];
     std::uint32_t unknown8Count;
     struct Unknown8
     {
