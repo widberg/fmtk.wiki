@@ -1,4 +1,4 @@
-The TransText file for the chosen language is selected by formatting the string `trtext/tt%02d.pc` with the chosen language ID. For example `trtext/tt01.pc` is the TransText file for English. A TransText file is just a TotemScript file with TransText commands in it.
+The TransText file for the chosen language is selected by formatting the string `trtext/tt%02d.%s` with the chosen language ID and platform name. For example `trtext/tt01.pc` is the TransText file for English on PC. A TransText file is just a TotemScript file with TransText commands in it.
 
 ## IDs
 
