@@ -2,6 +2,7 @@
 * [Registry](https://github.com/widberg/fmtk/wiki/Registry)
 * [config.opt](https://github.com/widberg/fmtk/wiki/config.opt)
 * [DPad Cheats](https://github.com/widberg/fmtk/wiki/DPad-Cheats)
+* [trtext](https://github.com/widberg/fmtk/wiki/trtext)
 * [How To Help](https://github.com/widberg/fmtk/wiki/How-To-Help)
 * [TotemTech Modding Resources](https://github.com/widberg/fmtk/wiki/TotemTech-Modding-Resources)
 * [Logo Lore](https://github.com/widberg/fmtk/wiki/Logo-Lore)
