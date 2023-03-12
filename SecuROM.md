@@ -1,0 +1,1 @@
+FUEL is protected by SecuROM.
