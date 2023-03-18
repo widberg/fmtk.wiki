@@ -63,4 +63,8 @@ I don't think this is related to fps. Looks like really fast scanlines. Most not
 
 ## Transparent Terrain
 
-Sometimes when returning from Alt-Tab certain models like trees will be visible thought the terrain.
+Sometimes when returning from Alt-Tab certain models like trees will be visible through the terrain.
+
+## Invisible Bush
+
+There's a bush that has collision but no model.
