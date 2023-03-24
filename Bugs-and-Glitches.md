@@ -68,3 +68,7 @@ Sometimes when returning from Alt-Tab certain models like trees will be visible 
 ## Invisible Bush
 
 There's a bush that has collision but no model.
+
+## Render Order
+
+Sometimes water will render over leaves or far smoke renders over near smoke.
