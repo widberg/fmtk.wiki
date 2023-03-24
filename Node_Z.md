@@ -10,10 +10,13 @@ struct Node_Z : ResourceObject_Z
     crc32_t nextSibling;
     crc32_t lodCRC32;
     crc32_t lodDataCRC32;
-    crc32_t unusedcrc32;
-    crc32_t unusedcrc320;
+    crc32_t userDefineCRC32;
+    crc32_t unknownCRC320;
+        // Loaded like a CRC32 but can't find it in any DPCs
     crc32_t unusedcrc321;
+        // Always? 0
     crc32_t unusedcrc322;
+        // Always? 0
     Quat rotation;
         // Normalized
     Vec3f translation;
@@ -54,7 +57,7 @@ struct Node_Z
     uint32 nextSibling;
     uint32 lodCRC32;
     uint32 lodDataCRC32;
-    uint32 handle0;
+    uint32 userDefineCRC32;
     uint32 handle1;
     uint32 handle2;
     uint32 handle3;
@@ -68,8 +71,8 @@ struct Node_Z
     float unkFloat1;
     float color[4];
     float sphere[4];
-    uint32 displaySeadsRect[4];
-    uint32 collideSeadsRect[4];
+    int32 displaySeadsRect[4];
+    int32 collideSeadsRect[4];
     int16 negative_four;
     float worldTransformMat4[16];
 } node;
