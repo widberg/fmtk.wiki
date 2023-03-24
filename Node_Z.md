@@ -21,6 +21,7 @@ struct Node_Z : ResourceObject_Z
     Mat4f worldTransformMat4;
     std::int32_t refs[8];
         // Mostly -1 and 0
+        // [-1, -1, -1, -1, -1, -1, 0, 0, -1]
     std::int16_t negative_four;
         // -1 in the file
         // Set to -4 on load
