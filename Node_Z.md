@@ -5,9 +5,9 @@
 struct Node_Z : ResourceObject_Z
 {
     crc32_t parentCRC32;
-    crc32_t prevSibling ;
+    crc32_t childNodeCRC32;
+    crc32_t prevSibling;
     crc32_t nextSibling;
-    crc32_t childNodeCRC322;
     crc32_t lodCRC32;
     crc32_t lodDataCRC32;
     crc32_t lightDataCRC32;
@@ -30,10 +30,11 @@ struct Node_Z : ResourceObject_Z
 
 struct Node_Z
 {
+    uint32 header[7];
     uint32 parentCRC32;
-    uint32 childNodeCRC320;
-    uint32 childNodeCRC321;
     uint32 childNodeCRC322;
+    uint32 prevSibling;
+    uint32 nextSibling;
     uint32 lodCRC32;
     uint32 lodDataCRC32;
     uint32 handle0;
