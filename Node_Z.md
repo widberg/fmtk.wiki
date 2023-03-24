@@ -37,7 +37,7 @@ struct Node_Z
     uint32 nextSibling;
     uint32 lodCRC32;
     uint32 lodDataCRC32;
-    uint32 handle0;
+    uint32 lightDataCRC32;
     uint32 handle1;
     uint32 handle2;
     uint32 handle3;
