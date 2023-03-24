@@ -10,7 +10,7 @@ struct Node_Z : ResourceObject_Z
     crc32_t nextSibling;
     crc32_t lodCRC32;
     crc32_t lodDataCRC32;
-    crc32_t lightDataCRC32;
+    crc32_t unusedcrc32;
     crc32_t unusedcrc320;
     crc32_t unusedcrc321;
     crc32_t unusedcrc322;
