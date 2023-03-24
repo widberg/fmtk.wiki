@@ -19,8 +19,10 @@ struct Node_Z : ResourceObject_Z
     std::uint32_t flags;
         // OR'd with 0x80 on load
     Mat4f worldTransformMat4;
-    std::int16_t refs[16];
+    std::int32_t refs[8];
+        // Mostly -1 and 0
     std::int16_t negative_four;
+        // -1 in the file
         // Set to -4 on load
     Mat4f localTransformMat4;
 };
