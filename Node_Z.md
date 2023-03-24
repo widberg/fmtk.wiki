@@ -15,6 +15,7 @@ struct Node_Z : ResourceObject_Z
     crc32_t unusedcrc321;
     crc32_t unusedcrc322;
     Quat rotation;
+        // Normalized
     Vec3f translation;
     std::uint32_t flags;
         // OR'd with 0x80 on load
