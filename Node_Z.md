@@ -17,6 +17,7 @@ struct Node_Z : ResourceObject_Z
     Vec3f translation;
     Quat rotation;
     std::uint32_t flags;
+        // OR'd with 0x80 on load
     Mat4f worldTransformMat4;
     std::int16_t refs[17];
     Mat4f localTransformMat4;
