@@ -29,6 +29,7 @@ struct Node_Z : ResourceObject_Z
     float reciprocalScale2;
         // The reciprocal of scale2
     float unknown10;
+        // 0
     Color color;
         // [1, 1, 1, 1]
     Sphere_Z sphere;
