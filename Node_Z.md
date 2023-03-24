@@ -14,8 +14,8 @@ struct Node_Z : ResourceObject_Z
     crc32_t unusedcrc320;
     crc32_t unusedcrc321;
     crc32_t unusedcrc322;
-    Vec3f translation;
     Quat rotation;
+    Vec3f translation;
     std::uint32_t flags;
         // OR'd with 0x80 on load
     Mat4f worldTransformMat4;
@@ -42,12 +42,12 @@ struct Node_Z
     uint32 nextSibling;
     uint32 lodCRC32;
     uint32 lodDataCRC32;
-    uint32 lightDataCRC32;
+    uint32 handle0;
     uint32 handle1;
     uint32 handle2;
     uint32 handle3;
-    float translation[3];
     float rotation[4];
+    float translation[3];
     uint32 flag;
     float worldTransformMat4[16];
     int32 refs[8];
