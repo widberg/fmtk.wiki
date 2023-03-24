@@ -26,8 +26,8 @@ struct Node_Z : ResourceObject_Z
         // Normalized
     float scale;
     float scale2;
-    float reciprocalScale;
-        // Sometimes the reciprocal of scale
+    float reciprocalScale2;
+        // The reciprocal of scale2
     float unknown10;
     Color color;
         // [1, 1, 1, 1]
@@ -67,7 +67,7 @@ struct Node_Z
     float rotation2[4];
     float scale;
     float otherScale;
-    float reciprocalScale;
+    float reciprocalScale2;
     float unkFloat1;
     float color[4];
     float sphere[4];
