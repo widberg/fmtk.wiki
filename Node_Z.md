@@ -19,14 +19,24 @@ struct Node_Z : ResourceObject_Z
     Vec3f translation;
     std::uint32_t flags;
         // OR'd with 0x80 on load
-    Mat4f worldTransformMat4;
-    std::int32_t refs[8];
-        // Mostly -1 and 0
-        // [-1, -1, -1, -1, -1, -1, 0, 0]
+    Quat rotation2;
+        // Normalized
+    float scale;
+    float scale2;
+    float reciprocalScale;
+        // Sometimes the reciprocal of scale
+    float unknown10;
+    Color color;
+        // [1, 1, 1, 1]
+    Sphere_Z sphere;
+    Rect displaySeadsRect;
+        // [-1, -1, -1, -1]
+    Rect collideSeadsRect;
+        // [-1, -1, 0, 0]
     std::int16_t negative_four;
         // -1 in the file
         // Set to -4 on load
-    Mat4f localTransformMat4;
+    Mat4f worldTransformMat4;
 };
 ```
 
@@ -51,10 +61,17 @@ struct Node_Z
     float rotation[4];
     float translation[3];
     uint32 flag;
-    float worldTransformMat4[16];
-    int32 refs[8];
+    float rotation2[4];
+    float scale;
+    float otherScale;
+    float reciprocalScale;
+    float unkFloat1;
+    float color[4];
+    float sphere[4];
+    uint32 displaySeadsRect[4];
+    uint32 collideSeadsRect[4];
     int16 negative_four;
-    float localTransformMat4[16];
+    float worldTransformMat4[16];
 } node;
 ```
 
