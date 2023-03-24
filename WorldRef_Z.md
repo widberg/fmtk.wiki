@@ -20,12 +20,12 @@ struct WorldRef_Z : Object_Z
     struct UUIDPair
     {
         std::uint32_t uuid0;
-            // some number that looks like a crc32 but isnt
-            // these valeus are generally close to each other
+            // some number that looks like a crc32 but isn't
+            // these values are generally close to each other
         std::uint32_t uuid1;
     } uuidPairs[uuidPairCount];
     PascalStringNULL initScript;
-        // comma separated list of TSC commands
+        //comma-separated list of TSC commands
         // EX: "OpenBF WORLD\USA1_REGION_HUB_SALTLAKE_37923066;LoadWorldRef DB:>LEVELS>HUBS>QUARTIER_1>3DNODEGEOMETRY>HUB_SALTLAKE.TWORLDREF;CloseBF"
     PascalArray<crc32_t> nodeCRC32s;
     std::uint32_t zero;
