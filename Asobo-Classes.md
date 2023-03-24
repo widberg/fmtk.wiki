@@ -65,6 +65,14 @@ struct Mat4f
     float data[4][4];
         // left to right top to bottom. Row major.
 };
+
+struct Rect
+{
+    std::uint32_t x1;
+    std::uint32_t y1;
+    std::uint32_t x2;
+    std::uint32_t y2;
+};
 ```
 
 ```cpp
@@ -279,6 +287,12 @@ struct KeyframerMessage_Z
             std::uint32_t name4;
         } data[count];
     } data[count];
+};
+
+struct Sphere_Z
+{
+    Vec3f center;
+    float radius;
 };
 ```
 
