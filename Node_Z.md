@@ -50,7 +50,8 @@ struct Node_Z
     float rotation[4];
     uint32 flag;
     float worldTransformMat4[16];
-    int16 refs[17];
+    int32 refs[8];
+    int16 negative_four;
     float localTransformMat4[16];
 } node;
 ```
