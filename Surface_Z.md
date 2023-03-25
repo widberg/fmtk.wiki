@@ -30,12 +30,12 @@ struct Surface_Z : Object_Z
         std::uint16_t surfaceIndicesIndex;
         std::uint32_t materialAnimCRC32;
     } patches[patchCount];
-    uint32 curveCount;
+    uint32 edgeCount;
     struct Edge_Z
     {
         std::uint16_t P[2];
         std::uint16_t T[2];
-    } curves[curveCount];
+    } edges[edgeCount];
     PascalArray<Vec3f> normals;
     PascalArray<Vec3f> vertex9s;
     PascalArray<Vec2f> vertex10s;
