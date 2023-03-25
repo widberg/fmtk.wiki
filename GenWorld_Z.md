@@ -63,9 +63,10 @@ struct GenWorld_Z : Object_Z
     std::uint32_t regionCount;
     struct Region
     {
-        std::uint8_t nameBuffer[32];
-            // 32 byte char array containing a null terminated string
-            // nameBuffer[31] is always 0xFF
+        std::uint8_t nameBuffer[31];
+            // 31-byte char array containing a null-terminated string
+        std::uint8_t always_255;
+            // Always 0xFF
         PascalArray<std::uint32_t> coordsLineSegmentsIndices;
             // Indices into the coordsLineSegments array
     } regions[unknown13Count];
