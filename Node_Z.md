@@ -19,6 +19,11 @@ struct Node_Z : ResourceObject_Z
     crc32_t lodCRC32;
     crc32_t lodDataCRC32;
     crc32_t userDefineCRC32;
+        // Valid contents:
+        //   * FITTOGROUND
+        //      Adjusts the Y component of the position to match the ground height
+        //   * GROUNDNORMAL
+        //      Adjusts the rotation to match the ground normal
     crc32_t unknownCRC320;
         // Loaded like a CRC32 but can't find it in any DPCs
     crc32_t unusedcrc321;
