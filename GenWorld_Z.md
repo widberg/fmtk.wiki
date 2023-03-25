@@ -16,7 +16,7 @@ struct GenWorld_Z : Object_Z
             // Valid values:
             //   * TREES
             //   * BUSHES
-            //   * ROCKS
+            //   * ROCKS - Appears in some objects but empty and the game ignores it
         PascalArray<PascalArray<std::uint32_t>> nodeCRC32Arrays;
     } categories[categoryCount];
     std::uint32_t unknown8Count;
