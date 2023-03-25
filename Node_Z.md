@@ -19,6 +19,7 @@ struct Node_Z : ResourceObject_Z
     crc32_t lodCRC32;
     crc32_t lodDataCRC32;
     crc32_t userDefineCRC32;
+        // Can be 0
         // Valid contents:
         //   * FITTOGROUND
         //      Adjusts the Y component of the position to match the ground height
