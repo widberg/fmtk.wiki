@@ -69,7 +69,7 @@ struct GenWorld_Z : Object_Z
             // Always 0xFF
         PascalArray<std::uint32_t> coordsLineSegmentsIndices;
             // Indices into the coordsLineSegments array
-    } regions[unknown13Count];
+    } regions[regionCount];
 };
 ```
 
