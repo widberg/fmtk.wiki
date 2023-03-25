@@ -25,17 +25,17 @@ struct PascalStringNULL
 
 Null terminated Pascal string.
 
-## Fixed String
+## Fixed String NULL
 
 ```cpp
 template<std::size_t size>
-struct FixedString
+struct FixedStringNULL
 {
     char string[size];
 };
 ```
 
-Fixed-size string.
+Null terminated fixed-size string buffer.
 
 ## Pascal Array
 
