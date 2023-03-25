@@ -45,12 +45,18 @@ struct Node_Z : ResourceObject_Z
     float unknown10;
         // 0
     Color color;
-        // [1, 1, 1, 1]
-    Sphere_Z sphere;
-    Rect displaySeadsRect;
-        // [-1, -1, -1, -1]
+        // { 1, 1, 1, 1 }
+    Sphere_Z sphere;   
+    struct Rect
+    {
+        std::int32_t x1;
+        std::int32_t y1;
+        std::int32_t x2;
+        std::int32_t y2;
+    } displaySeadsRect;
+        // { -1, -1, -1, -1 }
     Rect collideSeadsRect;
-        // [-1, -1, 0, 0]
+        // { -1, -1, 0, 0 }
     std::int16_t negative_four;
         // -1 in the file
         // Set to -4 on load
