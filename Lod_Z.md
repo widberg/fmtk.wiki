@@ -7,8 +7,7 @@ struct Lod_Z : Object_Z
     std::uint32_t sphereColNodeCount;
     struct SphereColNode
     {
-        Vec3f center;
-        float radius;
+        Sphere_Z sphere;
         std::uint32_t flags;
         std::uint32_t linkCRC321;
     } sphereColNodes[sphereColNodeCount];
