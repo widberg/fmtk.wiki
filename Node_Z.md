@@ -25,6 +25,7 @@ struct Node_Z : ResourceObject_Z
         //      Adjusts the Y component of the position to match the ground height
         //   * GROUNDNORMAL
         //      Adjusts the rotation to match the ground normal
+        //      Requires FITTOGROUND
     crc32_t unknownCRC320;
         // Loaded like a CRC32 but can't find it in any DPCs
     crc32_t unusedcrc321;
