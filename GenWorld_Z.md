@@ -146,7 +146,8 @@ struct GenWorld_Z
     uint32 regionCount;
     struct Region
     {
-        byte nameBuffer[32];
+        char nameBuffer[31];
+        byte always_255;
         uint32 indexCount;
         uint32 indices[indexCount];
     } regions[regionCount] <optimize=false>;
