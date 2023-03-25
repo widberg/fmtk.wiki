@@ -13,6 +13,10 @@ struct GenWorld_Z : Object_Z
     struct Category
     {
         PascalStringNULL name;
+            // Valid values:
+            //   * TREES
+            //   * BUSHES
+            //   * ROCKS
         PascalArray<PascalArray<std::uint32_t>> nodeCRC32Arrays;
     } categories[categoryCount];
     std::uint32_t unknown8Count;
