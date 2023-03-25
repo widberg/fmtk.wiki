@@ -17,6 +17,7 @@ Tools for general use
 * [ReClassEx](https://github.com/ajkhoury/ReClassEx)
 * [Detect It Easy](https://github.com/horsicq/Detect-It-Easy)
 * [debugging.games](http://debugging.games)
+* [Hobbits](https://github.com/Mahlet-Inc/hobbits)
 
 Tools for PC games
 
