@@ -63,7 +63,7 @@ struct GenWorld_Z : Object_Z
     std::uint32_t regionCount;
     struct Region
     {
-        FixedString<31> nameBuffer;
+        FixedStringNULL<31> nameBuffer;
             // 31-byte char array containing a null-terminated string
         std::uint8_t always_255;
             // Always 0xFF
