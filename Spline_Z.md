@@ -7,10 +7,8 @@ struct Spline_Z : Object_Z
     std::uint32_t splineSectionCount;
     struct SplineSection
     {
-        std::uint16_t p1;
-        std::uint16_t p2;
-        std::uint16_t p1_t;
-        std::uint16_t p2_t;
+        std::uint16_t P[2];
+        std::uint16_t T[2];
         std::uint32_t flags;
         float length;
         struct SplineSubsection
