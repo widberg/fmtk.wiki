@@ -18,11 +18,6 @@ Tools for general use
 * [Detect It Easy](https://github.com/horsicq/Detect-It-Easy)
 * [Hobbits](https://github.com/Mahlet-Inc/hobbits)
 
-Databases
-
-* [MagNumDB](https://www.magnumdb.com/)
-* [debugging.games](http://debugging.games)
-
 Tools for PC games
 
 * [Luke Stackwalker](http://lukestackwalker.sourceforge.net/)
@@ -66,3 +61,8 @@ Tools for XBox 360 games
 * [Xbox 360 Image Browser](https://digiex.net/threads/xbox-360-image-browser-2-9-0-350-xiso-browser-and-extractor.3136/)
 * [extract-xiso](https://github.com/XboxDev/extract-xiso)
 * [XEXLoaderWV](https://github.com/zeroKilo/XEXLoaderWV)
+
+Databases
+
+* [MagNumDB](https://www.magnumdb.com/)
+* [debugging.games](http://debugging.games)
