@@ -6,6 +6,4 @@ You can help by...
 * [Investigating the save game format](https://github.com/widberg/fmtk/wiki/Asobo-Save-Game-File-Format-Specification)
 * [Adding a new feature](https://github.com/widberg/fmtk/pulls)
 * [Adding information to the docs](https://fmtk.rtfd.io/)
-* [Porting d912pxy to FMTK](https://github.com/megai2/d912pxy)
 * [Adding DirectX 9 support to RenderDoc](https://github.com/baldurk/renderdoc)
-* [Implement serialization for Kaitai Struct](https://github.com/kaitai-io/kaitai_struct/issues/27)
