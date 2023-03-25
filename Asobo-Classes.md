@@ -65,14 +65,6 @@ struct Mat4f
     float data[4][4];
         // left to right top to bottom. Row major.
 };
-
-struct Rect
-{
-    std::int32_t x1;
-    std::int32_t y1;
-    std::int32_t x2;
-    std::int32_t y2;
-};
 ```
 
 ```cpp
