@@ -23,8 +23,7 @@ struct Lod_Z : Object_Z
     float closeY;
         // gets fed to the same close function as in mesh
         // always 0
-    float radius;
-        // bounding sphere radius
+    float closeZ;
     PascalArray<crc32_t> skinCRC32s;
     std::uint32_t zero2;
     std::uint32_t soundEntriesOption;
