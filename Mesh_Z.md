@@ -12,15 +12,15 @@ struct Mesh_Z_Header : Object_Z
     float closeX;
         // how close the camera is allowed to get to the mesh on the X axis before it pops out
         // if closeX or closeY are 0 then the mesh will never pop out
-    float closeZ;
+    float closeY;
         // Unused
         // Usually 1.5
         // no effect
-        // the closeZ value is never used, instead the allowable closeZ is calculated from closeX and closeY
-        // how close the camera is allowed to get to the mesh on the Z axis before it pops out
-    float closeY;
+        // the closeZ value is never used, instead the allowable closeY is calculated from closeX and closeZ
         // how close the camera is allowed to get to the mesh on the Y axis before it pops out
-        // if closeX or closeY are 0 then the mesh will never pop out
+    float closeZ;
+        // how close the camera is allowed to get to the mesh on the Z axis before it pops out
+        // if closeX or closeZ are 0 then the mesh will never pop out
     std::uint32_t dynPointCount;
     struct DynPoint
     {
