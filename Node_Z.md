@@ -6,9 +6,16 @@ struct Node_Z : ResourceObject_Z
 {
     crc32_t parentCRC32;
         // CRC32 of the parent Node_Z
-    crc32_t childNodeCRC32;
+        // 0 if root Node_Z
+    crc32_t headChildNodeCRC32;
+        // CRC32 of the head child Node_Z
+        // 0 if leaf Node_Z
     crc32_t prevSibling;
+        // CRC32 of the previous sibling
+        // 0 if head child Node_Z
     crc32_t nextSibling;
+        // CRC32 of the next sibling
+        // 0 if tail child Node_Z
     crc32_t lodCRC32;
     crc32_t lodDataCRC32;
     crc32_t userDefineCRC32;
