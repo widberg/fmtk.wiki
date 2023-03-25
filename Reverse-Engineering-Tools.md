@@ -12,13 +12,16 @@ Tools for general use
 * [Raw texture previewer/converter](https://forum.xentax.com/viewtopic.php?t=16461)
 * [Windows Sysinternals Strings](https://docs.microsoft.com/en-us/sysinternals/downloads/strings)
 * [findstr](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/findstr)
-* [MagNumDB](https://www.magnumdb.com/)
 * [Signsrch](http://aluigi.altervista.org/mytoolz.htm#signsrch)
 * [Kuriimu2](https://github.com/FanTranslatorsInternational/Kuriimu2)
 * [ReClassEx](https://github.com/ajkhoury/ReClassEx)
 * [Detect It Easy](https://github.com/horsicq/Detect-It-Easy)
-* [debugging.games](http://debugging.games)
 * [Hobbits](https://github.com/Mahlet-Inc/hobbits)
+
+Databases
+
+* [MagNumDB](https://www.magnumdb.com/)
+* [debugging.games](http://debugging.games)
 
 Tools for PC games
 
