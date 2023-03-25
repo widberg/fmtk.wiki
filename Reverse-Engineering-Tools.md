@@ -5,6 +5,7 @@ Tools for general use
 * [Cutter](https://cutter.re/)
 * [CyberChef](https://gchq.github.io/CyberChef/)
 * [010 Editor](https://www.sweetscape.com/010editor/)
+* [ImHex](https://github.com/WerWolv/ImHex)
 * [Graphics/Texture finders and viewers](https://forum.xentax.com/viewtopic.php?t=15540)
 * [QuickBMS](http://aluigi.altervista.org/quickbms.htm)
 * [3D Model Researcher](http://mr.game-viewer.org/)
