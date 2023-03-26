@@ -1,17 +1,13 @@
 [zouna-templates-docs rat/Skel_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Skel_Z.bt)
 
 ```cpp
-struct Skel_Z : ResourceObject_Z
-{
+struct Skel_Z : ResourceObject_Z {
     std::uint32_t flags;
         // ObjectDatas_Z
         // same flags as LodData_Z
-    Vec3f boundingSphereCenter
-    float boundingSphereRadius;
-    std::uint32_t boneCount;
-    struct Bone
-    {
-        std::uint32_t userDefineCRC32;
+    Sphere_Z boundingSphereCenter;
+    PascalArray<struct Bone {
+        crc32_t userDefineCRC32;
         Quat transformRotationInverse0;
         Vec3f transformScale;
         std::uint32_t boneFlags;
@@ -50,26 +46,22 @@ struct Skel_Z : ResourceObject_Z
         std::int32_t childBonesIndex0;
         std::int32_t childBonesIndex1;
         std::int32_t someBoneIndex;
-        std::uint32_t boneName;
-    } bones[boneCount];
+        crc32_t boneName;
+    }> bones;
     PascalArray<crc32_t> materialCRC32s;
     PascalArray<crc32_t> meshDataCRC32s;
-    PascalArray<PascalArray<std::uint32_t>> animationNodeNamesArrays;
-    PascalArray<std::uint32_t> someNames;
-    std::uint32_t sphereColBones0Count;
-    struct SphereColBone
-    {
-        Vec3f position;
-        float radius;
-        std::uint32_t names[3];
-    } sphereColBones0[sphereColBones0Count];
+    PascalArray<PascalArray<crc32_t>> animationNodeNamesArrays;
+    PascalArray<crc32_t> someNames;
+    PascalArray<struct SphereColBone {
+        Sphere_Z sphere;
+        crc32_t names[3];
+    }> sphereColBones0;
     PascalArray<SphereColBone> sphereColBones1;
-    std::uint32_t boxColBoneCount;
-    struct BoxColBone
+    PascalArray<struct BoxColBone
     {
         Mat4f mat;
-        std::uint32_t names[3];
-    } boxColBones[boxColBoneCount];
+        crc32_t names[3];
+    }> boxColBones;
 };
 ```
 
