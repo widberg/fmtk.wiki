@@ -83,9 +83,9 @@ struct KeyframerExtVec3f_Z {
         std::uint16_t time;
         std::uint16_t flags;
             // 0x80
-        Vec3F value;
-        Vec3F tangentIn;
-        Vec3F tangentOut;
+        Vec3f value;
+        Vec3f tangentIn;
+        Vec3f tangentOut;
     }> data;
 };
 ```
