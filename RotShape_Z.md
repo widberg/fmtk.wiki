@@ -21,8 +21,7 @@ struct RotShape_Z : Object_Z {
 ```
 
 ```cpp
-struct RotShapeData_Z : ResourceObject_Z
-{
+struct RotShapeData_Z : ResourceObject_Z {
     std::uint32_t one;
         // Always 1
     PascalArray<std::uint16_t> shorts;
