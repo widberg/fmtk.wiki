@@ -14,7 +14,6 @@ struct Fonts_Z : ResourceObject_Z
         float x;
         float width;
     } characters[characterCount];
-    std::uint32_t materialCRC32Count;
-    std::uint32_t materialCRC32s[materialCRC32Count];
+    PascalArray<crc32_t> materialCRC32s;
 };
 ```
