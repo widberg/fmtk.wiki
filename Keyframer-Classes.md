@@ -1,8 +1,18 @@
-Bezier vs Linear
+## Interpolation Techniques
 
-To decompress the Compressed Keyframer values, divide the signed 16-bit integers by 2000. This yields normalized quaternions in the case of `KeyframerRot_Z`, so I assume it is the correct conversion but I have not checked the disassembly for confirmation.
+Keyframer classes with `Linear` in the class name use [Linear interpolation](https://en.wikipedia.org/wiki/Linear_interpolation) to interpolate values between keyframes. Classes without `Linear` in the name use [Quadratic Bézier interpolation](https://en.wikipedia.org/wiki/B%C3%A9zier_curve#Quadratic_B.C3.A9zier_curves) to interpolate values between keyframes.
 
-## Float Keyframers
+## Compressed
+
+Classes with `Comp` (Compressed) in the name use `std::uint16_t` values in place of `float` values to minimize the size of keyframes. To decompress the compressed Keyframer values, divide the signed 16-bit integers by 2000. This yields normalized quaternions in the case of `KeyframerRot_Z`, so I assume it is the correct conversion but I have not checked the disassembly for confirmation. For some reason, `KeyframerVec4fLinearComp_Z` is identical to `KeyframerVec4fLinear_Z` despite the former having `Comp` in its name.
+
+## Extended
+
+Classes with `Ext` (Extended) in the name have a flags field in each individual keyframe in addition to the standard one in the Keyframer. The only class that fits this description is `KeyframerExtVec3f_Z`.
+
+## Classes
+
+### Float Keyframers
 
 ```cpp
 struct KeyframerFloat_Z {
@@ -36,7 +46,7 @@ struct KeyframerFloatLinearComp_Z {
 };
 ```
 
-## Vec2f Keyframer
+### Vec2f Keyframer
 
 ```cpp
 struct KeyframerVec2fLinear_Z {
@@ -56,7 +66,7 @@ struct KeyframerVec2fLinearComp_Z {
 };
 ```
 
-## Vec3f Keyframer
+### Vec3f Keyframer
 
 ```cpp
 struct KeyframerVec3fComp_Z {
@@ -92,7 +102,7 @@ struct KeyframerExtVec3f_Z {
 };
 ```
 
-## Vec4f Keyframer
+### Vec4f Keyframer
 
 ```cpp
 struct KeyframerVec4fLinear_Z {
@@ -114,7 +124,7 @@ struct KeyframerVec4fLinearComp_Z {
 };
 ```
 
-## Rotation Keyframer
+### Rotation Keyframer
 
 ```cpp
 struct KeyframerRot_Z {
@@ -125,7 +135,7 @@ struct KeyframerRot_Z {
 };
 ```
 
-## Beszier Rotation Keyframer
+### Beszier Rotation Keyframer
 
 ```cpp
 struct KeyframerBezierRot_Z {
@@ -138,7 +148,7 @@ struct KeyframerBezierRot_Z {
 };
 ```
 
-## Handle Keyframer
+### Handle Keyframer
 
 ```cpp
 struct KeyframerHdl_Z // KeyframerHandle
@@ -150,7 +160,7 @@ struct KeyframerHdl_Z // KeyframerHandle
 };
 ```
 
-## Flag Keyframer
+### Flag Keyframer
 
 ```cpp
 struct KeyframerFlag_Z {
@@ -161,7 +171,7 @@ struct KeyframerFlag_Z {
 };
 ```
 
-## Message Keyframer
+### Message Keyframer
 
 Sends `Message_Z`s
 
