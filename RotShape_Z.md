@@ -1,14 +1,20 @@
 [Chum World ROTSHAPE](https://github.com/Jellonator/chum-world/wiki/ROTSHAPE)
 
 ```cpp
-struct RotShape_Z : Object_Z
-{
+struct RotShape_Z : Object_Z {
     PascalArray<Vec3f> verticies;
+        // verticies.size = ints.size
     float u1;
+        // Always 0?
     PascalArray<std::uint32_t> ints;
+        // ints.size = verticies.size
+        // Always full of 0s?
     PascalArray<Vec3f> sizes;
+        // sizes.size = 2 * ints.size
     PascalArray<Vec2f> texcoords;
+        // texcoords.size = 2 * sizes.size
     PascalArray<crc32_t> materialCRC32s;
+        // Typically only 1
     float scale;
     std::uint16_t billboardMode;
 };
