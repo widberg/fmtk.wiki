@@ -26,17 +26,17 @@ struct Skel_Z : ResourceObject_Z {
         std::uint32_t someMatPtr2Placeholder;
             // placeholder junk pointer from the exporter
         Quat transformRotationInverse1;
-        Veci32 placeholderVec0;
+        Vec3i32 placeholderVec0;
             // (-1, -1, -1) on latest
             // (0, 0, 0) on p_moto and traffic_tm
         std::uint32_t parentBonePtrPlaceholder;
             // placeholder junk pointer from the exporter
-        Veci32 placeholderVec1;
+        Vec3i32 placeholderVec1;
             // (-1, -1, -1) on latest
             // (0, 0, 0) on p_moto and traffic_tm
         std::uint32_t someBonePtrPlaceholder;
             // placeholder junk pointer from the exporter
-        Veci32 placeholderVec2;
+        Vec3i32 placeholderVec2;
             // (-1, -1, -1) on latest
             // (0, 0, 0) on p_moto and traffic_tm
         std::uint32_t childBonePtrPlaceholder;
