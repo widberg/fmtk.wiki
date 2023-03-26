@@ -5,9 +5,9 @@ struct KeyframerFloat_Z {
     std::uint16_t flags;
     PascalArray<struct {
         float time;
-        float a;
-        float b;
-        float c;
+        float value;
+        float targetIn;
+        float targetOut;
      }> data;
 };
 
@@ -76,7 +76,7 @@ struct KeyframerVec3fLinear_Z {
     std::uint16_t flags;
     PascalArray<struct {
         float time;
-        Vec3f data;
+        Vec3f value;
     }> data;
 };
 
@@ -86,15 +86,9 @@ struct KeyframerExtVec3f_Z {
         std::uint16_t time;
         std::uint16_t flags;
             // 0x80
-        float a;
-        float b;
-        float c;
-        float d;
-        float e;
-        float f;
-        float g;
-        float h;
-        float i;
+        Vec3F value;
+        Vec3F targetIn;
+        Vec3F targetOut;
     }> data;
 };
 ```
@@ -106,7 +100,7 @@ struct KeyframerVec4fLinear_Z {
     std::uint16_t flags;
     PascalArray<struct {
         float time;
-        Vec4f data;
+        Vec4f value;
     }> data;
 };
 
