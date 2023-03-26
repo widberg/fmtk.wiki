@@ -1,8 +1,7 @@
 See also: [IWR File Format](https://github.com/widberg/fmtk/wiki/Asobo-DPC-File-Format-Specification#iwr)
 
 ```cpp
-struct WorldRef_Z : Object_Z
-{
+struct WorldRef_Z : Object_Z {
     // thiscall 7AAD40
     std::uint32_t nodeCRC32;
     std::uint32_t warpCRC32;
@@ -16,14 +15,12 @@ struct WorldRef_Z : Object_Z
     // end thiscalls
     Vec3f pointA;
     Vec3f pointB;
-    std::uint32_t uuidPairCount;
-    struct UUIDPair
-    {
+    PascalArray<struct UUIDPair {
         std::uint32_t uuid0;
             // some number that looks like a crc32 but isn't
             // these values are generally close to each other
         std::uint32_t uuid1;
-    } uuidPairs[uuidPairCount];
+    }> uuidPairs;
     PascalStringNULL initScript;
         // comma-separated list of TSC commands
         // EX: "OpenBF WORLD\USA1_REGION_HUB_SALTLAKE_37923066;LoadWorldRef DB:>LEVELS>HUBS>QUARTIER_1>3DNODEGEOMETRY>HUB_SALTLAKE.TWORLDREF;CloseBF"
