@@ -239,12 +239,10 @@ struct Mesh_Z : Points_Z {
     // }
         // This condition is never true
     PascalArray<struct Unused4 {
-        std::uint32_t unused0Count;
-        struct Unused0
-        {
+        PascalArray<struct Unused0 {
             std::uint32_t unused0;
             std::uint32_t unused1;
-        } unused0s[unused0Count];
+        }> unused0s;
     }> unused4s;
         // always empty
     PascalArray<crc32_t> materialCRC32s;
