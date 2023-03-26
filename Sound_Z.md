@@ -1,9 +1,8 @@
 [Chum World SOUND](https://github.com/Jellonator/chum-world/wiki/SOUND)
 
 ```cpp
-struct Sound_Z_Header : ResourceObject_Z
-{
-    std::uint32_t crc32;
+struct Sound_Z_Header : ResourceObject_Z {
+    crc32_t linkCRC32;
     std::uint32_t sampleRate;
 // The following fields only exist if sample rate > 0
     std::uint32_t dataSize;
@@ -21,9 +20,8 @@ struct Sound_Z_Header : ResourceObject_Z
 ```
 
 ```cpp
-struct Sound_Z
-{
-    std::uint8_t data[dataSize];
+struct Sound_Z {
+    std::uint8_t data[__header.dataSize];
         // Raw signed 16-bit PCM, little-endian, 1 channel audio data
 };
 ```
