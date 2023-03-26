@@ -4,7 +4,7 @@ Keyframer classes with `Linear` in the class name use [Linear interpolation](htt
 
 ## Compressed
 
-Classes with `Comp` (Compressed) in the name use `std::uint16_t` values in place of `float` values to minimize the size of keyframes. To decompress the compressed Keyframer values, divide the signed 16-bit integers by 2000. This yields normalized quaternions in the case of `KeyframerRot_Z`, so I assume it is the correct conversion but I have not checked the disassembly for confirmation. For some reason, `KeyframerVec4fLinearComp_Z` is identical to `KeyframerVec4fLinear_Z` despite the former having `Comp` in its name.
+Classes with `Comp` (Compressed) in the name use `std::int16_t` values in place of `float` values to minimize the size of keyframes. To decompress the compressed Keyframer values, divide the signed 16-bit integers by 2000. This yields normalized quaternions in the case of `KeyframerRot_Z`, so I assume it is the correct conversion but I have not checked the disassembly for confirmation. For some reason, `KeyframerVec4fLinearComp_Z` is identical to `KeyframerVec4fLinear_Z` despite the former having `Comp` in its name.
 
 ## Extended
 
