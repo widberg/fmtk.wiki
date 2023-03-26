@@ -4,8 +4,7 @@
 # Mesh_Z_Header
 
 ```cpp
-struct Mesh_Z_Header : Object_Z
-{
+struct Mesh_Z_Header {
     Object_Z objectHeader;
     PascalArray<crc32_t> crc32s;
         // all the material crc32s followed by the mesh data crc32
@@ -21,9 +20,7 @@ struct Mesh_Z_Header : Object_Z
     float closeZ;
         // how close the camera is allowed to get to the mesh on the Z axis before it pops out
         // if closeX or closeZ are 0 then the mesh will never pop out
-    std::uint32_t dynPointCount;
-    struct DynPoint
-    {
+    PascalArray<struct DynPoint {
         Vec3f position;
         float radius;
             // unused?
@@ -55,12 +52,10 @@ struct Mesh_Z_Header : Object_Z
             //   * DYN_POINT14 - 1917220937
             //   * DYN_POINT15 - 1988584958
             //   * DYN_POINT16 - 2076459815
-    } dynPoints[dynPointCount];
+    }> dynPoints;
         // May be referenced in UserDefines
         // LOCAL_LOOKAT is required on vehicle chassis
-    std::uint32_t dynBoxCount;
-    struct DynBox
-    {
+    PascalArray<struct DynBox {
         Mat4 mat;
         std::uint32_t flags;
             // 0x10000000 - 
@@ -69,7 +64,7 @@ struct Mesh_Z_Header : Object_Z
             // 0x01000000 - 
             // 0x00010000 - 
             // 0x00000007 - 
-        std::uint32_t nameCRC32;
+        crc32_t nameCRC32;
             // Observed values:
             //   * SFX_FIRE1 - 4217370453
             //   * SFX_EXHAUST1 - 342724588
@@ -106,7 +101,7 @@ struct Mesh_Z_Header : Object_Z
             //   * DYN_FR - 2821249261
             //   * DYN_BL - 4231231340
             //   * DYN_FL - 3635913623
-    } dynBoxes[dynBoxCount];
+    }> dynBoxes;
         // read only when spawning model into the world
 // The following fields only appear in the CHALGE versions
     std::uint32_t zero0;
@@ -217,55 +212,43 @@ struct MeshZHeaderAlt {
 # Mesh_Z
 
 ```cpp
-struct Mesh_Z : Points_Z
-{
+struct Mesh_Z : Points_Z {
     PascalArray<Vec3f> stripVertices;
         // always empty
-    std::uint32_t unused0Count;
-        // always 0
-    struct Unused0
-    {
+    PascalArray<struct Unused0 {
         std::uint32_t unknown0;
         std::uint32_t unknown1;
         std::uint32_t unknown2;
         std::uint32_t unknown3;
-    } unused0s[unused0Count];
+    }> unused0s;
         // always empty
     PascalArray<Vec2f> texcoords;
         // always empty
     PascalArray<Vec3f> normals;
         // always empty
-    std::uint32_t stripCount;
-        // always 0
-    struct Strip
-    {
+    PascalArray<struct Strip {
         PascalArray<std::uint16_t> stripVerticesIndices;
         std::uint32_t materialCRC32;
         std::uint32_t triOrder;
             // 1/2
-    } strips[stripCount];
+    }> strips;
         // always empty
     // if (objectHeader.unknown0 & 2 != 0)
     // {
     //     PascalArray<std::uint32_t> unknown3s;
     // }
         // This condition is never true
-    std::uint32_t unused4Count;
-        // always 0
-    struct Unused4
-    {
+    PascalArray<struct Unused4 {
         std::uint32_t unused0Count;
         struct Unused0
         {
             std::uint32_t unused0;
             std::uint32_t unused1;
         } unused0s[unused0Count];
-    } unused4s[unused4Count];
+    }> unused4s;
         // always empty
     PascalArray<crc32_t> materialCRC32s;
-    std::uint32_t cylindreColCount;
-    struct AABBCol
-    {
+    PascalArray<struct AABBCol {
         Vec3f min;
         std::uint16_t cylindreColsIndexBegin;
         std::uint16_t cylindreColsIndexEnd;
@@ -275,10 +258,8 @@ struct Mesh_Z : Points_Z
         std::uint16_t unknown7sIndicesCount;
             // 0 if this AABB only contains other AABB and no faces
             // range of CollisionFaces contained directly by this AABB
-    } cylindreCols[cylindreColCount];
-    std::uint32_t unknown7Count;
-    struct CollisionFace
-    {
+    }> cylindreCols;
+    PascalArray<struct CollisionFace {
         std::uint16_t unknown12Index0;
         std::uint16_t unknown12Index1;
         std::uint16_t unknown12Index2;
@@ -287,11 +268,8 @@ struct Mesh_Z : Points_Z
             // 0/1
             // not winding order
             // double sided?
-    } unknown7s[unknown7Count];
-    std::uint32_t unused8Count;
-        // always 0
-    struct Unused8
-    {
+    }> unknown7s;
+    PascalArray<struct Unused8 {
         std::uint32_t unused0;
         std::uint32_t unused1;
         std::uint32_t unused2;
@@ -300,29 +278,22 @@ struct Mesh_Z : Points_Z
         std::uint32_t unused5;
         std::uint32_t unused6;
         std::uint32_t unused7;
-    } unused8s[unused8Count];
+    }> unused8s;
         // always empty
-    struct MeshBuffers
-    {
-        std::uint32_t subMeshCount;
-        struct VertexBufferExt
-        {
+    struct MeshBuffers {
+        PascalArray<struct VertexBufferExt {
             std::uint32_t vertexCount;
             std::uint32_t vertexSize;
             std::uint32_t subMeshID;
             std::uint8_t data[vertexCount * vertexSize];
-        } subMeshes[subMeshCount];
+        }> subMeshes;
             // If one of the buffers is required by the morpher and it is removed then the game will crash while loading
-        std::uint32_t indicesCount;
-        struct IndexBufferExt
-        {
+        PascalArray<struct IndexBufferExt {
             std::uint32_t indexCount;
             std::uint32_t subMeshID;
             std::uint16_t data[indexCount];
-        } indices[indicesCount];
-        std::uint32_t unknown11Count;
-        struct WeirdQuad
-        {
+        }> indices;
+        PascalArray<struct WeirdQuad {
             Vec3f vertex0;
             Vec3f vertex1;
             Vec3f vertex2;
@@ -330,11 +301,9 @@ struct Mesh_Z : Points_Z
                 // Vertices that make up the quad face
                 // duplicated in unknown12s for some reason
             Vec3f facing;
-        } unknown11s[unknown11Count];
+        }> unknown11s;
             // Occlusion test quad?
-        std::uint32_t vertexGroupCount;
-        struct VertexGroup
-        {
+        PascalArray<struct VertexGroup {
             std::uint32_t vertexBufferIndex;
             std::uint32_t indexBufferIndex;
             std::uint32_t zero;
@@ -351,9 +320,7 @@ struct Mesh_Z : Points_Z
             std::uint32_t zero3;
             std::uint16_t vertexSize;
             std::uint16_t materialIndex;
-            std::uint32_t unused1Count;
-            struct Unused1
-            {
+            PascalArray<struct Unused1 {
                 std::uint32_t unused0;
                 std::uint32_t unused1;
                 std::uint32_t unused2;
@@ -361,17 +328,14 @@ struct Mesh_Z : Points_Z
                 std::uint32_t unused4;
                 std::uint32_t unused5;
                 std::uint32_t unused6;
-            } unused1s[unused1Count];
-        } vertexGroups[vertexGroupCount];
+            }> unused1s;
+        }> vertexGroups;
             // composes vertex and index buffer
             // when removed the mesh disapears but the game still runs as expected
             // in wireframe debug view the mesh is not there but that could be a result of no material
             // does NOT contain collision data
-        struct Morpher
-        {
-            std::uint32_t unknown16Count;
-            struct AABBMorphTrigger
-            {
+        struct Morpher {
+            PascalArray<struct AABBMorphTrigger {
                 Vec3f min;
                 std::uint16_t unknown16IndexBegin;
                 std::uint16_t unknown16IndexEnd;
@@ -381,23 +345,16 @@ struct Mesh_Z : Points_Z
                 std::uint16_t pairsIndicesCount;
                     // 0 if this AABBMorphTrigger only contains other AABBMorphTriggers and no pairs
                     // range of pairs contained by this AABBMorphTrigger
-            } unknown16s[unknown16Count];
+            }> unknown16s;
                 // removing this has no effect
                 // relatively small
-            std::uint32_t pairCount;
-            struct Pair
-            {
-                std::uint16_t unknown12sIndex;
-                std::uint16_t unknown15sIndicesIndex;
-            } pairs[pairCount];
+            Map<std::uint16_t, std::uint16_t> map;
+                // Mapping from unknown12sIndex to unknown15sIndicesIndex
                 // removing this causes the game to crash when a collision with a static body occurs while MorphTargetDesc exists
                 // one element smaller than unknown12s
             PascalArray<std::uint16_t> unknown15sIndices;
                 // smaller than unknown15s but much larger than any vertex buffer or pairs
-            std::uint32_t morphCount;
-                // always 0 or 1 but a loop is used to load it so it is a PascalArray and not an Option
-            struct MorphTargetDesc
-            {
+            PascalArray<struct MorphTargetDesc {
                 PascalString name;
                 std::uint32_t baseVertexBufferId;
                     // The vertexBufferId of the vertex buffer containing the visible mesh vertices
@@ -408,10 +365,7 @@ struct Mesh_Z : Points_Z
                 PascalArray<std::uint16_t> unknown15Indicies;
                     // Must be the same size as the base vertex buffer
                     // maps vertices in the base vertex buffer to displacement vectors
-                std::uint32_t unknown15Count;
-                    // much larger than any of the vertex buffers
-                struct DisplacementVector
-                {
+                PascalArray<struct DisplacementVector {
                         std::int16_t x;
                             // multiply by 0.0009765625 = 0.5^10
                         std::int16_t y;
@@ -420,21 +374,21 @@ struct Mesh_Z : Points_Z
                             // multiply by 0.0009765625 = 0.5^10
                         std::uint16_t unknown15SelfIndex;
                             // current struct's Unknown15 index
-                } unknown15s[unknown15Count];
+                }> unknown15s;
+                    // much larger than any of the vertex buffers
                     // zeroing this array will make it so the deformation never happens
                     // This array contains displacements
-            } morphs[morphCount];
+            }> morphs;
+                // always 0 or 1 but a loop is used to load it so it is a PascalArray and not an Option
                 // the game will run as normal when removed
                 // some pieces, as defined in VertexGroup, will be missing
         } morpher;
     } meshBuffers;
-    std::uint32_t unknown12Count;
-    struct ShortVecWeird
-    {
+    PascalArray<struct ShortVecWeird {
         std::int16_t x;
         std::int16_t y;
         std::int16_t z;
-    } unknown12s[unknown12Count];
+    }> unknown12s;
         // 0x007b3800
         // multiply every element by 0.0009765625 = 0.5^10
         // related to the Col structs
