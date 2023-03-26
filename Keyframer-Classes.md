@@ -12,6 +12,8 @@ Classes with `Ext` (Extended?) in the name... The only class that fits this desc
 
 ## Classes
 
+The class names on this page were taken from the WALL-E Mac debug symbols.
+
 ### Float Keyframers
 
 ```cpp
