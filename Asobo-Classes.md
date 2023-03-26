@@ -8,7 +8,7 @@ While there are some noticeable differences, [the Chum World wiki](https://githu
 
 # Shared Structure Definitions
 
-In addition to the usual [Asobo File Format Idioms](https://github.com/widberg/fmtk/wiki/Asobo-File-Format-Idioms), the following structures are shared by some of the object formats. Additionally, the [Keyframer Classes](https://github.com/widberg/fmtk/wiki/Keyframer-Classes) are used extensively in objects like [Animation_Z](https://github.com/widberg/fmtk/wiki/Animation_Z), [MaterialAnim_Z](https://github.com/widberg/fmtk/wiki/MaterialAnim_Z), [Particles_Z](https://github.com/widberg/fmtk/wiki/Particles_Z), and [Rtc_Z](https://github.com/widberg/fmtk/wiki/Rtc_Z).
+In addition to the usual [Asobo File Format Idioms](https://github.com/widberg/fmtk/wiki/Asobo-File-Format-Idioms), the following structures are shared by some of the object formats. Furthermore, the [Keyframer Classes](https://github.com/widberg/fmtk/wiki/Keyframer-Classes) are used extensively in objects like [Animation_Z](https://github.com/widberg/fmtk/wiki/Animation_Z), [MaterialAnim_Z](https://github.com/widberg/fmtk/wiki/MaterialAnim_Z), [Particles_Z](https://github.com/widberg/fmtk/wiki/Particles_Z), and [Rtc_Z](https://github.com/widberg/fmtk/wiki/Rtc_Z).
 
 ```cpp
 struct Vec2f {
