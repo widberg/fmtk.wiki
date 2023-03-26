@@ -24,7 +24,7 @@ struct Lod_Z : Object_Z {
         // Optional map of ids to animation crc32s
     Optional<Map<std::uint32_t, crc32_t>, std::uint32_t> soundEntries;
         // Optional map of ids to sound crc32s
-    std::uint32_t userDefineCRC32;
+    crc32_t userDefineCRC32;
 };
 ```
 
