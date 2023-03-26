@@ -1,8 +1,7 @@
 [Chum World MATERIAL](https://github.com/Jellonator/chum-world/wiki/MATERIAL)
 
 ```cpp
-struct Material_Z : ResourceObject_Z // 172
-{
+struct Material_Z : ResourceObject_Z { // 172
     Vec4f color;
         // rgba
     Vec3f emission;
@@ -38,21 +37,21 @@ struct Material_Z : ResourceObject_Z // 172
     float param4;
     Quat tRotation;
     Vec2f somethingBitmapRelated;
-    std::uint32_t sDiffuseBitmapCRC32;
-    std::uint32_t unknownBitmapCRC320;
+    crc32_t sDiffuseBitmapCRC32;
+    crc32_t unknownBitmapCRC320;
         // Always 0?
-    std::uint32_t sSpecularBitmapCRC32;
-    std::uint32_t sAddNormalLocalBitmapCRC321;
+    crc32_t sSpecularBitmapCRC32;
+    crc32_t sAddNormalLocalBitmapCRC321;
         // Rarely set
         // Very green
         // When this is set the other normal bitmap is 0
-    std::uint32_t sOcclusionBitmapCRC32;
-    std::uint32_t sNormalBitmapCRC32;
-    std::uint32_t sDirtBitmapCRC32;
-    std::uint32_t sNormalLocalBitmapCRC32;
+    crc32_t sOcclusionBitmapCRC32;
+    crc32_t sNormalBitmapCRC32;
+    crc32_t sDirtBitmapCRC32;
+    crc32_t sNormalLocalBitmapCRC32;
         // Rarely set
         // When this is set the other normal bitmap is 0
-    std::uint32_t unknownBitmapCRC321;
+    crc32_t unknownBitmapCRC321;
         // Always 0?
 };
 ```
