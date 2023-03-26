@@ -15,11 +15,11 @@ struct Mesh_Z_Header {
         // Unused
         // Usually 1.5
         // no effect
-        // the closeZ value is never used, instead the allowable closeY is calculated from closeX and closeZ
+        // the closeY value is never used, instead the allowable closeY is calculated from closeX and closeZ
         // how close the camera is allowed to get to the mesh on the Y axis before it pops out
     float closeZ;
         // how close the camera is allowed to get to the mesh on the Z axis before it pops out
-        // if closeX or closeZ are 0 then the mesh will never pop out
+        // if closeX or closeZ is 0 then the mesh will never pop out
     PascalArray<struct DynPoint {
         Sphere_Z point;
             // point.radius unused?
