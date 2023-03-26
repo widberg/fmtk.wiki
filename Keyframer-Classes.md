@@ -8,7 +8,7 @@ Classes with `Comp` (Compressed) in the name use `std::int16_t` values in place 
 
 ## Extended
 
-Classes with `Ext` (Extended) in the name have a flags field in each individual keyframe in addition to the standard one in the Keyframer. The only class that fits this description is `KeyframerExtVec3f_Z`.
+Classes with `Ext` (Extended?) in the name... The only class that fits this description is `KeyframerExtVec3f_Z`.
 
 ## Classes
 
@@ -29,9 +29,9 @@ struct KeyframerFloatComp_Z {
     std::uint16_t flags;
     PascalArray<struct {
         float time;
-        std::uint16_t value;
-        std::uint16_t tangentIn;
-        std::uint16_t tangentOut;
+        std::int16_t value;
+        std::int16_t tangentIn;
+        std::int16_t tangentOut;
         std::uint16_t padding;
     }> keyframes;
 };
@@ -40,7 +40,7 @@ struct KeyframerFloatLinearComp_Z {
     std::uint16_t flags;
     PascalArray<struct {
         float time;
-        std::uint16_t value;
+        std::int16_t value;
         std::uint16_t padding;
     }> keyframes;
 };
@@ -92,9 +92,7 @@ struct KeyframerVec3fLinear_Z {
 struct KeyframerExtVec3f_Z {
     std::uint16_t flags;
     PascalArray<struct {
-        std::uint16_t time;
-        std::uint16_t flags;
-            // 0x80
+        float time;
         Vec3f value;
         Vec3f tangentIn;
         Vec3f tangentOut;
