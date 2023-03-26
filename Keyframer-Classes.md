@@ -46,7 +46,7 @@ struct KeyframerFloatLinearComp_Z {
 };
 ```
 
-### Vec2f Keyframer
+### Vec2f Keyframers
 
 ```cpp
 struct KeyframerVec2fLinear_Z {
@@ -66,7 +66,7 @@ struct KeyframerVec2fLinearComp_Z {
 };
 ```
 
-### Vec3f Keyframer
+### Vec3f Keyframers
 
 ```cpp
 struct KeyframerVec3fComp_Z {
@@ -102,7 +102,7 @@ struct KeyframerExtVec3f_Z {
 };
 ```
 
-### Vec4f Keyframer
+### Vec4f Keyframers
 
 ```cpp
 struct KeyframerVec4fLinear_Z {
