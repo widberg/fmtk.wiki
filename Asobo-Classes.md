@@ -158,6 +158,7 @@ struct Object_Z { // > 98
 | [GameObj_Z](https://github.com/widberg/fmtk/wiki/GameObj_Z) | **Solved**✔️ |
 | [GenWorld_Z](https://github.com/widberg/fmtk/wiki/GenWorld_Z) | Solvedish |
 | [GwRoad_Z](https://github.com/widberg/fmtk/wiki/GwRoad_Z) | **Solved**✔️ |
+| [Keyframer*_Z](https://github.com/widberg/fmtk/wiki/Keyframer-Classes) | **Solved**✔️ |
 | [LightData_Z](https://github.com/widberg/fmtk/wiki/LightData_Z) | **Solved**✔️ |
 | [Lod_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | **Solved**✔️ |
 | [LodData_Z](https://github.com/widberg/fmtk/wiki/Lod_Z#loddata_z) | **Solved**✔️ |
