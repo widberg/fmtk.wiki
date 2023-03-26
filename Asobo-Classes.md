@@ -59,6 +59,13 @@ struct Quat {
     float w;
 };
 
+struct Quati16 {
+    std::int16_t i;
+    std::int16_t j;
+    std::int16_t k;
+    std::int16_t w;
+};
+
 struct Mat3f {
     float data[3][3];
         // left to right top to bottom. Row major.
