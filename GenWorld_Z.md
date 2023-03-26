@@ -1,27 +1,25 @@
 ```cpp
-struct GenWorld_Z : Object_Z
-{
-    std::uint32_t nodeCRC32;
-    std::uint32_t userDefineCRC32;
-    std::uint32_t gwRoadCRC32;
-    PascalArray<std::uint32_t> binaryCRC32s;
-    PascalArray<std::uint32_t> bitmapCRC32s;
-    PascalArray<std::uint32_t> materialCRC32s;
+struct GenWorld_Z : Object_Z {
+    crc32_t nodeCRC32;
+    crc32_t userDefineCRC32;
+    crc32_t gwRoadCRC32;
+    PascalArray<crc32_t> binaryCRC32s;
+    PascalArray<crc32_t> bitmapCRC32s;
+    PascalArray<crc32_t> materialCRC32s;
     std::uint32_t equals41;
         // always 41
-    std::uint32_t categoryCount;
-    struct Category
-    {
-        PascalStringNULL name;
-            // Valid values:
-            //   * TREES
-            //   * BUSHES
-            //   * ROCKS - Appears in an object but empty and the game ignores it
-        PascalArray<PascalArray<std::uint32_t>> nodeCRC32Arrays;
-    } categories[categoryCount];
-    std::uint32_t unknown8Count;
-    struct Unknown8
-    {
+    Map<PascalStringNULL, struct Category {
+        std::uint32_t one;
+            // Always 1
+            // Means enabled?
+            // Stored into the category object
+        PascalArray<crc32_t> nodeCRC32Arrays;
+    }> categories;
+        // Valid id values:
+        //   * TREES
+        //   * BUSHES
+        //   * ROCKS - Appears in an object but empty and the game ignores it
+    PascalArray<struct Unknown8 {
         std::uint32_t zero0;
             // always zero?
         Mat4f mat;
@@ -42,34 +40,26 @@ struct GenWorld_Z : Object_Z
         std::uint8_t unknown23;
         std::uint8_t unknown24;
         std::uint8_t unknown2;
-    } unknown8s[unknown8Count];
+    }> unknown8s;
     PascalArray<Mat4f> mats;
-    std::uint32_t unused10Count;
-    struct Unused10
-    {
+    PascalArray<struct Unused10 {
         std::uint32_t unused0;
         std::uint32_t unused1s[8];
         std::uint32_t unused2;
         std::uint32_t unused3;
         std::uint32_t unused4;
-    } unused10s[unused10Count];
+    }> unused10s;
     PascalArray<Vec2f> coords;
-    std::uint32_t coordsLineSegmentCount;
-    struct CoordsLineSegment
-    {
+    PascalArray<struct CoordsLineSegment {
         std::uint32_t coordsIndexA;
         std::uint32_t coordsIndexB;
-    } coordsLineSegments[coordsLineSegmentCount];
-    std::uint32_t regionCount;
-    struct Region
-    {
-        FixedStringNULL<31> nameBuffer;
-            // 31-byte char array containing a null-terminated string
+    }> coordsLineSegments;
+    Map<FixedStringNULL<31>, struct Region {
         std::uint8_t always_255;
             // Always 0xFF
         PascalArray<std::uint32_t> coordsLineSegmentsIndices;
             // Indices into the coordsLineSegments array
-    } regions[regionCount];
+    }> regions;
 };
 ```
 
