@@ -12,39 +12,44 @@ In addition to the usual [Asobo File Format Idioms](https://github.com/widberg/f
 
 ```cpp
 struct Vec2f {
+    std::int16_t x;
+    std::int16_t y;
+};
+
+struct Vec2i16 {
     float x;
-    float z;
+    float y;
 };
 
 struct Vec3f {
     float x;
-    float z;
     float y;
+    float z;
 };
 
 struct Vec4f {
     float x;
-    float z;
     float y;
+    float z;
     float w;
 };
 
 struct Vec3u32 {
     std::uint32_t x;
-    std::uint32_t z;
     std::uint32_t y;
+    std::uint32_t z;
 };
 
 struct Vec3i32 {
     std::int32_t x;
-    std::int32_t z;
     std::int32_t y;
+    std::int32_t z;
 };
 
 struct Vec3i16 {
     std::int16_t x;
-    std::int16_t z;
     std::int16_t y;
+    std::int16_t z;
 };
 
 struct Quat {
