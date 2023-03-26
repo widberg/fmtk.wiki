@@ -186,7 +186,7 @@ struct KeyframerFlag_Z {
 
 ## Message Keyframer
 
-Sends a `Message_Z`
+Sends `Message_Z`s
 
 ```cpp
 struct KeyframerMessage_Z {
