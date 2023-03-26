@@ -1,6 +1,5 @@
 ```cpp
-struct GwRoad_Z : ResourceObject_Z
-{
+struct GwRoad_Z : ResourceObject_Z {
     // thiscall 007DAAF0
     // thiscall 008145A0
     // thiscall 006CFEA0
@@ -8,23 +7,19 @@ struct GwRoad_Z : ResourceObject_Z
     std::uint32_t roadCount;
     Vec2f genRoadMin;
     Vec2f genRoadMax;
-    struct Road
-    {
+    struct Road {
         std::uint8_t type;
-        std::uint16_t pointCount;
-        struct Point
-        {
+        PascalArray<struct Point {
             std::uint8_t encodedVec2fData[5];
                 // see decode_vec2f_data below
-        } points[pointCount];
-    } roadss[roadCount];
+        }> points;
+    } roads[roadCount];
     std::uint32_t unused5Count;
     Vec2f unused5Min;
         // (-1, -1)
     Vec2f unused5Max;
         // (1, 1)
-    struct Unused5
-    {
+    struct Unused5 {
         std::uint32_t unused0;
         std::uint32_t unused1;
         std::uint32_t unused2;
