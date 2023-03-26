@@ -26,7 +26,7 @@ struct KeyframerFloatLinearComp_Z {
     std::uint16_t flags;
     PascalArray<struct {
         float time;
-        float data;
+        float value;
     }> data;
 };
 ```
