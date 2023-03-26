@@ -1,8 +1,7 @@
 [Chum World LIGHT](https://github.com/Jellonator/chum-world/wiki/LIGHT)
 
 ```cpp
-struct LightData_Z : ResourceObject_Z
-{
+struct LightData_Z : ResourceObject_Z {
     std::uint32_t objectDatas;
         // 0/1
     Vec3f facing;
