@@ -4,9 +4,8 @@
 Additional reading https://docs.microsoft.com/en-us/windows/win32/direct3ddds/dds-header
 
 ```cpp
-struct Bitmap_Z_Header // 32
-{
-    std::uint32_t friendly_name_crc32;
+struct Bitmap_Z_Header { // 32
+    crc32_t linkCRC32;
     std::uint16_t multipleImages;
         // 0 for one image
         // 2 for 6 image cubemap
@@ -100,9 +99,8 @@ struct Bitmap_Z_Header
 ```
 
 ```cpp
-struct Bitmap_Z
-{
-    std::uint8_t data[];
+struct Bitmap_Z {
+    std::uint8_t data[__header.dataSize];
         // DXT1 or DXT5 compressed image data based on dxtVersion0
 };
 ```
