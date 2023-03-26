@@ -4,48 +4,31 @@
 ```cpp
 struct Lod_Z : Object_Z
 {
-    std::uint32_t sphereColNodeCount;
-    struct SphereColNode
-    {
+    PascalArray<struct SphereColNode {
         Sphere_Z sphere;
         std::uint32_t flags;
-        std::uint32_t linkCRC321;
-    } sphereColNodes[sphereColNodeCount];
-    std::uint32_t boxColCount;
-    struct BoxCol
-    {
+        std::uint32_t linkCRC32;
+    }> sphereColNodes;
+    PascalArray<struct BoxCol {
         Mat4f transformation;
         std::uint32_t flags;
-        std::uint32_t linkCRC321;
-    } boxCols[boxColCount];
+        std::uint32_t linkCRC32;
+    }> boxCols;
     float closeX;
         // gets fed to the same close function as in mesh
     float closeY;
         // gets fed to the same close function as in mesh
         // always 0
     float closeZ;
+        // gets fed to the same close function as in mesh
     PascalArray<crc32_t> skinOrMeshCRC32s;
-    std::uint32_t zero2;
-    std::uint32_t soundEntriesOption;
-    if (soundEntriesOption != 0)
-    {
-        std::uint32_t soundEntryCount;
-        struct SoundEntry
-        {
-            std::uint32_t id;
-            std::uint32_t soundCRC32;
-        } soundEntries[soundEntryCount];
-    }
-    std::uint32_t soundEntries1Option;
-    if (soundEntries1Option != 0)
-    {
-        std::uint32_t soundEntry1Count;
-        struct SoundEntry1
-        {
-            std::uint32_t id;
-            std::uint32_t soundCRC32;
-        } soundEntries1[soundEntry1Count];
-    }
+        // Pascal array of skin and/or mesh crc32s
+    std::uint32_t zero;
+        // Always 0
+    Optional<Map<std::uint32_t, crc32_t>, std::uint32_t> animationEntries;
+        // Optional map of ids to animation crc32s
+    Optional<Map<std::uint32_t, crc32_t>, std::uint32_t> soundEntries;
+        // Optional map of ids to sound crc32s
     std::uint32_t userDefineCRC321;
 };
 ```
