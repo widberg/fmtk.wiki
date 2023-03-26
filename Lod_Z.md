@@ -2,17 +2,16 @@
 [zouna-templates-docs rat/Lod_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Lod_Z.bt)
 
 ```cpp
-struct Lod_Z : Object_Z
-{
+struct Lod_Z : Object_Z {
     PascalArray<struct SphereColNode {
         Sphere_Z sphere;
         std::uint32_t flags;
-        std::uint32_t linkCRC32;
+        crc32_t linkCRC32;
     }> sphereColNodes;
     PascalArray<struct BoxCol {
         Mat4f transformation;
         std::uint32_t flags;
-        std::uint32_t linkCRC32;
+        crc32_t linkCRC32;
     }> boxCols;
     float closeX;
         // gets fed to the same close function as in mesh
@@ -208,8 +207,7 @@ struct Lod_Z_Alt_Alt
 # LodData_Z
 
 ```cpp
-struct LodData_Z : ResourceObject_Z
-{
+struct LodData_Z : ResourceObject_Z {
     std::uint32_t flags;
         // 0x01000000 - 
         // 0x00000002 - 
@@ -219,13 +217,10 @@ struct LodData_Z : ResourceObject_Z
         // 0x000000FF - 
         // 0xFF000000 - 
         // 0x00001000 - 
-    std::uint32_t meshDataCRC32Count;
-    std::uint32_t meshDataCRC32s[meshDataCRC32Count];
-    std::uint32_t zero0;
+    PascalArray<crc32_t> meshDataCRC32s;
+    std::uint32_t zero;
         // always 0
-    std::uint8_t hasMore;
-    if (hasMore)
-    {
+    Optional<struct Extended {
         std::uint8_t padding[24];
             // 0xFF
         std::uint32_t flags1;
@@ -263,7 +258,7 @@ struct LodData_Z : ResourceObject_Z
             // always 0
         std::uint32_t zero11;
             // always 0
-    }
+    }> extended;
 };
 ```
 
