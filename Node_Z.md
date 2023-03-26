@@ -2,8 +2,7 @@
 [zouna-templates-docs rat/Node_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Node_Z.bt)
 
 ```cpp
-struct Node_Z : ResourceObject_Z
-{
+struct Node_Z : ResourceObject_Z {
     crc32_t parentCRC32;
         // CRC32 of the parent Node_Z
         // 0 if root Node_Z
@@ -48,8 +47,7 @@ struct Node_Z : ResourceObject_Z
     Color color;
         // { 1, 1, 1, 1 }
     Sphere_Z sphere;   
-    struct Rect
-    {
+    struct Rect {
         std::int32_t x1;
         std::int32_t y1;
         std::int32_t x2;
