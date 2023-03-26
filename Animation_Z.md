@@ -1,38 +1,31 @@
 [zouna-templates-docs rat/Animation_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Animation_Z.bt)
 
 ```cpp
-struct Animation_Z : ResourceObject_Z
-{
+struct Animation_Z : ResourceObject_Z {
     float a;
     float b;
     std::uint16_t c;
-    struct AnimationNode
-    {
+    struct AnimationNode {
         KeyframerRot_Z unknown0;
         KeyframerBezierRot_Z unknown1;
         KeyframerVec3fComp_Z unknown2;
         KeyframerVec3fComp_Z unknown3;
         KeyframerMessage_Z unknown4;
     } animationNode;
-    struct AnimationMaterial
-    {
+    struct AnimationMaterial {
         KeyframerFloatComp_Z unknown0;
         KeyframerFloatComp_Z unknown1;
         KeyframerVec3fComp_Z unknown2;
         KeyframerVec3fComp_Z unknown3;
         KeyframerFloatComp_Z unknown4;
     } animationMaterial;
-    struct AnimationMesh
-    {
+    struct AnimationMesh {
         KeyframerFloatComp_Z unknown;
     } animationMesh;
-    struct AnimationMorph
-    {
+    struct AnimationMorph {
         KeyframerFloatComp_Z unknown;
     } animationMorph;
-    std::uint32_t unknown12Count;
-    struct Unknown12
-    {
+    PascalArray<struct Unknown12 {
        std::uint32_t unknown0;
        std::uint32_t unknown1;
        std::uint32_t unknown2;
@@ -40,10 +33,8 @@ struct Animation_Z : ResourceObject_Z
        std::uint32_t unknown4;
        std::uint32_t unknown5;
        std::uint32_t unknown6;
-    } unknown12s[unknown12Count];
-    std::uint32_t unknown13Count;
-    struct Unknown13
-    {
+    }> unknown12s;
+    PascalArray<struct Unknown13 {
        std::uint32_t unknown0;
        std::uint32_t unknown1;
        std::uint32_t unknown2;
@@ -51,16 +42,13 @@ struct Animation_Z : ResourceObject_Z
        std::uint32_t unknown4;
        std::uint32_t unknown5;
        std::uint32_t unknown6;
-    } unknown13s[unknown13Count];
-    std::uint32_t unknown14Count;
-    struct Unknown14
-    {
+    }> unknown13s;
+    PascalArray<struct Unknown14 {
        std::uint32_t unknown0;
        std::uint32_t unknown1;
        std::uint32_t unknown2;
-    } unknown14s[unknown14Count];
-    std::uint32_t unknown15Count;
-    Unknown14 unknown15s[unknown15Count];
+    }> unknown14s;
+    PascalArray<Unknown14> unknown15s;
 };
 ```
 
