@@ -1,14 +1,10 @@
 ```cpp
-struct SplineGraph_Z : Object_Z
-{
+struct SplineGraph_Z : Object_Z {
     PascalArray<Vec3f> vecs;
         // size equals unknown7s.count, unknown8s.count
-    std::uint32_t unknown1Count;
-        // size equals unknown9.count
-    struct Unknown1
+    PascalArray<struct Unknown1
     {
-        struct Unknown
-        {
+        struct Unknown {
             std::uint16_t unknown0;
             std::uint16_t unknown1;
             std::uint16_t unknown2;
@@ -17,7 +13,8 @@ struct SplineGraph_Z : Object_Z
             std::uint16_t unknown5;
             float floats[12];
         } unknowns[4];
-    } unknown1s[unknown1Count];
+    }> unknown1s;
+        // size equals unknown9.count
     float unknown2;
         // [0, 1]
     float unknown3;
