@@ -15,8 +15,8 @@ struct Node_Z : ResourceObject_Z {
     crc32_t nextSibling;
         // CRC32 of the next sibling
         // 0 if tail child Node_Z
-    crc32_t lodCRC32;
-    crc32_t lodDataCRC32;
+    crc32_t lodOrParticlesCRC32;
+    crc32_t lodDataOrParticlesDataCRC32;
     crc32_t userDefineCRC32;
         // Can be 0
         // Valid contents:
