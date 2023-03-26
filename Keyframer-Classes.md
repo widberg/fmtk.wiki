@@ -186,22 +186,37 @@ struct KeyframerFlag_Z {
 
 ## Message Keyframer
 
+Sends an `ABC_Message`
+
 ```cpp
 struct KeyframerMessage_Z {
     PascalArray<struct {
         float time;
         PascalArray<struct {
-            std::uint32_t a;
+            std::uint32_t messageType;
+                // Observed values:
+                //   * 12
+                //   * 13
+                //   * 32
+                //   * 36 - Sound_Z related
             crc32_t recieverCRC32;
+                // 0
+                // Sound_Z crc32s
             std::uint32_t c;
-            float value;
+                // Observed values:
+                //   * 0
+                //   * 15
+                //   * 792146210
+                //   * 1162695237
+                //   * 10295924
+            float parameter;
             crc32_t messageID;
         }> data;
     }> data;
 };
 ```
 
-Potential Message IDs
+Potential Message IDs. Seen in Opal.
 
 ```plaintext
 2835421588 "msg_no_message"
