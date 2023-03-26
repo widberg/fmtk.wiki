@@ -22,7 +22,7 @@ struct KeyframerFloat_Z {
         float value;
         float tangentIn;
         float tangentOut;
-     }> data;
+     }> keyframes;
 };
 
 struct KeyframerFloatComp_Z {
@@ -33,7 +33,7 @@ struct KeyframerFloatComp_Z {
         std::uint16_t tangentIn;
         std::uint16_t tangentOut;
         std::uint16_t padding;
-    }> data;
+    }> keyframes;
 };
 
 struct KeyframerFloatLinearComp_Z {
@@ -42,7 +42,7 @@ struct KeyframerFloatLinearComp_Z {
         float time;
         std::uint16_t value;
         std::uint16_t padding;
-    }> data;
+    }> keyframes;
 };
 ```
 
@@ -54,7 +54,7 @@ struct KeyframerVec2fLinear_Z {
     PascalArray<struct {
         float time;
         Vec2f data;
-    }> data;
+    }> keyframes;
 };
 
 struct KeyframerVec2fLinearComp_Z {
@@ -62,7 +62,7 @@ struct KeyframerVec2fLinearComp_Z {
     PascalArray<struct {
         float time;
         Vec2i16 value;
-    }> data;
+    }> keyframes;
 };
 ```
 
@@ -78,7 +78,7 @@ struct KeyframerVec3fComp_Z {
         Vec3i16 tangentOut;
         std::uint16_t padding;
             // Always 0xFF
-    }> data;
+    }> keyframes;
 };
 
 struct KeyframerVec3fLinear_Z {
@@ -86,7 +86,7 @@ struct KeyframerVec3fLinear_Z {
     PascalArray<struct {
         float time;
         Vec3f value;
-    }> data;
+    }> keyframes;
 };
 
 struct KeyframerExtVec3f_Z {
@@ -98,7 +98,7 @@ struct KeyframerExtVec3f_Z {
         Vec3f value;
         Vec3f tangentIn;
         Vec3f tangentOut;
-    }> data;
+    }> keyframes;
 };
 ```
 
@@ -110,7 +110,7 @@ struct KeyframerVec4fLinear_Z {
     PascalArray<struct {
         float time;
         Vec4f value;
-    }> data;
+    }> keyframes;
 };
 
 struct KeyframerVec4fLinearComp_Z {
@@ -120,7 +120,7 @@ struct KeyframerVec4fLinearComp_Z {
         Vec4f value;
             // Even though this struct has Comp in the name
             // The value is not compressed. Strange.
-    }> data;
+    }> keyframes;
 };
 ```
 
@@ -131,7 +131,7 @@ struct KeyframerRot_Z {
     PascalArray<struct {
         float time;
         Quati16 rotation;
-    }> data;
+    }> keyframes;
 };
 ```
 
@@ -144,7 +144,7 @@ struct KeyframerBezierRot_Z {
         Vec3f a;
         Vec3f b;
         Vec3f c;
-    }> data;
+    }> keyframes;
 };
 ```
 
@@ -156,7 +156,7 @@ struct KeyframerHdl_Z // KeyframerHandle
     PascalArray<struct {
         float time;
         crc32_t crc32;
-    }> data;
+    }> keyframes;
 };
 ```
 
@@ -167,7 +167,7 @@ struct KeyframerFlag_Z {
     PascalArray<struct {
         float time;
         std::uint32_t flag;
-    }> data;
+    }> keyframes;
 };
 ```
 
@@ -198,7 +198,7 @@ struct KeyframerMessage_Z {
                 //   * 10295924
             float parameter;
             crc32_t messageID;
-        }> data;
-    }> data;
+        }> messages;
+    }> keyframes;
 };
 ```
