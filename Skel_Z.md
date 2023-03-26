@@ -57,8 +57,7 @@ struct Skel_Z : ResourceObject_Z {
         crc32_t names[3];
     }> sphereColBones0;
     PascalArray<SphereColBone> sphereColBones1;
-    PascalArray<struct BoxColBone
-    {
+    PascalArray<struct BoxColBone {
         Mat4f mat;
         crc32_t names[3];
     }> boxColBones;
