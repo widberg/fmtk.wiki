@@ -1,3 +1,5 @@
+## Float Keyframers
+
 ```cpp
 struct KeyframerFloatComp_Z {
     std::uint16_t flags;
@@ -27,7 +29,11 @@ struct KeyframerFloat_Z {
         float c;
      }> data;
 };
+```
 
+## Vec2f Keyframer
+
+```cpp
 struct KeyframerVec2fLinear_Z {
     std::uint16_t flags;
     PascalArray<struct {
@@ -36,8 +42,7 @@ struct KeyframerVec2fLinear_Z {
     }> data;
 };
 
-struct KeyframerVec2fLinearComp_Z
-{
+struct KeyframerVec2fLinearComp_Z {
     std::uint16_t flags;
     PascalArray<struct {
         float time;
@@ -45,7 +50,11 @@ struct KeyframerVec2fLinearComp_Z
         std::uint16_t b;
     }> data;
 };
+```
 
+## Vec3f Keyframer
+
+```cpp
 struct KeyframerVec3fComp_Z {
     std::uint16_t flags;
     PascalArray<struct {
@@ -88,7 +97,11 @@ struct KeyframerExtVec3f_Z {
         float i;
     }> data;
 };
+```
 
+## Vec4f Keyframer
+
+```cpp
 struct KeyframerVec4fLinearComp_Z {
     std::uint16_t flags;
     PascalArray<struct {
@@ -104,7 +117,11 @@ struct KeyframerVec4fLinear_Z {
         Vec4f data;
     }> data;
 };
+```
 
+## Handle Keyframer
+
+```cpp
 struct KeyframerHdl_Z // KeyframerHandle
 {
     PascalArray<struct {
@@ -112,14 +129,22 @@ struct KeyframerHdl_Z // KeyframerHandle
         crc32_t crc32;
     }> data;
 };
+```
 
+## Flag Keyframer
+
+```cpp
 struct KeyframerFlag_Z {
     PascalArray<struct {
         float time;
         std::uint32_t flag;
     }> data;
 };
+```
 
+## Rotation Keyframer
+
+```cpp
 struct KeyframerRot_Z {
     PascalArray<struct {
         float time;
@@ -129,7 +154,11 @@ struct KeyframerRot_Z {
         std::uint16_t d;
     }> data;
 };
+```
 
+## Beszier Rotation Keyframer
+
+```cpp
 struct KeyframerBezierRot_Z {
     PascalArray<struct {
         float time;
@@ -153,7 +182,11 @@ struct KeyframerBezierRot_Z {
         std::uint16_t r;
     }> data;
 };
+```
 
+## Message Keyframer
+
+```cpp
 struct KeyframerMessage_Z {
     PascalArray<struct {
         float time;
