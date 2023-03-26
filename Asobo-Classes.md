@@ -12,13 +12,13 @@ In addition to the usual [Asobo File Format Idioms](https://github.com/widberg/f
 
 ```cpp
 struct Vec2f {
-    std::int16_t x;
-    std::int16_t y;
+    float x;
+    float y;
 };
 
 struct Vec2i16 {
-    float x;
-    float y;
+    std::int16_t x;
+    std::int16_t y;
 };
 
 struct Vec3f {
