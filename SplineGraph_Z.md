@@ -2,8 +2,7 @@
 struct SplineGraph_Z : Object_Z {
     PascalArray<Vec3f> vecs;
         // size equals unknown7s.count, unknown8s.count
-    PascalArray<struct Unknown1
-    {
+    PascalArray<struct Unknown1 {
         struct Unknown {
             std::uint16_t unknown0;
             std::uint16_t unknown1;
