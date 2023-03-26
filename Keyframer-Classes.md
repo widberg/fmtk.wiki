@@ -6,8 +6,8 @@ struct KeyframerFloat_Z {
     PascalArray<struct {
         float time;
         float value;
-        float targetIn;
-        float targetOut;
+        float tangentIn;
+        float tangentOut;
      }> data;
 };
 
@@ -16,8 +16,8 @@ struct KeyframerFloatComp_Z {
     PascalArray<struct {
         float time;
         std::uint16_t value;
-        std::uint16_t targetIn;
-        std::uint16_t targetOut;
+        std::uint16_t tangentIn;
+        std::uint16_t tangentOut;
         std::uint16_t padding;
     }> data;
 };
@@ -60,8 +60,8 @@ struct KeyframerVec3fComp_Z {
     PascalArray<struct {
         float time;
         Vec3i16 value;
-        Vec3i16 targetIn;
-        Vec3i16 targetOut;
+        Vec3i16 tangentIn;
+        Vec3i16 tangentOut;
         std::uint16_t padding;
             // Always 0xFF
     }> data;
@@ -82,8 +82,8 @@ struct KeyframerExtVec3f_Z {
         std::uint16_t flags;
             // 0x80
         Vec3F value;
-        Vec3F targetIn;
-        Vec3F targetOut;
+        Vec3F tangentIn;
+        Vec3F tangentOut;
     }> data;
 };
 ```
@@ -103,7 +103,7 @@ struct KeyframerVec4fLinearComp_Z {
     std::uint16_t flags;
     PascalArray<struct {
         float time;
-        Vec4f data;
+        Vec4f value;
     }> data;
 };
 ```
@@ -114,10 +114,7 @@ struct KeyframerVec4fLinearComp_Z {
 struct KeyframerRot_Z {
     PascalArray<struct {
         float time;
-        std::uint16_t a;
-        std::uint16_t b;
-        std::uint16_t c;
-        std::uint16_t d;
+        Quati16 rotation;
     }> data;
 };
 ```
