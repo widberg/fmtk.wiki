@@ -83,10 +83,10 @@ using Map = PascalArray<Pair<T, U>>;
 ## Optional
 
 ```cpp
-template<class T>
+template<class T, class U = std::uint8_t>
 struct Optional
 {
-    std::uint8_t isSome;
+    U isSome;
     if (isSome != 0)
     {
         T data;
