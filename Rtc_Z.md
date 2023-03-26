@@ -1,40 +1,33 @@
 ```cpp
-struct Rtc_Z : ResourceObject_Z
-{
+struct Rtc_Z : ResourceObject_Z {
     float duration;
         // duration of the cinematic?
-    std::uint32_t unknown1Count;
-    struct RtcAnimationNode
-    {
+    PascalArray<struct RtcAnimationNode {
         std::uint32_t unknownNodeCRC32Name;
         std::uint16_t rtcAnimationNodeFlag;
         KeyframerRot_Z unknown0;
         KeyframerExtVec3f_Z unknown1;
         KeyframerExtVec3f_Z unknown2;
         KeyframerMessage_Z unknown3;
-    } unknown1s[unknown1Count];
-    std::uint32_t unknown2Count;
-    struct AnimationCamera
-    {
+    }> unknown1s;
+    PascalArray<struct AnimationCamera {
         std::uint32_t unknownNodeCRC32Name;
         std::uint16_t animationCameraFlag;
         KeyframerFloatComp_Z unknown0;
         KeyframerFloatComp_Z unknown1;
         KeyframerFloat_Z unknown2;
         KeyframerFloatComp_Z unknown 3;
-    } unknown2s[unknown2Count];
+    }> unknown2s;
     PascalArray<crc32_t> unknownCRC32s;
-    std::uint32_t unknown4Count;
-    struct AnimationOmni
+    PascalArray<struct AnimationOmni
     {
         std::uint32_t unknownNodeCRC32Name;
         std::uint16_t animationOmniFlag;
         KeyframerVec3fComp_Z unknown0;
         KeyframerFloatComp_Z unknown1;
         KeyframerFloatComp_Z unknown2;
-    } unknown4s[unknown4Count];
-    std::uint32_t unknown8Count;
-    struct Unknown8
+    }> animationOmnis;
+    PascalArray<struct Unknown8
     {
         std::uint32_t unknownNameCRC320;
         std::uint32_t unknownNameCRC321;
@@ -43,9 +36,8 @@ struct Rtc_Z : ResourceObject_Z
         std::uint8_t unknown4;
         std::uint32_t unknownCRC320;
         std::uint32_t unknownCRC321;
-    } unknown8s[unknown8Count];
-    std::uint32_t unknown9Count;
-    struct Unknown9
+    }> unknown8s;
+    PascalArray<struct Unknown9
     {
         std::uint32_t unknown0;
         std::uint32_t unknownNameCRC320;
@@ -53,7 +45,7 @@ struct Rtc_Z : ResourceObject_Z
         std::uint32_t unknownNameCRC322;
         std::uint32_t unknownCRC320;
         std::uint32_t unknownCRC321;
-    } unknown9s[unknown9Count];
+    }> unknown9s;
     PascalArray<crc32_t> unknownCRC32s1;
     PascalArray<crc32_t> unknownCRC32s2;
     KeyframerMessage_Z unknown30;
