@@ -1,8 +1,7 @@
 [Chum World MATERIALANIM](https://github.com/Jellonator/chum-world/wiki/MATERIALANIM)
 
 ```cpp
-struct MaterialAnim_Z : ResourceObject_Z
-{
+struct MaterialAnim_Z : ResourceObject_Z {
     KeyframerHdl_Z unknown0;
     KeyframerVec2fLinear_Z unknown1;
     KeyframerVec2fLinear_Z unknown2;
@@ -14,7 +13,7 @@ struct MaterialAnim_Z : ResourceObject_Z
     KeyframerVec4fLinear_Z unknown8;
     KeyframerFlag_Z unknown9;
     KeyframerFlag_Z unknown10;
-    std::uint32_t materialCRC32;
+    crc32_t materialCRC32;
     float unknownFloat;
     std::uint8_t unknown15;
 };
