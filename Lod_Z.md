@@ -13,13 +13,9 @@ struct Lod_Z : Object_Z {
         std::uint32_t flags;
         crc32_t linkCRC32;
     }> boxCols;
-    float closeX;
+    Vec3f close;
         // gets fed to the same close function as in mesh
-    float closeY;
-        // gets fed to the same close function as in mesh
-        // always 0
-    float closeZ;
-        // gets fed to the same close function as in mesh
+        // close.y always 0
     PascalArray<crc32_t> skinOrMeshCRC32s;
         // Pascal array of skin and/or mesh crc32s
     std::uint32_t zero;
