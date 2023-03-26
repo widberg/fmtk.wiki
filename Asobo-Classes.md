@@ -11,130 +11,105 @@ While there are some noticeable differences, [the Chum World wiki](https://githu
 In addition to the usual [Asobo File Format Idioms](https://github.com/widberg/fmtk/wiki/Asobo-File-Format-Idioms), the following structures are shared by some of the object formats.
 
 ```cpp
-struct Vec2f
-{
+struct Vec2f {
     float x;
     float z;
 };
 
-struct Vec3f
-{
+struct Vec3f {
     float x;
     float z;
     float y;
 };
 
-struct Vec4f
-{
+struct Vec4f {
     float x;
     float z;
     float y;
     float w;
 };
 
-struct Vec3u32
-{
+struct Vec3u32 {
     std::uint32_t x;
     std::uint32_t z;
     std::uint32_t y;
 };
 
-struct Vec3i32
-{
+struct Vec3i32 {
     std::int32_t x;
     std::int32_t z;
     std::int32_t y;
 };
 
-struct Quat
-{
+struct Quat {
     float i;
     float j;
     float k;
     float w;
 };
 
-struct Mat3f
-{
+struct Mat3f {
     float data[3][3];
         // left to right top to bottom. Row major.
 };
 
-struct Mat4f
-{
+struct Mat4f {
     float data[4][4];
         // left to right top to bottom. Row major.
 };
 ```
 
 ```cpp
-struct KeyframerFloatComp_Z
-{
+struct KeyframerFloatComp_Z {
     std::uint16_t flags;
-    std::uint32_t count;
-    struct
-    {
+    PascalArray<struct {
         float time;
         std::uint16_t a;
         std::uint16_t b;
         std::uint16_t c;
         std::uint16_t d;
-    } data[count];
+    }> data;
 };
 
-struct KeyframerFloatLinearComp_Z
-{
+struct KeyframerFloatLinearComp_Z {
     std::uint16_t flags;
-    std::uint32_t count;
-    struct
-    {
+    PascalArray<struct {
         float time;
         float data;
-    } data[count];
+    }> data;
 };
 
-struct KeyframerFloat_Z
-{
+struct KeyframerFloat_Z {
     std::uint16_t flags;
-    std::uint32_t count;
-    struct
-    {
+    PascalArray<struct {
         float time;
         float a;
         float b;
         float c;
-     } data[count];
+     }> data;
 };
 
-struct KeyframerVec2fLinear_Z
-{
+struct KeyframerVec2fLinear_Z {
     std::uint16_t flags;
-    std::uint32_t count;
-    struct
-    {
+    PascalArray<struct {
         float time;
         Vec2f data;
-    } data[count];
+    }> data;
 };
 
 struct KeyframerVec2fLinearComp_Z
 {
     std::uint16_t flags;
-    std::uint32_t count;
-    struct
-    {
+    PascalArray<struct {
         float time;
         std::uint16_t a;
         std::uint16_t b;
-    } data[count];
+    }> data;
 };
 
-struct KeyframerVec3fComp_Z
-{
+struct KeyframerVec3fComp_Z {
     std::uint16_t flags;
-    std::uint32_t count;
-    struct
-    {
+    PascalArray<struct {
         float time;
         std::uint16_t a;
         std::uint16_t b;
@@ -146,26 +121,20 @@ struct KeyframerVec3fComp_Z
         std::uint16_t h;
         std::uint16_t i;
         std::uint16_t j;
-    } data[count];
+    }> data;
 };
 
-struct KeyframerVec3fLinear_Z
-{
+struct KeyframerVec3fLinear_Z {
     std::uint16_t flags;
-    std::uint32_t count;
-    struct
-    {
+    PascalArray<struct {
         float time;
         Vec3f data;
-    } data[count];
+    }> data;
 };
 
-struct KeyframerExtVec3f_Z
-{
+struct KeyframerExtVec3f_Z {
     std::uint16_t flags;
-    std::uint32_t count;
-    struct
-    {
+    PascalArray<struct {
         std::uint16_t time;
         std::uint16_t flags;
             // 0x80
@@ -178,69 +147,52 @@ struct KeyframerExtVec3f_Z
         float g;
         float h;
         float i;
-    } data[count];
+    }> data;
 };
 
-struct KeyframerVec4fLinearComp_Z
-{
+struct KeyframerVec4fLinearComp_Z {
     std::uint16_t flags;
-    std::uint32_t count;
-    struct
-    {
+    PascalArray<struct {
         float time;
         Vec4f data;
-    } data[count];
+    }> data;
 };
 
-struct KeyframerVec4fLinear_Z
-{
+struct KeyframerVec4fLinear_Z {
     std::uint16_t flags;
-    std::uint32_t count;
-    struct
-    {
+    PascalArray<struct {
         float time;
         Vec4f data;
-    } data[count];
+    }> data;
 };
 
 struct KeyframerHdl_Z // KeyframerHandle
 {
-    std::uint32_t count;
-    struct
-    {
+    PascalArray<struct {
         float time;
         crc32_t crc32;
-    } data[count];
+    }> data;
 };
 
-struct KeyframerFlag_Z
-{
-    std::uint32_t count;
-    struct
-    {
+struct KeyframerFlag_Z {
+    PascalArray<struct {
         float time;
         std::uint32_t flag;
-    } data[count];
+    }> data;
 };
 
-struct KeyframerRot_Z
-{
-    std::uint32_t count;
-    struct
-    {
+struct KeyframerRot_Z {
+    PascalArray<struct {
         float time;
         std::uint16_t a;
         std::uint16_t b;
         std::uint16_t c;
         std::uint16_t d;
-    } data[count];
+    }> data;
 };
 
-struct KeyframerBezierRot_Z
-{
-    std::uint32_t count;
-    struct
-    {
+struct KeyframerBezierRot_Z {
+    PascalArray<struct {
         float time;
         std::uint16_t a;
         std::uint16_t b;
@@ -260,31 +212,25 @@ struct KeyframerBezierRot_Z
         std::uint16_t p;
         std::uint16_t q;
         std::uint16_t r;
-    } data[count];
+    }> data;
 };
 
-struct KeyframerMessage_Z
-{
-    std::uint32_t count;
-    struct
-    {
+struct KeyframerMessage_Z {
+    PascalArray<struct {
         float time;
-        std::uint32_t count;
-        struct
-        {
-            std::uint32_t name0;
-            std::uint32_t name1;
-            std::uint32_t name2;
-            std::uint32_t name3;
-            std::uint32_t name4;
-        } data[count];
-    } data[count];
+        PascalArray<struct {
+            crc32_t name0;
+            crc32_t name1;
+            crc32_t name2;
+            crc32_t name3;
+            crc32_t name4;
+        }> data;
+    }> data;
 };
 ```
 
 ```cpp
-struct Sphere_Z
-{
+struct Sphere_Z {
     Vec3f center;
     float radius;
 };
@@ -295,15 +241,13 @@ struct Sphere_Z
 ## `ResourceObject_Z : BaseObject_Z`
 
 ```cpp
-struct ResourceObject_Z : BaseObject_Z // 4
-{
+struct ResourceObject_Z : BaseObject_Z { // 4
     crc32_t linkCRC32;
 };
 ```
 
 ```cpp
-struct ResourceObject_Z : BaseObject_Z // > 4
-{
+struct ResourceObject_Z : BaseObject_Z { // > 4
     crc32_t linkCRC32;
     PascalArray<crc32_t> crc32s;
 };
@@ -315,8 +259,7 @@ struct ResourceObject_Z : BaseObject_Z // > 4
 [zouna-templates-docs rat/GameObj_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/GameObj_Z.bt)
 
 ```cpp
-struct Object_Z // 98
-{
+struct Object_Z { // 98
     crc32_t linkCRC32;
     crc32_t dataCRC32;
         // The associated data object for this object or 0 if there is none
@@ -342,8 +285,7 @@ struct Object_Z // 98
 ```
 
 ```cpp
-struct Object_Z // > 98
-{
+struct Object_Z { // > 98
     crc32_t linkCRC32;
     PascalArray<crc32_t> crc32s;
     crc32_t dataCRC32;
