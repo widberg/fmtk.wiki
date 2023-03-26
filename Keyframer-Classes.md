@@ -15,10 +15,10 @@ struct KeyframerFloatComp_Z {
     std::uint16_t flags;
     PascalArray<struct {
         float time;
-        std::uint16_t a;
-        std::uint16_t b;
-        std::uint16_t c;
-        std::uint16_t d;
+        std::uint16_t value;
+        std::uint16_t targetIn;
+        std::uint16_t targetOut;
+        std::uint16_t padding;
     }> data;
 };
 
@@ -26,8 +26,8 @@ struct KeyframerFloatLinearComp_Z {
     std::uint16_t flags;
     PascalArray<struct {
         float time;
-        std::uint16_t a;
-        std::uint16_t b;
+        std::uint16_t value;
+        std::uint16_t padding;
     }> data;
 };
 ```
@@ -47,8 +47,7 @@ struct KeyframerVec2fLinearComp_Z {
     std::uint16_t flags;
     PascalArray<struct {
         float time;
-        std::uint16_t a;
-        std::uint16_t b;
+        Vec2i16 value;
     }> data;
 };
 ```
@@ -60,16 +59,11 @@ struct KeyframerVec3fComp_Z {
     std::uint16_t flags;
     PascalArray<struct {
         float time;
-        std::uint16_t a;
-        std::uint16_t b;
-        std::uint16_t c;
-        std::uint16_t d;
-        std::uint16_t e;
-        std::uint16_t f;
-        std::uint16_t g;
-        std::uint16_t h;
-        std::uint16_t i;
-        std::uint16_t j;
+        Vec3i16 value;
+        Vec3i16 targetIn;
+        Vec3i16 targetOut;
+        std::uint16_t padding;
+            // Always 0xFF
     }> data;
 };
 
