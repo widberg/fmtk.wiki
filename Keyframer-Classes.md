@@ -106,6 +106,8 @@ struct KeyframerVec4fLinearComp_Z {
     PascalArray<struct {
         float time;
         Vec4f value;
+            // Even though this struct has Comp in the name
+            // The value is not compressed. Strange.
     }> data;
 };
 ```
