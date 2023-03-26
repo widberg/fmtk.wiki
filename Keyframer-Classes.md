@@ -1,3 +1,5 @@
+To decompress the Compressed Keyframer values, divide the signed 16-bit integers by 2000. This yields normalized quaternions in the case of `KeyframerRot_Z`, so I assume it is the correct conversion.
+
 ## Float Keyframers
 
 ```cpp
