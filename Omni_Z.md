@@ -3,8 +3,7 @@
 Omni Light
 
 ```cpp
-struct Omni_Z : Object_Z
-{
+struct Omni_Z : Object_Z {
     Mat4f scaleMat;
     Mat4f translationMat;
     Mat4f trsMat;
