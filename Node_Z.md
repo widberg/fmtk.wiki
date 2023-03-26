@@ -25,8 +25,7 @@ struct Node_Z : ResourceObject_Z {
         //   * GROUNDNORMAL
         //      Adjusts the rotation to match the ground normal
         //      Requires FITTOGROUND
-    crc32_t unknownCRC320;
-        // Loaded like a CRC32 but can't find it in any DPCs
+    crc32_t lightDataCRC32;
     crc32_t unusedcrc321;
         // Always? 0
     crc32_t unusedcrc322;
