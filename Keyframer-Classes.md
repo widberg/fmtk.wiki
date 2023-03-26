@@ -191,11 +191,11 @@ struct KeyframerMessage_Z {
     PascalArray<struct {
         float time;
         PascalArray<struct {
-            crc32_t name0;
-            crc32_t name1;
-            crc32_t name2;
-            crc32_t name3;
-            crc32_t name4;
+            std::uint32_t a;
+            std::uint32_t b;
+            std::uint32_t c;
+            std::uint32_t d;
+            crc32_t crc32;
         }> data;
     }> data;
 };
