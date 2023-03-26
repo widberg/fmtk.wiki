@@ -2,8 +2,7 @@
 [zouna-templates-docs rat/UserDefine_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/UserDefine_Z.bt)
 
 ```cpp
-struct UserDefine_Z : ResourceObject_Z
-{
+struct UserDefine_Z : ResourceObject_Z {
     PascalString str;
         // String contents of the UserDefine_Z
         // Not NULL terminated
