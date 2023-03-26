@@ -24,7 +24,7 @@ struct Lod_Z : Object_Z
         // gets fed to the same close function as in mesh
         // always 0
     float closeZ;
-    PascalArray<crc32_t> skinCRC32s;
+    PascalArray<crc32_t> skinOrMeshCRC32s;
     std::uint32_t zero2;
     std::uint32_t soundEntriesOption;
     if (soundEntriesOption != 0)
