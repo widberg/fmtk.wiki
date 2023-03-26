@@ -2,10 +2,9 @@
 [zouna-templates-docs rat/SkinPc_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/SkinPc_Z.bt)
 
 ```cpp
-struct Skin_Z : Object_Z
-{
+struct Skin_Z : Object_Z {
     PascalArray<crc32_t> meshCRC32s;
-        // equals skinSectionCount
+        // equals skinSections.size
     std::uint32_t zero0;
         // always 0
     std::uint32_t zero1;
@@ -18,20 +17,16 @@ struct Skin_Z : Object_Z
         // always 1.5
     std::uint32_t dataCount;
         // always 21
-    std::uint32_t skinSectionCount;
-        // equals meshCRC32s.count
-    struct SkinSection
-    {
-        std::uint32_t skinSubsectionCount;
-        struct SkinSubsection
-        {
+    PascalArray<struct SkinSection {
+        PascalArray<struct SkinSubsection {
             crc32_t animationNodeName0;
             crc32_t animationNodeName1;
             crc32_t animationNodeName2;
             crc32_t animationNodeName3;
             crc32_t names[dataCount];
-        } skinSubsections[skinSubsectionCount];
-    } skinSections[skinSectionCount];
+        }> skinSubsections;
+    }> skinSections;
+        // skinSections.size = meshCRC32s.size
 };
 ```
 
