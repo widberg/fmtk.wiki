@@ -8,5 +8,6 @@ struct Camera_Z : Object_Z {
     float zero;
         // Near plane?
     crc32_t nodeCRC32;
+        // Target?
 };
 ```
