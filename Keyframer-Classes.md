@@ -131,24 +131,9 @@ struct KeyframerRot_Z {
 struct KeyframerBezierRot_Z {
     PascalArray<struct {
         float time;
-        std::uint16_t a;
-        std::uint16_t b;
-        std::uint16_t c;
-        std::uint16_t d;
-        std::uint16_t e;
-        std::uint16_t f;
-        std::uint16_t g;
-        std::uint16_t h;
-        std::uint16_t i;
-        std::uint16_t j;
-        std::uint16_t k;
-        std::uint16_t l;
-        std::uint16_t m;
-        std::uint16_t n;
-        std::uint16_t o;
-        std::uint16_t p;
-        std::uint16_t q;
-        std::uint16_t r;
+        Vec3f a;
+        Vec3f b;
+        Vec3f c;
     }> data;
 };
 ```
