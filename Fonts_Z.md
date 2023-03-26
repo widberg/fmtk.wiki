@@ -1,11 +1,6 @@
 ```cpp
-struct Fonts_Z : ResourceObject_Z
-{
-    std::uint32_t characterCount;
-    struct Character
-    {
-        std::uint32_t id;
-            // Maybe ascii or unicode
+struct Fonts_Z : ResourceObject_Z {
+    Map<std::uint32_t, struct Character {
         std::uint32_t materialIndex;
             // Index in the materialCRC32s table of the material with this character
         float point;
@@ -13,7 +8,8 @@ struct Fonts_Z : ResourceObject_Z
         float y;
         float x;
         float width;
-    } characters[characterCount];
+    }> characters;
+        // id may be ASCII or Unicode?
     PascalArray<crc32_t> materialCRC32s;
 };
 ```
