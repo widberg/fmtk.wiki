@@ -913,8 +913,7 @@ struct Vertex {
 # MeshData_Z
 
 ```cpp
-struct MeshData_Z : ResourceObject_Z
-{
+struct MeshData_Z : ResourceObject_Z {
     std::uint32_t notTRAFFIC_TMorP_MOTO;
         // bool 0/1
         // 0 for TRAFFIC_TM and P_MOTO
