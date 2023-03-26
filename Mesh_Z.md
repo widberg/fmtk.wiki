@@ -21,9 +21,8 @@ struct Mesh_Z_Header {
         // how close the camera is allowed to get to the mesh on the Z axis before it pops out
         // if closeX or closeZ are 0 then the mesh will never pop out
     PascalArray<struct DynPoint {
-        Vec3f position;
-        float radius;
-            // unused?
+        Sphere_Z point;
+            // point.radius unused?
         std::uint32_t flags;
             // 0x10000000 - 
             // 0x08000000 - 
