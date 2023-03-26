@@ -2,8 +2,7 @@
 [zouna-templates-docs rat/World_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/World_Z.bt)
 
 ```cpp
-struct World_Z : ResourceObject_Z
-{
+struct World_Z : ResourceObject_Z {
     // thiscall 007AAD40
     crc32_t nodeCRC32;
     crc32_t warpCRC32;
@@ -17,9 +16,7 @@ struct World_Z : ResourceObject_Z
     Mat4f unknown0;
     PascalArray<std::int32_t> indices0;
         // can be -1
-    std::uint32_t unknow2Count;
-    struct Unknown2
-    {
+    PascalArray<struct Unknown2 {
         std::uint32_t placeholder0;
             // 0xFFFFFFFF
         std::uint32_t placeholder1;
@@ -33,7 +30,7 @@ struct World_Z : ResourceObject_Z
             // Increments by 1
             // Starts at a very large number
         std::uint32_t zero;
-    } unknown2s[unknow2Count];
+    }> unknown2s;
     // thiscall 00643740
     Mat4f unknown3s;
     PascalArray<std::int32_t> indices1;;
