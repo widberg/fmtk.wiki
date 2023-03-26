@@ -3,12 +3,12 @@ See also: [IWR File Format](https://github.com/widberg/fmtk/wiki/Asobo-DPC-File-
 ```cpp
 struct WorldRef_Z : Object_Z {
     // thiscall 7AAD40
-    std::uint32_t nodeCRC32;
-    std::uint32_t warpCRC32;
-    std::uint32_t gameObjCRC32;
-    std::uint32_t unused14;
-    std::uint32_t genWorldCRC32;
-    std::uint32_t nodeCRC322;
+    crc32_t nodeCRC32;
+    crc32_t warpCRC32;
+    crc32_t gameObjCRC32;
+    crc32_t unused14;
+    crc32_t genWorldCRC32;
+    crc32_t nodeCRC322;
     PascallArray<std::uint32_t> unused17s;
     PascalArray<std::uint8_t> unuseds;
     PascalArray<Mat4f> mats;
