@@ -6,19 +6,13 @@ struct Surface_Z : Object_Z
 {
     PascalArray<Vec3f> vertices;
     PascalArray<Vec4f> vec4fs;
-    std::uint32_t unknown2Count;
-    struct Unknown2
-    {
+    PascalArray<struct Unknown2 {
         std::uint8_t data[32];
-    } unknown2s[unknown2Count];
-    std::uint32_t unknown3Count;
-    struct Unknown3
-    {
+    }> unknown2s;
+    PascalArray<struct Unknown3 {
         std::uint8_t data[32];
-    } unknown3s[unknown3Count];
-    std::uint32_t patchCount;
-    struct Patch_Z
-    {
+    }> unknown3s;
+    PascalArray<struct Patch_Z {
         std::uint16_t flag;
         std::uint16_t indexInUnkShortDA;
         std::uint16_t edgeIndices[4];
@@ -29,48 +23,36 @@ struct Surface_Z : Object_Z
         std::uint16_t unknown3s[17];
         std::uint16_t surfaceIndicesIndex;
         std::uint32_t materialAnimCRC32;
-    } patches[patchCount];
-    uint32 edgeCount;
-    struct Edge_Z
-    {
+    }> patches;
+    PascalArray<struct Edge_Z {
         std::uint16_t P[2];
         std::uint16_t T[2];
-    } edges[edgeCount];
+    }> edges;
     PascalArray<Vec3f> normals;
     PascalArray<Vec3f> vertex9s;
     PascalArray<Vec2f> vertex10s;
-    std::uint32_t shouldDrawRelatedCount;
-    struct shouldDrawBitfield { // 16 bits
+    PascalArray<struct shouldDrawBitfield { // 16 bits
         std::uint8_t indexInDrawInfoArray : 3;
         std::uint8_t shiftAmountForBit : 5;
         std::uint8_t other;
-    } shouldDrawRelateds[shouldDrawRelatedCount];
-    std::uint32_t unknown12Count;
-    struct Unknown12
-    {
+    }> shouldDrawRelateds;
+    PascalArray<struct Unknown12 {
         std::uint8_t data[32];
-    } unknown12s[unknown12Count];
-    std::uint8_t isSead;
-    if (isSead)
-    {
-        struct SeadIndex_Z
+    } unknown12s;
+    Optional<struct SeadIndex_Z {
+        PascalArray<struct SeadVoxel_Z
         {
-            std::uint32_t seadVoxelCount;
-            struct SeadVoxel_Z
-            {
-                std::uint16_t elementEntry;
-                std::uint16_t numElement;
-            } seadVoxels[seadVoxelCount];
-            std::uint32_t elementCount;
-            std::uint16_t elements[elementCount];
-            struct Unknown15
-            {
-                float data[48];
-                std::uint32_t unknown0s[4];
-            } unknown15;
-            std::uint32_t repeatedPatchCount;
-        } seadIndex;
-    }
+            std::uint16_t elementEntry;
+            std::uint16_t numElement;
+        }> seadVoxels;
+        PascalArray<std::uint16_t> elements;
+        struct Unknown15
+        {
+            float data[48];
+           std::uint32_t unknown0s[4];
+        } unknown15;
+        std::uint32_t repeatedPatchCount;
+    }> seadIndex;
 };
 ```
 
