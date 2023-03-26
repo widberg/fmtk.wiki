@@ -1,11 +1,8 @@
 [Chum World GAMEOBJ](https://github.com/Jellonator/chum-world/wiki/GAMEOBJ)
 
 ```cpp
-struct GameObj_Z : ResourceObject_Z
-{
-    std::uint32_t prefabCount;
-    struct Prefab
-    {
+struct GameObj_Z : ResourceObject_Z {
+    PascalArray<struct Prefab {
         PascalStringNULL str;
             // String contents of the child
             // NULL terminated
@@ -16,6 +13,6 @@ struct GameObj_Z : ResourceObject_Z
             // maybe related to when the object is physical?
         PascalArray<crc32_t> crc32s;
             // Child objects in the hierarchy
-    } prefabs[prefabCount];
+    }> prefabs;
 };
 ```
