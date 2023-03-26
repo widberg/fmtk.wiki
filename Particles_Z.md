@@ -1,9 +1,6 @@
 ```cpp
-struct Particles_Z : Object_Z
-{
-    std::uint32_t elementCount;
-    struct ParticlesElement
-    {
+struct Particles_Z : Object_Z {
+    PascalArray<struct ParticlesElement {
          std::uint16_t unknown00;
          std::uint16_t unknown01;
          float unknown1;
@@ -23,7 +20,7 @@ struct Particles_Z : Object_Z
          float unknown15;
          float unknown16;
          float unknown17;
-         std::uint32 unknownFlags;
+         std::uint32 flags;
          KeyframerVec2fLinearComp_Z unknown0;
          KeyframerVec4fLinearComp_Z unknown1;
          KeyframerVec4fLinearComp_Z unknown2;
@@ -32,7 +29,7 @@ struct Particles_Z : Object_Z
          KeyframerVec3fLinear_Z unknown5;
          KeyframerFloatLinearComp_Z unknown6;
          crc32_t materialAnimCRC32;
-    } elements[elementCount];
+    }> elements;
     PascalArray<Mat4f> mats;
     float unknown2;
     std::uint16_t unknown3;
