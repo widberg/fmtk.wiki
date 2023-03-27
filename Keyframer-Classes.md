@@ -241,7 +241,7 @@ void LinInterp(typename TKey::KeyType& Value, const TKey& Key0,
 
 ### Cubic Bezier Interpolation
 
-The parameters of the `BezierInterp` function are the same as`LinInterp` with an additional `Tgt` out parameter for the tangent at time `fTime` to be stored. There is also an equivalent version of this function without the `Tgt` out parameter to save processing when the tangent is not needed.
+The parameters of the `BezierInterp` function are the same as `LinInterp` with an additional `Tgt` out parameter for the tangent at time `fTime` to be stored. There is also an equivalent version of this function without the `Tgt` out parameter to save processing when the tangent is not needed.
 
 ```cpp
 template <class TKey>
