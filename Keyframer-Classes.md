@@ -10,7 +10,7 @@ Classes with `Comp` (Compressed) in the name use `std::int16_t` values in place 
 
 ## Extended
 
-Classes with `Ext` (Extended?) in the name... The only class that fits this description is `KeyframerExtVec3f_Z`.
+Classes with `Ext` (Extended) in the name seem to refer to extended functionality at runtime rather than storing extra data. The only class that fits this description is `KeyframerExtVec3f_Z`.
 
 ## Classes
 
@@ -135,6 +135,7 @@ struct KeyframerRot_Z {
         Quati16 rotation;
     }> keyframes;
 };
+    // Linear and Compressed despite the name
 ```
 
 ### Beszier Rotation Keyframer
@@ -160,6 +161,7 @@ struct KeyframerHdl_Z // KeyframerHandle
         crc32_t crc32;
     }> keyframes;
 };
+    // Not interpolated
 ```
 
 ### Flag Keyframer
@@ -171,6 +173,7 @@ struct KeyframerFlag_Z {
         std::uint32_t flag;
     }> keyframes;
 };
+    // Not interpolated
 ```
 
 ### Message Keyframer
@@ -203,4 +206,5 @@ struct KeyframerMessage_Z {
         }> messages;
     }> keyframes;
 };
+    // Not interpolated
 ```
