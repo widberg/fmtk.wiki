@@ -10,7 +10,7 @@ Classes with `Comp` (Compressed) in the name use `std::int16_t` values in place 
 
 ## Extended
 
-Classes with `Ext` (Extended) in the name seem to refer to extended functionality at runtime rather than storing extra data. The only class that fits this description is `KeyframerExtVec3f_Z`.
+Classes with `Ext` (Extended) in the name seem to refer to extended functionality in the class at runtime rather than storing extra data. The only class that fits this description is `KeyframerExtVec3f_Z`.
 
 ## Classes
 
