@@ -2,7 +2,7 @@ These Keyframer classes are used extensively in objects like [Animation_Z](https
 
 ## Interpolation Techniques
 
-Keyframer classes with `Linear` in the class name use [Linear interpolation](https://en.wikipedia.org/wiki/Linear_interpolation) to interpolate values between keyframes. Classes without `Linear` in the name use [Quadratic Bézier interpolation](https://en.wikipedia.org/wiki/B%C3%A9zier_curve#Quadratic_B.C3.A9zier_curves) to interpolate values between keyframes. See the [Interpolation Functions section](#interpolation-functions) below for more information.
+Keyframer classes with `Linear` in the class name use [Linear interpolation](https://en.wikipedia.org/wiki/Linear_interpolation) to interpolate values between keyframes. Classes without `Linear` in the name use [Cubic Bézier interpolation](https://en.wikipedia.org/wiki/B%C3%A9zier_curve#Cubic_B.C3.A9zier_curves) to interpolate values between keyframes. See the [Interpolation Functions section](#interpolation-functions) below for more information.
 
 ## Compressed
 
@@ -237,7 +237,7 @@ void LinInterp(typename TKey::KeyType& Value, const TKey& Key0,
 }
 ```
 
-### Quadratic Bezier Interpolation
+### Cubic Bezier Interpolation
 
 The parameters of the `BezierInterp` function are the same as`LinInterp` with an additional `Tgt` out parameter for the tangent at time `fTime` to be stored. There is also an equivalent version of this function without the `Tgt` out parameter to save processing when the tangent is not needed.
 
