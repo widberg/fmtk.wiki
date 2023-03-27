@@ -2,7 +2,7 @@ These Keyframer classes are used extensively in objects like [Animation_Z](https
 
 ## Interpolation Techniques
 
-Keyframer classes with `Linear` in the class name use [Linear interpolation](https://en.wikipedia.org/wiki/Linear_interpolation) to interpolate values between keyframes. Classes without `Linear` in the name use [Quadratic Bézier interpolation](https://en.wikipedia.org/wiki/B%C3%A9zier_curve#Quadratic_B.C3.A9zier_curves) to interpolate values between keyframes.
+Keyframer classes with `Linear` in the class name use [Linear interpolation](https://en.wikipedia.org/wiki/Linear_interpolation) to interpolate values between keyframes. Classes without `Linear` in the name use [Quadratic Bézier interpolation](https://en.wikipedia.org/wiki/B%C3%A9zier_curve#Quadratic_B.C3.A9zier_curves) to interpolate values between keyframes. See the [Interpolation Functions section](#interpolation-functions) below for more information.
 
 ## Compressed
 
@@ -154,7 +154,7 @@ struct KeyframerBezierRot_Z {
 ### Handle Keyframer
 
 ```cpp
-struct KeyframerHdl_Z // KeyframerHandle
+struct KeyframerHdl_Z
 {
     PascalArray<struct {
         float time;
@@ -207,4 +207,67 @@ struct KeyframerMessage_Z {
     }> keyframes;
 };
     // Not interpolated
+```
+
+## Interpolation Functions
+
+### Linear Interpolation
+
+The type `TKey::KeyType` is the "backing type" of the keyframe, for example `Vec2f` in the case of `KeyframerVec2fLinear_Z `. The argument `Value` is an out parameter where the keyframed value at the time `fTime` is stored. `Key0` is the keyframe whos time is largest while still being less than `fTime`; likewise, `Key1` is the keyframe whos time is smallest while still being greater than `fTime`.
+
+```cpp
+template <class TKey>
+void LinInterp(typename TKey::KeyType& Value, const TKey& Key0,
+    const TKey& Key1, Float fTime)
+{
+    typename TKey::KeyType PrecValue = Key0.Get();
+    typename TKey::KeyType DeltaValue = Key1.Get() - PrecValue;
+
+    Float Time0 = Key0.GetTime();
+    Float Time1 = Key1.GetTime();
+
+    Float RangeTime = Time1 - Time0;
+    Float DeltaTime = fTime - Time0;
+    Float t = DeltaTime / RangeTime;
+
+    Value = PrecValue + DeltaValue * t;
+}
+```
+
+### Quadratic Bezier Interpolation
+
+The parameters of the `BezierInterp` function are the same as`LinInterp` with an additional `Tgt` out parameter for the tangent at time `fTime` to be stored. There is also an equivalent version of this function without the `Tgt` out parameter to save processing when the tangent is not needed.
+
+```cpp
+template <class TKey>
+void BezierInterp(typename TKey::KeyType& Value, typename TKey::KeyType& Tgt,
+    const TKey& Key0, const TKey& Key1, Float fTime)
+{
+    // 1 - Get the parameter of the Bezier curve
+    Float fTime0 = Key0.GetTime();
+    Float fTime1 = Key1.GetTime();
+
+    Float fRangeTime = fTime1 - fTime0;
+    Float fDeltaTime = fTime  - fTime0;
+    Float t = fDeltaTime/fRangeTime;
+
+    // 2 - Get the 4 points of the degree3 Bezier curve
+    typename TKey::KeyType    Pt0, Pt1, dPt0, dPt1;
+    Key0.GetValue(Pt0);
+    Key0.GetTgtOut(dPt0);
+
+    Key1.GetValue(Pt1);
+    Key1.GetTgtIn(dPt1);
+
+    // 3 - Compute a, b, c, d final Bezier curve coefficients
+    typename TKey::KeyType    a, b, c, d;
+    a =  Pt0 * 2 - Pt1 * 2 + dPt0 + dPt1;
+    b = -Pt0 * 3 + Pt1 * 3 - dPt0 * 2 - dPt1;
+    c =  dPt0;
+    d =  Pt0;
+
+    // with the tangent (f'(t))
+    Value = d + t * (c + t * (b + t * a));
+    Tgt = c + t * (2 * b + t * 3 * a);
+}
 ```
