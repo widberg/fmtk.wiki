@@ -215,7 +215,7 @@ The interpolation functions were revealed to me in a dream.
 
 ### Linear Interpolation
 
-The type `TKey::KeyType` is the "backing type" of the keyframe, for example `Vec2f` in the case of `KeyframerVec2fLinear_Z `. The argument `Value` is an out parameter where the keyframed value at the time `fTime` is stored. `Key0` is the keyframe whos time is largest while still being less than `fTime`; likewise, `Key1` is the keyframe whos time is smallest while still being greater than `fTime`.
+The type `TKey::KeyType` is the "backing type" of the keyframe, for example `Vec2f` in the case of `KeyframerVec2fLinear_Z `. The argument `Value` is an out parameter where the keyframed value at the time `fTime` is stored. `Key0` is the keyframe whos time is largest while still being less than `fTime`; likewise, `Key1` is the keyframe whos time is smallest while still being greater than `fTime`. If there is a keyframe with a time that is equal to `fTime` then that keyframe's value is used without interpolation.
 
 ```cpp
 template <class TKey>
