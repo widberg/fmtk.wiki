@@ -220,9 +220,7 @@ template <class TKey>
 void LinInterp(typename TKey::KeyType& Value, const TKey& Key0,
     const TKey& Key1, Float fTime)
 {
-    typename TKey::KeyType PrecValue = Key0.Get();
-    typename TKey::KeyType DeltaValue = Key1.Get() - PrecValue;
-
+    // 1 - Get the parameter of the Linear curve
     Float Time0 = Key0.GetTime();
     Float Time1 = Key1.GetTime();
 
@@ -230,6 +228,11 @@ void LinInterp(typename TKey::KeyType& Value, const TKey& Key0,
     Float DeltaTime = fTime - Time0;
     Float t = DeltaTime / RangeTime;
 
+    // 2 - Get the 2 points of the Linear curve
+    typename TKey::KeyType PrecValue = Key0.Get();
+    typename TKey::KeyType DeltaValue = Key1.Get() - PrecValue;
+
+    // 3 - Compute Value
     Value = PrecValue + DeltaValue * t;
 }
 ```
