@@ -248,11 +248,11 @@ void BezierInterp(typename TKey::KeyType& Value, typename TKey::KeyType& Tgt,
     Float fTime1 = Key1.GetTime();
 
     Float fRangeTime = fTime1 - fTime0;
-    Float fDeltaTime = fTime  - fTime0;
-    Float t = fDeltaTime/fRangeTime;
+    Float fDeltaTime = fTime - fTime0;
+    Float t = fDeltaTime / fRangeTime;
 
     // 2 - Get the 4 points of the degree3 Bezier curve
-    typename TKey::KeyType    Pt0, Pt1, dPt0, dPt1;
+    typename TKey::KeyType Pt0, Pt1, dPt0, dPt1;
     Key0.GetValue(Pt0);
     Key0.GetTgtOut(dPt0);
 
@@ -260,7 +260,7 @@ void BezierInterp(typename TKey::KeyType& Value, typename TKey::KeyType& Tgt,
     Key1.GetTgtIn(dPt1);
 
     // 3 - Compute a, b, c, d final Bezier curve coefficients
-    typename TKey::KeyType    a, b, c, d;
+    typename TKey::KeyType a, b, c, d;
     a =  Pt0 * 2 - Pt1 * 2 + dPt0 + dPt1;
     b = -Pt0 * 3 + Pt1 * 3 - dPt0 * 2 - dPt1;
     c =  dPt0;
