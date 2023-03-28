@@ -4,7 +4,6 @@ struct Rtc_Z : ResourceObject_Z {
         // duration of the cinematic?
     PascalArray<struct RtcAnimationNode {
         std::uint32_t unknownNodeCRC32Name;
-        std::uint16_t rtcAnimationNodeFlag;
         KeyframerRot_Z unknown0;
         KeyframerExtVec3f_Z unknown1;
         KeyframerExtVec3f_Z unknown2;
