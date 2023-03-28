@@ -130,6 +130,7 @@ struct KeyframerVec4fLinearComp_Z {
 
 ```cpp
 struct KeyframerRot_Z {
+    std::uint16_t flags;
     PascalArray<struct {
         float time;
         Quati16 rotation;
