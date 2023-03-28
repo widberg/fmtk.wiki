@@ -3,8 +3,7 @@ This page contains various common structures found across many of the file forma
 ## Pascal String
 
 ```cpp
-struct PascalString
-{
+struct PascalString {
     std::uint32_t size;
     char string[size];
 };
@@ -15,8 +14,7 @@ Non-null terminated Pascal string.
 ## Pascal String NULL
 
 ```cpp
-struct PascalStringNULL
-{
+struct PascalStringNULL {
     std::uint32_t size;
     char string[size - 1];
     char null;
@@ -29,8 +27,7 @@ Null terminated Pascal string.
 
 ```cpp
 template<std::size_t size>
-struct FixedStringNULL
-{
+struct FixedStringNULL {
     char string[size];
 };
 ```
@@ -41,8 +38,7 @@ Null terminated fixed-size string buffer.
 
 ```cpp
 template<class T>
-struct PascalArray
-{
+struct PascalArray {
     std::uint32_t size;
     T data[size];
 };
@@ -54,8 +50,7 @@ A Pascal array is any contiguous array of data prefixed by its length. This term
 
 ```cpp
 template<class T, class U, class V>
-struct AssociativeArray
-{
+struct AssociativeArray {
     PascalArray<T> values;
     PascalArray<U> indices;
     PascalArray<V> associatedValues;
@@ -68,8 +63,7 @@ The `indices` array contains information mapping values in `values` to an associ
 
 ```cpp
 template<class T, class U>
-struct Pair
-{
+struct Pair {
     T key;
     U value;
 };
@@ -84,8 +78,7 @@ using Map = PascalArray<Pair<T, U>>;
 
 ```cpp
 template<class T, class U = std::uint8_t>
-struct Optional
-{
+struct Optional {
     U isSome;
     if (isSome != 0)
     {
