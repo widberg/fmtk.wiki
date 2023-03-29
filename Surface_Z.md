@@ -37,7 +37,7 @@ struct Surface_Z : Object_Z {
     }> shouldDrawRelateds;
     PascalArray<struct Unknown12 {
         std::uint8_t data[32];
-    } unknown12s;
+    }> unknown12s;
     Optional<struct SeadIndex_Z {
         PascalArray<struct SeadVoxel_Z
         {
