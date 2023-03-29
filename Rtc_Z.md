@@ -6,8 +6,8 @@ struct Rtc_Z : ResourceObject_Z {
         std::uint32_t unknownNodeCRC32Name;
         std::uint16_t rtcAnimationNodeFlag;
         KeyframerRot_Z unknown0;
-        KeyframerExtVec3f_Z unknown1;
-        KeyframerExtVec3f_Z unknown2;
+        KeyframerVec3f_Z unknown1;
+        KeyframerVec3f_Z unknown2;
         KeyframerMessage_Z unknown3;
     }> unknown1s;
     PascalArray<struct AnimationCamera {
