@@ -15,7 +15,7 @@ struct Surface_Z : Object_Z {
         std::uint16_t flag;
         std::uint16_t indexInUnkShortDA;
         std::uint16_t edgeIndices[4];
-        uint32 materialAnimIndex;
+        std::uint32_t materialAnimIndex;
         float data[12];
         Mat4f mat;
         std::uint16_t vec4fsIndices[4];
