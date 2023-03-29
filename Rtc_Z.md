@@ -35,8 +35,7 @@ struct Rtc_Z : ResourceObject_Z {
         std::uint32_t unknownCRC320;
         std::uint32_t unknownCRC321;
     }> unknown8s;
-    PascalArray<struct Unknown9
-    {
+    PascalArray<struct Unknown9 {
         std::uint32_t unknown0;
         std::uint32_t unknownNameCRC320;
         std::uint32_t unknownNameCRC321;
