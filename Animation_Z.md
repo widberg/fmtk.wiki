@@ -5,6 +5,7 @@ struct Animation_Z : ResourceObject_Z {
     float a;
     float b;
     std::uint16_t c;
+    std::uint16_t d;
     struct AnimationNode {
         KeyframerRot_Z unknown0;
         KeyframerBezierRot_Z unknown1;
