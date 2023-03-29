@@ -39,14 +39,12 @@ struct Surface_Z : Object_Z {
         std::uint8_t data[32];
     }> unknown12s;
     Optional<struct SeadIndex_Z {
-        PascalArray<struct SeadVoxel_Z
-        {
+        PascalArray<struct SeadVoxel_Z {
             std::uint16_t elementEntry;
             std::uint16_t numElement;
         }> seadVoxels;
         PascalArray<std::uint16_t> elements;
-        struct Unknown15
-        {
+        struct Unknown15 {
             float data[48];
            std::uint32_t unknown0s[4];
         } unknown15;
