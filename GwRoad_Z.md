@@ -12,7 +12,7 @@ struct GwRoad_Z : ResourceObject_Z {
         PascalArray<struct Point {
             std::uint8_t encodedVec2fData[5];
                 // see decode_vec2f_data below
-        }> points;
+        }, std::uint16_t> points;
     } roads[roadCount];
     std::uint32_t unused5Count;
     Vec2f unused5Min;
