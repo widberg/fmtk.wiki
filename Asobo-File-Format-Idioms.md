@@ -37,9 +37,9 @@ Null terminated fixed-size string buffer.
 ## Pascal Array
 
 ```cpp
-template<class T>
+template<class T, class U = std::uint32_t>
 struct PascalArray {
-    std::uint32_t size;
+    U size;
     T data[size];
 };
 ```
