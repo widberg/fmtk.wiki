@@ -2,8 +2,7 @@
 [zouna-templates-docs rat/Surface_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Surface_Z.bt)
 
 ```cpp
-struct Surface_Z : Object_Z
-{
+struct Surface_Z : Object_Z {
     PascalArray<Vec3f> vertices;
     PascalArray<Vec4f> vec4fs;
     PascalArray<struct Unknown2 {
