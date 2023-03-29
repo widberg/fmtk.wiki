@@ -16,7 +16,7 @@ struct Rtc_Z : ResourceObject_Z {
         KeyframerFloatComp_Z unknown0;
         KeyframerFloatComp_Z unknown1;
         KeyframerFloat_Z unknown2;
-        KeyframerFloatComp_Z unknown 3;
+        KeyframerFloatComp_Z unknown3;
     }> unknown2s;
     PascalArray<crc32_t> unknownCRC32s;
     PascalArray<struct AnimationOmni {
