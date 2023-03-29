@@ -2,7 +2,6 @@
 
 ```cpp
 struct Sound_Z_Header : ResourceObject_Z {
-    crc32_t linkCRC32;
     std::uint32_t sampleRate;
 // The following fields only exist if sample rate > 0
     std::uint32_t dataSize;
