@@ -6,7 +6,7 @@ Keyframer classes with `Linear` in the class name use [Linear interpolation](htt
 
 ## Compressed
 
-Classes with `Comp` (Compressed) in the name use `std::int16_t` values in place of `float` values to minimize the size of keyframes. To decompress the compressed Keyframer values, for quaternions divide the signed 16-bit integers by `2000`, and for vectors divide by `4096`. This yields normalized quaternions in the case of `KeyframerRot_Z`. For some reason, `KeyframerVec4fLinearComp_Z` is identical to `KeyframerVec4fLinear_Z` despite the former having `Comp` in its name.
+Classes with `Comp` (Compressed) in the name use `std::int16_t` values in place of `float` values to minimize the size of keyframes. To decompress the compressed Keyframer values, for quaternions divide the signed 16-bit integers by `2000`, and for vectors divide by `4096`. This yields normalized quaternions in the case of `KeyframerRot_Z`.
 
 ## Extended
 
@@ -112,16 +112,6 @@ struct KeyframerVec4fLinear_Z {
     PascalArray<struct {
         float time;
         Vec4f value;
-    }> keyframes;
-};
-
-struct KeyframerVec4fLinearComp_Z {
-    std::uint16_t flags;
-    PascalArray<struct {
-        float time;
-        Vec4f value;
-            // Even though this struct has Comp in the name
-            // The value is not compressed. Strange.
     }> keyframes;
 };
 ```
