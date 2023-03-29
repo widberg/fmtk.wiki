@@ -10,7 +10,7 @@ Classes with `Comp` (Compressed) in the name use `std::int16_t` values in place 
 
 ## Extended
 
-Classes with `Ext` (Extended) in the name seem to refer to extended functionality in the class at runtime rather than storing extra data. The only class that fits this description is `KeyframerExtVec3f_Z`.
+Classes with `Ext` (Extended) in the name seem to refer to extended functionality in the class at runtime rather than storing extra data. The only class that fits this description is `KeyframerExtVec3f_Z` from the WALL-E Mac debug symbols.
 
 ## Classes
 
@@ -73,6 +73,16 @@ struct KeyframerVec2fLinearComp_Z {
 ### Vec3f Keyframers
 
 ```cpp
+struct KeyframerVec3f_Z {
+    std::uint16_t flags;
+    PascalArray<struct {
+        float time;
+        Vec3f value;
+        Vec3f tangentIn;
+        Vec3f tangentOut;
+    }> keyframes;
+};
+
 struct KeyframerVec3fComp_Z {
     std::uint16_t flags;
     PascalArray<struct {
@@ -90,16 +100,6 @@ struct KeyframerVec3fLinear_Z {
     PascalArray<struct {
         float time;
         Vec3f value;
-    }> keyframes;
-};
-
-struct KeyframerExtVec3f_Z {
-    std::uint16_t flags;
-    PascalArray<struct {
-        float time;
-        Vec3f value;
-        Vec3f tangentIn;
-        Vec3f tangentOut;
     }> keyframes;
 };
 ```
