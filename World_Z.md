@@ -33,7 +33,7 @@ struct World_Z : ResourceObject_Z {
     }> unknown2s;
     // thiscall 00643740
     Mat4f unknown3s;
-    PascalArray<std::int32_t> indices1;;
+    PascalArray<std::int32_t> indices1;
         // can be -1
     PascalArray<Unknown2> unknown5s;
     // end thiscalls
