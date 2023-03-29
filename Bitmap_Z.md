@@ -4,8 +4,7 @@
 Additional reading https://docs.microsoft.com/en-us/windows/win32/direct3ddds/dds-header
 
 ```cpp
-struct Bitmap_Z_Header { // 32
-    crc32_t linkCRC32;
+struct Bitmap_Z_Header : ResourceObject_Z { // 32
     std::uint16_t multipleImages;
         // 0 for one image
         // 2 for 6 image cubemap
