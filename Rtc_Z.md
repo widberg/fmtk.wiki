@@ -26,8 +26,7 @@ struct Rtc_Z : ResourceObject_Z {
         KeyframerFloatComp_Z unknown1;
         KeyframerFloatComp_Z unknown2;
     }> animationOmnis;
-    PascalArray<struct Unknown8
-    {
+    PascalArray<struct Unknown8 {
         std::uint32_t unknownNameCRC320;
         std::uint32_t unknownNameCRC321;
         std::uint32_t unknownNameCRC322;
