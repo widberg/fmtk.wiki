@@ -144,8 +144,7 @@ struct KeyframerBezierRot_Z {
 ### Handle Keyframer
 
 ```cpp
-struct KeyframerHdl_Z
-{
+struct KeyframerHdl_Z {
     PascalArray<struct {
         float time;
         crc32_t crc32;
