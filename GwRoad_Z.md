@@ -40,12 +40,11 @@ Function to decode the encodedVec2fData
 Note the use of signed integers. This is important because the right shifts must be arithmetic for the bit hacks to work.
 
 ```cpp
-Vec2f decode_vec2f_data(const Point p)
-{
+Vec2f decode_vec2f_data(const Point p) {
     std::int32_t a = _byteswap_ulong(p.encodedVec2fData0);
     std::int32_t x = a >> 12;
     std::int32_t y = ((p.encodedVec2fData1 | (a << 8)) << 12) >> 12;
-    return Vec2f {x / 4.0, y / 4.0};
+    return Vec2f { x / 4.0, y / 4.0 };
 }
 ```
 
