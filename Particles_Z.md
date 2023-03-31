@@ -1,4 +1,4 @@
-https://github.com/widberg/ImFUEL/blob/170b66e01218e1730d432fa172843c6b28ea1b98/patterns/Particles_Z.hexpat#L5-L57
+[ImFUEL Particles_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Particles_Z.hexpat)
 
 ```cpp
 struct Particles_Z : Object_Z {
