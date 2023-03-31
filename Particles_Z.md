@@ -1,3 +1,5 @@
+https://github.com/widberg/ImFUEL/blob/master/patterns/Particles_Z.hexpat
+
 ```cpp
 struct Particles_Z : Object_Z {
     PascalArray<struct ParticlesElement {
