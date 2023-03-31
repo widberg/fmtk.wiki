@@ -209,8 +209,7 @@ The type `TKey::KeyType` is the "backing type" of the keyframe, for example `Vec
 ```cpp
 template <class TKey>
 void LinInterp(typename TKey::KeyType& Value, const TKey& Key0,
-    const TKey& Key1, Float fTime)
-{
+    const TKey& Key1, Float fTime) {
     // 1 - Get the parameter of the Linear curve
     Float Time0 = Key0.GetTime();
     Float Time1 = Key1.GetTime();
@@ -235,8 +234,7 @@ The parameters of the `BezierInterp` function are the same as `LinInterp` with a
 ```cpp
 template <class TKey>
 void BezierInterp(typename TKey::KeyType& Value, typename TKey::KeyType& Tgt,
-    const TKey& Key0, const TKey& Key1, Float fTime)
-{
+    const TKey& Key0, const TKey& Key1, Float fTime) {
     // 1 - Get the parameter of the Bezier curve
     Float fTime0 = Key0.GetTime();
     Float fTime1 = Key1.GetTime();
