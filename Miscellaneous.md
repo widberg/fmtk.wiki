@@ -5,6 +5,7 @@
 * [trtext](https://github.com/widberg/fmtk/wiki/trtext)
 * [SecuROM](https://github.com/widberg/fmtk/wiki/SecuROM)
 * [Camp Details](https://github.com/widberg/fmtk/wiki/Camp-Details)
+* [Vehicle Details](https://github.com/widberg/fmtk/wiki/Vehicle-Details)
 * [How To Help](https://github.com/widberg/fmtk/wiki/How-To-Help)
 * [TotemTech Modding Resources](https://github.com/widberg/fmtk/wiki/TotemTech-Modding-Resources)
 * [Logo Lore](https://github.com/widberg/fmtk/wiki/Logo-Lore)
