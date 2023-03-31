@@ -1,8 +1,6 @@
-https://github.com/widberg/ImFUEL/blob/170b66e01218e1730d432fa172843c6b28ea1b98/patterns/Particles_Z.hexpat#L1-L10000
-
 ```cpp
 struct Particles_Z : Object_Z {
-    PascalArray<struct ParticlesElement {
+    PascalArray<struct ParticlesEmitter_Z {
          std::uint16_t unknown00;
          std::uint16_t unknown01;
          float unknown1;
@@ -31,7 +29,7 @@ struct Particles_Z : Object_Z {
          KeyframerVec3fLinear_Z unknown65;
          KeyframerFloatLinear_Z unknown66;
          crc32_t materialAnimCRC32;
-    }> elements;
+    }> particlesEmitters;
     PascalArray<Mat4f> mats;
     float unknown2;
     std::uint16_t unknown3;
