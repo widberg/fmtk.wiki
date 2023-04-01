@@ -17,6 +17,9 @@ The resources on this page may be more or less relevant depending on the game. Y
 ## Tutorials
 
 * [Reverse Engineering/Game Patching Tutorial: Full Res Roller Coaster Tycoon with Ghidra+x64dbg+Python](https://www.youtube.com/watch?v=cwBoUuy4nGc)
+* [Reverse Engineering and Weaponizing XP Solitaire (Mini-Course)
+](https://www.youtube.com/watch?v=ZmPArvsSii4)
+* [jeFF0Falltrades master0Fnone Class Series](https://www.youtube.com/playlist?list=PLs-lxQfNn-H3n9TghY02njSFYdBvf_Sea)
 
 ## Projects
 
