@@ -1,6 +1,6 @@
 ## Extracting `.zip`/`.tar.gz` Files
 
-If the executable you downloaded is in a `.zip`/`.tar.gz` compressed archive then you will need to first extract it. [7Zip](https://www.7-zip.org/download.html) can be used to extract these files. It is important to do this before continuing since if the executable is not extracted then it cannot be used.
+If the executable you downloaded is in a `.zip`/`.tar.gz` compressed archive then you will need to first extract it. [7Zip](https://www.7-zip.org/download.html) can be used to extract these files. It is important to do this before continuing since if the executable is not extracted then it cannot be used. Make sure that you have fully extracted the `.exe` file from the compressed archives before continuing.
 
 ## Opening a Command Prompt
 
