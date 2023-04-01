@@ -1,4 +1,4 @@
-## How to Use the Command Line
+## How do I Use the Command Line?
 
 Read the [How to Use the Command Line](https://github.com/widberg/fmtk/wiki/How-to-Use-the-Command-Line) entry.
 
