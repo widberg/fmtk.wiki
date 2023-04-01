@@ -1,3 +1,7 @@
+## Extracting `.zip`/`.tar.gz` Files
+
+If the executable you downloaded is in a `.zip`/`.tar.gz` compressed archive then you will need to first extract it. [7Zip](https://www.7-zip.org/download.html) can be used to extract these files. It is important to do this before continuing since if the executable is not extracted then it cannot be used.
+
 ## Opening a Command Prompt
 
 When running a command line tool, it is important to make sure that the executable can be found by the command prompt. One way to ensure this is to open the command prompt in the same folder the executable is in. For steps to open a command prompt in a folder follow the directions [here](https://www.thewindowsclub.com/how-to-open-command-prompt-from-right-click-menu). Either Command Prompt (cmd.exe) or PowerShell (powershell.exe) should work.
