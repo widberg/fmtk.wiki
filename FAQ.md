@@ -1,3 +1,7 @@
+## How to Use the Command Line
+
+Read the [How to Use the Command Line](https://github.com/widberg/fmtk/wiki/How-to-Use-the-Command-Line) entry.
+
 ## How Can I Help?
 
 Read the [How To Help](https://github.com/widberg/fmtk/wiki/How-To-Help) entry.
