@@ -1,5 +1,6 @@
 [Chum World LOD](https://github.com/Jellonator/chum-world/wiki/LOD)  
-[zouna-templates-docs rat/Lod_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Lod_Z.bt)
+[zouna-templates-docs rat/Lod_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Lod_Z.bt)  
+[ImFUEL Lod_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Lod_Z.hexpat)
 
 ```cpp
 struct Lod_Z : Object_Z {
@@ -201,6 +202,8 @@ struct Lod_Z_Alt_Alt
 </details>
 
 # LodData_Z
+
+[ImFUEL LodData_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/LodData_Z.hexpat)
 
 ```cpp
 struct LodData_Z : ResourceObject_Z {
