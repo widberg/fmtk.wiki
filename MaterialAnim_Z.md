@@ -1,4 +1,5 @@
-[Chum World MATERIALANIM](https://github.com/Jellonator/chum-world/wiki/MATERIALANIM)
+[Chum World MATERIALANIM](https://github.com/Jellonator/chum-world/wiki/MATERIALANIM)  
+[ImFUEL MaterialAnim_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/MaterialAnim_Z.hexpat)
 
 ```cpp
 struct MaterialAnim_Z : ResourceObject_Z {
