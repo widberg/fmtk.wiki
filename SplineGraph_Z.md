@@ -1,3 +1,5 @@
+[ImFUEL SplineGraph_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/SplineGraph_Z.hexpat)
+
 ```cpp
 struct SplineGraph_Z : Object_Z {
     PascalArray<Vec3f> vecs;
