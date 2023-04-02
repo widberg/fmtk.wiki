@@ -6,6 +6,8 @@
 [SecuROM](https://github.com/widberg/fmtk/wiki/SecuROM)  
 [Camp Details](https://github.com/widberg/fmtk/wiki/Camp-Details)  
 [Vehicle Details](https://github.com/widberg/fmtk/wiki/Vehicle-Details)  
+[Career Race Details](https://github.com/widberg/fmtk/wiki/Career-Race-Details)  
+[Challenge Race Details](https://github.com/widberg/fmtk/wiki/Challenge-Race-Details)  
 [Special Values](https://github.com/widberg/fmtk/wiki/Special-Values)  
 [How to Use the Command Line](https://github.com/widberg/fmtk/wiki/How-to-Use-the-Command-Line)  
 [How To Help](https://github.com/widberg/fmtk/wiki/How-To-Help)  
