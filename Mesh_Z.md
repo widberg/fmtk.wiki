@@ -913,6 +913,8 @@ struct Vertex {
 
 # MeshData_Z
 
+[ImFUEL MeshData_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/MeshData_Z.hexpat)
+
 ```cpp
 struct MeshData_Z : ResourceObject_Z {
     std::uint32_t notTRAFFIC_TMorP_MOTO;
