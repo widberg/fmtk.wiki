@@ -1,4 +1,5 @@
-[Chum World MATERIAL](https://github.com/Jellonator/chum-world/wiki/MATERIAL)
+[Chum World MATERIAL](https://github.com/Jellonator/chum-world/wiki/MATERIAL)  
+[ImFUEL Material_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Material_Z.hexpat)
 
 ```cpp
 struct Material_Z : ResourceObject_Z { // 172
