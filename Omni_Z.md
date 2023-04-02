@@ -1,4 +1,5 @@
-[Chum World OMNI](https://github.com/Jellonator/chum-world/wiki/OMNI)
+[Chum World OMNI](https://github.com/Jellonator/chum-world/wiki/OMNI)  
+[ImFUEL Omni_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Omni_Z.hexpat)
 
 Omni Light
 
