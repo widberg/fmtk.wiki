@@ -1,4 +1,5 @@
-[zouna-templates-docs rat/Skel_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Skel_Z.bt)
+[zouna-templates-docs rat/Skel_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Skel_Z.bt)  
+[ImFUEL Skel_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Skel_Z.hexpat)
 
 ```cpp
 struct Skel_Z : ResourceObject_Z {
