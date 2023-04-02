@@ -1,4 +1,5 @@
-[zouna-templates-docs rat/Animation_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Animation_Z.bt)
+[zouna-templates-docs rat/Animation_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Animation_Z.bt)  
+[ImFUEL Animation_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Animation_Z.hexpat)
 
 ```cpp
 struct Animation_Z : ResourceObject_Z {
