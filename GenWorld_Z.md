@@ -1,3 +1,5 @@
+[ImFUEL GenWorld_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/GenWorld_Z.hexpat)
+
 ```cpp
 struct GenWorld_Z : Object_Z {
     crc32_t nodeCRC32;
