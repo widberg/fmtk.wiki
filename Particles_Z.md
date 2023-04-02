@@ -122,6 +122,8 @@ struct Particles_Z
 
 # ParticlesData_Z
 
+[ImFUEL ParticlesData_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/ParticlesData_Z.hexpat)
+
 ```cpp
 struct ParticlesData_Z : ResourceObject_Z {
     std::uint32_t equals257;
