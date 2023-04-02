@@ -55,7 +55,7 @@ std::uint32_t crc32(const std::string& str, std::uint32_t hash = 0)
 }
 ```
 
-## Alertnate CRC-32
+## Alternate CRC-32
 
 In addition to the above function, FUEL uses an alternate implementation for save game checksums. This implementation will be referred to as "Alternate CRC-32" in the documentation for the purposes of distinguishing it from the primary implementation. This implementation uses the same `crc32_table` as the primary implementation.
 
