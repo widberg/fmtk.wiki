@@ -1,4 +1,5 @@
-[Chum World SPLINE](https://github.com/Jellonator/chum-world/wiki/SPLINE)
+[Chum World SPLINE](https://github.com/Jellonator/chum-world/wiki/SPLINE)  
+[ImFUEL Spline_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Spline_Z.hexpat)
 
 ```cpp
 struct Spline_Z : Object_Z {
