@@ -1,4 +1,5 @@
-[Chum World ROTSHAPE](https://github.com/Jellonator/chum-world/wiki/ROTSHAPE)
+[Chum World ROTSHAPE](https://github.com/Jellonator/chum-world/wiki/ROTSHAPE)  
+[ImFUEL RotShape_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/RotShape_Z.hexpat)
 
 ```cpp
 struct RotShape_Z : Object_Z {
@@ -19,6 +20,10 @@ struct RotShape_Z : Object_Z {
     std::uint16_t billboardMode;
 };
 ```
+
+## RotShapeData_Z
+
+[ImFUEL RotShapeData_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/RotShapeData_Z.hexpat)
 
 ```cpp
 struct RotShapeData_Z : ResourceObject_Z {
