@@ -1,4 +1,5 @@
-[Chum World CAMERA](https://github.com/Jellonator/chum-world/wiki/CAMERA)
+[Chum World CAMERA](https://github.com/Jellonator/chum-world/wiki/CAMERA)  
+[ImFUEL Camera_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Camera_Z.hexpat)
 
 ```cpp
 struct Camera_Z : Object_Z {
