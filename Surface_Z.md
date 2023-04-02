@@ -1,5 +1,6 @@
 [Chum World SURFACE](https://github.com/Jellonator/chum-world/wiki/SURFACE)  
-[zouna-templates-docs rat/Surface_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Surface_Z.bt)
+[zouna-templates-docs rat/Surface_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Surface_Z.bt)  
+[ImFUEL Surface_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Surface_Z.hexpat)
 
 ```cpp
 struct Surface_Z : Object_Z {
@@ -147,6 +148,10 @@ struct Surface_Z
     }
 } surface;
 ```
+
+# SurfaceDatas_Z
+
+[ImFUEL SurfaceDatas_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/SurfaceDatas_Z.hexpat)
 
 ```cpp
 struct SurfaceDatas_Z : ResourceObject_Z {
