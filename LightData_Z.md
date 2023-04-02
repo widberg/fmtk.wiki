@@ -1,4 +1,5 @@
-[Chum World LIGHT](https://github.com/Jellonator/chum-world/wiki/LIGHT)
+[Chum World LIGHT](https://github.com/Jellonator/chum-world/wiki/LIGHT)  
+[ImFUEL LightData_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/LightData_Z.hexpat)
 
 ```cpp
 struct LightData_Z : ResourceObject_Z {
