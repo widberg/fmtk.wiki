@@ -1,4 +1,5 @@
-[Chum World SOUND](https://github.com/Jellonator/chum-world/wiki/SOUND)
+[Chum World SOUND](https://github.com/Jellonator/chum-world/wiki/SOUND)  
+[ImFUEL Sound_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Sound_Z.hexpat)
 
 ```cpp
 struct Sound_Z_Header : ResourceObject_Z {
