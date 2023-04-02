@@ -1,4 +1,5 @@
-[Chum World GAMEOBJ](https://github.com/Jellonator/chum-world/wiki/GAMEOBJ)
+[Chum World GAMEOBJ](https://github.com/Jellonator/chum-world/wiki/GAMEOBJ)  
+[ImFUEL GameObj_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/GameObj_Z.hexpat)
 
 ```cpp
 struct GameObj_Z : ResourceObject_Z {
