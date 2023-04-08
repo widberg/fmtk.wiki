@@ -10,6 +10,119 @@ It is unclear how the `Version` key's value is determined. The value does not ap
 
 The `VideoResolution` registry key is encoded as [`(height << 16) | width`](https://steamcommunity.com/sharedfiles/filedetails/?id=1165389489), that is, the height component is the upper 16 bits of the 32-bit `REG_DWORD` value and the width component is the lower 16 bits. So `width=1920=0x0780, height=1080=0x0438` becomes `VideoResolution=0x04380780`.
 
+### Controls00
+
+The subkey `Controls00` has a number of subkeys matching the pattern `Control.XX.YY.Primary/Secondary` where `XX` is in the range `[0, NbContext)` and `YY` is in the range `[0, 32)`. By default `NbContext` has a value of `3`. Not all possible permutations are used by default.
+
+The value of each of these keys is encoded as `(data << 16) | type`, that is, the data component is the upper 16 bits of the 32-bit `REG_DWORD` value and the type component is the lower 16 bits. There are four possible types, each type uses the data component differently.
+
+#### Disabled
+
+A type component with a value less than or equal to `-3` represents no selected input for that control. The data component is unused and `0` by default.
+
+#### -2
+
+A type component with a value equal to `-2` represents something. Possibly controller button and trigger inputs?
+
+#### DirectInput Key
+
+A type component with a value equal to `-1` represents a DirectInput Key input for that control. In this case, the data component is a [DIK KeyCode](https://community.bistudio.com/wiki/DIK_KeyCodes).
+
+#### 0
+
+A type component with a value greater than or equal to `0` represents something. Possibly controller analog stick inputs?
+
+#### Default Controls
+
+The following table describes the default registry values for the `Controls00` subkeys and their decoding according to the scheme described above. DIK KeyCodes in the table are given assuming a QWERTY keyboard layout.
+
+| Key | Value | Data | Type |
+| --- | --- | --- | --- |
+| Control.00.00.Primary | 0x1effff | DIK_A | -1 |
+| Control.00.00.Secondary | 0xfffd | 0 | -3 |
+| Control.00.01.Primary | 0x20ffff | DIK_D | -1 |
+| Control.00.01.Secondary | 0xfffd | 0 | -3 |
+| Control.00.02.Primary | 0x11ffff | DIK_W | -1 |
+| Control.00.02.Secondary | 0xfffd | 0 | -3 |
+| Control.00.03.Primary | 0x1fffff | DIK_S | -1 |
+| Control.00.03.Secondary | 0xfffd | 0 | -3 |
+| Control.00.04.Primary | 0xcbffff | DIK_LEFT | -1 |
+| Control.00.04.Secondary | 0xfffd | 0 | -3 |
+| Control.00.05.Primary | 0xcdffff | DIK_RIGHT | -1 |
+| Control.00.05.Secondary | 0xfffd | 0 | -3 |
+| Control.00.06.Primary | 0xc8ffff | DIK_UP | -1 |
+| Control.00.06.Secondary | 0xfffd | 0 | -3 |
+| Control.00.07.Primary | 0xd0ffff | DIK_DOWN | -1 |
+| Control.00.07.Secondary | 0xfffd | 0 | -3 |
+| Control.00.08.Primary | 0x4fffff | DIK_NUMPAD1 | -1 |
+| Control.00.08.Secondary | 0xfffd | 0 | -3 |
+| Control.00.09.Primary | 0x1ffff | DIK_ESCAPE | -1 |
+| Control.00.09.Secondary | 0xfffd | 0 | -3 |
+| Control.00.10.Primary | 0x13ffff | DIK_R | -1 |
+| Control.00.10.Secondary | 0xfffd | 0 | -3 |
+| Control.00.11.Primary | 0x1cffff | DIK_RETURN | -1 |
+| Control.00.11.Secondary | 0xfffd | 0 | -3 |
+| Control.00.12.Primary | 0x39ffff | DIK_SPACE | -1 |
+| Control.00.12.Secondary | 0xfffd | 0 | -3 |
+| Control.00.13.Primary | 0x1dffff | DIK_LCONTROL | -1 |
+| Control.00.13.Secondary | 0xfffd | 0 | -3 |
+| Control.00.14.Primary | 0x52ffff | DIK_NUMPAD0 | -1 |
+| Control.00.14.Secondary | 0xfffd | 0 | -3 |
+| Control.00.15.Primary | 0x21ffff | DIK_F | -1 |
+| Control.00.15.Secondary | 0xfffd | 0 | -3 |
+| Control.00.16.Primary | 0x12ffff | DIK_E | -1 |
+| Control.00.16.Secondary | 0xfffd | 0 | -3 |
+| Control.01.00.Primary | 0x1fffff | DIK_S | -1 |
+| Control.01.00.Secondary | 0xfffd | 0 | -3 |
+| Control.01.01.Primary | 0x1effff | DIK_A | -1 |
+| Control.01.01.Secondary | 0xfffd | 0 | -3 |
+| Control.01.02.Primary | 0x11ffff | DIK_W | -1 |
+| Control.01.02.Secondary | 0xfffd | 0 | -3 |
+| Control.01.03.Primary | 0x20ffff | DIK_D | -1 |
+| Control.01.03.Secondary | 0xfffd | 0 | -3 |
+| Control.01.04.Primary | 0x14ffff | DIK_T | -1 |
+| Control.01.04.Secondary | 0xfffd | 0 | -3 |
+| Control.01.05.Primary | 0x15ffff | DIK_Y | -1 |
+| Control.01.05.Secondary | 0xfffd | 0 | -3 |
+| Control.01.06.Primary | 0x16ffff | DIK_U | -1 |
+| Control.01.06.Secondary | 0xfffd | 0 | -3 |
+| Control.01.07.Primary | 0x17ffff | DIK_I | -1 |
+| Control.01.07.Secondary | 0xfffd | 0 | -3 |
+| Control.02.00.Primary | 0xc8ffff | DIK_UP | -1 |
+| Control.02.00.Secondary | 0xfffd | 0 | -3 |
+| Control.02.01.Primary | 0xd0ffff | DIK_DOWN | -1 |
+| Control.02.01.Secondary | 0xfffd | 0 | -3 |
+| Control.02.02.Primary | 0xcdffff | DIK_RIGHT | -1 |
+| Control.02.02.Secondary | 0xfffd | 0 | -3 |
+| Control.02.03.Primary | 0xcbffff | DIK_LEFT | -1 |
+| Control.02.03.Secondary | 0xfffd | 0 | -3 |
+| Control.02.04.Primary | 0x1cffff | DIK_RETURN | -1 |
+| Control.02.04.Secondary | 0xfffd | 0 | -3 |
+| Control.02.05.Primary | 0x12ffff | DIK_E | -1 |
+| Control.02.05.Secondary | 0xfffd | 0 | -3 |
+| Control.02.06.Primary | 0x1ffff | DIK_ESCAPE | -1 |
+| Control.02.06.Secondary | 0xfffd | 0 | -3 |
+| Control.02.07.Primary | 0x14ffff | DIK_T | -1 |
+| Control.02.07.Secondary | 0xfffd | 0 | -3 |
+| Control.02.08.Primary | 0x15ffff | DIK_Y | -1 |
+| Control.02.08.Secondary | 0xfffd | 0 | -3 |
+| Control.02.09.Primary | 0x16ffff | DIK_U | -1 |
+| Control.02.09.Secondary | 0xfffd | 0 | -3 |
+| Control.02.10.Primary | 0x17ffff | DIK_I | -1 |
+| Control.02.10.Secondary | 0xfffd | 0 | -3 |
+| Control.02.11.Primary | 0x2cffff | DIK_Z | -1 |
+| Control.02.11.Secondary | 0xfffd | 0 | -3 |
+| Control.02.12.Primary | 0x2dffff | DIK_X | -1 |
+| Control.02.12.Secondary | 0xfffd | 0 | -3 |
+| Control.02.13.Primary | 0x23ffff | DIK_H | -1 |
+| Control.02.13.Secondary | 0xfffd | 0 | -3 |
+| Control.02.14.Primary | 0x2effff | DIK_C | -1 |
+| Control.02.14.Secondary | 0xfffd | 0 | -3 |
+| Control.02.15.Primary | 0xeffff | DIK_BACK | -1 |
+| Control.02.15.Secondary | 0xfffd | 0 | -3 |
+| Control.02.16.Primary | 0x13ffff | DIK_R | -1 |
+| Control.02.16.Secondary | 0xfffd | 0 | -3 |
+
 ## Registry Contents
 
 A formatted dump of the result of running `reg query HKEY_CURRENT_USER\SOFTWARE\FUEL /s` follows.
