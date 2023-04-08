@@ -24,7 +24,7 @@ A type component with a value less than or equal to `-3` represents no selected 
 
 ### -2
 
-A type component with a value equal to `-2` represents something. Possibly controller button and trigger inputs?
+A type component with a value equal to `-2` represents something. Possibly controller button and trigger inputs? Although it does not seem possible to rebind gamepad controls from within the game.
 
 ### DirectInput KeyCode
 
@@ -32,7 +32,7 @@ A type component with a value equal to `-1` represents a DirectInput KeyCode inp
 
 ### 0
 
-A type component with a value greater than or equal to `0` represents something. Possibly controller analog stick inputs?
+A type component with a value greater than or equal to `0` represents something. Possibly controller analog stick inputs? Although it does not seem possible to rebind gamepad controls from within the game.
 
 ### Default Controls
 
