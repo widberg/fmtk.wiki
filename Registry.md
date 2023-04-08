@@ -125,6 +125,8 @@ The following table describes the default registry values for the `Controls00` s
 | Control.02.16.Primary | 0x13ffff | DIK_R | DirectInput KeyCode |
 | Control.02.16.Secondary | 0xfffd | 0 | Disabled |
 
+Notably the `F1` key does not appear in the registry despite being used to show the [Immediate Mode Popup Menu](https://fmtk.readthedocs.io/en/latest/fueldevelopermenus.html#immediate-mode-popup-menu).
+
 # Registry Contents
 
 A formatted dump of the result of running `reg query HKEY_CURRENT_USER\SOFTWARE\FUEL /s` follows.
