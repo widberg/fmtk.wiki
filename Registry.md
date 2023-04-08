@@ -16,7 +16,7 @@ The subkey `Controls00` has a number of subkeys matching the pattern `Control.XX
 
 The value of each of these keys is encoded as `(data << 16) | type`, that is, the data component is the upper 16 bits of the 32-bit `REG_DWORD` value and the type component is the lower 16 bits. There are four possible types, each type uses the data component differently.
 
-See also: [[Report](https://www.moddb.com/messages/ajax/action/?action=report&sitearea=articles&siteareaid=72633)[RSS](https://rss.moddb.com/mods/fuel-refueled/tutorials/feed/rss.xml)Custom Gamepad Control Mapping](https://www.moddb.com/mods/fuel-refueled/tutorials/custom-gamepad-control-mapping)
+See also: [Custom Gamepad Control Mapping](https://www.moddb.com/mods/fuel-refueled/tutorials/custom-gamepad-control-mapping)
 
 ### Disabled
 
