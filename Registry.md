@@ -24,9 +24,9 @@ A type component with a value less than or equal to `-3` represents no selected 
 
 A type component with a value equal to `-2` represents something. Possibly controller button and trigger inputs?
 
-### DirectInput Key
+### DirectInput KeyCode
 
-A type component with a value equal to `-1` represents a DirectInput Key input for that control. In this case, the data component is a [DIK KeyCode](https://community.bistudio.com/wiki/DIK_KeyCodes).
+A type component with a value equal to `-1` represents a DirectInput KeyCode input for that control. In this case, the data component is a [DIK KeyCode](https://community.bistudio.com/wiki/DIK_KeyCodes).
 
 ### 0
 
