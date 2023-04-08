@@ -1,38 +1,38 @@
-## Keys
+# Keys
 
 Certain values in the registry are able to be overridden by the [config.opt file](https://github.com/widberg/fmtk/wiki/config.opt).
 
-### Version
+## Version
 
 It is unclear how the `Version` key's value is determined. The value does not appear to have changed between FUEL and Up.
 
-### VideoResolution
+## VideoResolution
 
 The `VideoResolution` registry key is encoded as [`(height << 16) | width`](https://steamcommunity.com/sharedfiles/filedetails/?id=1165389489), that is, the height component is the upper 16 bits of the 32-bit `REG_DWORD` value and the width component is the lower 16 bits. So `width=1920=0x0780, height=1080=0x0438` becomes `VideoResolution=0x04380780`.
 
-### Controls00
+## Controls00
 
 The subkey `Controls00` has a number of subkeys matching the pattern `Control.XX.YY.Primary/Secondary` where `XX` is in the range `[0, NbContext)` and `YY` is in the range `[0, 32)`. By default `NbContext` has a value of `3`. Not all possible permutations are used by default.
 
 The value of each of these keys is encoded as `(data << 16) | type`, that is, the data component is the upper 16 bits of the 32-bit `REG_DWORD` value and the type component is the lower 16 bits. There are four possible types, each type uses the data component differently.
 
-#### Disabled
+### Disabled
 
 A type component with a value less than or equal to `-3` represents no selected input for that control. The data component is unused and `0` by default.
 
-#### -2
+### -2
 
 A type component with a value equal to `-2` represents something. Possibly controller button and trigger inputs?
 
-#### DirectInput Key
+### DirectInput Key
 
 A type component with a value equal to `-1` represents a DirectInput Key input for that control. In this case, the data component is a [DIK KeyCode](https://community.bistudio.com/wiki/DIK_KeyCodes).
 
-#### 0
+### 0
 
 A type component with a value greater than or equal to `0` represents something. Possibly controller analog stick inputs?
 
-#### Default Controls
+### Default Controls
 
 The following table describes the default registry values for the `Controls00` subkeys and their decoding according to the scheme described above. DIK KeyCodes in the table are given assuming a QWERTY keyboard layout.
 
@@ -123,7 +123,7 @@ The following table describes the default registry values for the `Controls00` s
 | Control.02.16.Primary | 0x13ffff | DIK_R | -1 |
 | Control.02.16.Secondary | 0xfffd | 0 | -3 |
 
-## Registry Contents
+# Registry Contents
 
 A formatted dump of the result of running `reg query HKEY_CURRENT_USER\SOFTWARE\FUEL /s` follows.
 
