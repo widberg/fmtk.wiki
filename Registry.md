@@ -38,90 +38,90 @@ The following table describes the default registry values for the `Controls00` s
 
 | Key | Value | Data | Type |
 | --- | --- | --- | --- |
-| Control.00.00.Primary | 0x1effff | DIK_A | -1 |
-| Control.00.00.Secondary | 0xfffd | 0 | -3 |
-| Control.00.01.Primary | 0x20ffff | DIK_D | -1 |
-| Control.00.01.Secondary | 0xfffd | 0 | -3 |
-| Control.00.02.Primary | 0x11ffff | DIK_W | -1 |
-| Control.00.02.Secondary | 0xfffd | 0 | -3 |
-| Control.00.03.Primary | 0x1fffff | DIK_S | -1 |
-| Control.00.03.Secondary | 0xfffd | 0 | -3 |
-| Control.00.04.Primary | 0xcbffff | DIK_LEFT | -1 |
-| Control.00.04.Secondary | 0xfffd | 0 | -3 |
-| Control.00.05.Primary | 0xcdffff | DIK_RIGHT | -1 |
-| Control.00.05.Secondary | 0xfffd | 0 | -3 |
-| Control.00.06.Primary | 0xc8ffff | DIK_UP | -1 |
-| Control.00.06.Secondary | 0xfffd | 0 | -3 |
-| Control.00.07.Primary | 0xd0ffff | DIK_DOWN | -1 |
-| Control.00.07.Secondary | 0xfffd | 0 | -3 |
-| Control.00.08.Primary | 0x4fffff | DIK_NUMPAD1 | -1 |
-| Control.00.08.Secondary | 0xfffd | 0 | -3 |
-| Control.00.09.Primary | 0x1ffff | DIK_ESCAPE | -1 |
-| Control.00.09.Secondary | 0xfffd | 0 | -3 |
-| Control.00.10.Primary | 0x13ffff | DIK_R | -1 |
-| Control.00.10.Secondary | 0xfffd | 0 | -3 |
-| Control.00.11.Primary | 0x1cffff | DIK_RETURN | -1 |
-| Control.00.11.Secondary | 0xfffd | 0 | -3 |
-| Control.00.12.Primary | 0x39ffff | DIK_SPACE | -1 |
-| Control.00.12.Secondary | 0xfffd | 0 | -3 |
-| Control.00.13.Primary | 0x1dffff | DIK_LCONTROL | -1 |
-| Control.00.13.Secondary | 0xfffd | 0 | -3 |
-| Control.00.14.Primary | 0x52ffff | DIK_NUMPAD0 | -1 |
-| Control.00.14.Secondary | 0xfffd | 0 | -3 |
-| Control.00.15.Primary | 0x21ffff | DIK_F | -1 |
-| Control.00.15.Secondary | 0xfffd | 0 | -3 |
-| Control.00.16.Primary | 0x12ffff | DIK_E | -1 |
-| Control.00.16.Secondary | 0xfffd | 0 | -3 |
-| Control.01.00.Primary | 0x1fffff | DIK_S | -1 |
-| Control.01.00.Secondary | 0xfffd | 0 | -3 |
-| Control.01.01.Primary | 0x1effff | DIK_A | -1 |
-| Control.01.01.Secondary | 0xfffd | 0 | -3 |
-| Control.01.02.Primary | 0x11ffff | DIK_W | -1 |
-| Control.01.02.Secondary | 0xfffd | 0 | -3 |
-| Control.01.03.Primary | 0x20ffff | DIK_D | -1 |
-| Control.01.03.Secondary | 0xfffd | 0 | -3 |
-| Control.01.04.Primary | 0x14ffff | DIK_T | -1 |
-| Control.01.04.Secondary | 0xfffd | 0 | -3 |
-| Control.01.05.Primary | 0x15ffff | DIK_Y | -1 |
-| Control.01.05.Secondary | 0xfffd | 0 | -3 |
-| Control.01.06.Primary | 0x16ffff | DIK_U | -1 |
-| Control.01.06.Secondary | 0xfffd | 0 | -3 |
-| Control.01.07.Primary | 0x17ffff | DIK_I | -1 |
-| Control.01.07.Secondary | 0xfffd | 0 | -3 |
-| Control.02.00.Primary | 0xc8ffff | DIK_UP | -1 |
-| Control.02.00.Secondary | 0xfffd | 0 | -3 |
-| Control.02.01.Primary | 0xd0ffff | DIK_DOWN | -1 |
-| Control.02.01.Secondary | 0xfffd | 0 | -3 |
-| Control.02.02.Primary | 0xcdffff | DIK_RIGHT | -1 |
-| Control.02.02.Secondary | 0xfffd | 0 | -3 |
-| Control.02.03.Primary | 0xcbffff | DIK_LEFT | -1 |
-| Control.02.03.Secondary | 0xfffd | 0 | -3 |
-| Control.02.04.Primary | 0x1cffff | DIK_RETURN | -1 |
-| Control.02.04.Secondary | 0xfffd | 0 | -3 |
-| Control.02.05.Primary | 0x12ffff | DIK_E | -1 |
-| Control.02.05.Secondary | 0xfffd | 0 | -3 |
-| Control.02.06.Primary | 0x1ffff | DIK_ESCAPE | -1 |
-| Control.02.06.Secondary | 0xfffd | 0 | -3 |
-| Control.02.07.Primary | 0x14ffff | DIK_T | -1 |
-| Control.02.07.Secondary | 0xfffd | 0 | -3 |
-| Control.02.08.Primary | 0x15ffff | DIK_Y | -1 |
-| Control.02.08.Secondary | 0xfffd | 0 | -3 |
-| Control.02.09.Primary | 0x16ffff | DIK_U | -1 |
-| Control.02.09.Secondary | 0xfffd | 0 | -3 |
-| Control.02.10.Primary | 0x17ffff | DIK_I | -1 |
-| Control.02.10.Secondary | 0xfffd | 0 | -3 |
-| Control.02.11.Primary | 0x2cffff | DIK_Z | -1 |
-| Control.02.11.Secondary | 0xfffd | 0 | -3 |
-| Control.02.12.Primary | 0x2dffff | DIK_X | -1 |
-| Control.02.12.Secondary | 0xfffd | 0 | -3 |
-| Control.02.13.Primary | 0x23ffff | DIK_H | -1 |
-| Control.02.13.Secondary | 0xfffd | 0 | -3 |
-| Control.02.14.Primary | 0x2effff | DIK_C | -1 |
-| Control.02.14.Secondary | 0xfffd | 0 | -3 |
-| Control.02.15.Primary | 0xeffff | DIK_BACK | -1 |
-| Control.02.15.Secondary | 0xfffd | 0 | -3 |
-| Control.02.16.Primary | 0x13ffff | DIK_R | -1 |
-| Control.02.16.Secondary | 0xfffd | 0 | -3 |
+| Control.00.00.Primary | 0x1effff | DIK_A | DirectInput KeyCode |
+| Control.00.00.Secondary | 0xfffd | 0 | Disabled |
+| Control.00.01.Primary | 0x20ffff | DIK_D | DirectInput KeyCode |
+| Control.00.01.Secondary | 0xfffd | 0 | Disabled |
+| Control.00.02.Primary | 0x11ffff | DIK_W | DirectInput KeyCode |
+| Control.00.02.Secondary | 0xfffd | 0 | Disabled |
+| Control.00.03.Primary | 0x1fffff | DIK_S | DirectInput KeyCode |
+| Control.00.03.Secondary | 0xfffd | 0 | Disabled |
+| Control.00.04.Primary | 0xcbffff | DIK_LEFT | DirectInput KeyCode |
+| Control.00.04.Secondary | 0xfffd | 0 | Disabled |
+| Control.00.05.Primary | 0xcdffff | DIK_RIGHT | DirectInput KeyCode |
+| Control.00.05.Secondary | 0xfffd | 0 | Disabled |
+| Control.00.06.Primary | 0xc8ffff | DIK_UP | DirectInput KeyCode |
+| Control.00.06.Secondary | 0xfffd | 0 | Disabled |
+| Control.00.07.Primary | 0xd0ffff | DIK_DOWN | DirectInput KeyCode |
+| Control.00.07.Secondary | 0xfffd | 0 | Disabled |
+| Control.00.08.Primary | 0x4fffff | DIK_NUMPAD1 | DirectInput KeyCode |
+| Control.00.08.Secondary | 0xfffd | 0 | Disabled |
+| Control.00.09.Primary | 0x1ffff | DIK_ESCAPE | DirectInput KeyCode |
+| Control.00.09.Secondary | 0xfffd | 0 | Disabled |
+| Control.00.10.Primary | 0x13ffff | DIK_R | DirectInput KeyCode |
+| Control.00.10.Secondary | 0xfffd | 0 | Disabled |
+| Control.00.11.Primary | 0x1cffff | DIK_RETURN | DirectInput KeyCode |
+| Control.00.11.Secondary | 0xfffd | 0 | Disabled |
+| Control.00.12.Primary | 0x39ffff | DIK_SPACE | DirectInput KeyCode |
+| Control.00.12.Secondary | 0xfffd | 0 | Disabled |
+| Control.00.13.Primary | 0x1dffff | DIK_LCONTROL | DirectInput KeyCode |
+| Control.00.13.Secondary | 0xfffd | 0 | Disabled |
+| Control.00.14.Primary | 0x52ffff | DIK_NUMPAD0 | DirectInput KeyCode |
+| Control.00.14.Secondary | 0xfffd | 0 | Disabled |
+| Control.00.15.Primary | 0x21ffff | DIK_F | DirectInput KeyCode |
+| Control.00.15.Secondary | 0xfffd | 0 | Disabled |
+| Control.00.16.Primary | 0x12ffff | DIK_E | DirectInput KeyCode |
+| Control.00.16.Secondary | 0xfffd | 0 | Disabled |
+| Control.01.00.Primary | 0x1fffff | DIK_S | DirectInput KeyCode |
+| Control.01.00.Secondary | 0xfffd | 0 | Disabled |
+| Control.01.01.Primary | 0x1effff | DIK_A | DirectInput KeyCode |
+| Control.01.01.Secondary | 0xfffd | 0 | Disabled |
+| Control.01.02.Primary | 0x11ffff | DIK_W | DirectInput KeyCode |
+| Control.01.02.Secondary | 0xfffd | 0 | Disabled |
+| Control.01.03.Primary | 0x20ffff | DIK_D | DirectInput KeyCode |
+| Control.01.03.Secondary | 0xfffd | 0 | Disabled |
+| Control.01.04.Primary | 0x14ffff | DIK_T | DirectInput KeyCode |
+| Control.01.04.Secondary | 0xfffd | 0 | Disabled |
+| Control.01.05.Primary | 0x15ffff | DIK_Y | DirectInput KeyCode |
+| Control.01.05.Secondary | 0xfffd | 0 | Disabled |
+| Control.01.06.Primary | 0x16ffff | DIK_U | DirectInput KeyCode |
+| Control.01.06.Secondary | 0xfffd | 0 | Disabled |
+| Control.01.07.Primary | 0x17ffff | DIK_I | DirectInput KeyCode |
+| Control.01.07.Secondary | 0xfffd | 0 | Disabled |
+| Control.02.00.Primary | 0xc8ffff | DIK_UP | DirectInput KeyCode |
+| Control.02.00.Secondary | 0xfffd | 0 | Disabled |
+| Control.02.01.Primary | 0xd0ffff | DIK_DOWN | DirectInput KeyCode |
+| Control.02.01.Secondary | 0xfffd | 0 | Disabled |
+| Control.02.02.Primary | 0xcdffff | DIK_RIGHT | DirectInput KeyCode |
+| Control.02.02.Secondary | 0xfffd | 0 | Disabled |
+| Control.02.03.Primary | 0xcbffff | DIK_LEFT | DirectInput KeyCode |
+| Control.02.03.Secondary | 0xfffd | 0 | Disabled |
+| Control.02.04.Primary | 0x1cffff | DIK_RETURN | DirectInput KeyCode |
+| Control.02.04.Secondary | 0xfffd | 0 | Disabled |
+| Control.02.05.Primary | 0x12ffff | DIK_E | DirectInput KeyCode |
+| Control.02.05.Secondary | 0xfffd | 0 | Disabled |
+| Control.02.06.Primary | 0x1ffff | DIK_ESCAPE | DirectInput KeyCode |
+| Control.02.06.Secondary | 0xfffd | 0 | Disabled |
+| Control.02.07.Primary | 0x14ffff | DIK_T | DirectInput KeyCode |
+| Control.02.07.Secondary | 0xfffd | 0 | Disabled |
+| Control.02.08.Primary | 0x15ffff | DIK_Y | DirectInput KeyCode |
+| Control.02.08.Secondary | 0xfffd | 0 | Disabled |
+| Control.02.09.Primary | 0x16ffff | DIK_U | DirectInput KeyCode |
+| Control.02.09.Secondary | 0xfffd | 0 | Disabled |
+| Control.02.10.Primary | 0x17ffff | DIK_I | DirectInput KeyCode |
+| Control.02.10.Secondary | 0xfffd | 0 | Disabled |
+| Control.02.11.Primary | 0x2cffff | DIK_Z | DirectInput KeyCode |
+| Control.02.11.Secondary | 0xfffd | 0 | Disabled |
+| Control.02.12.Primary | 0x2dffff | DIK_X | DirectInput KeyCode |
+| Control.02.12.Secondary | 0xfffd | 0 | Disabled |
+| Control.02.13.Primary | 0x23ffff | DIK_H | DirectInput KeyCode |
+| Control.02.13.Secondary | 0xfffd | 0 | Disabled |
+| Control.02.14.Primary | 0x2effff | DIK_C | DirectInput KeyCode |
+| Control.02.14.Secondary | 0xfffd | 0 | Disabled |
+| Control.02.15.Primary | 0xeffff | DIK_BACK | DirectInput KeyCode |
+| Control.02.15.Secondary | 0xfffd | 0 | Disabled |
+| Control.02.16.Primary | 0x13ffff | DIK_R | DirectInput KeyCode |
+| Control.02.16.Secondary | 0xfffd | 0 | Disabled |
 
 # Registry Contents
 
