@@ -108,51 +108,51 @@ The value for this key is the index in the `Texture Filtering` drop-down in `Gam
 
 The value for this key is the index in the `Texture Quality` drop-down in `GameSetup.exe`. `HIGH` is `0` and `LOW` is `1`.
 
-## Controls00
+# Controls00
 
 The subkey `Controls00` has a number of subkeys matching the pattern `Control.XX.YY.Primary/Secondary` where `XX` is in the range `[0, NbContext)` and `YY` is in the range `[0, 32)`. By default `NbContext` has a value of `3`. Not all possible permutations are used by default.
 
-The value of each of these keys is encoded as `(data << 16) | type`, that is, the data component is the upper 16 bits of the 32-bit `REG_DWORD` value and the type component is the lower 16 bits. There are four possible types, each type uses the data component differently.
+The value of each of these keys is encoded as `(data << 16) | type`, that is, the `data` component is the upper 16 bits of the 32-bit `REG_DWORD` value and the `type` component is the lower 16 bits. There are four possible `type` values, each type uses the `data` component differently.
 
 See also: [Custom Gamepad Control Mapping](https://www.moddb.com/mods/fuel-refueled/tutorials/custom-gamepad-control-mapping)
 
-### Disabled
+## Disabled
 
-A type component with a value less than or equal to `-3` represents no selected input for that control. The data component is unused and `0` by default.
+A `type` component with a value less than or equal to `-3` represents no selected input for that control. The data component is unused and `0` by default.
 
-### -2
+## -2
 
-A type component with a value equal to `-2` represents something. Possibly controller trigger inputs? Although it does not seem possible to rebind gamepad controls from within the game.
+A `type` component with a value equal to `-2` represents something. Possibly controller trigger inputs? Although it does not seem possible to rebind gamepad controls from within the game.
 
-### DirectInput KeyCode
+## DirectInput KeyCode
 
-A type component with a value equal to `-1` represents a DirectInput KeyCode input for that control. In this case, the data component is a [DIK KeyCode](https://community.bistudio.com/wiki/DIK_KeyCodes).
+A `type` component with a value equal to `-1` represents a DirectInput KeyCode input for that control. In this case, the data component is a [DIK KeyCode](https://community.bistudio.com/wiki/DIK_KeyCodes).
 
-### DirectInput Joystick
+## DirectInput Joystick
 
-A type component with a value greater than or equal to `0` represents a DirectInput joystick, where the exact value is the index of the Joystick. In this case, the data component is encoded as `(data_type << 8) | data_data`, that is, the data_type component is the upper 8 bits of the 16-bit `word` value and the data_data component is the lower 8 bits. There are 5 possible values for data_type.
+A `type` component with a value greater than or equal to `0` represents a DirectInput joystick, where the exact value is the index of the Joystick. In this case, the data component is encoded as `(data_type << 8) | data_data`, that is, the `data_type` component is the upper 8 bits of the 16-bit `word` value and the `data_data` component is the lower 8 bits. There are 5 possible values for `data_type`, each type uses the `data_data` component differently.
 
-#### Button
+### Button
 
-A data_type component with a value equal to `0` represents a joystick button. In this case, the data_data component represents the button index.
+A `data_type` component with a value equal to `0` represents a joystick button. In this case, the `data_data` component represents the button index.
 
-#### 1
+### 1
 
-A data_type component with a value equal to `1` represents something.
+A `data_type` component with a value equal to `1` represents something.
 
-#### 2
+### 2
 
-A data_type component with a value equal to `2` represents something.
+A `data_type` component with a value equal to `2` represents something.
 
-#### Rotation
+### Rotation
 
-A data_type component with a value equal to `3` represents a joystick rotation. In this case, the data_data component is encoded as `(data_data_axis << 4) | data_data_sign`, that is, the data_data_axis component is the upper 4 bits of the 8-bit `byte` value and the data_data_sign component is the lower 4 bits. A `data_data_axis` component with a value of 0, 1, or 2 corresponds to X, Y, or Z respectively. A `data_data_sign` component with a value of 0 or 1 corresponds to negative or positive respectively.
+A `data_type` component with a value equal to `3` represents a joystick rotation. In this case, the `data_data` component is encoded as `(data_data_axis << 4) | data_data_sign`, that is, the `data_data_axis` component is the upper 4 bits of the 8-bit `byte` value and the `data_data_sign` component is the lower 4 bits. A `data_data_axis` component with a value of 0, 1, or 2 corresponds to X, Y, or Z respectively. A `data_data_sign` component with a value of 0 or 1 corresponds to negative or positive respectively.
 
-#### Axis
+### Axis
 
-A data_type component with a value equal to `4` represents a joystick axis. In this case, the data_data component is encoded as `(data_data_axis << 4) | data_data_sign`, that is, the data_data_axis component is the upper 4 bits of the 8-bit `byte` value and the data_data_sign component is the lower 4 bits. A `data_data_axis` component with a value of 0, 1, or 2 corresponds to X, Y, or Z respectively. A `data_data_sign` component with a value of 0 or 1 corresponds to negative or positive respectively.
+A `data_type` component with a value equal to `4` represents a joystick axis. In this case, the `data_data` component is encoded as `(data_data_axis << 4) | data_data_sign`, that is, the `data_data_axis` component is the upper 4 bits of the 8-bit `byte` value and the `data_data_sign` component is the lower 4 bits. A `data_data_axis` component with a value of 0, 1, or 2 corresponds to X, Y, or Z respectively. A `data_data_sign` component with a value of 0 or 1 corresponds to negative or positive respectively.
 
-#### Comments
+### Comments
 
 The X and Y axis correspond to the left stick while the Z axis and Z rotation correspond to the right stick.
 
@@ -247,7 +247,7 @@ The following table describes the default registry values for the `Controls00` s
 | Control.02.16.Primary | 0x13ffff | DIK_R | DirectInput KeyCode |
 | Control.02.16.Secondary | 0xfffd | 0 | Disabled |
 
-Notably the `F1` key does not appear in the registry despite being used to show the [Immediate Mode Popup Menu](https://fmtk.readthedocs.io/en/latest/fueldevelopermenus.html#immediate-mode-popup-menu).
+Notably, the `F1` key does not appear in the registry despite being used to show the [Immediate Mode Popup Menu](https://fmtk.readthedocs.io/en/latest/fueldevelopermenus.html#immediate-mode-popup-menu).
 
 # Registry Contents
 
