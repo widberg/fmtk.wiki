@@ -16,7 +16,7 @@ This key is read by the game but is not editable in `GameSetup.exe`.
 
 ## NbPlayer
 
-This key is read by the game but is not editable in `GameSetup.exe`.
+This key is read by the game but is not editable in `GameSetup.exe`. After the game reads the value, it is immediately discarded.
 
 ## PadsSensitivity
 
