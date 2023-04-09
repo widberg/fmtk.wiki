@@ -148,6 +148,10 @@ A data_type component with a value equal to `3` represents a joystick rotation. 
 
 A data_type component with a value equal to `4` represents a joystick axis. In this case, the data_data component is encoded as `(data_data_axis << 4) | data_data_sign`, that is, the data_data_axis component is the upper 4 bits of the 8-bit `byte` value and the data_data_sign component is the lower 4 bits. A `data_data_axis` component with a value of 0, 1, or 2 corresponds to X, Y, or Z respectively. A `data_data_sign` component with a value of 0 or 1 corresponds to negative or positive respectively.
 
+#### Comments
+
+The X and Y axis correspond to the left stick while the Z axis and Z rotation correspond to the right stick.
+
 ### Default Controls
 
 The following table describes the default registry values for the `Controls00` subkeys and their decoding according to the scheme described above. DIK KeyCodes in the table are given assuming a QWERTY keyboard layout.
