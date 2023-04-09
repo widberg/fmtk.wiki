@@ -14,6 +14,34 @@ Certain values in the registry are able to be overridden by the [config.opt file
 
 ## UserLanguageID
 
+The value for this key corresponds to a [`trtext` ID](https://github.com/widberg/fmtk/wiki/trtext).
+
+| UserLanguageID | `trtext` ID | Language |
+| --- | --- | --- |
+| 1041 | 0 | PATCH_STR_LANG_JAPANESE_Z |
+| 1033 | 1 | PATCH_STR_LANG_ENGLISH_Z |
+| 1036 | 2 | PATCH_STR_LANG_FRENCH_Z |
+| 1034 | 3 | PATCH_STR_LANG_SPANISH_Z |
+| 1031 | 4 | PATCH_STR_LANG_GERMAN_Z |
+| 1040 | 5 | PATCH_STR_LANG_ITALIAN_Z |
+| 1043 | 6 | PATCH_STR_LANG_DUTCH_Z |
+| 1044 | 7 | PATCH_STR_LANG_NORWEGIAN_Z |
+| 1045 | 8 | PATCH_STR_LANG_POLISH_Z |
+| 1042 | 9 | PATCH_STR_LANG_KOREAN_Z |
+| 2057 | 10 | PATCH_STR_LANG_ENGLISH_UK_Z |
+| 1029 | 11 | PATCH_STR_LANG_CZECH_Z |
+| 1030 | 12 | PATCH_STR_LANG_DANISH_Z |
+| 1053 | 13 | PATCH_STR_LANG_SWEDISH_Z |
+| 1046 | 14 | PATCH_STR_LANG_BRAZIL_Z |
+| 1032 | 15 | PATCH_STR_LANG_GREEK_Z |
+| 1037 | 16 | PATCH_STR_LANG_FINLANDAIS_Z |
+| 1049 | 17 | PATCH_STR_LANG_RUSSIAN_Z |
+| 2070 | 18 | PATCH_STR_LANG_PORTUGESE_Z |
+| 3084 | 19 | PATCH_STR_LANG_FRENCH_US_Z |
+| | 20 | PATCH_STR_LANG_SPANISH_US_Z | 
+| | 21 | PATCH_STR_LANG_TCHINESE_Z |
+| | 22 | PATCH_STR_LANG_SCHINESE_Z |
+
 ## Version
 
 It is unclear how the `Version` key's value is determined. The value does not appear to have changed between FUEL and Up.
