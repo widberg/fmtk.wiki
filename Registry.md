@@ -114,6 +114,8 @@ The subkey `Controls00` has a number of subkeys matching the pattern `Control.XX
 
 The value of each of these keys is encoded as `(data << 16) | type`, that is, the `data` component is the upper 16 bits of the 32-bit `REG_DWORD` value and the `type` component is the lower 16 bits. There are four possible `type` values, each type uses the `data` component differently.
 
+Conventionally, the `Primary` keys are for mouse and keyboard controls while the `Secondary` keys are for joystick controls.
+
 See also: [Custom Gamepad Control Mapping](https://www.moddb.com/mods/fuel-refueled/tutorials/custom-gamepad-control-mapping)
 
 ## Disabled
@@ -122,7 +124,7 @@ A `type` component with a value less than or equal to `-3` represents no selecte
 
 ## -2
 
-A `type` component with a value equal to `-2` represents something. Possibly controller trigger inputs? Although it does not seem possible to rebind gamepad controls from within the game.
+A `type` component with a value equal to `-2` represents something. Potentially mouse buttons.
 
 ## DirectInput KeyCode
 
@@ -142,7 +144,7 @@ A `data_type` component with a value equal to `1` represents a joystick POV butt
 
 ### 2
 
-A `data_type` component with a value equal to `2` represents something.
+A `data_type` component with a value equal to `2` represents something. Possibly controller trigger inputs?
 
 ### Rotation
 
