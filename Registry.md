@@ -68,7 +68,7 @@ The value for this key is the `Anisotropic Level` selected in `GameSetup.exe`. `
 
 ## VideoCubeMap
 
-If the value of this key is `0` then some global flags variable is bitwise or'd with `0x40000`.
+If the value of this key is `0` then the same flags variable as `VideoShadowMap` is bitwise or'd with `0x40000`.
 
 ## VideoHDRI
 
@@ -98,7 +98,7 @@ This key is read by the game but is not editable in `GameSetup.exe`. After the g
 
 ## VideoShadowMap
 
-The value for this key is the checkbox `Enable Shadow Maps` in the `Advanced` window in `GameSetup.exe`. Unchecked is `0` and checked is `1`.
+The value for this key is the checkbox `Enable Shadow Maps` in the `Advanced` window in `GameSetup.exe`. Unchecked is `0` and checked is `1`. The same flags variable as `VideoCubeMap` is or'd with `0x20000`.
 
 ## VideoTextureFiltering
 
