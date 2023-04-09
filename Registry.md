@@ -136,9 +136,9 @@ A `type` component with a value greater than or equal to `0` represents a Direct
 
 A `data_type` component with a value equal to `0` represents a joystick button. In this case, the `data_data` component represents the button index.
 
-### 1
+### POV
 
-A `data_type` component with a value equal to `1` represents something.
+A `data_type` component with a value equal to `1` represents a joystick POV button, a DPad button. In this case, the `data_data` component represents the POV button index. A `data_data` component with a value of `0`, `1`, `2`, or `3` corresponds to up, right, down, and left respectively.
 
 ### 2
 
@@ -146,11 +146,11 @@ A `data_type` component with a value equal to `2` represents something.
 
 ### Rotation
 
-A `data_type` component with a value equal to `3` represents a joystick rotation. In this case, the `data_data` component is encoded as `(data_data_axis << 4) | data_data_sign`, that is, the `data_data_axis` component is the upper 4 bits of the 8-bit `BYTE` value and the `data_data_sign` component is the lower 4 bits. A `data_data_axis` component with a value of 0, 1, or 2 corresponds to X, Y, or Z respectively. A `data_data_sign` component with a value of 0 or 1 corresponds to negative or positive respectively.
+A `data_type` component with a value equal to `3` represents a joystick rotation. In this case, the `data_data` component is encoded as `(data_data_axis << 4) | data_data_sign`, that is, the `data_data_axis` component is the upper 4 bits of the 8-bit `BYTE` value and the `data_data_sign` component is the lower 4 bits. A `data_data_axis` component with a value of `0`, `1`, or `2` corresponds to X, Y, or Z respectively. A `data_data_sign` component with a value of 0 or 1 corresponds to negative or positive respectively.
 
 ### Axis
 
-A `data_type` component with a value equal to `4` represents a joystick axis. In this case, the `data_data` component is encoded as `(data_data_axis << 4) | data_data_sign`, that is, the `data_data_axis` component is the upper 4 bits of the 8-bit `byte` value and the `data_data_sign` component is the lower 4 bits. A `data_data_axis` component with a value of 0, 1, or 2 corresponds to X, Y, or Z respectively. A `data_data_sign` component with a value of 0 or 1 corresponds to negative or positive respectively.
+A `data_type` component with a value equal to `4` represents a joystick axis. In this case, the `data_data` component is encoded as `(data_data_axis << 4) | data_data_sign`, that is, the `data_data_axis` component is the upper 4 bits of the 8-bit `byte` value and the `data_data_sign` component is the lower 4 bits. A `data_data_axis` component with a value of `0`, `1`, or `2` corresponds to X, Y, or Z respectively. A `data_data_sign` component with a value of 0 or 1 corresponds to negative or positive respectively.
 
 ### Comments
 
