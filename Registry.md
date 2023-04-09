@@ -8,7 +8,7 @@ Flags that get negated and bitwise and'd with some other values.
 
 ## InvertYAxis
 
-This key is read by the game but is not editable in `GameSetup.exe`. A value of `1` inverts the Y-Axis movement of the camera. This is separate from the `OPTIONS` -> `CONTROLS` -> `SETTINGS` -> `Camera Y Axis` `Inverted` option. The registry value and `Camera Y Axis` value stack together. If both are inverted then it is as if the camera Y-Axis is not inverted.
+This key is read by the game but is not editable in `GameSetup.exe`. A value of `1` inverts the Y-Axis movement of the camera. This is separate from the `OPTIONS` -> `CONTROLS` -> `SETTINGS` -> `Camera Y Axis` `Inverted` option. The registry value and `Camera Y Axis` value stack together. If both are inverted then it is as if the camera Y-Axis is not inverted. The arrow key camera controls are always inverted regardless of either setting.
 
 ## MouseSensitivity
 
