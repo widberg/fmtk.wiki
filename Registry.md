@@ -2,13 +2,61 @@
 
 Certain values in the registry are able to be overridden by the [config.opt file](https://github.com/widberg/fmtk/wiki/config.opt).
 
+## BitmapEnable
+
+## InvertYAxis
+
+## MouseSensitivity
+
+## NbPlayer
+
+## PadsSensitivity
+
+## UserLanguageID
+
 ## Version
 
 It is unclear how the `Version` key's value is determined. The value does not appear to have changed between FUEL and Up.
 
+## VideoAdapter
+
+The value for this key is the index in the `Video Adapter` drop-down selection in `GameSetup.exe`.
+
+## VideoAnisotropic
+
+The value for this key is the `Anisotropic Level` selected in `GameSetup.exe`. `Disabled` is `1`, `2x` is `2`, `4x` is `4`, `8x` is `8`, and `16x` is `16`.
+
+## VideoCubeMap
+
+## VideoHDRI
+
+## VideoMode
+
+## VideoMultisample
+
+The value for this key is the `Antialiasing` selected in `GameSetup.exe`. `Disabled` is `0`, `1x` is `1`, `2x` is `2`, `4x` is `4`, and `8x` is `8`.
+
+## VideoPref
+
+The value for this key is the index in the `Performance` drop-down in the `Advanced` window in `GameSetup.exe`. `Low` is `0`, `Medium` is `1`, and `High` is `2`.
+
 ## VideoResolution
 
 The `VideoResolution` registry key is encoded as [`(height << 16) | width`](https://steamcommunity.com/sharedfiles/filedetails/?id=1165389489), that is, the height component is the upper 16 bits of the 32-bit `REG_DWORD` value and the width component is the lower 16 bits. So `width=1920=0x0780, height=1080=0x0438` becomes `VideoResolution=0x04380780`.
+
+## VideoSFX
+
+## VideoShadowMap
+
+The value for this key is the checkbox `Enable Shadow Maps` in the `Advanced` window in `GameSetup.exe`. Unchecked is `0` and checked is `1`.
+
+## VideoTextureFiltering
+
+The value for this key is the index in the `Texture Filtering` drop-down in `GameSetup.exe`. `Bilinear` is `0`, `Trilinear` is `1`, and `Anisotropic` is `2`.
+
+## VideoTextureQuality
+
+The value for this key is the index in the `Texture Quality` drop-down in `GameSetup.exe`. `HIGH` is `0` and `LOW` is `1`.
 
 ## Controls00
 
