@@ -98,7 +98,7 @@ This key is read by the game but is not editable in `GameSetup.exe`. After the g
 
 ## VideoShadowMap
 
-The value for this key is the checkbox `Enable Shadow Maps` in the `Advanced` window in `GameSetup.exe`. Unchecked is `0` and checked is `1`. The same flags variable as `VideoCubeMap` is or'd with `0x20000`.
+The value for this key is the checkbox `Enable Shadow Maps` in the `Advanced` window in `GameSetup.exe`. Unchecked is `0` and checked is `1`. The same flags variable as `VideoCubeMap` is or'd with `0x20000` if `VideoShadowMap` is `0`.
 
 ## VideoTextureFiltering
 
