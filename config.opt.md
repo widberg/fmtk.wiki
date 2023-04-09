@@ -5,7 +5,7 @@ On startup the game will look for the file `%appdata%/FUEL/FUEL/config.opt` with
 //--- 010 Editor v11.0.1 Binary Template
 //------------------------------------------------
 
-struct config_opt
+struct ConfigOpt
 {
     uint32 Version;
     uint32 VideoMode;
@@ -21,7 +21,7 @@ struct config_opt
     uint32 PadsSensitivity;
     uint32 NbPlayer;
     uint32 UserLanguageID;
-};
+} config_opt;
 ```
 
 ## Super Farm (Microsoft Store) Version
