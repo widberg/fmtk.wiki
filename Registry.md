@@ -58,7 +58,7 @@ The value for this key is the `Anisotropic Level` selected in `GameSetup.exe`. `
 
 ## VideoHDRI
 
-This value is a boolean that cannot be set using `GameSetup.exe`. The game looks normal with the default value of `1`. With a value of `0`, the game looks overexposed and several meshes are invisible. Recompiling shaders with the value of `0` does not seem to help.
+This value is a boolean that cannot be set using `GameSetup.exe`. The game looks normal with the default value of `1`. With a value of `0`, the game looks overexposed and several meshes are invisible. Recompiling shaders with the value of `0` does not seem to help. Clicking `Play` or `Quit` in `GameSetup.exe` sets this value to `1`.
 
 ## VideoMode
 
