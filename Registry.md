@@ -90,7 +90,7 @@ The `VideoResolution` registry key is encoded as [`(height << 16) | width`](http
 
 ## VideoSFX
 
-This key is read by the game but is not editable in `GameSetup.exe`. After reading the value, it is immediately discarded.
+This key is read by the game but is not editable in `GameSetup.exe`. After the game reads the value, it is immediately discarded.
 
 ## VideoShadowMap
 
