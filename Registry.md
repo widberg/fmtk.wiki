@@ -66,6 +66,8 @@ The value for this key is the `Anisotropic Level` selected in `GameSetup.exe`. `
 
 ## VideoCubeMap
 
+If the value of this key is `0` then some global flags variable is bitwise or'd with `0x40000`.
+
 ## VideoHDRI
 
 This value is a boolean that cannot be set using `GameSetup.exe`. The game looks normal with the default value of `1`. With a value of `0`, the game looks overexposed and several meshes are invisible. Recompiling shaders with the value of `0` does not seem to help. Clicking `Play` or `Quit` in `GameSetup.exe` sets this value to `1`.
