@@ -74,6 +74,8 @@ This value is a boolean that cannot be set using `GameSetup.exe`. The game looks
 
 ## VideoMode
 
+The value for this key is the index in the `Resolution` drop-down in `GameSetup.exe`. However, the `VideoResolution` key is what is actually used to determine the resolution the game runs at. Clicking `Play` or `Quit` in `GameSetup.exe` sets the value of `VideoResolution` to the corresponding resolution for the selected index in the `Resolution` drop-down, overwriting any custom resolution set in `VideoResolution`.
+
 ## VideoMultisample
 
 The value for this key is the `Antialiasing` selected in `GameSetup.exe`. `Disabled` is `0`, `1x` is `1`, `2x` is `2`, `4x` is `4`, and `8x` is `8`.
