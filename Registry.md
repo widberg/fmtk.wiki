@@ -84,6 +84,8 @@ The `VideoResolution` registry key is encoded as [`(height << 16) | width`](http
 
 ## VideoSFX
 
+This key is read by the game but is not editable in `GameSetup.exe`. After reading the value, it is immediately discarded.
+
 ## VideoShadowMap
 
 The value for this key is the checkbox `Enable Shadow Maps` in the `Advanced` window in `GameSetup.exe`. Unchecked is `0` and checked is `1`.
