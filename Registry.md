@@ -4,6 +4,8 @@ Certain values in the registry are able to be overridden by the [config.opt file
 
 ## BitmapEnable
 
+Flags that get negated and bitwise and'd with some other values.
+
 ## InvertYAxis
 
 This key is read by the game but is not editable in `GameSetup.exe`.
