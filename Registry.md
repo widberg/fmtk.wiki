@@ -4,7 +4,7 @@ Certain values in the registry are able to be overridden by the [config.opt file
 
 ## BitmapEnable
 
-Flags that get negated and bitwise and'd with some other values.
+The value of `BitmapEnable` depends on the checkboxes `Enable Normal Maps`, `Enable Dirt Maps`, and `Enable Occlusion` in the `Advanced` window in `GameSetup.exe`. When `Enable Normal Maps` is unchecked the bits `0xA8` are set, otherwise the bits are unset. When `Enable Dirt Maps` is unchecked the bit `0x40` is set, otherwise the bit is unset. When `Enable Occlusion` is unchecked the bit `0x4` is set, otherwise the bit is unset. Naturally, if all 3 checkboxes are set then `BitmapEnable` is `0`, and if all 3 checkboxes are unchecked `BitmapEnable` is `0xEC`. Despite appearing in the same window, the `Enable Shadow Maps` checkbox has no effect on `BitmapEnable`; instead it controls the value of `VideoShadowMap`.
 
 ## InvertYAxis
 
