@@ -130,7 +130,7 @@ A `type` component with a value equal to `-1` represents a DirectInput KeyCode i
 
 ## DirectInput Joystick
 
-A `type` component with a value greater than or equal to `0` represents a DirectInput joystick, where the exact value is the index of the Joystick. In this case, the data component is encoded as `(data_type << 8) | data_data`, that is, the `data_type` component is the upper 8 bits of the 16-bit `word` value and the `data_data` component is the lower 8 bits. There are 5 possible values for `data_type`, each type uses the `data_data` component differently.
+A `type` component with a value greater than or equal to `0` represents a DirectInput joystick, where the exact value is the index of the Joystick. In this case, the data component is encoded as `(data_type << 8) | data_data`, that is, the `data_type` component is the upper 8 bits of the 16-bit `WORD` value and the `data_data` component is the lower 8 bits. There are 5 possible values for `data_type`, each type uses the `data_data` component differently.
 
 ### Button
 
@@ -146,7 +146,7 @@ A `data_type` component with a value equal to `2` represents something.
 
 ### Rotation
 
-A `data_type` component with a value equal to `3` represents a joystick rotation. In this case, the `data_data` component is encoded as `(data_data_axis << 4) | data_data_sign`, that is, the `data_data_axis` component is the upper 4 bits of the 8-bit `byte` value and the `data_data_sign` component is the lower 4 bits. A `data_data_axis` component with a value of 0, 1, or 2 corresponds to X, Y, or Z respectively. A `data_data_sign` component with a value of 0 or 1 corresponds to negative or positive respectively.
+A `data_type` component with a value equal to `3` represents a joystick rotation. In this case, the `data_data` component is encoded as `(data_data_axis << 4) | data_data_sign`, that is, the `data_data_axis` component is the upper 4 bits of the 8-bit `BYTE` value and the `data_data_sign` component is the lower 4 bits. A `data_data_axis` component with a value of 0, 1, or 2 corresponds to X, Y, or Z respectively. A `data_data_sign` component with a value of 0 or 1 corresponds to negative or positive respectively.
 
 ### Axis
 
