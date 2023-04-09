@@ -12,7 +12,7 @@ This key is read by the game but is not editable in `GameSetup.exe`. A value of 
 
 ## MouseSensitivity
 
-This key is read by the game but is not editable in `GameSetup.exe`.
+This key is read by the game but is not editable in `GameSetup.exe`. The movement of the camera along each axis is multiplied by `MouseSensitivity * 0.0099999998 * 1.5 + 0.5`.
 
 ## NbPlayer
 
@@ -20,7 +20,7 @@ This key is read by the game but is not editable in `GameSetup.exe`. After the g
 
 ## PadsSensitivity
 
-This key is read by the game but is not editable in `GameSetup.exe`.
+This key is read by the game but is not editable in `GameSetup.exe`. This value is unused in favor of `MouseSensitivity`.
 
 ## UserLanguageID
 
