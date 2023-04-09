@@ -52,6 +52,8 @@ The value for this key corresponds to a [`trtext` ID](https://github.com/widberg
 | | 21 | PATCH_STR_LANG_TCHINESE_Z |
 | | 22 | PATCH_STR_LANG_SCHINESE_Z |
 
+There is no corresponding `UserLanguageID` for the `trtext` IDs 20, 21, and 22.
+
 ## Version
 
 It is unclear how the `Version` key's value is determined. The value does not appear to have changed between FUEL and Up.
