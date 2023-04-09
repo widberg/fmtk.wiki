@@ -6,11 +6,19 @@ Certain values in the registry are able to be overridden by the [config.opt file
 
 ## InvertYAxis
 
+This key is read by the game but is not editable in `GameSetup.exe`.
+
 ## MouseSensitivity
+
+This key is read by the game but is not editable in `GameSetup.exe`.
 
 ## NbPlayer
 
+This key is read by the game but is not editable in `GameSetup.exe`.
+
 ## PadsSensitivity
+
+This key is read by the game but is not editable in `GameSetup.exe`.
 
 ## UserLanguageID
 
