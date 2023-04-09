@@ -30,6 +30,8 @@ The list of language name strings corresponding to each TransText file ID number
 | 21 | PATCH_STR_LANG_TCHINESE_Z | Traditional Chinese |
 | 22 | PATCH_STR_LANG_SCHINESE_Z | Simplified Chinese |
 
+See also: [Registry](https://github.com/widberg/fmtk/wiki/Registry)
+
 ## Randomizer
 
 The [Asobo file randomizer](https://pizzart.github.io/experiments/editor/editor.html) by [PizzArt](https://pizzart.github.io/index.html) can be used to shuffle and colorize the TransText.
