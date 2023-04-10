@@ -55,10 +55,12 @@ struct SetupCfg {
     char16 game_ico[1024];
     /// Number of contexts
     u32 contexts_count;
-    u32 a;
+    /// The value forced upon the "High Dynamic Range Rendering" checkbox upon starting GameSetup.exe
+    u32 high_dynamic_range_rendering_value;
     /// If 1 then the "High Dynamic Range Rendering" option shows up in video options
-    u32 high_dynamic_range_rendering;
-    u32 c;
+    u32 high_dynamic_range_rendering_visible;
+    /// The value forced upon the "Wait VSync" checkbox upon starting GameSetup.exe
+    u32 wait_vsync_value_visible;
     /// If 1 then the "Wait VSync" option shows up in the video options
     u32 wait_vsync;
     /// "SecuLauncher.exe"
