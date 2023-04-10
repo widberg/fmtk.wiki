@@ -13,7 +13,7 @@ struct SetupCfgHeader {
     u32 ico_size;
     u32 contexts_offset;
     u32 contexts_size;
-    char16 game_name[];
+    char16 game_name[256];
 };
 
 struct Action {
@@ -33,9 +33,8 @@ struct Context {
 
 struct SetupCfg {
     SetupCfgHeader setup_cfg_header;
-    padding[0x21C - sizeof(setup_cfg_header)];
     u32 x[21];
-    padding[1964];
+    padding[2048 - sizeof(x)];
     char16 trtext[1024];
     char16 docs[1024];
     char16 game_ico[1024];
@@ -48,6 +47,7 @@ struct SetupCfg {
     /// Used with OleLoadPicture
     u8 bitmap[setup_cfg_header.bitmap_size];
     /// Embedded .ico file
+    /// Same Icon as the game
     u8 ico[setup_cfg_header.ico_size];
     Context contexts[contexts_count];
 };
