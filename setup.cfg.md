@@ -42,7 +42,7 @@ struct SetupCfg {
     u32 x[21];
     padding[2048 - sizeof(x)];
     /// ".\trtext\"
-    char16 trtext[1024];
+    char16 trtext_path[1024];
     /// "U:\Docs\Licences_Projets\ATV_OUTLAWED\ART\INTERFACE\INTERFACE_PAGES\Image installeur\800x285.bmp"
     char16 bitmap_path[1024];
     /// ".\Game.Ico"
@@ -54,7 +54,7 @@ struct SetupCfg {
     u32 c;
     u32 d;
     /// "SecuLauncher.exe"
-    char16 secu_launcher[256];
+    char16 secu_launcher_path[256];
     /// Used with OleLoadPicture
     u8 bitmap[bitmap_size];
     /// Embedded .ico file
