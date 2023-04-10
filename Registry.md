@@ -108,9 +108,11 @@ The value for this key is the index in the `Texture Filtering` drop-down in `Gam
 
 The value for this key is the index in the `Texture Quality` drop-down in `GameSetup.exe`. `HIGH` is `0` and `LOW` is `1`.
 
-# Controls00
+# ControlsZZ
 
-The subkey `Controls00` has a number of subkeys matching the pattern `Control.XX.YY.Primary/Secondary` where `XX` is in the range `[0, NbContext)` and `YY` is in the range `[0, 32)`. By default `NbContext` has a value of `3`. Not all possible permutations are used by default.
+Note that while by default the registry for FUEL contains these subkeys, they have no effect since the controls are loaded from the [save file](https://github.com/widberg/fmtk/wiki/Asobo-Save-Game-File-Format-Specification). The game contains all the logic to load the controls from the registry as described below but does not. Other games allow the controls to be changed using `GameSetup.exe`, FUEL only allows the controls to be changed via an in-game menu.
+
+The subkey `ControlsZZ`, where `ZZ` is in the range `[0, NbPlayer)`, has a number of subkeys matching the pattern `Control.XX.YY.Primary/Secondary` where `XX` is in the range `[0, NbContext)` and `YY` is in the range `[0, 32)`. By default `NbPlayer` has a value of `1` and `NbContext` has a value of `3`. Not all possible permutations are used by default.
 
 The value of each of these keys is encoded as `(data << 16) | type`, that is, the `data` component is the upper 16 bits of the 32-bit `REG_DWORD` value and the `type` component is the lower 16 bits. There are four possible `type` values, each type uses the `data` component differently.
 
