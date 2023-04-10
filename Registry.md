@@ -84,7 +84,7 @@ The value for this key is the `Antialiasing` selected in `GameSetup.exe`. `Disab
 
 ## VideoPref
 
-The value for this key is the index in the `Performance` drop-down in the `Advanced` window in `GameSetup.exe`. `Low` is `0`, `Medium` is `1`, and `High` is `2`.
+The value for this key is the index in the `Performance` drop-down in the `Advanced` window in `GameSetup.exe`. `Low` is `0`, `Medium` is `1`, and `High` is `2`. This value by itself is only used to store the preset and has no effect outside of setting the checkboxes that control `BitmapEnable` and `VideoShadowMap` on selection. The checkboxes themselves are what determine the values of `BitmapEnable` and `VideoShadowMap` regardless of the preset selected.
 
 ## VideoResolution
 
