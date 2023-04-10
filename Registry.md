@@ -110,7 +110,7 @@ The value for this key is the index in the `Texture Quality` drop-down in `GameS
 
 # ControlsZZ
 
-Note that while by default the registry for FUEL contains these subkeys, they have no effect since the controls are loaded from the [save file](https://github.com/widberg/fmtk/wiki/Asobo-Save-Game-File-Format-Specification). The game contains all the logic to load the controls from the registry as described below but does not. Other games allow the controls to be changed using `GameSetup.exe`, FUEL only allows the controls to be changed via an in-game menu.
+Note that while by default the registry for FUEL contains these subkeys, they have no effect since the controls are loaded from the [save file](https://github.com/widberg/fmtk/wiki/Asobo-Save-Game-File-Format-Specification). The game contains all the logic to load the controls from the registry as described below but does not. Other games allow the controls to be changed using `GameSetup.exe`, FUEL only allows the controls to be changed via an in-game menu. `NbPlayer` can be set to `0` and `Controls00` deleted without effect.
 
 The subkey `ControlsZZ`, where `ZZ` is in the range `[0, NbPlayer)`, has a number of subkeys matching the pattern `Control.XX.YY.Primary/Secondary` where `XX` is in the range `[0, NbContext)` and `YY` is in the range `[0, 32)`. By default `NbPlayer` has a value of `1` and `NbContext` has a value of `3`. Not all possible permutations are used by default.
 
