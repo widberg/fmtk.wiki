@@ -251,7 +251,7 @@ The following table describes the default registry values for the `Controls00` s
 | Control.02.16.Primary | 0x13ffff | DIK_R | DirectInput KeyCode |
 | Control.02.16.Secondary | 0xfffd | 0 | Disabled |
 
-Notably, the `F1` key does not appear in the registry despite being used to show the [Immediate Mode Popup Menu](https://fmtk.readthedocs.io/en/latest/fueldevelopermenus.html#immediate-mode-popup-menu).
+Notably, the `F1` key does not appear in the registry despite being used to show the [Immediate Mode Popup Menu](https://fmtk.readthedocs.io/en/latest/fueldevelopermenus.html#immediate-mode-popup-menu). Maybe this key is stored in the save file and omitted from the registry despite every other default in the registry lining up with the defaults in the save file.
 
 # Registry Contents
 
