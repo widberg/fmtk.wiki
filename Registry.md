@@ -128,7 +128,7 @@ A `type` component with a value less than or equal to `-3` represents no selecte
 
 ## Mouse
 
-A `type` component with a value equal to `-2` represents a mouse input. A `data` component value in the range `[0, 8)` corresponds to a mouse button. And a `data` component value of `8` or `9` corresponds to scrolling down or up respectively.
+A `type` component with a value equal to `-2` represents a mouse input. A `data` component value of `8` or `9` corresponds to scrolling down or up respectively. Other `data` component values correspond to mouse buttons.
 
 ## Keyboard
 
