@@ -16,7 +16,7 @@ struct SetupCfgHeader {
     u32 ico_size;
     u32 contexts_offset;
     u32 contexts_size;
-    /// FUEL
+    /// "FUEL"
     char16 game_name[256];
 };
 
@@ -39,11 +39,11 @@ struct SetupCfg {
     SetupCfgHeader setup_cfg_header;
     u32 x[21];
     padding[2048 - sizeof(x)];
-    /// .\trtext\
+    /// ".\trtext\"
     char16 trtext[1024];
-    /// U:\Docs\Licences_Projets\ATV_OUTLAWED\ART\INTERFACE\INTERFACE_PAGES\Image installeur\800x285.bmp
+    /// "U:\Docs\Licences_Projets\ATV_OUTLAWED\ART\INTERFACE\INTERFACE_PAGES\Image installeur\800x285.bmp"
     char16 docs[1024];
-    /// .\Game.Ico
+    /// ".\Game.Ico"
     char16 game_ico[1024];
     u32 contexts_count;
     u32 a;
