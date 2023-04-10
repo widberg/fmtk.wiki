@@ -56,9 +56,11 @@ struct SetupCfg {
     /// Number of contexts
     u32 contexts_count;
     u32 a;
-    u32 b;
+    /// If 1 then the "High Dynamic Range Rendering" option shows up in video options
+    u32 high_dynamic_range_rendering;
     u32 c;
-    u32 d;
+    /// If 1 then the "Wait VSync" option shows up in the video options
+    u32 wait_vsync;
     /// "SecuLauncher.exe"
     char16 secu_launcher[256];
     /// Used with OleLoadPicture
