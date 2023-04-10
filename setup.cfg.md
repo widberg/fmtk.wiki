@@ -46,7 +46,7 @@ struct SetupCfg {
     /// trtext ID 19 is French so maybe this was from the
     /// developers computer.
     u32 available_languages[21];
-    padding[2048 - sizeof(x)];
+    padding[2048 - sizeof(available_languages)];
     /// ".\trtext\"
     char16 trtext[1024];
     /// "U:\Docs\Licences_Projets\ATV_OUTLAWED\ART\INTERFACE\INTERFACE_PAGES\Image installeur\800x285.bmp"
