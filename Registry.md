@@ -1,6 +1,6 @@
-FUEL and other TotemTech games store some configuration data in the [Windows Registry](https://en.wikipedia.org/wiki/Windows_Registry). The root key for FUEL is `HKEY_CURRENT_USER\SOFTWARE\FUEL`.
+FUEL and some other TotemTech games store some configuration data in the [Windows Registry](https://en.wikipedia.org/wiki/Windows_Registry). The root key for FUEL is `HKEY_CURRENT_USER\SOFTWARE\FUEL`.
 
-Certain values in the registry are able to be overridden by the [config.opt file](https://github.com/widberg/fmtk/wiki/config.opt). Other games may not use the registry at all.
+Certain values in the registry are able to be overridden by the [config.opt file](https://github.com/widberg/fmtk/wiki/config.opt). Some other games do not use the registry at all.
 
 # Keys
 
