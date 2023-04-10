@@ -51,6 +51,7 @@ struct SetupCfg {
     u8 bitmap[setup_cfg_header.bitmap_size];
     /// Embedded .ico file
     /// Same Icon as the game
+    /// Some of the icons have 0 width or height
     u8 ico[setup_cfg_header.ico_size];
     Context contexts[contexts_count];
 };
@@ -62,4 +63,10 @@ SetupCfg setup_cfg @ 0x0;
 
 The bitmap data stored in the `bitmap` variable
 
-![FUEL](https://i.imgur.com/d1RFQRW.png)
+![FUEL Bitmap](https://i.imgur.com/d1RFQRW.png)
+
+## Ico
+
+The largest icon in the `ico` variable embedded .ico file
+
+![FUEL Icon](https://i.imgur.com/YaMzinS.png)
