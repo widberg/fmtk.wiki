@@ -44,9 +44,9 @@ struct SetupCfg {
     /// ".\trtext\"
     char16 trtext[1024];
     /// "U:\Docs\Licences_Projets\ATV_OUTLAWED\ART\INTERFACE\INTERFACE_PAGES\Image installeur\800x285.bmp"
-    char16 docs[1024];
+    char16 bitmap_path[1024];
     /// ".\Game.Ico"
-    char16 game_ico[1024];
+    char16 game_ico_path[1024];
     /// Number of contexts
     u32 contexts_count;
     u32 a;
@@ -68,12 +68,12 @@ SetupCfg setup_cfg @ 0x0;
 
 ## Bitmap
 
-The bitmap data stored in the `bitmap` variable
+The 800x285 bitmap data stored in the `bitmap` variable is shown below. This bitmap is presumably the one stored in the file referenced by `bitmap_path`.
 
 ![FUEL Bitmap](https://i.imgur.com/d1RFQRW.png)
 
 ## Ico
 
-The largest icon in the `ico` variable embedded .ico file
+The 64x64 largest icon in the `ico` variable embedded .ico file is shown below. This ico is presumably the one stored in the file referenced by `game_ico_path`.
 
 ![FUEL Icon](https://i.imgur.com/YaMzinS.png)
