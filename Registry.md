@@ -144,11 +144,11 @@ A `data_type` component with a value equal to `0` represents a joystick button. 
 
 ### POV
 
-A `data_type` component with a value equal to `1` represents a joystick POV button, a DPad button. In this case, the `data_data` component represents the POV button index. A `data_data` component with a value of `0`, `1`, `2`, or `3` corresponds to up, right, down, and left respectively.
+A `data_type` component with a value equal to `1` represents a joystick POV button, a DPad button. In this case, the `data_data` component is encoded as `(data_data_index << 4) | (data_data_direction & 0xF)`, that is, the `data_data_index` component is the upper 4 bits of the 8-bit `BYTE` value and the `data_data_direction` component is the lower 4 bits. The `data_data_index` component corresponds to the POV index, the index of the DPad in the list of DPads. A `data_data_direction` component with a value of `0`, `1`, `2`, or `3` corresponds to up, right, down, and left respectively.
 
-### 2
+### Slider
 
-A `data_type` component with a value equal to `2` represents something. Possibly controller trigger inputs? In this case, the `data_data` component is encoded as `(data_data_index << 4) | (data_data_sign & 0xF)`, that is, the `data_data_index` component is the upper 4 bits of the 8-bit `BYTE` value and the `data_data_sign` component is the lower 4 bits. The `data_data_index` component corresponds to something. A `data_data_sign` component with a value of 0 or 1 corresponds to negative or positive respectively.
+A `data_type` component with a value equal to `2` represents a joystick Slider. In this case, the `data_data` component is encoded as `(data_data_index << 4) | (data_data_sign & 0xF)`, that is, the `data_data_index` component is the upper 4 bits of the 8-bit `BYTE` value and the `data_data_sign` component is the lower 4 bits. The `data_data_index` component corresponds to the slider index. A `data_data_sign` component with a value of 0 or 1 corresponds to negative or positive respectively.
 
 ### Rotation
 
