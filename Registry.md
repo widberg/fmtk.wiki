@@ -18,7 +18,7 @@ This key is read by the game but is not editable in `GameSetup.exe`. The movemen
 
 ## NbPlayer
 
-This key is read by the game but is not editable in `GameSetup.exe`. After the game reads the value, it is immediately discarded.
+This key is read by the game but is not editable in `GameSetup.exe`. After the game reads the value, it is immediately discarded since the game loads controls from the [save file](https://github.com/widberg/fmtk/wiki/Asobo-Save-Game-File-Format-Specification) and not the registry. However, `GameSetup.exe` uses this to determine the number of [`ControlsZZ`](#controlszz) subkeys.
 
 ## PadsSensitivity
 
