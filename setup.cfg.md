@@ -50,7 +50,7 @@ struct SetupCfg {
     u32 b;
     u32 c;
     u32 d;
-    /// SecuLauncher.exe
+    /// "SecuLauncher.exe"
     char16 secu_launcher[256];
     /// Used with OleLoadPicture
     u8 bitmap[setup_cfg_header.bitmap_size];
