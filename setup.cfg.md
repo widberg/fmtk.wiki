@@ -39,14 +39,20 @@ struct SetupCfg {
     u32 contexts_size;
     /// "FUEL"
     char16 game_name[256];
-    u32 x[21];
+    /// If available_languages[i] where i is a trtext ID is 1
+    /// then that language is available for use.
+    /// However, available_languages[19] is 1 in my setup.cfg,
+    /// but there is no tt19.pc in the trtext directory for me.
+    /// trtext ID 19 is French so maybe this was from the
+    /// developers computer.
+    u32 available_languages[21];
     padding[2048 - sizeof(x)];
     /// ".\trtext\"
-    char16 trtext_path[1024];
+    char16 trtext[1024];
     /// "U:\Docs\Licences_Projets\ATV_OUTLAWED\ART\INTERFACE\INTERFACE_PAGES\Image installeur\800x285.bmp"
-    char16 bitmap_path[1024];
+    char16 docs[1024];
     /// ".\Game.Ico"
-    char16 game_ico_path[1024];
+    char16 game_ico[1024];
     /// Number of contexts
     u32 contexts_count;
     u32 a;
@@ -54,7 +60,7 @@ struct SetupCfg {
     u32 c;
     u32 d;
     /// "SecuLauncher.exe"
-    char16 secu_launcher_path[256];
+    char16 secu_launcher[256];
     /// Used with OleLoadPicture
     u8 bitmap[bitmap_size];
     /// Embedded .ico file
@@ -65,6 +71,10 @@ struct SetupCfg {
 
 SetupCfg setup_cfg @ 0x0;
 ```
+
+## `available_languages`
+
+See also: [trtext](https://github.com/widberg/fmtk/wiki/trtext)
 
 ## Bitmap
 
