@@ -7,25 +7,6 @@
 #include <std/sys.pat>
 #include <type/types/rust.pat>
 
-struct SetupCfgHeader {
-    /// Required to be 0x80000003 in FUEL
-    u32 version;
-    /// Offset to the bitmap variable
-    u32 bitmap_offset;
-    /// Size of the bitmap variable
-    u32 bitmap_size;
-    /// Offset to the ico variable
-    u32 ico_offset;
-    /// Size of the ico variable
-    u32 ico_size;
-    /// Offset to the contexts variable
-    u32 contexts_offset;
-    /// Size of the contexts variable
-    u32 contexts_size;
-    /// "FUEL"
-    char16 game_name[256];
-};
-
 struct Action {
     i16 a;
     i16 b;
@@ -42,7 +23,22 @@ struct Context {
 };
 
 struct SetupCfg {
-    SetupCfgHeader setup_cfg_header;
+    /// Required to be 0x80000003 in FUEL
+    u32 version;
+    /// Offset to the bitmap variable
+    u32 bitmap_offset;
+    /// Size of the bitmap variable
+    u32 bitmap_size;
+    /// Offset to the ico variable
+    u32 ico_offset;
+    /// Size of the ico variable
+    u32 ico_size;
+    /// Offset to the contexts variable
+    u32 contexts_offset;
+    /// Size of the contexts variable
+    u32 contexts_size;
+    /// "FUEL"
+    char16 game_name[256];
     u32 x[21];
     padding[2048 - sizeof(x)];
     /// ".\trtext\"
@@ -60,10 +56,10 @@ struct SetupCfg {
     /// "SecuLauncher.exe"
     char16 secu_launcher[256];
     /// Used with OleLoadPicture
-    u8 bitmap[setup_cfg_header.bitmap_size];
+    u8 bitmap[bitmap_size];
     /// Embedded .ico file
     /// Same Icon as the game
-    u8 ico[setup_cfg_header.ico_size];
+    u8 ico[ico_size];
     Context contexts[contexts_count];
 };
 
