@@ -11,8 +11,8 @@ struct SetupCfgHeader {
     u32 bitmap_size;
     u32 ico_offset;
     u32 ico_size;
-    u32 y_offset;
-    u32 y_size;
+    u32 contexts_offset;
+    u32 contexts_size;
     char16 game_name[];
 };
 
@@ -32,22 +32,24 @@ struct Context {
 };
 
 struct SetupCfg {
-    SetupCfgHeader setup_cfg_header @ 0x0;
-    u32 x[21] @ 0x21C;
-    char16 trtext[1024] @ 0xA1C;
-    char16 docs[1024] @ 0x121C;
-    char16 game_ico[1024] @ 0x1A1C;
-    u32 contexts_count @ 0x221C;
-    u32 a @ 0x2220;
-    u32 b @ 0x2224;
-    u32 c @ 0x2228;
-    u32 d @ 0x222C;
-    char16 secu_launcher[512] @ 0x2230;
+    SetupCfgHeader setup_cfg_header;
+    padding[0x21C - sizeof(setup_cfg_header)];
+    u32 x[21];
+    padding[1964];
+    char16 trtext[1024];
+    char16 docs[1024];
+    char16 game_ico[1024];
+    u32 contexts_count;
+    u32 a;
+    u32 b;
+    u32 c;
+    u32 d;
+    char16 secu_launcher[256];
     /// Used with OleLoadPicture
-    u8 bitmap[setup_cfg_header.bitmap_size] @ setup_cfg_header.bitmap_offset;
+    u8 bitmap[setup_cfg_header.bitmap_size];
     /// Embedded .ico file
-    u8 ico[setup_cfg_header.ico_size] @ setup_cfg_header.ico_offset;
-    Context contexts[contexts_count] @ u64((u64(setup_cfg_header.y_offset >> 31) << 32) | u64(setup_cfg_header.y_offset));
+    u8 ico[setup_cfg_header.ico_size];
+    Context contexts[contexts_count];
 };
 
 SetupCfg setup_cfg @ 0x0;
