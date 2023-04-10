@@ -10,11 +10,17 @@
 struct SetupCfgHeader {
     /// Required to be 0x80000003 in FUEL
     u32 version;
+    /// Offset to the bitmap variable
     u32 bitmap_offset;
+    /// Size of the bitmap variable
     u32 bitmap_size;
+    /// Offset to the ico variable
     u32 ico_offset;
+    /// Size of the ico variable
     u32 ico_size;
+    /// Offset to the contexts variable
     u32 contexts_offset;
+    /// Size of the contexts variable
     u32 contexts_size;
     /// "FUEL"
     char16 game_name[256];
@@ -45,6 +51,7 @@ struct SetupCfg {
     char16 docs[1024];
     /// ".\Game.Ico"
     char16 game_ico[1024];
+    /// Number of contexts
     u32 contexts_count;
     u32 a;
     u32 b;
