@@ -1,4 +1,4 @@
-`GameSetup.exe` uses a file called `setup.cfg`.
+`GameSetup.exe` uses a file called `setup.cfg` to store image data and some other stuff.
 
 ```cpp
 // ImHex Pattern
