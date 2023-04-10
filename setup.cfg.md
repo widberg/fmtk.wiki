@@ -74,7 +74,7 @@ SetupCfg setup_cfg @ 0x0;
 
 ## `available_languages`
 
-See also: [trtext](https://github.com/widberg/fmtk/wiki/trtext)
+See also: [trtext](https://github.com/widberg/fmtk/wiki/trtext) and [Registry UserLanguageID](https://github.com/widberg/fmtk/wiki/Registry#userlanguageid)
 
 ## Bitmap
 
