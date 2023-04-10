@@ -1,6 +1,9 @@
 `GameSetup.exe` uses a file called `setup.cfg`.
 
 ```cpp
+// ImHex Pattern
+// setup_cfg.hexpat
+
 #include <std/sys.pat>
 #include <type/types/rust.pat>
 
@@ -54,3 +57,9 @@ struct SetupCfg {
 
 SetupCfg setup_cfg @ 0x0;
 ```
+
+## Bitmap
+
+The bitmap data stored in the `bitmap` variable
+
+![FUEL](https://i.imgur.com/d1RFQRW.png)
