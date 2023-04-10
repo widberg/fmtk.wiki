@@ -1,4 +1,4 @@
-The TransText file for the chosen language is selected by formatting the string `trtext/tt%02d.%s` with the chosen language ID and platform name. For example `trtext/tt01.pc` is the TransText file for English on PC. A TransText file is just a TotemScript file with TransText commands in it.
+The TransText file for the chosen language is selected by formatting the string `trtext/tt%02d.%s` with the chosen language ID and platform name. For example `trtext/tt01.pc` is the TransText file for English on PC. A TransText file is just a TotemScript file with TransText commands in it. The chosen language is determined by the [`UserLanguageID` key in the registry](https://github.com/widberg/fmtk/wiki/Registry#userlanguageid).
 
 ## IDs
 
@@ -29,8 +29,6 @@ The list of language name strings corresponding to each TransText file ID number
 | 20 | PATCH_STR_LANG_SPANISH_US_Z |  |
 | 21 | PATCH_STR_LANG_TCHINESE_Z | Traditional Chinese |
 | 22 | PATCH_STR_LANG_SCHINESE_Z | Simplified Chinese |
-
-See also: [Registry](https://github.com/widberg/fmtk/wiki/Registry)
 
 ## Randomizer
 
