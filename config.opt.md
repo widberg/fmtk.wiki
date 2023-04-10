@@ -26,7 +26,7 @@ struct ConfigOpt
 
 ## Super Farm (Microsoft Store) Version
 
-The `config.opt` file from Super Farm on the Microsoft Store has a completely different format. A dump of the file follows. This is reminiscent of the [`Controls00` registry key](https://github.com/widberg/fmtk/wiki/Registry#controlszz).
+The `config.opt` file from Super Farm on the Microsoft Store has a completely different format. A dump of the file follows. This file is reminiscent of the [`Controls00` registry key](https://github.com/widberg/fmtk/wiki/Registry#controlszz).
 
 ```plaintext
 Version -1879048189
