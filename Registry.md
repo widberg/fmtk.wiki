@@ -124,19 +124,19 @@ See also: [Custom Gamepad Control Mapping](https://www.moddb.com/mods/fuel-refue
 
 ## Disabled
 
-A `type` component with a value less than or equal to `-3` represents no selected input for that control. The data component is unused and `0` by default.
+A `type` component with a value less than or equal to `-3` represents no selected input for that control. The `data` component is unused and `0` by default.
 
-## -2
+## Mouse
 
-A `type` component with a value equal to `-2` represents something. Potentially mouse buttons.
+A `type` component with a value equal to `-2` represents a mouse input. A `data` component value in the range `[0, 8)` corresponds to a mouse button. And a `data` component value of `8` or `9` corresponds to scrolling down or up respectively.
 
-## DirectInput KeyCode
+## Keyboard
 
 A `type` component with a value equal to `-1` represents a DirectInput KeyCode input for that control. In this case, the data component is a [DIK KeyCode](https://community.bistudio.com/wiki/DIK_KeyCodes).
 
 ## DirectInput Joystick
 
-A `type` component with a value greater than or equal to `0` represents a DirectInput joystick, where the exact value is the index of the Joystick. In this case, the data component is encoded as `(data_type << 8) | data_data`, that is, the `data_type` component is the upper 8 bits of the 16-bit `WORD` value and the `data_data` component is the lower 8 bits. There are 5 possible values for `data_type`, each type uses the `data_data` component differently.
+A `type` component with a value greater than or equal to `0` represents a [DirectInput joystick](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/bb151904(v=vs.85)), where the exact value is the index of the Joystick. In this case, the data component is encoded as `(data_type << 8) | data_data`, that is, the `data_type` component is the upper 8 bits of the 16-bit `WORD` value and the `data_data` component is the lower 8 bits. There are 5 possible values for `data_type`, each type uses the `data_data` component differently.
 
 ### Button
 
