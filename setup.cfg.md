@@ -4,7 +4,6 @@
 // ImHex Pattern
 // setup_cfg.hexpat
 
-#include <std/sys.pat>
 #include <type/types/rust.pat>
 
 struct Action {
