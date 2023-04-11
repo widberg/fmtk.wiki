@@ -18,6 +18,5 @@ Welcome to the FMTK wiki!
 [Asobo Arithmetic Coding Compression](https://github.com/widberg/fmtk/wiki/Asobo-Arithmetic-Coding-Compression)  
 [Asobo Save Game File Format Specification](https://github.com/widberg/fmtk/wiki/Asobo-Save-Game-File-Format-Specification)  
 [Asobo Audio Formats](https://github.com/widberg/fmtk/wiki/Asobo-Audio-Formats)  
-[Bugs and Glitches](https://github.com/widberg/fmtk/wiki/Bugs-and-Glitches)  
 [TotemTech/ToonTech/Zouna/ACE/BSSTech/Opal Timeline](https://github.com/widberg/fmtk/wiki/TotemTech-ToonTech-Zouna-ACE-BSSTech-Opal-Timeline)  
 [Miscellaneous](https://github.com/widberg/fmtk/wiki/Miscellaneous)  
