@@ -74,7 +74,7 @@ If the value of this key is `0` then the same flags variable as `VideoShadowMap`
 
 ## VideoHDRI
 
-This value is a boolean that cannot be set using `GameSetup.exe`. The game looks normal with the default value of `1`. With a value of `0`, the game looks overexposed and several meshes are invisible. Recompiling shaders with the value of `0` does not seem to help. Clicking `Play` or `Quit` in `GameSetup.exe` sets this value to `1`.
+This value is a boolean that cannot be set using `GameSetup.exe` by default, it is possible to edit the [setup.cfg file](https://github.com/widberg/fmtk/wiki/setup.cfg) such that a checkbox controlling this registry key appears in the video settings. The game looks normal with the default value of `1`. With a value of `0`, the game looks overexposed and several meshes are invisible. Recompiling shaders with the value of `0` does not seem to help. Clicking `Play` or `Quit` in `GameSetup.exe` sets this value to `1` by default, it is possible to change this default value in the [setup.cfg file](https://github.com/widberg/fmtk/wiki/setup.cfg).
 
 ## VideoMode
 
