@@ -4,8 +4,6 @@ Default controls mapping
 // ImHex pattern
 // DftMap_map.hexpat
 
-#include <type/types/rust.pat>
-
 struct Action {
     u32 primary;
     u32 secondary;
