@@ -1,3 +1,5 @@
+Default controls mapping
+
 ```cpp
 // ImHex pattern
 // DftMap_map.hexpat
