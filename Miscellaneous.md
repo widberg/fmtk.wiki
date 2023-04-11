@@ -21,6 +21,7 @@ Additional reading material for fervid fan
 [PATCH_FLAGS](https://github.com/widberg/fmtk/wiki/PATCH_FLAGS)  
 [DPad Cheats](https://github.com/widberg/fmtk/wiki/DPad-Cheats)  
 [SecuROM](https://github.com/widberg/fmtk/wiki/SecuROM)  
+[Bugs and Glitches](https://github.com/widberg/fmtk/wiki/Bugs-and-Glitches)  
 
 ### TotemTech Resources
 
