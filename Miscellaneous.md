@@ -2,6 +2,7 @@ Additional reading material for fervid fans
 [PATCH_FLAGS](https://github.com/widberg/fmtk/wiki/PATCH_FLAGS)  
 [config.opt](https://github.com/widberg/fmtk/wiki/config.opt)  
 [setup.cfg](https://github.com/widberg/fmtk/wiki/setup.cfg)  
+[DftMap.map](https://github.com/widberg/fmtk/wiki/DftMap.map)  
 [DPad Cheats](https://github.com/widberg/fmtk/wiki/DPad-Cheats)  
 [trtext](https://github.com/widberg/fmtk/wiki/trtext)  
 [SecuROM](https://github.com/widberg/fmtk/wiki/SecuROM)  
