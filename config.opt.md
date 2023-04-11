@@ -5,8 +5,7 @@ On startup the game will look for the file `%appdata%/FUEL/FUEL/config.opt` with
 //--- 010 Editor v11.0.1 Binary Template
 //------------------------------------------------
 
-struct ConfigOpt
-{
+struct ConfigOpt {
     uint32 Version;
     uint32 VideoMode;
     uint32 VideoResolution;
