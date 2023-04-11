@@ -58,8 +58,10 @@ struct SetupCfg {
     /// The value forced upon the "High Dynamic Range Rendering" checkbox upon starting GameSetup.exe
     u32 high_dynamic_range_rendering_value;
     /// If 1 then the "High Dynamic Range Rendering" option shows up in video options
+    /// Corresponds to the VideoHDRI registry key
     u32 high_dynamic_range_rendering_visible;
     /// The value forced upon the "Wait VSync" checkbox upon starting GameSetup.exe
+    /// Does not correspond to any registry key
     u32 wait_vsync_value_visible;
     /// If 1 then the "Wait VSync" option shows up in the video options
     u32 wait_vsync;
