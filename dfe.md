@@ -1,7 +1,17 @@
 dfe file resources
-* https://neolurk.org/wiki/SecuROM
-* http://www.securom.com/message.asp?m=module&c=9000&l=it
-* https://www.bleepingcomputer.com/forums/t/289907/ra3-error-9000-cant-run-it/
-* http://www.vmicd.nl/library/SecuROM_PC_Technical_Facts_V3.2E.pdf
+[neolurk wiki SecuROM](https://neolurk.org/wiki/SecuROM)
 
 The dfe or dfa file are used to decrypt game data.
+
+[SecuRom Italian Error 9000](http://www.securom.com/message.asp?m=module&c=9000&l=it)
+
+[Red Alert 3 Forum Error 9000](https://www.bleepingcomputer.com/forums/t/289907/ra3-error-9000-cant-run-it/)
+
+
+
+[SecuRom Technical Information & Features](http://www.vmicd.nl/library/SecuROM_PC_Technical_Facts_V3.2E.pdf)
+
+Data Files  
+SecuROMTM (version 7 or higher) also offers a security feature for data files. DFE (Data File Encryption) gives you the
+opportunity to wrap several data files into one DFE container. These files then can only be accessed if the encrypted
+executable file has been launched successfully. 
