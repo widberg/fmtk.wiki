@@ -7,6 +7,7 @@ Default controls mapping
 struct Action {
     u32 primary;
     u32 secondary;
+    /// Index of the Controls this action is in, in the controls variable
     u32 controls_index;
 };
 
