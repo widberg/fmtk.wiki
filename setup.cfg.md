@@ -8,14 +8,13 @@
 
 struct Action {
     /// trtext ID for the name of the action
-    u16 trtext_id;
-    u16;
+    u32 trtext_id;
     /// Default value for the primary input for the action
     u32 primary_default;
     /// Default value for the secondary input for the action
     u32 secondary_default;
-    /// Index of the ContextArray this action is in, in the context_arrays variable
-    u32 context_arrays_index;
+    /// Index of the ActionArray this action is in, in the action_array_array variable
+    u32 action_array_array_index;
 };
 
 struct Context {
