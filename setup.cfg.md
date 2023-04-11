@@ -18,9 +18,14 @@ struct Action {
     u32 action_array_array_index;
 };
 
-struct ActionArray {
+struct Context {
+    Action actions[32];
+};
+
+struct ContextArray {
     u32 count;
-    Action actions[count];
+    u32 context_count = count / 32;
+    Context contexts[context_count];
 };
 
 struct SetupCfg {
@@ -34,10 +39,10 @@ struct SetupCfg {
     u32 ico_offset;
     /// Size of the ico variable
     u32 ico_size;
-    /// Offset to the action_array_array variable
-    u32 action_array_array_offset;
-    /// Size of the action_array_array variable
-    u32 action_array_array_size;
+    /// Offset to the context_arrays variable
+    u32 context_arrays_offset;
+    /// Size of the context_arrays variable
+    u32 context_arrays_size;
     /// "FUEL"
     char16 game_name[256];
     /// If available_languages[i] where i is a trtext ID is 1
@@ -54,8 +59,8 @@ struct SetupCfg {
     char16 docs[1024];
     /// ".\Game.Ico"
     char16 game_ico[1024];
-    /// Number of action_arrays
-    u32 action_array_array_count;
+    /// Number of context_arrays
+    u32 context_array_count;
     /// The value forced upon the "High Dynamic Range Rendering" checkbox upon starting GameSetup.exe
     u32 high_dynamic_range_rendering_value;
     /// If 1 then the "High Dynamic Range Rendering" option shows up in video options
@@ -73,7 +78,7 @@ struct SetupCfg {
     /// Embedded .ico file
     /// Same Icon as the game
     u8 ico[ico_size];
-    ActionArray action_array_array[action_array_array_count];
+    ContextArray context_arrays[context_array_count];
 };
 
 SetupCfg setup_cfg @ 0x0;
