@@ -13,8 +13,8 @@ struct Action {
     u32 primary_default;
     /// Default value for the secondary input for the action
     u32 secondary_default;
-    /// Index of the ActionArray this action is in, in the action_array_array variable
-    u32 action_array_array_index;
+    /// Index of the Controls this action is in, in the controls variable
+    u32 controls_index;
 };
 
 struct Context {
@@ -22,7 +22,7 @@ struct Context {
     Action actions[32];
 };
 
-struct ContextArray {
+struct Controls {
     u32 count;
     u32 context_count = count / 32;
     Context contexts[context_count];
@@ -39,9 +39,9 @@ struct SetupCfg {
     u32 ico_offset;
     /// Size of the ico variable
     u32 ico_size;
-    /// Offset to the context_arrays variable
+    /// Offset to the controls variable
     u32 context_arrays_offset;
-    /// Size of the context_arrays variable
+    /// Size of the controls variable
     u32 context_arrays_size;
     /// "FUEL"
     char16 game_name[256];
@@ -49,7 +49,7 @@ struct SetupCfg {
     /// then that language is available for use.
     /// However, available_languages[19] is 1 in my setup.cfg,
     /// but there is no tt19.pc in the trtext directory for me.
-    /// trtext ID 19 is French so maybe this was from the
+    /// trtext ID 19 is French US so maybe this was from the
     /// developers computer.
     u32 available_languages[21];
     padding[2048 - sizeof(available_languages)];
@@ -59,8 +59,8 @@ struct SetupCfg {
     char16 docs[1024];
     /// ".\Game.Ico"
     char16 game_ico[1024];
-    /// Number of context_arrays
-    u32 context_array_count;
+    /// Number of players
+    u32 nb_player;
     /// The value forced upon the "High Dynamic Range Rendering" checkbox upon starting GameSetup.exe
     u32 high_dynamic_range_rendering_value;
     /// If 1 then the "High Dynamic Range Rendering" option shows up in video options
@@ -78,7 +78,7 @@ struct SetupCfg {
     /// Embedded .ico file
     /// Same Icon as the game
     u8 ico[ico_size];
-    ContextArray context_arrays[context_array_count];
+    Controls controls[nb_player];
 };
 
 SetupCfg setup_cfg @ 0x0;
