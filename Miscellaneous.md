@@ -1,20 +1,38 @@
-Additional reading material for fervid fans  
-[PATCH_FLAGS](https://github.com/widberg/fmtk/wiki/PATCH_FLAGS)  
+Additional reading material for fervid fan
+ 
+## Files, Directories, and Registry
+
 [Registry](https://github.com/widberg/fmtk/wiki/Registry)  
 [config.opt](https://github.com/widberg/fmtk/wiki/config.opt)  
 [setup.cfg](https://github.com/widberg/fmtk/wiki/setup.cfg)  
 [DftMap.map](https://github.com/widberg/fmtk/wiki/DftMap.map)  
 [dfe](https://github.com/widberg/fmtk/wiki/dfe)  
-[DPad Cheats](https://github.com/widberg/fmtk/wiki/DPad-Cheats)  
 [trtext](https://github.com/widberg/fmtk/wiki/trtext)  
-[SecuROM](https://github.com/widberg/fmtk/wiki/SecuROM)  
+
+## Reference Tables
+
 [Camp Details](https://github.com/widberg/fmtk/wiki/Camp-Details)  
 [Vehicle Details](https://github.com/widberg/fmtk/wiki/Vehicle-Details)  
 [Career Race Details](https://github.com/widberg/fmtk/wiki/Career-Race-Details)  
 [Challenge Race Details](https://github.com/widberg/fmtk/wiki/Challenge-Race-Details)  
+
+## FUEL Resources
+
+[PATCH_FLAGS](https://github.com/widberg/fmtk/wiki/PATCH_FLAGS)  
+[DPad Cheats](https://github.com/widberg/fmtk/wiki/DPad-Cheats)  
+[SecuROM](https://github.com/widberg/fmtk/wiki/SecuROM)  
+
+## TotemTech Resources
+
 [Special Values](https://github.com/widberg/fmtk/wiki/Special-Values)  
-[How to Use the Command Line](https://github.com/widberg/fmtk/wiki/How-to-Use-the-Command-Line)  
-[How To Help](https://github.com/widberg/fmtk/wiki/How-To-Help)  
 [TotemTech Modding Resources](https://github.com/widberg/fmtk/wiki/TotemTech-Modding-Resources)  
+
+## FMTK Resources
+
 [Logo Lore](https://github.com/widberg/fmtk/wiki/Logo-Lore)  
+[How To Help](https://github.com/widberg/fmtk/wiki/How-To-Help)  
+
+## General Resources
+
+[How to Use the Command Line](https://github.com/widberg/fmtk/wiki/How-to-Use-the-Command-Line)  
 [Reverse Engineering Tools](https://github.com/widberg/fmtk/wiki/Reverse-Engineering-Tools)  
