@@ -4,8 +4,6 @@
 // ImHex Pattern
 // setup_cfg.hexpat
 
-#include <type/types/rust.pat>
-
 struct Action {
     /// trtext ID for the name of the action
     u32 trtext_id;
