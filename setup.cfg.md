@@ -49,8 +49,8 @@ struct SetupCfg {
     /// then that language is available for use.
     /// However, available_languages[19] is 1 in my setup.cfg,
     /// but there is no tt19.pc in the trtext directory for me.
-    /// trtext ID 19 is French US so maybe this was from the
-    /// developers computer.
+    /// trtext ID 19 is French US, so maybe this was from the
+    /// developer's computer.
     u32 available_languages[21];
     padding[2048 - sizeof(available_languages)];
     /// ".\trtext\"
