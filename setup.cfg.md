@@ -7,16 +7,18 @@
 #include <type/types/rust.pat>
 
 struct Action {
-    i16 a;
-    i16 b;
-    i16 c;
-    i16 d;
-    i16 e;
-    i16 f;
-    u32 g;
+    /// trtext ID for the name of the action
+    u16 trtext_id;
+    u16;
+    /// Default value for the primary input for the action
+    u32 primary_default;
+    /// Default value for the secondary input for the action
+    u32 secondary_default;
+    /// Index of the ActionArray this action is in, in the action_array_array variable
+    u32 action_array_array_index;
 };
 
-struct Context {
+struct ActionArray {
     u32 count;
     Action actions[count];
 };
@@ -32,10 +34,10 @@ struct SetupCfg {
     u32 ico_offset;
     /// Size of the ico variable
     u32 ico_size;
-    /// Offset to the contexts variable
-    u32 contexts_offset;
-    /// Size of the contexts variable
-    u32 contexts_size;
+    /// Offset to the action_array_array variable
+    u32 action_array_array_offset;
+    /// Size of the action_array_array variable
+    u32 action_array_array_size;
     /// "FUEL"
     char16 game_name[256];
     /// If available_languages[i] where i is a trtext ID is 1
@@ -52,8 +54,8 @@ struct SetupCfg {
     char16 docs[1024];
     /// ".\Game.Ico"
     char16 game_ico[1024];
-    /// Number of contexts
-    u32 contexts_count;
+    /// Number of action_arrays
+    u32 action_array_array_count;
     /// The value forced upon the "High Dynamic Range Rendering" checkbox upon starting GameSetup.exe
     u32 high_dynamic_range_rendering_value;
     /// If 1 then the "High Dynamic Range Rendering" option shows up in video options
@@ -71,7 +73,7 @@ struct SetupCfg {
     /// Embedded .ico file
     /// Same Icon as the game
     u8 ico[ico_size];
-    Context contexts[contexts_count];
+    ActionArray action_array_array[action_array_array_count];
 };
 
 SetupCfg setup_cfg @ 0x0;
