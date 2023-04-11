@@ -14,11 +14,12 @@ struct Action {
     u32 primary_default;
     /// Default value for the secondary input for the action
     u32 secondary_default;
-    /// Index of the ActionArray this action is in, in the action_array_array variable
-    u32 action_array_array_index;
+    /// Index of the ContextArray this action is in, in the context_arrays variable
+    u32 context_arrays_index;
 };
 
 struct Context {
+    /// Only the actions up until the first action where trtext_id is 0 are valid
     Action actions[32];
 };
 
