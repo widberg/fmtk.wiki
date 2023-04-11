@@ -6,6 +6,8 @@ The dfe or dfa file are used to decrypt game data.
 
 [SecuRom Italian Error 9000](http://www.securom.com/message.asp?m=module&c=9000&l=it)
 
+Error initializing DFE
+
 [Red Alert 3 Forum Error 9000](https://www.bleepingcomputer.com/forums/t/289907/ra3-error-9000-cant-run-it/)
 
 
