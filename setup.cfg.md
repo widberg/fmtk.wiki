@@ -54,11 +54,11 @@ struct SetupCfg {
     u32 available_languages[21];
     padding[2048 - sizeof(available_languages)];
     /// ".\trtext\"
-    char16 trtext[1024];
+    char16 trtext_path[1024];
     /// "U:\Docs\Licences_Projets\ATV_OUTLAWED\ART\INTERFACE\INTERFACE_PAGES\Image installeur\800x285.bmp"
-    char16 docs[1024];
+    char16 bitmap_path[1024];
     /// ".\Game.Ico"
-    char16 game_ico[1024];
+    char16 game_ico_path[1024];
     /// Number of players
     u32 nb_player;
     /// The value forced upon the "High Dynamic Range Rendering" checkbox upon starting GameSetup.exe
