@@ -141,19 +141,17 @@ struct
     uint32 version; // always 2344
     uint32 datasizebytes;
     // data begins
-    uint32 schemes_size;
-    struct
+    uint32 context_count;
+    struct Context
     {
-        uint32 bindings_size;
-        struct
+        uint32 actions_size;
+        struct Action
         {
-            short a;
-            short key_code;
-            short c;
-            short d;
-            int32 e;
-        } bindings[bindings_size] <optimize=false>;
-    } schemes[schemes_size] <optimize=false>;
+            uint32 primary;
+            uint32 secondary
+            uint32 controls_index;
+        } actions[actions_size] <optimize=false>;
+    } contexts[context_count] <optimize=false>;
     // data ends
 } SECTION_INPUT;
 
