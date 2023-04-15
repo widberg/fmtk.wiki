@@ -1,5 +1,5 @@
 [Chum World MESH](https://github.com/Jellonator/chum-world/wiki/MESH)  
-[zouna-templates-docs rat/MeshPc_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/MeshPc_Z.bt)  
+[zouna-templates-docs rat/MeshPc_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/rat/MeshPc_Z.bt)  
 [ImFUEL Mesh_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Mesh_Z.hexpat)
 
 # Mesh_Z_Header
@@ -913,6 +913,7 @@ struct Vertex {
 
 # MeshData_Z
 
+[zouna-templates-docs rat/MeshDataPc_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/rat/MeshDataPc_Z.bt)  
 [ImFUEL MeshData_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/MeshData_Z.hexpat)
 
 ```cpp
