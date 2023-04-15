@@ -1,4 +1,5 @@
 [Chum World GAMEOBJ](https://github.com/Jellonator/chum-world/wiki/GAMEOBJ)  
+[zouna-templates-docs rat/GameObj_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/rat/GameObj_Z.bt)  
 [ImFUEL GameObj_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/GameObj_Z.hexpat)
 
 ```cpp
