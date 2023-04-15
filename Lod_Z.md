@@ -1,5 +1,5 @@
 [Chum World LOD](https://github.com/Jellonator/chum-world/wiki/LOD)  
-[zouna-templates-docs rat/Lod_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/Lod_Z.bt)  
+[zouna-templates-docs rat/Lod_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/rat/Lod_Z.bt)  
 [ImFUEL Lod_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Lod_Z.hexpat)
 
 ```cpp
