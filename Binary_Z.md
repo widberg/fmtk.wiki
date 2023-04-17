@@ -7,7 +7,7 @@ struct Binary_Z : ResourceObject_Z {
 };
 ```
 
-The internal representation of the data follows this struct. These store float lookup tables that map `x` and `z` coordinates to a `y` coordinate. This is used for a low-resolution height map and defining terrain types.
+The internal representation of the data follows this struct. These store float lookup tables that map `x` and `z` coordinates to a `y` coordinate. This is used for a low-resolution height map and defining terrain types. There is a program to decode these files into images in the [fuel-map](https://github.com/widberg/fuel-map/) repository's [heightmap directory](https://github.com/widberg/fuel-map/tree/master/heightmap). There are pre-decoded images in the [binary_maps directory](https://github.com/widberg/fuel-map/tree/master/docs/binary_maps).
 
 ```cpp
 struct Internal {
