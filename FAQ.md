@@ -33,3 +33,7 @@ I was 8 years old when this game was released and did not have the required dedi
 ## What's the story behind the logo?
 
 Read the [Logo Lore](https://github.com/widberg/fmtk/wiki/Logo-Lore) entry.
+
+## Why Is the Wiki Formatted the Way That It Is?
+
+The formatting style of this wiki is largely stolen from the [Chum World wiki](https://github.com/Jellonator/chum-world/wiki).
