@@ -1,4 +1,4 @@
-Stunts is a cut content feature that has a few clues hinting at its existence. The first clue is the stunt name strings left in the binary
+Stunts is a cut content feature that has a few clues hinting at its existence. The first clue is the stunt name strings left in the binary.
 
 | Name | `VehiclePP` ID |
 | --- | --- |
