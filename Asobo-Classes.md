@@ -151,43 +151,44 @@ struct Object_Z { // > 98
 |------------|-----------|
 | [Animation_Z](https://github.com/widberg/fmtk/wiki/Animation_Z) | Solvedish |
 | [Binary_Z](https://github.com/widberg/fmtk/wiki/Binary_Z) | **Solved**✔️ |
-| [Bitmap_Z](https://github.com/widberg/fmtk/wiki/Bitmap_Z) | **Solved**✔️ |
-| [Camera_Z](https://github.com/widberg/fmtk/wiki/Camera_Z) | **Solved**✔️ |
-| [CollisionVol_Z](https://github.com/widberg/fmtk/wiki/CollisionVol_Z) | **Solved**✔️ |
-| [Fonts_Z](https://github.com/widberg/fmtk/wiki/Fonts_Z) | **Solved**✔️ |
-| [GameObj_Z](https://github.com/widberg/fmtk/wiki/GameObj_Z) | **Solved**✔️ |
-| [GenWorld_Z](https://github.com/widberg/fmtk/wiki/GenWorld_Z) | Solvedish |
-| [GwRoad_Z](https://github.com/widberg/fmtk/wiki/GwRoad_Z) | **Solved**✔️ |
+| [Bitmap_Z](https://github.com/widberg/fmtk/wiki/Bitmap_Z) | **Tooled**🎉 |
+| [Camera_Z](https://github.com/widberg/fmtk/wiki/Camera_Z) | **Tooled**🎉 |
+| [CollisionVol_Z](https://github.com/widberg/fmtk/wiki/CollisionVol_Z) | **Tooled**🎉 |
+| [Fonts_Z](https://github.com/widberg/fmtk/wiki/Fonts_Z) | **Tooled**🎉 |
+| [GameObj_Z](https://github.com/widberg/fmtk/wiki/GameObj_Z) | **Tooled**🎉 |
+| [GenWorld_Z](https://github.com/widberg/fmtk/wiki/GenWorld_Z) | **Solved**✔️ |
+| [GwRoad_Z](https://github.com/widberg/fmtk/wiki/GwRoad_Z) | **Tooled**🎉 |
 | [Keyframer*_Z](https://github.com/widberg/fmtk/wiki/Keyframer-Classes) | **Solved**✔️ |
-| [LightData_Z](https://github.com/widberg/fmtk/wiki/LightData_Z) | **Solved**✔️ |
-| [Lod_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | **Solved**✔️ |
-| [LodData_Z](https://github.com/widberg/fmtk/wiki/Lod_Z#loddata_z) | **Solved**✔️ |
+| [LightData_Z](https://github.com/widberg/fmtk/wiki/LightData_Z) | **Tooled**🎉 |
+| [Lod_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | **Tooled**🎉 |
+| [LodData_Z](https://github.com/widberg/fmtk/wiki/Lod_Z#loddata_z) | **Tooled**🎉 |
 | [Material_Z](https://github.com/widberg/fmtk/wiki/Material_Z) | Solvedish |
 | [MaterialAnim_Z](https://github.com/widberg/fmtk/wiki/MaterialAnim_Z) | Solvedish |
-| [MaterialObj_Z](https://github.com/widberg/fmtk/wiki/MaterialObj_Z) | **Solved**✔️ |
+| [MaterialObj_Z](https://github.com/widberg/fmtk/wiki/MaterialObj_Z) | **Tooled**🎉 |
 | [Mesh_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | **Solved**✔️ |
-| [MeshData_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | **Solved**✔️ |
-| [Node_Z](https://github.com/widberg/fmtk/wiki/Node_Z) | **Solved**✔️ |
-| [Omni_Z](https://github.com/widberg/fmtk/wiki/Omni_Z) | **Solved**✔️ |
+| [MeshData_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z#meshdata_z) | **Tooled**🎉 |
+| [Node_Z](https://github.com/widberg/fmtk/wiki/Node_Z) | **Tooled**🎉 |
+| [Omni_Z](https://github.com/widberg/fmtk/wiki/Omni_Z) | **Tooled**🎉 |
 | [Particles_Z](https://github.com/widberg/fmtk/wiki/Particles_Z) | Solvedish |
-| [ParticlesData_Z](https://github.com/widberg/fmtk/wiki/Particles_Z#ParticlesData_Z) | **Solved**✔️ |
-| [RotShape_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | **Solved**✔️ |
-| [RotShapeData_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | **Solved**✔️ |
+| [ParticlesData_Z](https://github.com/widberg/fmtk/wiki/Particles_Z#particlesdata_z) | **Solved**✔️ |
+| [RotShape_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | **Tooled**🎉 |
+| [RotShapeData_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z#rotshapedata_z) | **Tooled**🎉 |
 | [Rtc_Z](https://github.com/widberg/fmtk/wiki/Rtc_Z) | Solvedish |
 | [Skel_Z](https://github.com/widberg/fmtk/wiki/Skel_Z) | **Solved**✔️ |
 | [Skin_Z](https://github.com/widberg/fmtk/wiki/Skin_Z) | **Solved**✔️ |
-| [Sound_Z](https://github.com/widberg/fmtk/wiki/Sound_Z) | **Solved**✔️ |
-| [Spline_Z](https://github.com/widberg/fmtk/wiki/Spline_Z) | **Solved**✔️ |
+| [Sound_Z](https://github.com/widberg/fmtk/wiki/Sound_Z) | **Tooled**🎉 |
+| [Spline_Z](https://github.com/widberg/fmtk/wiki/Spline_Z) | Solvedish |
 | [SplineGraph_Z](https://github.com/widberg/fmtk/wiki/SplineGraph_Z) | Structured |
 | [Surface_Z](https://github.com/widberg/fmtk/wiki/Surface_Z) | Solvedish |
 | [SurfaceDatas_Z](https://github.com/widberg/fmtk/wiki/Surface_Z) | **Solved**✔️ |
-| [UserDefine_Z](https://github.com/widberg/fmtk/wiki/UserDefine_Z) | **Solved**✔️ |
-| [Warp_Z](https://github.com/widberg/fmtk/wiki/Warp_Z) | **Solved**✔️ |
+| [UserDefine_Z](https://github.com/widberg/fmtk/wiki/UserDefine_Z) | **Tooled**🎉 |
+| [Warp_Z](https://github.com/widberg/fmtk/wiki/Warp_Z) | **Tooled**🎉 |
 | [World_Z](https://github.com/widberg/fmtk/wiki/World_Z) | Solvedish |
 | [WorldRef_Z](https://github.com/widberg/fmtk/wiki/WorldRef_Z) | **Solved**✔️ |
 
-Status meanings:
+Status meanings in order of increasing completeness:
 
-* Structured: The format can be read and written to but the field names and purposes are mostly unknown.
-* Solvedish: The format can be read and written to and the field names and purposes are mostly known.
-* **Solved**✔️: The format can be read and written to and the field names and purposes are all known.
+* Structured: The format can be read and written but the field names and purposes are mostly unknown.
+* Solvedish: The format can be read and written and the field names and purposes are somewhat known.
+* **Solved**✔️: The format can be read and written and the field names and purposes are mostly known.
+* **Tooled**🎉: Tooling exists to edit the format in a reasonable way.
