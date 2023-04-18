@@ -12,6 +12,7 @@ struct Action {
     /// Default value for the secondary input for the action
     u32 secondary_default;
     /// Index of the Controls this action is in, in the controls variable
+    /// In earlier games like WALL-E you may need to comment out this field
     u32 controls_index;
 };
 
