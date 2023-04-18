@@ -12,7 +12,7 @@ struct Action {
     /// Default value for the secondary input for the action
     u32 secondary_default;
     /// Index of the Controls this action is in, in the controls variable
-    /// In earlier games like WALL-E you may need to comment out this field
+    /// In WALL-E and Ratatouille you need to comment out this field
     u32 controls_index;
 };
 
@@ -61,16 +61,21 @@ struct SetupCfg {
     /// Number of players
     u32 nb_player;
     /// The value forced upon the "High Dynamic Range Rendering" checkbox upon starting GameSetup.exe
+    /// In Ratatouille you need to comment out this field
     u32 high_dynamic_range_rendering_value;
     /// If 1 then the "High Dynamic Range Rendering" option shows up in video options
     /// Corresponds to the VideoHDRI registry key
+    /// In Ratatouille you need to comment out this field
     u32 high_dynamic_range_rendering_visible;
     /// The value forced upon the "Wait VSync" checkbox upon starting GameSetup.exe
     /// Does not correspond to any registry key
+    /// In Ratatouille you need to comment out this field
     u32 wait_vsync_value_visible;
     /// If 1 then the "Wait VSync" option shows up in the video options
+    /// In Ratatouille you need to comment out this field
     u32 wait_vsync;
     /// "SecuLauncher.exe"
+    /// In Ratatouille you need to comment out this field
     char16 secu_launcher[256];
     /// Used with OleLoadPicture
     u8 bitmap[bitmap_size];
