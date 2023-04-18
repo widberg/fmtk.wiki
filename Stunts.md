@@ -19,3 +19,7 @@ Stunts is a cut content feature that has a few clues hinting at their existence.
 The next clue is the point values for each stunt stored in the `VehiclesParam.tsc` file. Starting with the point value for `SMALL DRIFT` at `VehiclePP` ID `599` and incrementing by `1` for each subsequent point value for each of the stunt names in the list above. This means that the point value of each stunt is different for each vehicle.
 
 Finally, the `StuntHUD` class and all of its functions are still in the game binary. This does not mean that it would be easy to re-implement this feature, however. It would take considerable effort to get the `StuntHUD` working again since there are no calls to its functions in the game.
+
+There are further indications that in addition to the name of the stunt, the game would display the distance player traveled, in meters, while completing the stunt for the `DRIFT`, `JUMP`, and `WHEELING` related stunts. The `DESTRUCTION` and `ELUSIVE` related stunts do not display any additional information. It is also notable that the "m" for meters is hardcoded while the game allows the player to choose between "mph" or "km/h".
+
+The `ELUSIVE` stunt is unique in that it does not have related `SMALL` and `BIG` variants like the other stunts.
