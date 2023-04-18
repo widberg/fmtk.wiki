@@ -3,7 +3,7 @@
 
 ```rust
 struct MaterialAnim_Z : ResourceObject_Z {
-    KeyframerHdl_Z bitmap_keyframer;
+    KeyframerHdl_Z bitmap_name_keyframer;
     KeyframerVec2fLinear_Z scroll_keyframer;
     KeyframerVec2fLinear_Z scale_keyframer;
     KeyframerFloatLinearComp_Z rotation_keyframer;
