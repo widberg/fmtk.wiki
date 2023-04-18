@@ -188,6 +188,7 @@ struct Object_Z { // > 98
 
 Status meanings in order of increasing completeness:
 
+* Unstructured: The format cannot be read or written and the field names and purposes are mostly unknown.
 * Structured: The format can be read and written but the field names and purposes are mostly unknown.
 * Solvedish: The format can be read and written and the field names and purposes are somewhat known.
 * **Solved**✔️: The format can be read and written and the field names and purposes are mostly known.
