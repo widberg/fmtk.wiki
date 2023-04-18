@@ -1,7 +1,7 @@
 [Chum World MATERIALANIM](https://github.com/Jellonator/chum-world/wiki/MATERIALANIM)  
 [ImFUEL MaterialAnim_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/MaterialAnim_Z.hexpat)
 
-```cpp
+```rust
 struct MaterialAnim_Z : ResourceObject_Z {
     KeyframerHdl_Z bitmap_keyframer;
     KeyframerVec2fLinear_Z scroll_keyframer;
