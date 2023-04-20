@@ -7,3 +7,4 @@ You can help by...
 * [Adding a new feature](https://github.com/widberg/fmtk/pulls)
 * [Adding information to the docs](https://fmtk.rtfd.io/)
 * [Adding DirectX 9 support to RenderDoc](https://github.com/baldurk/renderdoc)
+* Reverse engineer the network protocol + strip xlive online stuff
