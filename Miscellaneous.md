@@ -1,4 +1,4 @@
-Additional reading material for fervid fan
+Additional reading material for fervid fans. These entries aren't significant enough to be linked in the sidebar so you can find them here. They document various implementation details and facts about the game, engine, and project.
  
 ### Files, Directories, and Registry
 
