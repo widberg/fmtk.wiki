@@ -100,3 +100,7 @@ FUEL and Direct3D 9 share the same texture coordinate system.
 ### Blender to FUEL/Direct 3D 9
 
 Since the coordinate systems are flipped about the x-axis relative to each other, they can be easily converted back and forth by subtracting the y component from `1` while keeping the x component fixed `(x, 1 - y)`.
+
+# See Also
+
+[Converting Between Coordinate Systems](https://www.geometrictools.com/Documentation/ConvertingBetweenCoordinateSystems.pdf)
