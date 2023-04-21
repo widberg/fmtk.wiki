@@ -38,7 +38,7 @@ The simplest solution to the difference between Blender's Z-up world and FUEL's 
 
 A more complete solution would be to rotate the mesh -90 degrees about the X-axis before exporting such that when FUEL loads the mesh and applies the +90 degree rotation it is as if the mesh is as it appeared in Blender.
 
-Also, Blender allows transformations to meshes that are not applied to the mesh vertices directly. These transformations must be taken into account when exporting and applied to the exported vertices, otherwise, the mesh will not appear the same in FUEL as it does in Blender. Additionally, vertex positions, normals, and tangents [do not receive the same transformation](https://math.stackexchange.com/a/767553/372680). This can be done manually before exporting by using the [Apply menu](https://blender.stackexchange.com/a/3648/67478).
+Also, Blender allows transformations to meshes that are not applied to the mesh vertices directly. These transformations must be taken into account when exporting and applied to the exported vertices, otherwise, the mesh will not appear the same in FUEL as it does in Blender. Additionally, vertex positions, normals, and tangents [do not receive the same transformation](https://math.stackexchange.com/a/767553/372680). This can be done manually before exporting by using the [Apply menu](https://blender.stackexchange.com/a/3648/67478) to apply the transformation directly to the mesh vertices.
 
 ### FUEL to Direct3D 9
 
