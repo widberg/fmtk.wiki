@@ -40,6 +40,21 @@ The simplest solution to the difference between Blender's Z-up world and FUEL's 
 
 To convert from FUEL's coordinate system to Direct39 9's coordinate system one must negate the Z component since +Z goes into the screen in Direct3D 9's coordinate system and out of the screen in FUEL's. The game handles this conversion automatically using the view matrix. Since the winding order is the same between FUEL and Direct3D 9, no conversion is necessary for the index order.
 
+## Additional Information
+
+Internally 3D points are stored with the components in the following order.
+
+```cpp
+struct Vec3f
+{
+    float x;
+    float y;
+    float z;
+};
+```
+
+Rather confusingly, some in-game development menus will swap the names of the y and z components when displaying the player's location portraying the illusion that FUEL is a Z-up world.
+
 # 2D
 
 2D coordinate systems are used to represent UV/texture coordinates in various tools and libraries.
