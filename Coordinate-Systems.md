@@ -56,11 +56,25 @@ FUEL and Direct3D 9 share the same texture coordinate system.
 
 (0, 0) top left, (1, 1) bottom right.
 
+```plaintext
+(0, 0)---(1, 0)
+   |        |
+   |        |
+(0, 1)---(1, 1)
+```
+
 ### Blender Coordinate System
 
 [Blender Texture Coordinate System](https://blender.stackexchange.com/a/23174/67478)
 
 (0, 0) bottom left, (1, 1) top right.
+
+```plaintext
+(0, 1)---(1, 1)
+   |        |
+   |        |
+(0, 0)---(1, 0)
+```
 
 ## Conversions
 
