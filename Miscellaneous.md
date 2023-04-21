@@ -18,7 +18,7 @@ Additional reading material for fervid fans. These entries aren't significant en
 
 ### FUEL Resources
 
-[Coordinate System](https://github.com/widberg/fmtk/wiki/Coordinate-System)  
+[Coordinate Systems](https://github.com/widberg/fmtk/wiki/Coordinate-Systems)  
 [PATCH_FLAGS](https://github.com/widberg/fmtk/wiki/PATCH_FLAGS)  
 [DPad Cheats](https://github.com/widberg/fmtk/wiki/DPad-Cheats)  
 [Stunts](https://github.com/widberg/fmtk/wiki/Stunts)  
