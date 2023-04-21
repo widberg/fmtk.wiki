@@ -26,7 +26,7 @@ There are several coordinate systems that are necessary to be aware of when modd
 
 ## Winding Order
 
-A concept closely related to 3D coordinate systems in meshes is the idea of a ["winding order."](https://cmichel.io/understanding-front-faces-winding-order-and-normals) The winding order of a system defines which side of a face is considered the front. This information can be used to perform ["back-face culling,"](https://en.wikipedia.org/wiki/Back-face_culling) an optimization in which faces that are not facing the camera are not rendered. Furthermore, when converting from a right-handed to a left-handed system, or in the opposite direction, the winding order must be reversed too; although, no winding order is tied to a particular handedness.
+A concept closely related to 3D coordinate systems in meshes is the idea of a ["winding order."](https://cmichel.io/understanding-front-faces-winding-order-and-normals) The winding order of a system defines which side of a face is considered the front. This information can be used to perform ["back-face culling,"](https://en.wikipedia.org/wiki/Back-face_culling) an optimization in which faces that are not facing the camera are not rendered. Furthermore, when converting from a right-handed to a left-handed system, or in the opposite direction, the winding order must be reversed too if the handedness conversion is done by [negating the x or y component but not the z component](https://stackoverflow.com/questions/24095804/reverse-vertex-winding-order-using-matrices#comment37173146_24096080); although, no winding order is tied to a particular handedness.
 
 ## Conversions
 
@@ -42,7 +42,7 @@ Also, Blender allows transformations to meshes that are not applied to the mesh 
 
 ### FUEL to Direct3D 9
 
-To convert from FUEL's coordinate system to Direct39 9's coordinate system one must negate the Z component since +Z goes into the screen in Direct3D 9's coordinate system and out of the screen in FUEL's. The game handles this conversion automatically using the view matrix. Since the winding order is the same between FUEL and Direct3D 9, no conversion is necessary for the index order.
+To convert from FUEL's coordinate system to Direct39 9's coordinate system one must negate the Z component since +Z goes into the screen in Direct3D 9's coordinate system and out of the screen in FUEL's. The game handles this conversion automatically using the projection matrix. Although this changes the handedness, no conversion is necessary for the index order [since negating the z component doesn't affect the winding order](https://gamedev.stackexchange.com/a/24478/52594).
 
 ## Additional Information
 
