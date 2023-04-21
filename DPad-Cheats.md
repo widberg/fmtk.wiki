@@ -14,6 +14,8 @@ Runs the `SetAutoCompletion` command
 
 ## Dialog_TRCMessage
 
+This is the auto-save warning screen during the startup sequence. When you see the string "THE GAME SAVES DATA AUTOMATICALLY AT CERTAIN POINTS. PLEASE DO NOT TURN OFF THE SYSTEM WHILE THE SAVE ICON IS DISPLAYED." on screen, this DPad cheat is accepted.
+
 ### Up, Up, Right, Down
 
 Runs the `EnablePopupMenu` command
