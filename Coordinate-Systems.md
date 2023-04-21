@@ -32,9 +32,13 @@ A concept closely related to 3D coordinate systems in meshes is the idea of a ["
 
 ### Blender to FUEL
 
-To convert from Blender's coordinate system to FUEL's coordinate system one must rotate the mesh +90 degrees around the X-axis such that +Y after the rotation points in the direction of +Z before the rotation and +Z after the rotation points in the direction of -Y before the rotation. It is important to note that the Z component does not need to be negated after this rotation since in FUEL's coordinate system +Z points out of the screen instead of into it. Furthermore, it is not sufficient to simply swap the Y and Z components since this will convert the coordinate system from right-handed to left-handed and meshes will appear mirrored about the yz-plane. Since the winding order is reversed between Blender and FUEL, the order of indices per face must be reversed when converting between these systems.
+To convert from Blender's coordinate system to FUEL's coordinate system one must rotate the mesh +90 degrees about the X-axis such that +Y after the rotation points in the direction of +Z before the rotation and +Z after the rotation points in the direction of -Y before the rotation. It is important to note that the Z component does not need to be negated after this rotation since in FUEL's coordinate system +Z points out of the screen instead of into it. Furthermore, it is not sufficient to simply swap the Y and Z components since this will convert the coordinate system from right-handed to left-handed and meshes will appear mirrored about the yz-plane. Since the winding order is reversed between Blender and FUEL, the order of indices per face must be reversed when converting between these systems.
 
 The simplest solution to the difference between Blender's Z-up world and FUEL's Y-up world is to create your meshes sideways in Blender as if Y were up. If you intend to convert between these coordinate systems in an import/export script you must take care to do the conversion in all places. These include but are not limited to vertex positions, normals, tangents, quaternions, and transformation matrices.
+
+A more complete solution would be to rotate the mesh -90 degrees about the X-axis before exporting such that when FUEL loads the mesh and applies the +90 degree rotation it is as if the mesh is as it appeared in Blender.
+
+Also, Blender allows transformations to meshes that are not applied to the mesh vertices directly. These transformations must be taken into account when exporting and applied to the exported vertices, otherwise, the mesh will not appear the same in FUEL as it does in Blender. Additionally, vertex positions, normals, and tangents [do not receive the same transformation](https://math.stackexchange.com/a/767553/372680).
 
 ### FUEL to Direct3D 9
 
