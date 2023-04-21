@@ -1,4 +1,4 @@
-There are both 3D and 2D coordinate systems used in FUEL for different purposes. These systems differ from the ones used by popular tools and libraries so care must be taken to convert between the systems.
+There are both 3D and 2D coordinate systems used in FUEL for different purposes. These systems differ from the ones used by popular tools and libraries so care must be taken to convert between the systems. Additional considerations must be made when making an importer/exporter for FUEL's object formats based on this information.
 
 # 3D
 
