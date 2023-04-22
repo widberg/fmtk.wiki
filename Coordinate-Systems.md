@@ -10,19 +10,19 @@ There are several coordinate systems that are necessary to be aware of when modd
 
 ### FUEL Coordinate System
 
-+X goes right, +Y goes up, and +Z comes out of the screen. Right-handed. Clockwise.
+`+X` goes right, `+Y` goes up, and `+Z` comes out of the screen. Right-handed. Clockwise.
 
 ### Direct3D 9 Coordinate System
 
 [Direct3D 9 Coordinate Systems](https://learn.microsoft.com/en-us/windows/win32/direct3d9/coordinate-systems)
 
-+X goes right, +Y goes up, and +Z goes into the screen. Left-handed. Clockwise.
+`+X` goes right, `+Y` goes up, and `+Z` goes into the screen. Left-handed. Clockwise.
 
 ### Blender Coordinate System
 
 [Blender coordinate system](https://docs.blender.org/manual/en/2.79/editors/3dview/navigate/align.html#axes)
 
-+X goes right, +Y goes into the screen, and +Z goes up. Right-handed. Counter-clockwise.
+`+X` goes right, `+Y` goes into the screen, and `+Z` goes up. Right-handed. Counter-clockwise.
 
 ## Winding Order
 
@@ -32,7 +32,7 @@ A concept closely related to 3D coordinate systems in meshes is the idea of a ["
 
 ### Blender to FUEL
 
-To convert from Blender's coordinate system to FUEL's coordinate system one must rotate the mesh +90 degrees about the X-axis such that +Y after the rotation points in the direction of +Z before the rotation and +Z after the rotation points in the direction of -Y before the rotation. It is important to note that the Z component does not need to be negated after this rotation since in FUEL's coordinate system +Z points out of the screen instead of into it. Furthermore, it is not sufficient to simply swap the Y and Z components since this will convert the coordinate system from right-handed to left-handed and meshes will appear mirrored about the `yz`-plane, this solution would, however, counteract the difference in winding order between Blender and FUEL, requiring no change to index order. Since the winding order is reversed between Blender and FUEL, the order of indices per face must be reversed when converting between these systems without also converting the handedness.
+To convert from Blender's coordinate system to FUEL's coordinate system one must rotate the mesh `-90` degrees about the X-axis such that `+Y` after the rotation points in the direction of `+Z` before the rotation and `+Z` after the rotation points in the direction of `-Y` before the rotation. It is important to note that the Z component does not need to be negated after this rotation since in FUEL's coordinate system `+Z` points out of the screen instead of into it. Furthermore, it is not sufficient to simply swap the Y and Z components since this will convert the coordinate system from right-handed to left-handed and meshes will appear mirrored about the `yz`-plane, this solution would, however, counteract the difference in winding order between Blender and FUEL, requiring no change to index order. Since the winding order is reversed between Blender and FUEL, the order of indices per face must be reversed when converting between these systems without also converting the handedness.
 
 The simplest solution to the difference between Blender's Z-up world and FUEL's Y-up world is to create your meshes sideways in Blender as if Y were up. If you intend to convert between these coordinate systems in an import/export script you must take care to do the conversion in all places. These include but are not limited to vertex positions, normals, tangents, quaternions, and transformation matrices.
 
@@ -44,7 +44,7 @@ Also, Blender allows transformations to meshes that are not applied to the mesh 
 
 ### FUEL to Direct3D 9
 
-To convert from FUEL's coordinate system to Direct39 9's coordinate system one must negate the Z component since +Z goes into the screen in Direct3D 9's coordinate system and out of the screen in FUEL's. The game handles this conversion automatically using the projection matrix. Although this changes the handedness, no conversion is necessary for the index order [since negating the `z` component doesn't affect the winding order](https://gamedev.stackexchange.com/a/24478/52594).
+To convert from FUEL's coordinate system to Direct39 9's coordinate system one must negate the Z component since `+Z` goes into the screen in Direct3D 9's coordinate system and out of the screen in FUEL's. The game handles this conversion automatically using the projection matrix. Although this changes the handedness, no conversion is necessary for the index order [since negating the `z` component doesn't affect the winding order](https://gamedev.stackexchange.com/a/24478/52594).
 
 ## Additional Information
 
