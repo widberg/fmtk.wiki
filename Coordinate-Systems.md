@@ -44,7 +44,7 @@ Also, Blender allows transformations to meshes that are not applied to the mesh 
 
 ### FUEL to Direct3D 9
 
-To convert from FUEL's coordinate system to Direct39 9's coordinate system one must negate the Z component since `+Z` goes into the screen in Direct3D 9's coordinate system and out of the screen in FUEL's. The game handles this conversion automatically using the projection matrix. Although this changes the handedness, no conversion is necessary for the index order [since negating the `z` component doesn't affect the winding order](https://gamedev.stackexchange.com/a/24478/52594).
+To convert from FUEL's coordinate system to Direct39 9's coordinate system one must negate the Z component since `+Z` goes into the screen in Direct3D 9's coordinate system and out of the screen in FUEL's. The game handles this conversion automatically using the projection matrix. Although this changes the handedness, no conversion is necessary for the index order [since negating the `z` component doesn't affect the winding order in Direct3D 9](https://gamedev.stackexchange.com/a/24478/52594).
 
 ## Additional Information
 
