@@ -94,7 +94,7 @@ See also: [trtext](https://github.com/widberg/fmtk/wiki/trtext) and [Registry Us
 
 ## Bitmap
 
-The 800x285 bitmap data stored in the `bitmap` variable is shown below. This bitmap is presumably the one stored in the file referenced by `bitmap_path`.
+The 800x285 bitmap data stored in the `bitmap` variable is shown below. This bitmap is presumably the one stored in the file referenced by `bitmap_path`, `"U:\Docs\Licences_Projets\ATV_OUTLAWED\ART\INTERFACE\INTERFACE_PAGES\Image installeur\800x285.bmp"`, this string references "ATV Outlawed," a [potential candidate for the game's name](https://github.com/widberg/fmtk/wiki/Alternative-Names).
 
 ![FUEL Bitmap](https://i.imgur.com/d1RFQRW.png)
 
