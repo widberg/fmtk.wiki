@@ -25,6 +25,7 @@ If you alt-tab fast enough the screen will go black and lock until the process i
 ## Camp Menu Text Replacement When Exiting With GFWL
 
 
+
 ## DirectInput Support Is Broken
 
 Only the XInput support is fully functional.
@@ -72,3 +73,7 @@ There's a bush that has collision but no model.
 ## Render Order
 
 Sometimes water will render over leaves or far smoke renders over near smoke.
+
+## Bad Bridge Collision
+
+Sometimes trucks will drive through the bridges if you aren't close enough for collision to be enabled.
