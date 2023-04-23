@@ -49,6 +49,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 * Championsheep Rally - Black Sheep
   - [Championsheep Rally v1.0 SHEEP EDITOR v0.01](https://www.gamecopyworld.com/games/pc_championsheep_rally.shtml#Championsheep%20Rally%20v1.0%20SHEEP%20EDITOR%20v0.01) (use an ad blocker)
   - [atk](https://github.com/widberg/atk)
+  - [csc.sc](https://gist.github.com/widberg/28b754af89eb7e24ed152c588c2985b4#file-csc-sc) - `.csc` 010 Editor decryptor/encryptor script
 
 ## 2007
 
@@ -62,6 +63,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
   - [dpc](https://github.com/widberg/dpc)
 * The Ugly Duckling and Me - Black Sheep
   - [atk](https://github.com/widberg/atk)
+  - [csc.sc](https://gist.github.com/widberg/28b754af89eb7e24ed152c588c2985b4#file-csc-sc) - `.csc` 010 Editor decryptor/encryptor script
 
 ## 2008
 
@@ -75,6 +77,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 * The Magic Roundabout - Black Sheep
   - PC version has names
   - [atk](https://github.com/widberg/atk)
+  - [csc.sc](https://gist.github.com/widberg/28b754af89eb7e24ed152c588c2985b4#file-csc-sc) - `.csc` 010 Editor decryptor/encryptor script
 * Shaun White Snowboarding/Shaun White Snowboarding: Road Trip - Ubisoft Montreal
   - Only PS2/PSP/Wii use TotemTech
   - PS2 Version has names and layouts
@@ -82,6 +85,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
   - [fat_lin.bms](https://gist.github.com/widberg/ce89e61d2020f30a622e30de4dfa9b2d#file-fat_lin-bms) - `.FAT` and `.LIN` QuickBMS extractor script
 * Warning: Code De La Route - Black Sheep
   - Only Wii uses TotemTech
+  - [csc.sc](https://gist.github.com/widberg/28b754af89eb7e24ed152c588c2985b4#file-csc-sc) - `.csc` 010 Editor decryptor/encryptor script
 
 ## 2009
 
@@ -104,6 +108,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
   - [dpc](https://github.com/widberg/dpc)
 * Racket Sports/Racket Sports Party - Asobo
 * Happy Neuron Academy - Black Sheep
+  - [csc.sc](https://gist.github.com/widberg/28b754af89eb7e24ed152c588c2985b4#file-csc-sc) - `.csc` 010 Editor decryptor/encryptor script
 
 ## 2012
 
