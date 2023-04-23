@@ -7,7 +7,7 @@
 
 ## ATV Outlawed
 
-* [Techshare v1 Game Examples](https://www.slideshare.net/techshareconf/techshare-v1#19)
+* [Advergaming - Techshare v1 #19 - Game Examples](https://www.slideshare.net/techshareconf/techshare-v1#19)
   - A Polish slideshow about advertisements in games with a screenshot labeled "ATV Outlawed"
   - PS3, Xbox 360, Wii, DS, and PC are listed as platforms
   - A target age range of 18-34 years old
