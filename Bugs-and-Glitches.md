@@ -24,7 +24,7 @@ If you alt-tab fast enough the screen will go black and lock until the process i
 
 ## Camp Menu Text Replacement When Exiting With GFWL
 
-
+When you exit with GFWL the camp menu's name gets replaced by the networking menu's name.
 
 ## DirectInput Support Is Broken
 
