@@ -30,6 +30,8 @@ OffRoad/Cheats/DebugCamFOV
 
 ### Program Database
 
+The debug symbols file name is `OffRoadM.pdb`, found using either `dumpbin /PDBPATH:VERBOSE FUEL.exe` or `strings FUEL.exe | grep pdb`. The actual file is sadly not present.
+
 ```plaintext
 d:\work\OffRoad\OffRoadM.pdb
 ```
