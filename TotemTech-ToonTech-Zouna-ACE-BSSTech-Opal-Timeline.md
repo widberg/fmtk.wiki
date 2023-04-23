@@ -156,13 +156,13 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 * A Plague Tale: Requiem - Asobo
   - [APT_DPC_Tool](https://github.com/amrshaheen61/APT_DPC_Tool) - A Plague Tale: Innocence/Requiem DPC tool
 
-## Lost cancelled games that are confirmed to use TotemTech:
+## Lost or Cancelled Games That Are Confirmed to Use TotemTech
 * Totem - Kalisto
 * Fury of the Furries 3D - Kalisto
 * Silent Chaos - Kalisto
   - A demo made by Kalisto for Square
   - [Trailer](https://www.youtube.com/watch?v=6aEdToNfYU8)
 
-## These games may or may not use TotemTech - we weren't able to obtain those to verify them personally:
+## These Games May or May Not Use TotemTech – We Weren’t Able to Obtain Them to Verify Them Personally
 * En Taxi avec Oui-Oui - Black Sheep (2007)
 * PC version of Warning: Code de la Route
