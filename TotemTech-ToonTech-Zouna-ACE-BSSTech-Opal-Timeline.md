@@ -100,6 +100,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
   - [atk](https://github.com/widberg/atk)
   - [dpc](https://github.com/widberg/dpc)
 * Shaun White Snowboarding: World Stage - Ubisoft Montreal
+  - [fat_lin.bms](https://gist.github.com/widberg/ce89e61d2020f30a622e30de4dfa9b2d#file-fat_lin-bms) - `.FAT` and `.LIN` QuickBMS extractor script
 
 ## 2010
 
