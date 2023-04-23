@@ -38,9 +38,8 @@ d:\work\OffRoad\OffRoadM.pdb
 
 # ATV Outlawed
 
-* [Techshare - Advergames i gry w marketingu](https://web.archive.org/web/20100728001512/http://www.nobagames.com:80/aktualnosci/techshare-advergames-i-gry-w-marketingu.html)
 * [Techshare - Advergames i gry w marketingu #19 - Game Examples](https://www.slideshare.net/nobagames/techshare-v1-4460222#19)
-  - A Polish slideshow about advertisements in games with a screenshot labeled "ATV Outlawed"
+  - A Polish slideshow about advertisements in games with a screenshot labeled "ATV Outlawed" originally embedded in [Techshare - Advergames i gry w marketingu](https://web.archive.org/web/20100728001512/http://www.nobagames.com:80/aktualnosci/techshare-advergames-i-gry-w-marketingu.html)
   - PS3, Xbox 360, Wii, DS, and PC are listed as platforms
   - A target age range of 18-34 years old
   - "Static & Dynamic - Global" advertisements in-game
