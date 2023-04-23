@@ -158,6 +158,7 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
 
 ## Lost or Cancelled Games That Are Confirmed to Use TotemTech
 * Totem - Kalisto
+  - [The Story of Totem: How a Cancelled Dreamcast Game Became Flight Simulator 2020](https://www.youtube.com/watch?v=OhZpn6ui2c4)
 * Fury of the Furries 3D - Kalisto
   - [Unseen64: Fury of the Furries 3D [PS2 – Cancelled]](https://www.unseen64.net/2020/11/09/fury-furries-3d-ps2-cancelled/)
 * Silent Chaos - Kalisto
