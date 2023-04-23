@@ -5,6 +5,17 @@
 * [Grand Raid Offroad (Fuel) [X360/PS3/PC - Tech Demo]](https://www.unseen64.net/2009/11/23/grand-raid-offroad-xbox-360-ps3-pc-cancelled/)
 * [What happened to... Grand Raid Offroad (2005) - Every PC Rally Game](https://www.youtube.com/watch?v=Z46SQV4nbtc)
 
+Strings mentioning the "Offroad" name in the executable
+
+```plaintext
+d:\work\offroad\includes\LevelData_G.h
+d:\work\offroad\client\..\Client\Includes\ClientGame.h
+d:\work\offroad\includes\IADynATVPathFinder.h
+OffRoad
+OffRoad/Cheats/DebugCamFOV
+d:\work\OffRoad\OffRoadM.pdb
+```
+
 ## ATV Outlawed
 
 * [Advergaming - Techshare v1 #19 - Game Examples](https://www.slideshare.net/techshareconf/techshare-v1#19)
