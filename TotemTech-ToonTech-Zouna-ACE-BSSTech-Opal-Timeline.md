@@ -79,12 +79,13 @@ See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Re
   - Only PS2/PSP/Wii use TotemTech
   - PS2 Version has names and layouts
   - [Wii prototype available](https://archive.org/details/ShaunWhiteSnowboardingRoadTripPrototype)
+  - [fat_lin.bms](https://gist.github.com/widberg/ce89e61d2020f30a622e30de4dfa9b2d#file-fat_lin-bms) - `.FAT` and `.LIN` QuickBMS extractor script
 * Warning: Code De La Route - Black Sheep
   - Only Wii uses TotemTech
 
 ## 2009
 
-* Fuel - Asobo
+* FUEL - Asobo
   - Press Release XBox 360 build exists
   - [April 1, 2009 XBox 360 prototype is available](https://archive.org/details/FuelApr12009prototype)
   - [fmtk](https://github.com/widberg/fmtk)
