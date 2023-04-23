@@ -24,6 +24,7 @@ Additional reading material for fervid fans. These entries aren't significant en
 [Stunts](https://github.com/widberg/fmtk/wiki/Stunts)  
 [SecuROM](https://github.com/widberg/fmtk/wiki/SecuROM)  
 [SQL](https://github.com/widberg/fmtk/wiki/SQL)  
+[Alternative Names](https://github.com/widberg/fmtk/wiki/Alternative-Names)  
 [Bugs and Glitches](https://github.com/widberg/fmtk/wiki/Bugs-and-Glitches)  
 
 ### TotemTech Resources
