@@ -1,3 +1,5 @@
+There are some considerations that need to be made when adding new content to the game.
+
 # Pilot Liveries
 
 ```text
