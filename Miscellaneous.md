@@ -26,6 +26,7 @@ Additional reading material for fervid fans. These entries aren't significant en
 [SQL](https://github.com/widberg/fmtk/wiki/SQL)  
 [Alternative Names](https://github.com/widberg/fmtk/wiki/Alternative-Names)  
 [Bugs and Glitches](https://github.com/widberg/fmtk/wiki/Bugs-and-Glitches)  
+[Adding Content](https://github.com/widberg/fmtk/wiki/Adding-Content)  
 
 ### TotemTech Resources
 
