@@ -294,6 +294,8 @@ struct BlockDescription
         // This may be 0 and contain compressed objects if the compressed data is sufficiently far enough in the block that the space before it is enough to decompress
         // If there is at least one compressed objects then this may be equal to calculatePaddedSize(largestCompressedObject.objectHeader.decompressedSize - (&largestCompressedObject.data - &block))
         // following the previous rule the game will load without crashing although the original value is usually larger
+        // It is possible that some classes may use this buffer while loading
+        // Stages 7, 8, and 9 call ResourceObject_Z virtual methods
         // Always divisible by 2048
     std::uint32_t crc32;
         // CRC32 hash of the name of the first object in the block
