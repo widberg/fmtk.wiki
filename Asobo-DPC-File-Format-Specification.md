@@ -109,6 +109,10 @@ std::uint32_t calculatePaddingSize(std::uint32_t unpaddedSize)
 }
 ```
 
+## Load Procedure
+
+See the [BigFile Load Procedure entry](https://github.com/widberg/fmtk/wiki/BigFile-Load-Procedure) for more information about how the game loads BigFiles.
+
 # DPC File
 
 ```cpp
