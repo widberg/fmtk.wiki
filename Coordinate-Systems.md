@@ -51,8 +51,7 @@ To convert from FUEL's coordinate system to Direct39 9's coordinate system one m
 Internally 3D points are stored with the components in the following order.
 
 ```cpp
-struct Vec3f
-{
+struct Vec3f {
     float x;
     float y;
     float z;
