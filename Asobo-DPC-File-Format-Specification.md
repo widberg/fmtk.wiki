@@ -60,10 +60,10 @@ Questions I still want answers to:
   - All of the objects may safely be placed into a single block or moved between any number of blocks. ✔️
 * How is the order of blocks determined?
   - The blocks may occur in any order so long as blockWorkingBufferCapacityEven and blockWorkingBufferCapacityOdd are appropriate. ✔️
-  - Maybe be related to the lexicographical order of the path strings before hashing?
+  - Maybe related to the lexicographical order of the path strings before hashing?
 * How is the order of objects in a block determined?
   - The objects may occur in any order so long as the block offset is appropriate. ✔️
-  - Maybe be related to the lexicographical order of the path strings before hashing?
+  - Maybe related to the lexicographical order of the path strings before hashing?
   - Maybe ordered to reduce the block offset?
   - Maybe ordered by dependency excluding duplicates?
   - Maybe an unordered_map-like container was used and it’s effectively random?
@@ -71,7 +71,7 @@ Questions I still want answers to:
   - In P_MOTO.DPC and P_BUGGY.DPC the objects are ordered by dependency with the root of the dependency graph being first.
 * How are the associative arrays in the pool manifest generated?
   - Maybe an unordered_map-like container was used and it’s effectively random?
-  - Maybe be related to the lexicographical order of the path strings before hashing?
+  - Maybe related to the lexicographical order of the path strings before hashing?
 
 ## Uniform Object Locator
 
