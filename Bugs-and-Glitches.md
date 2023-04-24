@@ -44,7 +44,7 @@ Performance decreases dramatically as the game runs and memory usage increases.
 
 ## Collision Crash
 
-The game will crash during a physics collision very rarely. Although if you play for a long enough time it will happen eventually. It can also happen only 1-2 hours into playing.
+The game will crash during a physics collision very rarely. Although if you play for a long enough time it will happen eventually. It can also happen only 1-2 hours into playing. The address of EIP that raises the out-of-bounds memory access looks like a float value. Maybe they are dereferencing a float.
 
 ## Tree Missing Face
 
