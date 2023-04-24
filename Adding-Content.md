@@ -26,9 +26,9 @@ The Icon in the Menu:
 
 # Vehicle Liveries
 
-Need to increment the third argument to `load_vehicle_internal_names_from_trtext@00469DB0`
-
 # Vehicle
+
+Need to increment the third argument to `load_vehicle_internal_names_from_trtext@00469DB0`
 
 ```text
 // Text
