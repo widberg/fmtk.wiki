@@ -298,7 +298,7 @@ struct BlockDescription
         // This may be 0 and contain compressed objects if the compressed data is sufficiently far enough in the block that the space before it is enough to decompress
         // If there is at least one compressed objects then this may be equal to calculatePaddedSize(largestCompressedObject.objectHeader.decompressedSize - (&largestCompressedObject.data - &block))
         // following the previous rule the game will load without crashing although the original value is usually larger
-        // It is possible that some classes may use this buffer while loading
+        // It is possible that some classes may use this buffer while loading (probably not)
         // Stages 7, 8, and 9 call ResourceObject_Z virtual methods
         // Is it constructing the classes in place in this buffer? (no, this pointer isn't in the buffer)
         // Always divisible by 2048
