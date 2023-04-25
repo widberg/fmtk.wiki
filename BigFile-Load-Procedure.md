@@ -38,7 +38,7 @@ Increment the current block index. If all blocks have been processed then the st
 
 ## Stages 7, 8, and 9
 
-The stage's virtual table function is called on all loaded ResourceObject_Zs in the order they appear in each block. Once all objects have been processed for each stage, the stage index is incremented by 1 and returns 1. This can be used to have custom loading procedures that run on each object after other objects have loaded. `Mesh_Z` uses these to do animation setup stuff in stage 7 and 8. `Lod_Z` uses these for animation and sound setup stuff in stage 7.
+The stage's virtual table function is called on all loaded ResourceObject_Zs in the order they appear in each block. Once all objects have been processed for each stage, the stage index is incremented by 1 and returns 1. This can be used to have custom loading procedures that run on each object after other objects have loaded. `Mesh_Z` uses these to do animation setup stuff in stage 7 and 8. `Lod_Z` and `Skin_Z` use these for animation and sound setup stuff in stage 7.
 
 For each of these stages a fixed amount of time is dedicated to running the virtual functions. Once that time is up there are two cases. If all of the objects have been processed for that stage then the stage index is incremented by 1 and returns 1. If there are still objects left to be processed then the stage index is not modified and returns 1.
 
