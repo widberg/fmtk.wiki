@@ -16,7 +16,7 @@ Initialize working buffers and copy pool-related stuff from the header into the 
 
 ## Stage 3
 
-The first block is processed. StreamManager_Z buffers are allocated for the working buffers and the offset pointers are calculated. RTC and Non-RTC BigFiles are handled differently in this stage. The stage index is incremented by 1 and returns 1.
+The first block is loaded for processing. StreamManager_Z buffers are allocated for the working buffers and the offset pointers are calculated. RTC and Non-RTC BigFiles are handled differently in this stage. The stage index is incremented by 1 and returns 1.
 
 # Process Blocks
 
@@ -24,7 +24,7 @@ Stages 4 through 6 are run for each block before advancing to the next block. Th
 
 ## Stage 4
 
-Similar to stage 3, it calls the same method but on `block_index + 1`, although the `BlockDescription` for `block_index` is used. The working buffer cursor, a pointer to the beginning of the BigFile data from the file after the reserved `working_buffer_offset`, is accessed so that stage 5 can proceed. RTC and Non-RTC BigFiles are handled differently in this stage. Increments the stage index by one and jumps straight to stage 5 without returning.
+Processes the current block, starting with the first block. Then it loads the next block for processing in the next iteration of the loop. The working buffer cursor, a pointer to the beginning of the BigFile data from the file after the reserved `working_buffer_offset`, is accessed so that stage 5 can proceed. RTC and Non-RTC BigFiles are handled differently in this stage. Increments the stage index by one and jumps straight to stage 5 without returning.
 
 ## Stage 5
 
