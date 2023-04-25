@@ -24,7 +24,7 @@ Stages 4 through 6 are run for each block before advancing to the next block. Th
 
 ## Stage 4
 
-Similar to stage 3, it calls the same method but on `block_index + 1`, although the `BlockDescription` for `block_index` is used. The working buffer cursor, a pointer to the beginning of the BigFile data from the file after the reserved working_buffer_offset, is accessed so that stage 5 can proceed. RTC and Non-RTC BigFiles are handled differently in this stage. Increments the stage index by one and jumps straight to stage 5 without returning.
+Similar to stage 3, it calls the same method but on `block_index + 1`, although the `BlockDescription` for `block_index` is used. The working buffer cursor, a pointer to the beginning of the BigFile data from the file after the reserved `working_buffer_offset`, is accessed so that stage 5 can proceed. RTC and Non-RTC BigFiles are handled differently in this stage. Increments the stage index by one and jumps straight to stage 5 without returning.
 
 ## Stage 5
 
