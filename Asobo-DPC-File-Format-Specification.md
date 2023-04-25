@@ -172,6 +172,7 @@ struct PrimaryHeader
         // Sum of padded sizes specified in the block descriptions
         // sizeof(PrimaryHeader) + paddedSize will be the starting address of the pool manifest
     std::uint32_t versionPatch;
+        // Unused
         // Corresponds to the patch version in the version string
         // versionPatch values and the corresponding versionString values:
         //   * 272
@@ -186,6 +187,7 @@ struct PrimaryHeader
         //      * "v1.325.50.07 - Asobo Studio - Internal Cross Technology"
         //      * "v1.220.50.07 - Asobo Studio - Internal Cross Technology"
     std::uint32_t versionMinor;
+        // Unused
         // Corresponds to the minor version in the version string
         // versionMinor values and the corresponding versionString values:
         //   * 380
@@ -198,13 +200,26 @@ struct PrimaryHeader
         //      * "v1.325.50.07 - Asobo Studio - Internal Cross Technology"
         //   * 221
         //      * "v1.220.50.07 - Asobo Studio - Internal Cross Technology"
+    std::uint32_t versionMajor;
+        // Unused
+        // Values used in FUEL:
+        //   * 144
+        //      * "v1.220.50.07 - Asobo Studio - Internal Cross Technology"
+        //   * 146
+        //      * "v1.325.50.07 - Asobo Studio - Internal Cross Technology"
+        //   * 211
+        //      * "v1.379.60.09 - Asobo Studio - Internal Cross Technology"
+        //   * 249
+        //      * "v1.381.64.09 - Asobo Studio - Internal Cross Technology"
+        //      * "v1.381.65.09 - Asobo Studio - Internal Cross Technology"
+        //   * 252
+        //      * "v1.381.66.09 - Asobo Studio - Internal Cross Technology"
+        //   * 253
+        //      * "v1.381.67.09 - Asobo Studio - Internal Cross Technology"
     BlockDescription blockDescriptions[64];
         // Array of BlockDescriptions
         // Only the first blockCount number of block descriptions are populated with information
         // The remaining descriptions are filled with null bytes
-    std::uint32_t zero;
-        // Always 0
-        // Used to pad the next field to a multiple of 16
     std::uint32_t poolManifestPaddedSize;
         // poolManifestPaddedSize << 0xB is the size of the pool manifest
         // Equals 0 when there is no pool manifest
@@ -256,23 +271,6 @@ struct PrimaryHeader
 ```cpp
 struct BlockDescription
 {
-    std::uint32_t blockType;
-        // Unused
-        // Values used in FUEL:
-        //   * 0 - Not the first block
-        //   * 144
-        //      * "v1.220.50.07 - Asobo Studio - Internal Cross Technology"
-        //   * 146
-        //      * "v1.325.50.07 - Asobo Studio - Internal Cross Technology"
-        //   * 211
-        //      * "v1.379.60.09 - Asobo Studio - Internal Cross Technology"
-        //   * 249
-        //      * "v1.381.64.09 - Asobo Studio - Internal Cross Technology"
-        //      * "v1.381.65.09 - Asobo Studio - Internal Cross Technology"
-        //   * 252
-        //      * "v1.381.66.09 - Asobo Studio - Internal Cross Technology"
-        //   * 253
-        //      * "v1.381.67.09 - Asobo Studio - Internal Cross Technology"
     std::uint32_t objectCount;
         // Number of objects in the object array
         // This field cannot be 0
@@ -305,6 +303,8 @@ struct BlockDescription
         // Always divisible by 2048
     std::uint32_t crc32;
         // CRC32 hash of the name of the first object in the block
+    std::uint32_t zero;
+        // Always 0
 };
 ```
 
