@@ -160,6 +160,7 @@ struct PrimaryHeader
         // uses raw malloc
         // A heap allocated buffer of size blockWorkingBufferCapacityEven is used to load even indexed blocks to be operated on
         // This is effectively the padded size of the largest even indexed block with the workingBufferOffset added to it
+        // The pool might borrow this buffer for processing the pool manifest
         // Must be a multiple of 2048
         // This field cannot be 0
     std::uint32_t blockWorkingBufferCapacityOdd;
