@@ -8,7 +8,7 @@ The version string is checked. The stage index is incremented by 1 and returns 1
 
 ## Stage 1
 
-StreamManager_Z buffers are setup. The stage index is incremented by 1 and returns 1.
+A StreamManager_Z buffer is setup for the header data. The stage index is incremented by 1 and returns 1.
 
 ## Stage 2
 
