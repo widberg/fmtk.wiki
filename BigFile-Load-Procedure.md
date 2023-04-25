@@ -28,7 +28,7 @@ Similar to stage 3, it calls the same method but on `block_index + 1`, although 
 
 ## Stage 5
 
-All of the objects in the block are loaded in sequence into the class manager and a pointer to each is stored in the loader for later processing. The stage index is incremented by 1 and returns 1.
+All of the objects in the block are loaded in sequence into the class manager and a pointer to each is stored in the loader for later processing. Each object has its link header virtual function called, is decompressed, and its body load virtual function called in that order before processing the next object. The stage index is incremented by 1 and returns 1.
 
 ## Stage 6
 
