@@ -20,7 +20,7 @@ The first block is processed. StreamManager_Z buffers are allocated for the work
 
 # Process Blocks
 
-Stages 4 through 6 are run for each block before advancing to the next block. The first block is included in these stages.
+Stages 4 through 6 are run for each block before advancing to the next block. The first block is included in these stages. In earlier games, this section was all one stage, stage 4.
 
 ## Stage 4
 
