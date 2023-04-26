@@ -51,6 +51,7 @@ Questions I still want answers to:
 * How is the order of blocks determined?
   - The blocks may occur in any order so long as blockWorkingBufferCapacityEven and blockWorkingBufferCapacityOdd are appropriate. ✔️
   - Maybe related to the lexicographical order of the path strings before hashing?
+  - The decompressed size of the largest compressed object in each block seems to decrease as the block index increases
 * How is the order of objects in a block determined?
   - The objects may occur in any order so long as the block offset is appropriate. ✔️
   - Maybe related to the lexicographical order of the path strings before hashing?
