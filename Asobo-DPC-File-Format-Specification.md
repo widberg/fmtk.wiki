@@ -46,7 +46,7 @@ For more information about what work still needs to be done, see the [BigFile Ne
 
 A path to an object in a DPC.
 
-The projects `crc32` and `crc32gpu` are being used to research possible ways to recover the Uniform Object Locator from the CRC32 hash.
+The [fuel-brute repository](https://github.com/widberg/fuel-brute) is being used to research possible ways to recover the Uniform Object Locator from the CRC32 hash.
 
 `[a-zA-Z0-1_]+|DB:>[a-zA-Z0-1_>\-]+[.][a-zA-Z0-1_\-]+`
 
