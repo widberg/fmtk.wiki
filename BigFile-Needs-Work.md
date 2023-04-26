@@ -20,6 +20,7 @@ Questions I still want answers to:
   - The first object in a block is rarely compressed. This is to minimize the offset.
 * How is the number of blocks determined?
   - All of the objects may safely be placed into a single block or moved between any number of blocks. ✔️
+  - Seem to be split to have a similar size so that loading doesn't stall too long on a single block
 * How is the order of blocks determined?
   - The blocks may occur in any order so long as blockWorkingBufferCapacityEven and blockWorkingBufferCapacityOdd are appropriate. ✔️
   - Maybe related to the lexicographical order of the path strings before hashing?
