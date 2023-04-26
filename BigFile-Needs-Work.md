@@ -8,54 +8,40 @@ Questions I still want answers to:
   - Ratio? - anything bellow or equal to 20%/25% is not compressed floor the ratio before the comparison ✅
   - The first object in a block is rarely compressed. This is to minimize the offset.
 
-* How are the fields with `// NEEDS WORK` calculated?
-
 # Header
 
 ## Primary Header
 
-```plaintext
-    std::uint32_t poolManifestUnused0;
-        // NEEDS WORK
-        // Unused
-        // This field is copied to the internal DPC header representation but that copy does not *appear* to be used
-        // Always equals poolManifestUnused1
-        // Equals 0 when there is no pool manifest
-    std::uint32_t poolManifestUnused1;
-        // NEEDS WORK
-        // Unused
-        // This field is copied to the internal DPC header representation but that copy does not *appear* to be used
-        // Always equals poolManifestUnused0
-        // Equals 0 when there is no pool manifest
-```
+### `poolManifestUnused0` and `poolManifestUnused1`
+
+* These fields are copied to the internal DPC header representation but those copies do not *appear* to be used
+* Always equal to each other
+* Equals 0 when there is no pool manifest
 
 ## BlockDescription
 
-```plaintext
-    std::uint32_t workingBufferOffset;
-        // NEEDS WORK
-        // Observations:
-        //   This is often extremely large for the last block
-        //   This may be non-zero even when the block contains no compressed objects and the DPC contains no pool
-        //   HUB_YELLOWS and TELEPORT_HELICO are good examples of the previous statement
-        //   TELE_01 has 1 object in the last block and a massive offset
-        //   THE_INTRO has a block with 0 offset
-        //   USA1 has all 0 offsets except for the last block which is >10,000,000
-        // When isNotRTC == 1 this value is used as the workingBufferOffset otherwise it is unused but will still have a value
-        // This is the size of the area used to decompress/process blockObjects aka how far from the beginning of the working buffer to offset the block data which may or may not have compressed objects in it
-        // The previous statement is only half true; for the last block this field is exceptionally large
-        // The last one might be big because it has to accommodate pool stuff sometimes (not true, big even if no pool)
-        // Indexing data similar to the pool manifest can be found in this space while the last block is processed
-        // This could be the reason last block has a big value
-        // Might be where the lookup table for objects in the dpc winds up
-        // This may be 0 and contain compressed objects if the compressed data is sufficiently far enough in the block that the space before it is enough to decompress
-        // If there is at least one compressed objects then this may be equal to calculatePaddedSize(largestCompressedObject.objectHeader.decompressedSize - (&largestCompressedObject.data - &block))
-        // following the previous rule the game will load without crashing although the original value is usually larger
-        // It is possible that some classes may use this buffer while loading (probably not)
-        // Stages 7, 8, and 9 call ResourceObject_Z virtual methods
-        // Is it constructing the classes in place in this buffer? (no, this pointer isn't in the buffer)
-        // Always divisible by 2048
-```
+### `workingBufferOffset`
+
+* This is often extremely large for the last block
+* This may be non-zero even when the block contains no compressed objects and the DPC contains no pool
+  - HUB_YELLOWS and TELEPORT_HELICO are good examples of the previous statement
+  - TELE_01 has 1 object in the last block and a massive offset
+  - THE_INTRO has a block with 0 offset
+  - USA1 has all 0 offsets except for the last block which is >10,000,000
+* When isNotRTC == 1 this value is used as the workingBufferOffset otherwise it is unused but will still have a value
+* This is the size of the area used to decompress/process blockObjects aka how far from the beginning of the working buffer to offset the block data which may or may not have compressed objects in it
+* The previous statement is only half true; for the last block this field is exceptionally large
+* The last one might be big because it has to accommodate pool stuff sometimes (not true, big even if no pool)
+* Indexing data similar to the pool manifest can be found in this space while the last block is processed
+* This could be the reason last block has a big value
+* Might be where the lookup table for objects in the dpc winds up
+* This may be 0 and contain compressed objects if the compressed data is sufficiently far enough in the block that the space before it is enough to decompress
+* If there is at least one compressed objects then this may be equal to `calculatePaddedSize(largestCompressedObject.objectHeader.decompressedSize - (&largestCompressedObject.data - &block))`
+* following the previous rule the game will load without crashing although the original value is usually larger
+* It is possible that some classes may use this buffer while loading (probably not)
+* Stages 7, 8, and 9 call ResourceObject_Z virtual methods
+* Is it constructing the classes in place in this buffer? (no, this pointer isn't in the buffer)
+* Always divisible by 2048
 
 # Block Sector
 
