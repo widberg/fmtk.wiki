@@ -8,32 +8,37 @@ The [spline_z_visualizer.py](https://gist.github.com/widberg/9e4a41227f3af1640e0
 
 Collection of quadratic 3D Bezier curve segments
 
-```cpp
+```rust
+struct SplineSegmentSubdivision {
+    /// Endpoints of the line segment
+    Vec3f P[2];
+    /// Length of the line segment
+    /// Distance between P[0] and P[1]
+    f32 length;
+};
+
+struct SplineSegment {
+    /// P and T contain indices into vertices
+    /// Control points { P[0], T[0], T[1], P[1] }
+    u16 P[2];
+    u16 T[2];
+    /// 0x10000000
+    /// 0x30000000
+    u32 flags;
+    /// Length of the spline segment
+    f32 length;
+    /// Approximation of the spline segment divided into 8 line segments
+    /// P[0] of a subdivision will always be equal to P[1] of the previous subdivision if one exists
+    SplineSegmentSubdivision spline_segment_subdivisions[8];
+};
+
 struct Spline_Z : Object_Z {
-    PascalArray<Vec3f> vertices;
-    PascalArray<struct SplineSegment {
-        std::uint16_t P[2];
-        std::uint16_t T[2];
-            // P and T contain indices into vertices
-            // Control points { P[0], T[0], T[1], P[1] }
-        std::uint32_t flags;
-        float length;
-            // Length of the spline segment
-        struct SplineSegmentSubdivision {
-            Vec3f P[2];
-                // Endpoints of the line segment
-            float length;
-                // Length of the line segment
-                // Distance between P[0] and P[1]
-        } splineSegmentSubdivisions[8];
-            // Approximation of the spline segment divided into 8 line segments
-            // P[0] of a subdivision will always be equal to P[1] of the previous subdivision if one exists
-    }> splineSegments;
-        // Array of quadratic 3D Bezier curves that make up this spline
-        // P[0] of a segment will always be equal to P[1] of the previous segment if one exists
+    std::assert(type == ObjectType::Spline_Z, "type != ObjectType::Spline_Z");
+    DynArray_Z<Vec3f> vertices;
+    DynArray_Z<SplineSegment> spline_segments;
+    /// (1, 0, 0, 1)
     Vec4f vec;
-        // (1, 0, 0, 1)
-    float length;
-        // Length of the spline
+    /// Length of the spline
+    f32 length;
 };
 ```
