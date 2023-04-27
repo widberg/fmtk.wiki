@@ -2,6 +2,8 @@
 [zouna-templates-docs rat/Surface_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/rat/Surface_Z.bt)  
 [ImFUEL Surface_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Surface_Z.hexpat)
 
+[Wikipedia Bézier surface](https://en.wikipedia.org/wiki/B%C3%A9zier_surface)
+
 ```cpp
 struct Surface_Z : Object_Z {
     PascalArray<Vec3f> vertices;
