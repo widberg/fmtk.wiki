@@ -27,10 +27,10 @@ struct SplineGraph_Z : Object_Z {
     float unknown6;
         // [0, 1]
     PascalArray<std::uint32_t> unknown7s;
-        // size equals unknown0s.count, unknown8s.count
+        // size equals vecs.count, unknown8s.count
         // filled with 0s
     PascalArray<PascalArray<std::uint8_t>> unknown8s;
-        // size equals unknown0s.count, unknown8s.count
+        // size equals vecs.count, unknown8s.count
         // filled with 0s
     PascalArray<PascalArray<std::uint8_t>> unknown9s;
         // size equals unknown1Count
