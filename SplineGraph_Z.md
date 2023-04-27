@@ -1,19 +1,22 @@
 [ImFUEL SplineGraph_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/SplineGraph_Z.hexpat)
 
 ```rust
-struct Unknown1 {
-    u16 points_indices[4];
+struct SplineSegment {
+    /// P and T contain indices into vertices
+    /// Control points { P[0], T[0], T[1], P[1] }
+    u16 P[2];
+    u16 T[2];
     u16 unknown;
     std::assert(unknown == 0 || unknown == 2, "unknown != 0,2");
     u16 equals4096;
     std::assert(equals4096 == 4096, "equals4096 != 4096");
-    f32 f32s[57];
+    Vec3f f32s[19];
 };
 
 struct SplineGraph_Z : Object_Z {
     std::assert(type == ObjectType::SplineGraph_Z, "type != ObjectType::SplineGraph_Z");
     DynArray_Z<Vec3f> points;
-    DynArray_Z<Unknown1> unknown1s;
+    DynArray_Z<SplineSegment> spline_segments;
     f32 unknown2;
     std::assert(unknown2 >= 0 && unknown2 <= 1, "unknown2 < 0 || unknown2 > 1");
     f32 unknown3;
@@ -31,7 +34,7 @@ struct SplineGraph_Z : Object_Z {
     std::assert(unknown8s.size == unknown7s.size, "unknown8s.size != unknown7s.size");
     std::assert(all_empty(unknown8s.data), "!all_empty(unknown8s.data)");
     DynArray_Z<DynArray_Z<u8>> unknown9s;
-    std::assert(unknown9s.size == unknown1s.size, "unknown9s.size != unknown1s.size");
+    std::assert(unknown9s.size == spline_segments.size, "unknown9s.size != spline_segments.size");
     std::assert(all_empty(unknown9s.data), "!all_empty(unknown9s.data)");
 };
 ```
