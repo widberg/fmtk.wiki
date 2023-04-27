@@ -1,6 +1,8 @@
 [Chum World SPLINE](https://github.com/Jellonator/chum-world/wiki/SPLINE)  
 [ImFUEL Spline_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Spline_Z.hexpat)
 
+[Wikipedia Quadratic Bézier curves](https://en.wikipedia.org/wiki/B%C3%A9zier_curve#Quadratic_B.C3.A9zier_curves)
+
 Quadratic 3D Bezier curve segments
 
 ```cpp
