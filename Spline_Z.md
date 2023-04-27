@@ -4,6 +4,8 @@
 [Wikipedia Spline (Mathematics)](https://en.wikipedia.org/wiki/Spline_(mathematics))  
 [Wikipedia Quadratic Bézier Curves](https://en.wikipedia.org/wiki/B%C3%A9zier_curve#Quadratic_B.C3.A9zier_curves)
 
+The [spline_z_visualizer.py](https://gist.github.com/widberg/9e4a41227f3af1640e0d4c7127dc0cdd#file-spline_z_visualizer-py) script is able to visualize `Spline_Z` data using Matplotlib.
+
 Collection of quadratic 3D Bezier curve segments
 
 ```cpp
