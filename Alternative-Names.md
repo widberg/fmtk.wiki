@@ -48,3 +48,16 @@ d:\work\OffRoad\OffRoadM.pdb
   - A reference to the name in the game's executable
 * [setup.cfg](https://github.com/widberg/fmtk/wiki/setup.cfg)
   - A reference to the name in `GameSetup.exe`'s `setup.cfg` file
+
+## Possible Series of Events
+
+Prominent TotemTech Underground community member TwoSpacesSG has theorized a series of events that could have led to this name being used at some point during development. This is pure speculation on his part, but it is fun to imagine things so I'll include it here.
+
+* On the Polish presentation, the two companies present were EA and Ubisoft
+* EA has bought the rights to Acclaim's Burnout series, so I wonder if they've also done the same with Acclaim's ATV Quad Power Racing series, and ATV Outlawed was their attempted continuation
+* Acclaim releases ATV 1 and 2
+* Acclaim cancels ATV 3 due to bankruptcy
+* EA buys the rights to the Acclaim ATV series
+* EA and Asobo by some combination of events reach an agreement to make ATV 3 (Outlawed) again out of their Grand Raid Offroad game
+* For some reason it is cancelled
+* Asobo goes to publishers once more, finds Codemasters and reach an agreement to make it their new IP called FUEL (which did not see continuation)
