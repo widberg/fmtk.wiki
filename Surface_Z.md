@@ -6,6 +6,8 @@
 
 The [surface_z_visualizer.py](https://gist.github.com/widberg/b77afd0c656b98dadb6370d2e58061a6#file-surface_z_visualizer-py) script is able to visualize `Surface_Z` data using Matplotlib.
 
+[SurfaceRelated.cpp](https://github.com/SabeMP/zouna-templates-docs/blob/master/code/SurfaceRelated.cpp)
+
 Collection of quadratic 3D Bezier patches
 
 ```cpp
