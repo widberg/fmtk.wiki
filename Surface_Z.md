@@ -4,6 +4,10 @@
 
 [Wikipedia Bézier surface](https://en.wikipedia.org/wiki/B%C3%A9zier_surface)
 
+The [surface_z_visualizer.py](https://gist.github.com/widberg/b77afd0c656b98dadb6370d2e58061a6#file-surface_z_visualizer-py) script is able to visualize `Surface_Z` data using Matplotlib.
+
+Collection of quadratic 3D Bezier patches
+
 ```cpp
 struct Surface_Z : Object_Z {
     PascalArray<Vec3f> vertices;
