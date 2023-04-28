@@ -1,1 +1,1 @@
-The file `GameTsc/Story/IgaCells.tsc` contains a series of `AddIGACell` commands.
+The file `GameTsc/Story/IgaCells.tsc` contains a series of `AddIGACell` commands. Each command has a unique index starting at `1` and incrementing for each command as the first argument. The second argument is a string containing the path to a billboard texture in the `USA1.DPC` BigFile.
