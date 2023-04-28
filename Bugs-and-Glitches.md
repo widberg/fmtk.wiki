@@ -8,7 +8,12 @@ The `EnableVSYnc` command appears to have no effect on the actual VSync setting.
 
 ## Weird FPS Locking Behavior
 
-When launching the game with `DisableMOvie` so that the intro video is never played, the framerate will be locked ~65 fps. After enabling movies again and playing one, the framerate will be unlocked.
+When launching the game with `DisableMOvie` so that the intro video is never played, the framerate will be capped 64 fps. After enabling movies again and playing one, the framerate will be unlocked, or the limit is high enough that it is not hit. This indicates that the [Bink Video](http://www.radgametools.com/bnkmain.htm) player used by the game is affecting the game's framerate cap.
+
+Prominent TotemTech Underground member [SabeMP](https://github.com/SabeMP) has discovered the cause of this bug and introduced a fix for the Ratatouille video game in commit [7bdc9cb: Added 64fps bug fix. Added removeFpsCap option](https://github.com/SabeMP/taR/commit/7bdc9cb7e6ef2283fbac1dd03e8788bcea07cd9e) of his [taR](https://github.com/SabeMP/taR) custom launcher for the PC version of Ratatouille. An explanation of the cause of the bug as described by SabeMP follows.
+
+
+The bug is caused by a change from the default value of the system timer resolution by binkw32.dll, the dynamic library used by Bink Video. The article [Windows Timer Resolution: The Great Rule Change](https://randomascii.wordpress.com/2020/10/04/windows-timer-resolution-the-great-rule-change/) was instrumental in SabeMP's discovery of the cause of the bug.
 
 ## Weird Driver Model Pose On Spawn
 
