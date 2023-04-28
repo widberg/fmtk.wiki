@@ -8,6 +8,7 @@ Additional reading material for fervid fans. These entries aren't significant en
 [DftMap.map](https://github.com/widberg/fmtk/wiki/DftMap.map)  
 [dfe](https://github.com/widberg/fmtk/wiki/dfe)  
 [trtext](https://github.com/widberg/fmtk/wiki/trtext)  
+[IgaCells.tsc](https://github.com/widberg/fmtk/wiki/IgaCells.tsc)  
 
 ### Reference Tables
 
