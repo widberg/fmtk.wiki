@@ -2,21 +2,25 @@
 
 A lowest common denominator representation of all the versions of each class. This is what gets serialized/deserialized to/from JSON. Should improve compatibility between tools for each game. Some features are only available in certain versions, if an unavailable feature is used then there should be a serialization warning/error.
 
-# Subcommands
+# CLI
 
-## Extract
+Should infer endianness from the file extension. Should infer which backend to use from the version number in the BigFile.
 
-### Options
+## Subcommands
 
-#### Version Number Override
+### Extract
 
-#### Endian Override
+#### Options
 
-## Create
+##### Version Number Override
 
-#### Version Number Override
+##### Endianness Override
 
-#### Endian Override
+### Create
+
+##### Version Number Override
+
+##### Endianness Override
 
 # Types
 
