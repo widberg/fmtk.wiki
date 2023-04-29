@@ -1,6 +1,6 @@
 # Philosophy
 
-In general, the tool should be more forgiving than its predecessor. Prefer warnings to errors, don't give up extracting a BigFile due to one bad object, etc... It should be more performant, read/write from/to files less, use buffered readers/writers, allocate less memory, etc...
+In general, the tool should be more forgiving than its predecessor. Prefer warnings to errors, don't give up extracting a BigFile due to one bad object, etc... It should be more performant, read/write from/to files less, use buffered readers/writers, allocate less memory, allow the choice of BSON, etc...
 
 # Shadow Types
 
