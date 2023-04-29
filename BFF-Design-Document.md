@@ -60,6 +60,8 @@ Version agnostic BigFile interface
 
 ## Binary Structures
 
+A library of frequently seen structures shared between many classes.
+
 ### Name_Z
 
 Representable by a `String` or `u32`.
