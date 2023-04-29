@@ -16,6 +16,10 @@ In the same sense, the LZRS compression should be considered an implementation d
 
 A lowest common denominator representation of all the versions of each class. This is what gets serialized/deserialized to/from JSON. Should improve compatibility between tools for each game. Some features are only available in certain versions, if an unavailable feature is used then there should be a serialization warning/error.
 
+# Timestamping
+
+If the tool is too slow on large BigFiles we could keep track of the edit times of the processed data and only re-build them into class objects if they have been touched. This would require a cache of the raw binary data breaking the earlier statement.
+
 # CLI
 
 Should infer endianness from the file extension. Should infer which backend to use from the version number in the BigFile.
