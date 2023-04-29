@@ -58,6 +58,8 @@ Fixed length array
 
 ### NumeratorFloat
 
+Divides the backing type by a fixed value.
+
 ### SignedNormalFloat
 
 Like in the mesh vertices normals/tangents. This will normalize the number between -1 and 1 inclusive.
