@@ -58,4 +58,6 @@ Fixed length array
 
 ### NumeratorFloat
 
-### SignedNormalFloat
+### NormalFloat
+
+Like in the mesh vertices normals/tangents. For unsigned backing types, this will normalize the number between 0 and 1 inclusive. For signed backing types, this will normalize the number between -1 and 1 inclusive.
