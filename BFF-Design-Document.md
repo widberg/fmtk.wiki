@@ -36,6 +36,10 @@ Should infer endianness from the file extension. Should infer which backend to u
 
 ##### Endianness Override
 
+##### Raw
+
+Dump only the raw class data and not the processed data.
+
 ##### Names File
 
 A name file to automatically annotate the objects with.
