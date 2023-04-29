@@ -8,8 +8,6 @@ In general, the tool should be more forgiving than its predecessor. Prefer warni
 
 The CRC-32 representation of names in file names should be in fixed-width hexadecimal numbers. Name files should allow signed/unsigned/hexadecimal hashes, the format can be declared with a pragma or a command-line option. Asobo's signed format should be the default.
 
-The expectation should be that nobody cares about what's in the raw binary data. By default, only processed data should be written to disk. There can be an option to dump/load the raw data. If there is no parser for a class then we can dump the raw data regardless.
-
 In the same sense, the LZRS compression should be considered an implementation detail and there is no reason to allow still-compressed data to be dumped.
 
 # Shadow Types
@@ -18,7 +16,7 @@ A lowest common denominator representation of all the versions of each class. Th
 
 # Timestamping
 
-If the tool is too slow on large BigFiles we could keep track of the edit times of the processed data and only re-build them into class objects if they have been touched. This would require a cache of the raw binary data breaking the earlier statement.
+If the tool is too slow on large BigFiles we could keep track of the edit times of the processed data and only re-build them into class objects if they have been touched.
 
 # GUI
 
@@ -37,10 +35,6 @@ Should infer endianness from the file extension. Should infer which backend to u
 ##### Version Number Override
 
 ##### Endianness Override
-
-##### Raw
-
-In addition to the JSON/BSON and associated data files (DDS for Bitmap_Z, bin for Binary_Z, txt for Userdefine_Z, etc...) also dump the raw class data. Perhaps there should also be a "raw only" option that does not export the processed files at all.
 
 ##### Names File
 
