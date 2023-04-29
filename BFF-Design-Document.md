@@ -1,8 +1,16 @@
+# BFF
+
+An opinionated BigFile tool.
+
 # Philosophy
 
 In general, the tool should be more forgiving than its predecessor. Prefer warnings to errors, don't give up extracting a BigFile due to one bad object, etc... It should be more performant, read/write from/to files less, use buffered readers/writers, allocate less memory, allow the choice of BSON, etc...
 
 The CRC-32 representation of names in file names should be in fixed-width hexadecimal numbers. Name files should allow signed/unsigned/hexadecimal hashes, the format can be declared with a pragma or a command-line option. Asobo's signed format should be the default.
+
+The expectation should be that nobody cares about what's in the raw binary data. By default, only processed data should be written to disk. There can be an option to dump/load the raw data. If there is no parser for a class then we can dump the raw data regardless.
+
+In the same sense, the LZRS compression should be considered an implementation detail and there is no reason to allow still-compressed data to be dumped.
 
 # Shadow Types
 
@@ -22,9 +30,9 @@ Should infer endianness from the file extension. Should infer which backend to u
 
 ##### Endianness Override
 
-##### Unpack
+##### Raw
 
-Unpack the objects into JSON/BSON and associated data files (DDS for Bitmap_Z, bin for Binary_Z, txt for Userdefine_Z, etc...)
+In addition to the JSON/BSON and associated data files (DDS for Bitmap_Z, bin for Binary_Z, txt for Userdefine_Z, etc...) also dump the raw class data. Perhaps there should also be a "raw only" option that does not export the processed files at all.
 
 ##### Names File
 
@@ -36,9 +44,9 @@ A name file to automatically annotate the objects with.
 
 ##### Endianness Override
 
-##### Pack
+##### Raw
 
-Pack the objects into the class format from the unpacked files before writing to the BigFile.
+Use the raw class data instead of re-packing the processed data.
 
 # Types
 
