@@ -2,30 +2,30 @@
 [ImFUEL CollisionVol_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/CollisionVol_Z.hexpat)
 
 ```cpp
-struct CollisionVol_Z : Object_Z {
-    std::uint32_t one;
-        // Always 1
-    Mat4f localTransform;
-    Mat4f localTransformInverse;
-    std::uint32_t zeros[28];
-    crc32_t volumeType;
-    std::uint32_t zero;
-        // Always 0
+struct CollisionVolInfo {
+    Mat4f local_transform;
+    Mat4f local_transform_inverse;
 };
-```
 
-```cpp
-//------------------------------------------------
-//--- 010 Editor v11.0.1 Binary Template
-//------------------------------------------------
-
-struct CollisionVol_Z
-{
-    uint32 one;
-    float localTransform[16];
-    float localTransformInverse[16];
-    uint32 zeros[28];
-    uint32 volumeType;
-    uint32 zero;
-} collisionvol;
+struct CollisionVol_Z : Object_Z {
+    std::assert(type == ObjectType::CollisionVol_Z, "type != ObjectType::CollisionVol_Z");
+    DynArray_Z<CollisionVolInfo> collision_vol_info;
+    std::assert(collision_vol_info.size == 1, "collision_vol_info.size != 1");
+    Name_Z in_message_id;
+    std::assert(in_message_id == 0, "in_message_id != 0");
+    Name_Z out_message_id;
+    std::assert(out_message_id == 0, "out_message_id != 0");
+    Name_Z node_name_params[12];
+    std::assert(all_eq(node_name_params, 0), "!all_eq(node_name_params, 0)");
+    f32 float_params[12];
+    std::assert(all_eq(float_params, 0), "!all_eq(float_params, 0)");
+    DynArray_Z<Name_Z> anim_frame_names;
+    std::assert(anim_frame_names.size == 0, "anim_frame_names.size != 0");
+    DynArray_Z<Name_Z> material_anim_names;
+    std::assert(material_anim_names.size == 0, "material_anim_names.size != 0");
+    Name_Z volume_type;
+    /// Delay between when StartNodeAnims is called and the animFrames actually start playing
+    f32 delay;
+    std::assert(delay == 0, "delay != 0");
+};
 ```
