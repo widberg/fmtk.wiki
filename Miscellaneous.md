@@ -2,6 +2,8 @@ Additional reading material for fervid fans. These entries aren't significant en
  
 ### Files, Directories, and Registry
 
+Notes about the purpose of files, directories, and registry keys used by the game.
+
 [Registry](https://github.com/widberg/fmtk/wiki/Registry)  
 [config.opt](https://github.com/widberg/fmtk/wiki/config.opt)  
 [setup.cfg](https://github.com/widberg/fmtk/wiki/setup.cfg)  
@@ -12,12 +14,16 @@ Additional reading material for fervid fans. These entries aren't significant en
 
 ### Reference Tables
 
+Tables of values that are useful to have at hand while reverse engineering the game.
+
 [Camp Details](https://github.com/widberg/fmtk/wiki/Camp-Details)  
 [Vehicle Details](https://github.com/widberg/fmtk/wiki/Vehicle-Details)  
 [Career Race Details](https://github.com/widberg/fmtk/wiki/Career-Race-Details)  
 [Challenge Race Details](https://github.com/widberg/fmtk/wiki/Challenge-Race-Details)  
 
 ### FUEL Resources
+
+More general resources related to the game and its history.
 
 [Coordinate Systems](https://github.com/widberg/fmtk/wiki/Coordinate-Systems)  
 [PATCH_FLAGS](https://github.com/widberg/fmtk/wiki/PATCH_FLAGS)  
@@ -31,15 +37,21 @@ Additional reading material for fervid fans. These entries aren't significant en
 
 ### TotemTech Resources
 
+More general resources related to the game engine.
+
 [Special Values](https://github.com/widberg/fmtk/wiki/Special-Values)  
 [TotemTech Modding Resources](https://github.com/widberg/fmtk/wiki/TotemTech-Modding-Resources)  
 
 ### FMTK Resources
 
+Notes about the FMTK project.
+
 [Logo Lore](https://github.com/widberg/fmtk/wiki/Logo-Lore)  
 [How To Help](https://github.com/widberg/fmtk/wiki/How-To-Help)  
 
 ### General Resources
+
+Guides and lists related to reverse engineering and more advanced computer use.
 
 [How to Use the Command Line](https://github.com/widberg/fmtk/wiki/How-to-Use-the-Command-Line)  
 [Reverse Engineering Tools](https://github.com/widberg/fmtk/wiki/Reverse-Engineering-Tools)  
