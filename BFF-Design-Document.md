@@ -14,11 +14,15 @@ In the same sense, the LZRS compression should be considered an implementation d
 
 # Shadow Types
 
-A lowest common denominator representation of all the versions of each class. This is what gets serialized/deserialized to/from JSON. Should improve compatibility between tools for each game. Some features are only available in certain versions, if an unavailable feature is used then there should be a serialization warning/error.
+A lowest common denominator representation of all the versions of each class. This is what gets serialized/deserialized to/from JSON. Should improve compatibility between tools for each game. Some features are only available in certain versions, if an unavailable feature is used then there should be a serialization warning.
 
 # Timestamping
 
 If the tool is too slow on large BigFiles we could keep track of the edit times of the processed data and only re-build them into class objects if they have been touched. This would require a cache of the raw binary data breaking the earlier statement.
+
+# GUI
+
+If you can do it with the CLI or by editing the manifest you should be able to do it with the GUI.
 
 # CLI
 
