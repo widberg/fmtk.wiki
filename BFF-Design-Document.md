@@ -10,6 +10,8 @@ The CRC-32 representation of names in file names should be in fixed-width hexade
 
 The LZRS compression should be considered an implementation detail and there is no reason to allow still-compressed data to be dumped.
 
+Ideally, we should also hide the raw binary data but we might need to save that to speed up processing.
+
 All of the core functionality should be implemented in a library separate from the CLI or GUI.
 
 # Shadow Types
