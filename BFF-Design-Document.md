@@ -38,6 +38,8 @@ Should infer endianness/platform from the file extension. Should infer which bac
 
 ##### Version Number Override
 
+Version number to treat the BigFile as having.
+
 ##### Endianness Override
 
 ##### Platform Override
@@ -53,6 +55,8 @@ A name file to automatically annotate the objects with.
 ### Create
 
 ##### Version Number Override
+
+Version number to treat the BigFile as having when building objects. Should also be able to pick a separate number to write to the file.
 
 ##### Endianness Override
 
