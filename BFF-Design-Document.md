@@ -28,7 +28,7 @@ If you can do it with the CLI or by editing the manifest you should be able to d
 
 # CLI
 
-Should infer endianness from the file extension. Should infer which backend to use from the version number in the BigFile.
+Should infer endianness/platform from the file extension. Should infer which backend to use from the version number in the BigFile.
 
 ## Subcommands
 
@@ -39,6 +39,8 @@ Should infer endianness from the file extension. Should infer which backend to u
 ##### Version Number Override
 
 ##### Endianness Override
+
+##### Platform Override
 
 ##### Raw
 
@@ -53,6 +55,8 @@ A name file to automatically annotate the objects with.
 ##### Version Number Override
 
 ##### Endianness Override
+
+##### Platform Override
 
 ##### Raw
 
