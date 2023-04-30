@@ -56,7 +56,11 @@ A name file to automatically annotate the objects with.
 
 ##### Version Number Override
 
-Version number to treat the BigFile as having when building objects. Should also be able to pick a separate number to write to the file.
+Version number to treat the BigFile as having when building objects.
+
+##### Version String Override
+
+Should also be able to pick a separate number to write to the file.
 
 ##### Endianness Override
 
