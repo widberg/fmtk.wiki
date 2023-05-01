@@ -9,3 +9,4 @@ You can help by...
 * [Adding DirectX 9 support to RenderDoc](https://github.com/baldurk/renderdoc)
 * Reverse engineer the network protocol
 * [Adapt aoeo to FMTK](https://github.com/ellepereira/aoeo)
+* Add fallback objects for each class to load when an object of that class is not found
