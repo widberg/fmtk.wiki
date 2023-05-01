@@ -8,3 +8,4 @@ You can help by...
 * [Adding information to the docs](https://fmtk.rtfd.io/)
 * [Adding DirectX 9 support to RenderDoc](https://github.com/baldurk/renderdoc)
 * Reverse engineer the network protocol
+* [Adapt aoeo to FMTK](https://github.com/ellepereira/aoeo)
