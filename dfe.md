@@ -2,19 +2,19 @@ The `dfe` file found in the root game directory is used by SecuROM, the copy pro
 
 ## dfe file resources
 
-[neolurk wiki SecuROM](https://neolurk.org/wiki/SecuROM)
+### [neolurk wiki SecuROM](https://neolurk.org/wiki/SecuROM)
 
 The dfe or dfa file are used to decrypt game data.
 
-[SecuRom Italian Error 9000](http://www.securom.com/message.asp?m=module&c=9000&l=it)
+### [SecuRom Italian Error 9000](http://www.securom.com/message.asp?m=module&c=9000&l=it)
 
 Error initializing DFE
 
-[Red Alert 3 Forum Error 9000](https://www.bleepingcomputer.com/forums/t/289907/ra3-error-9000-cant-run-it/)
+### [Red Alert 3 Forum Error 9000](https://www.bleepingcomputer.com/forums/t/289907/ra3-error-9000-cant-run-it/)
 
 
 
-[SecuRom Technical Information & Features](http://www.vmicd.nl/library/SecuROM_PC_Technical_Facts_V3.2E.pdf)
+### [SecuRom Technical Information & Features](http://www.vmicd.nl/library/SecuROM_PC_Technical_Facts_V3.2E.pdf)
 
 Data Files  
 SecuROMTM (version 7 or higher) also offers a security feature for data files. DFE (Data File Encryption) gives you the
