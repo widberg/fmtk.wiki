@@ -1,3 +1,5 @@
+The `dfe` file found in the root game directory is used by SecuROM, the copy protection the game uses. It is purportedly an encrypted archive of game data that is only accessible upon successfully authenticating ownership of the game.
+
 ## dfe file resources
 
 [neolurk wiki SecuROM](https://neolurk.org/wiki/SecuROM)
