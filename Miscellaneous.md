@@ -31,6 +31,7 @@ More general resources related to the game and its history.
 [Stunts](https://github.com/widberg/fmtk/wiki/Stunts)  
 [SecuROM](https://github.com/widberg/fmtk/wiki/SecuROM)  
 [SQL](https://github.com/widberg/fmtk/wiki/SQL)  
+[Offensive Word List](https://github.com/widberg/fmtk/wiki/Offensive-Word-List)  
 [Alternative Names](https://github.com/widberg/fmtk/wiki/Alternative-Names)  
 [Bugs and Glitches](https://github.com/widberg/fmtk/wiki/Bugs-and-Glitches)  
 [Adding Content](https://github.com/widberg/fmtk/wiki/Adding-Content)  
