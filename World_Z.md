@@ -1,5 +1,6 @@
 [Chum World WORLD](https://github.com/Jellonator/chum-world/wiki/WORLD)  
 [zouna-templates-docs rat/World_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/rat/World_Z.bt)  
+[zouna-templates-docs wall-e/World_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/wall-e/World_Z.bt)  
 [ImFUEL World_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/World_Z.hexpat)
 
 ```cpp
