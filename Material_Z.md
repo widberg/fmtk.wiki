@@ -1,6 +1,6 @@
 [Chum World MATERIAL](https://github.com/Jellonator/chum-world/wiki/MATERIAL)  
-[zouna-templates-docs rat/Material_z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/rat/material_z.bt)  
-[zouna-templates-docs wall-e/Material_z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/wall-e/Material_Z.bt)  
+[zouna-templates-docs rat/Material_z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/rat/material_Z.bt)  
+[zouna-templates-docs wall-e/Material_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/wall-e/Material_Z.bt)  
 [ImFUEL Material_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Material_Z.hexpat)
 
 ```cpp
