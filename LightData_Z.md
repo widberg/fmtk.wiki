@@ -1,4 +1,6 @@
 [Chum World LIGHT](https://github.com/Jellonator/chum-world/wiki/LIGHT)  
+[zouna-templates-docs rat/Light_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/rat/Light_Z.bt)  
+[zouna-templates-docs rat/LightData_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/rat/LightData_Z.bt)  
 [ImFUEL LightData_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/LightData_Z.hexpat)
 
 ```cpp
