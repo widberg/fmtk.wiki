@@ -41,3 +41,7 @@ The formatting style of this wiki is largely stolen from the [Chum World wiki](h
 ## Where Is the Edit History for the Wiki?
 
 The edit history for the wiki can be found on the [History page](https://github.com/widberg/fmtk/wiki/_history).
+
+## Is there a style guide for the wiki?
+
+The style guide for the wiki can be found on the [Style Guide page](https://github.com/widberg/fmtk/wiki/Style-Guide).
