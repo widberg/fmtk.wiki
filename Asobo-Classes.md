@@ -161,7 +161,7 @@ struct Object_Z { // > 98
 | [Keyframer*_Z](https://github.com/widberg/fmtk/wiki/Keyframer-Classes) | **Solved**✔️ |
 | [LightData_Z](https://github.com/widberg/fmtk/wiki/LightData_Z) | **Tooled**🎉 |
 | [Lod_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | **Tooled**🎉 |
-| [LodData_Z](https://github.com/widberg/fmtk/wiki/Lod_Z#loddata_z) | **Tooled**🎉 |
+| [LodData_Z](https://github.com/widberg/fmtk/wiki/LodData_Z) | **Tooled**🎉 |
 | [Material_Z](https://github.com/widberg/fmtk/wiki/Material_Z) | Solvedish |
 | [MaterialAnim_Z](https://github.com/widberg/fmtk/wiki/MaterialAnim_Z) | Solvedish |
 | [MaterialObj_Z](https://github.com/widberg/fmtk/wiki/MaterialObj_Z) | **Tooled**🎉 |
