@@ -166,7 +166,7 @@ struct Object_Z { // > 98
 | [MaterialAnim_Z](https://github.com/widberg/fmtk/wiki/MaterialAnim_Z) | Solvedish |
 | [MaterialObj_Z](https://github.com/widberg/fmtk/wiki/MaterialObj_Z) | **Tooled**🎉 |
 | [Mesh_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | **Solved**✔️ |
-| [MeshData_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z#meshdata_z) | **Tooled**🎉 |
+| [MeshData_Z](https://github.com/widberg/fmtk/wiki/MeshData_Z) | **Tooled**🎉 |
 | [Node_Z](https://github.com/widberg/fmtk/wiki/Node_Z) | **Tooled**🎉 |
 | [Omni_Z](https://github.com/widberg/fmtk/wiki/Omni_Z) | **Tooled**🎉 |
 | [Particles_Z](https://github.com/widberg/fmtk/wiki/Particles_Z) | Solvedish |
