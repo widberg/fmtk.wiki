@@ -1,1 +1,1 @@
-Where possible follow APA capitalization rules for titles. Binary formats should be described using the ImHex pattern language.
+Where possible follow [APA capitalization rules](https://capitalizemytitle.com/style/APA/) for titles. Binary formats should be described using the [ImHex Pattern Language](https://docs.werwolv.net/pattern-language/).
