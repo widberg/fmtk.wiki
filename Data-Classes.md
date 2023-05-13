@@ -1,3 +1,5 @@
+Data classes are classes containing additional information associated with a primary class. All data classes inherit from `ObjectDatas_Z` while all primary classes that have a data class associated with them inherit from `Object_Z`.
+
 | Primary Class | Data Class |
 | --- | --- |
 | Light_Z<sup>†</sup> | [LightData_Z](https://github.com/widberg/fmtk/wiki/LightData_Z) |
@@ -8,4 +10,4 @@
 | [Skin_Z](https://github.com/widberg/fmtk/wiki/Skin_Z) | [Skel_Z](https://github.com/widberg/fmtk/wiki/Skel_Z) |
 | [Surface_Z](https://github.com/widberg/fmtk/wiki/Surface_Z) | [SurfaceDatas_Z](https://github.com/widberg/fmtk/wiki/SurfaceDatas_Z) |
 
-<sup>†</sup> The class Light_Z is not found in any BigFiles shipped with the game
+<sup>†</sup> The class Light_Z is not found in any BigFiles shipped with the game; therefore, it does not have an entry.
