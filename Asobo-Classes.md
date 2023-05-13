@@ -170,7 +170,7 @@ struct Object_Z { // > 98
 | [Node_Z](https://github.com/widberg/fmtk/wiki/Node_Z) | **Tooled**🎉 |
 | [Omni_Z](https://github.com/widberg/fmtk/wiki/Omni_Z) | **Tooled**🎉 |
 | [Particles_Z](https://github.com/widberg/fmtk/wiki/Particles_Z) | Solvedish |
-| [ParticlesData_Z](https://github.com/widberg/fmtk/wiki/Particles_Z#particlesdata_z) | **Solved**✔️ |
+| [ParticlesData_Z](https://github.com/widberg/fmtk/wiki/ParticlesData_Z) | **Solved**✔️ |
 | [RotShape_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | **Tooled**🎉 |
 | [RotShapeData_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z#rotshapedata_z) | **Tooled**🎉 |
 | [Rtc_Z](https://github.com/widberg/fmtk/wiki/Rtc_Z) | Solvedish |
