@@ -37,3 +37,7 @@ Read the [Logo Lore](https://github.com/widberg/fmtk/wiki/Logo-Lore) entry.
 ## Why Is the Wiki Formatted the Way That It Is?
 
 The formatting style of this wiki is largely stolen from the [Chum World wiki](https://github.com/Jellonator/chum-world/wiki).
+
+## Where Is the Edit History for the Wiki?
+
+The edit history for the wiki can be found on the [History page](https://github.com/widberg/fmtk/wiki/_history).
