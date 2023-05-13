@@ -180,7 +180,7 @@ struct Object_Z { // > 98
 | [Spline_Z](https://github.com/widberg/fmtk/wiki/Spline_Z) | **Solved**✔️ |
 | [SplineGraph_Z](https://github.com/widberg/fmtk/wiki/SplineGraph_Z) | **Solved**✔️ |
 | [Surface_Z](https://github.com/widberg/fmtk/wiki/Surface_Z) | Solvedish |
-| [SurfaceDatas_Z](https://github.com/widberg/fmtk/wiki/Surface_Z) | **Solved**✔️ |
+| [SurfaceDatas_Z](https://github.com/widberg/fmtk/wiki/SurfaceDatas_Z) | **Solved**✔️ |
 | [UserDefine_Z](https://github.com/widberg/fmtk/wiki/UserDefine_Z) | **Tooled**🎉 |
 | [Warp_Z](https://github.com/widberg/fmtk/wiki/Warp_Z) | **Tooled**🎉 |
 | [World_Z](https://github.com/widberg/fmtk/wiki/World_Z) | Solvedish |
