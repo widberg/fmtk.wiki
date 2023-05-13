@@ -1,5 +1,7 @@
 Data classes are classes containing additional information associated with a primary class. All data classes inherit from `ObjectDatas_Z` while all primary classes that have a data class associated with them inherit from `Object_Z`.
 
+The `data_name` field in the `Object_Z` header for objects of primary classes with an associated data class object will contain the CRC-32 hash of the data class object.
+
 | Primary Class | Data Class |
 | --- | --- |
 | [Light_Z](https://github.com/widberg/fmtk/wiki/Light_Z) | [LightData_Z](https://github.com/widberg/fmtk/wiki/LightData_Z) |
