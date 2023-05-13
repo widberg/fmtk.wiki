@@ -159,6 +159,7 @@ struct Object_Z { // > 98
 | [GenWorld_Z](https://github.com/widberg/fmtk/wiki/GenWorld_Z) | **Solved**✔️ |
 | [GwRoad_Z](https://github.com/widberg/fmtk/wiki/GwRoad_Z) | **Tooled**🎉 |
 | [Keyframer*_Z](https://github.com/widberg/fmtk/wiki/Keyframer-Classes) | **Solved**✔️ |
+| [Light_Z](https://github.com/widberg/fmtk/wiki/Light_Z) | ~~Unused~~ |
 | [LightData_Z](https://github.com/widberg/fmtk/wiki/LightData_Z) | **Tooled**🎉 |
 | [Lod_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | **Tooled**🎉 |
 | [LodData_Z](https://github.com/widberg/fmtk/wiki/LodData_Z) | **Tooled**🎉 |
@@ -188,6 +189,7 @@ struct Object_Z { // > 98
 
 Status meanings in order of increasing completeness:
 
+* ~~Unused~~: The format is not used in the game.
 * Unstructured: The format cannot be read or written and the field names and purposes are mostly unknown.
 * Structured: The format can be read and written but the field names and purposes are mostly unknown.
 * Solvedish: The format can be read and written and the field names and purposes are somewhat known.
