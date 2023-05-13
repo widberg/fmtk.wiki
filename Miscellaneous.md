@@ -25,6 +25,7 @@ Tables of values that are useful to have at hand while reverse engineering the g
 
 More general resources related to the game and its history.
 
+[Data Classes](https://github.com/widberg/fmtk/wiki/Data-Classes)  
 [Coordinate Systems](https://github.com/widberg/fmtk/wiki/Coordinate-Systems)  
 [PATCH_FLAGS](https://github.com/widberg/fmtk/wiki/PATCH_FLAGS)  
 [DPad Cheats](https://github.com/widberg/fmtk/wiki/DPad-Cheats)  
