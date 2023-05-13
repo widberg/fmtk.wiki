@@ -1,4 +1,3 @@
-
 [ImFUEL LodData_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/LodData_Z.hexpat)
 
 ```cpp
