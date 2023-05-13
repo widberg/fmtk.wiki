@@ -145,6 +145,10 @@ struct Object_Z { // > 98
 };
 ```
 
+# Data Classes
+
+The engine uses a paradigm called [Data Classes](https://github.com/widberg/fmtk/wiki/Data-Classes) which is important to understand when working with BigFiles.
+
 # Classes
 
 | Class Name | Status |
