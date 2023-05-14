@@ -105,6 +105,37 @@ struct ResourceObject_Z : BaseObject_Z { // > 4
 [zouna-templates-docs rat/GameObj_Z](https://github.com/CMebaS/zouna-templates-docs/blob/master/templates/rat/GameObj_Z.bt)
 
 ```cpp
+enum ObjectType : u16 {
+    Points_Z = 0,
+    Surface_Z = 1,
+    Spline_Z = 2,
+    Skin_Z = 3,
+    RotShape_Z = 4,
+    Lod_Z = 5,
+    Mesh_Z = 6,
+    Camera_Z = 7,
+    SplineZone_Z = 9,
+    Occluder_Z = 10,
+    CameraZone_Z = 11,
+    Light_Z = 12,
+    HFog_Z = 13,
+    CollisionVol_Z = 14,
+    Emiter_Z = 15,
+    Omni_Z = 16,
+    Graph_Z = 17,
+    Particles_Z = 18,
+    Flare_Z = 19,
+    HField_Z = 20,
+    Tree_Z = 21,
+    GenWorld_Z = 22,
+    Road_Z = 23,
+    GenWorldSurface_Z = 24,
+    SplineGraph_Z = 25,
+    WorldRef_Z = 26,
+};
+```
+
+```cpp
 struct Object_Z { // 98
     crc32_t linkCRC32;
     crc32_t dataCRC32;
@@ -120,13 +151,7 @@ struct Object_Z { // 98
     std::uint32_t flags;
         // 0x2 - mesh load additional field
         // 0x4 - set in a mesh but never checked
-    std::uint16_t type;
-        // Possible values:
-        //   * 6 - Mesh_Z
-        //   * 12
-        //   * 13
-        //   * 16
-        //   * 26
+    ObjectType type;
 };
 ```
 
@@ -138,10 +163,10 @@ struct Object_Z { // > 98
         // The associated data object for this object or 0 if there is none
     Quat rot;
     Mat4f transform;
-    float unknown2;
+    float radius;
         // 0, 99.99999
-    float unknown0;
-    std::uint16_t unknown1;
+    float flags;
+    ObjectType type;
 };
 ```
 
