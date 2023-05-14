@@ -9,7 +9,7 @@ struct Light_Z : Object_Z {
     Quat rotation;
     Vec3f direction;
     Vec4f color;
-    Vec3f Ambient;
+    Vec3f ambient;
     Vec3f position;
 };
 ```
