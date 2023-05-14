@@ -17,6 +17,7 @@ For FMTK Developers
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Fonts_Z](https://github.com/widberg/fmtk/wiki/Fonts_Z)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[GameObj_Z](https://github.com/widberg/fmtk/wiki/GameObj_Z)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[GenWorld_Z](https://github.com/widberg/fmtk/wiki/GenWorld_Z)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[GenWorldSurface_Z](https://github.com/widberg/fmtk/wiki/GenWorldSurface_Z)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[GwRoad_Z](https://github.com/widberg/fmtk/wiki/GwRoad_Z)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Keyframer*_Z](https://github.com/widberg/fmtk/wiki/Keyframer-Classes)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Light_Z](https://github.com/widberg/fmtk/wiki/Light_Z)  
