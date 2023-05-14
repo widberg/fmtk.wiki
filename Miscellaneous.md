@@ -41,6 +41,7 @@ More general resources related to the game and its history.
 
 More general resources related to the game engine.
 
+[Engine History](https://github.com/widberg/fmtk/wiki/Engine-History)  
 [Special Values](https://github.com/widberg/fmtk/wiki/Special-Values)  
 [TotemTech Modding Resources](https://github.com/widberg/fmtk/wiki/TotemTech-Modding-Resources)  
 
