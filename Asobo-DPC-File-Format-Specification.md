@@ -10,6 +10,12 @@ It is strongly recommended that you read this document in its entirety before us
 
 The Data PC files used in FUEL are asset archives that contain serialized class objects such as textures, models, animations, sounds, particle systems, etc. Internally these types of files are called BigFiles.
 
+## History of the DPC File
+
+A fully specified older version of the BigFile format from the TotemTech/ToonTech engine can be found on the [Chum World wiki](https://github.com/Jellonator/chum-world/wiki/BigFile). A more recent, but still old, version of the BigFile format can be found at [zouna-templates-docs/templates/rat/Asobo DXX v1.06.63.0X.bt](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/rat/Asobo%20DXX%20v1.06.63.0X.bt).
+
+See also: [Engine History](https://github.com/widberg/fmtk/wiki/Engine-History)
+
 ## DPC Binary Template/Pattern
 
 An ImHex pattern for the DPC format can be found in the [ImFUEL repository](https://github.com/widberg/ImFUEL/blob/master/patterns/DPC.hexpat).
