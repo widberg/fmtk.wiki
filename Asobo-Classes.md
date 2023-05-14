@@ -183,11 +183,9 @@ The engine uses a paradigm called [Data Classes](https://github.com/widberg/fmtk
 | [Bitmap_Z](https://github.com/widberg/fmtk/wiki/Bitmap_Z) | **Tooled**🎉 |
 | [Camera_Z](https://github.com/widberg/fmtk/wiki/Camera_Z) | **Tooled**🎉 |
 | [CollisionVol_Z](https://github.com/widberg/fmtk/wiki/CollisionVol_Z) | **Tooled**🎉 |
-| [Emiter_Z](https://github.com/widberg/fmtk/wiki/Emiter_Z) | ~~Unused~~ |
 | [Fonts_Z](https://github.com/widberg/fmtk/wiki/Fonts_Z) | **Tooled**🎉 |
 | [GameObj_Z](https://github.com/widberg/fmtk/wiki/GameObj_Z) | **Tooled**🎉 |
 | [GenWorld_Z](https://github.com/widberg/fmtk/wiki/GenWorld_Z) | **Solved**✔️ |
-| [GenWorldSurface_Z](https://github.com/widberg/fmtk/wiki/GenWorldSurface_Z) | ~~Unused~~ |
 | [GwRoad_Z](https://github.com/widberg/fmtk/wiki/GwRoad_Z) | **Tooled**🎉 |
 | [Keyframer*_Z](https://github.com/widberg/fmtk/wiki/Keyframer-Classes) | **Solved**✔️ |
 | [Light_Z](https://github.com/widberg/fmtk/wiki/Light_Z) | ~~Unused~~ |
