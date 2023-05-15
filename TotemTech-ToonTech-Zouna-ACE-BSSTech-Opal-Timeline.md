@@ -7,19 +7,19 @@ See the [Engine History page](https://github.com/widberg/fmtk/wiki/Engine-Histor
 ## 2002
 
 * Jimmy Neutron: Boy Genius - BigSky
-  - Only PS2/GCN use TotemTech
+  - Only PS2/GCN use Zouna
   - Playstation 2 version has debug symbols
   - GameCube version has some C++ headers with enums
   - GameCube and PlayStation 2 versions have names
   - Prototype build (PS2) is available
   - [Chum World](https://github.com/Jellonator/chum-world)
 * SpongeBob SquarePants: Revenge of the Flying Dutchman - BigSky
-  - Only PS2/GCN use TotemTech
+  - Only PS2/GCN use Zouna
   - GameCube version has some C++ headers with enums
   - GameCube and PlayStation 2 versions have names
   - [Chum World](https://github.com/Jellonator/chum-world)
 * Spirits & Spells (Castleween) (Mahou no Pumpkin) - Wanadoo
-  - Only PS2/GCN use TotemTech
+  - Only PS2/GCN use Zouna
 
 ## 2003
 
@@ -29,7 +29,7 @@ See the [Engine History page](https://github.com/widberg/fmtk/wiki/Engine-Histor
 ## 2004
 
 * Sitting Ducks - Asobo
-  - Only PS2/PC use TotemTech
+  - Only PS2/PC use Zouna
   - [atk](https://github.com/widberg/atk)
 * The Mummy: The Animated Series - Asobo
   - [atk](https://github.com/widberg/atk)
@@ -43,7 +43,7 @@ See the [Engine History page](https://github.com/widberg/fmtk/wiki/Engine-Histor
 ## 2006
 
 * Garfield: A Tail of Two Kitties (Garfield 2) - Asobo
-  - Only PS2/PC use TotemTech
+  - Only PS2/PC use Zouna
   - PC version has names and layouts
   - PC version has pp001.tsc source spreadsheet
   - [atk](https://github.com/widberg/atk)
@@ -56,7 +56,7 @@ See the [Engine History page](https://github.com/widberg/fmtk/wiki/Engine-Histor
 ## 2007
 
 * Ratatouille - Asobo
-  - Only PC/Mac/Xbox/PS2/GCN/Wii use TotemTech
+  - Only PC/Mac/Xbox/PS2/GCN/Wii use Zouna
   - GameCube version has debug symbols
   - GameCube prototype available
     - [ratprotoext](https://github.com/SamuraiOndo/ratprotoext) - Prototype DGC extractor
@@ -70,7 +70,7 @@ See the [Engine History page](https://github.com/widberg/fmtk/wiki/Engine-Histor
 ## 2008
 
 * WALL-E - Asobo
-  - Only PC/Mac/PS2/PSP use TotemTech
+  - Only PC/Mac/PS2/PSP use Zouna
   - Mac version has debug symbols
   - PSP version has names and layouts
   - UK PC version has TrText source spreadsheet
@@ -81,12 +81,12 @@ See the [Engine History page](https://github.com/widberg/fmtk/wiki/Engine-Histor
   - [atk](https://github.com/widberg/atk)
   - [csc.sc](https://gist.github.com/widberg/28b754af89eb7e24ed152c588c2985b4#file-csc-sc) - `.csc` 010 Editor decryptor/encryptor script
 * Shaun White Snowboarding/Shaun White Snowboarding: Road Trip - Ubisoft Montreal
-  - Only PS2/PSP/Wii use TotemTech
+  - Only PS2/PSP/Wii use Zouna
   - PS2 Version has names and layouts
   - [Wii prototype available](https://archive.org/details/ShaunWhiteSnowboardingRoadTripPrototype)
   - [fat_lin.bms](https://gist.github.com/widberg/ce89e61d2020f30a622e30de4dfa9b2d#file-fat_lin-bms) - `.FAT` and `.LIN` QuickBMS extractor script
 * Warning: Code De La Route - Black Sheep
-  - Only Wii uses TotemTech
+  - Only Wii uses Zouna
   - [csc.sc](https://gist.github.com/widberg/28b754af89eb7e24ed152c588c2985b4#file-csc-sc) - `.csc` 010 Editor decryptor/encryptor script
 
 ## 2009
@@ -98,7 +98,7 @@ See the [Engine History page](https://github.com/widberg/fmtk/wiki/Engine-Histor
   - [atk](https://github.com/widberg/atk)
   - [dpc](https://github.com/widberg/dpc)
 * Up - Asobo
-  - Only PC/Mac/PS2/PSP use TotemTech
+  - Only PC/Mac/PS2/PSP use Zouna
   - [atk](https://github.com/widberg/atk)
   - [dpc](https://github.com/widberg/dpc)
 * Shaun White Snowboarding: World Stage - Ubisoft Montreal
@@ -107,7 +107,7 @@ See the [Engine History page](https://github.com/widberg/fmtk/wiki/Engine-Histor
 ## 2010
 
 * Toy Story 3 - Asobo
-  - Only PS2/PSP use TotemTech
+  - Only PS2/PSP use Zouna
   - [dpc](https://github.com/widberg/dpc)
 * Racket Sports/Racket Sports Party - Asobo
 * Happy Neuron Academy - Black Sheep
@@ -129,7 +129,7 @@ See the [Engine History page](https://github.com/widberg/fmtk/wiki/Engine-Histor
 ## 2015
 
 * The Mighty Quest for Epic Loot - Ubisoft Montreal
-  - Only PC uses TotemTech
+  - Only PC uses Zouna
 * The Last Frontier - Asobo
 
 ## 2016
@@ -158,7 +158,7 @@ See the [Engine History page](https://github.com/widberg/fmtk/wiki/Engine-Histor
 * A Plague Tale: Requiem - Asobo
   - [APT_DPC_Tool](https://github.com/amrshaheen61/APT_DPC_Tool) - A Plague Tale: Innocence/Requiem DPC tool
 
-## Lost or Cancelled Games That Are Confirmed to Use TotemTech
+## Lost or Cancelled Games That Are Confirmed to Use Zouna
 * Totem - Kalisto
   - [The Story of Totem: How a Cancelled Dreamcast Game Became Flight Simulator 2020](https://www.youtube.com/watch?v=OhZpn6ui2c4)
 * Fury of the Furries 3D - Kalisto
@@ -167,6 +167,6 @@ See the [Engine History page](https://github.com/widberg/fmtk/wiki/Engine-Histor
   - A demo made by Kalisto for Square
   - [Trailer](https://www.youtube.com/watch?v=6aEdToNfYU8)
 
-## These Games May or May Not Use TotemTech – We Weren’t Able to Obtain Them to Verify Them Personally
+## These Games May or May Not Use Zouna – We Weren’t Able to Obtain Them to Verify Them Personally
 * En Taxi avec Oui-Oui - Black Sheep (2007)
 * PC version of Warning: Code de la Route
