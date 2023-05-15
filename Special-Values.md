@@ -1,6 +1,6 @@
 ### UNDEFINED_FVALUE
 
-The TotemTech engine has defined a constant `UNDEFINED_FVALUE` to represent an undefined float with a value of `-1612.0` or `0xC4C98000`. I do not know why they chose to define their own value for this instead of using one of the IEEE 754 NaN representations.
+The Zouna engine has defined a constant `UNDEFINED_FVALUE` to represent an undefined float with a value of `-1612.0` or `0xC4C98000`. I do not know why they chose to define their own value for this instead of using one of the IEEE 754 NaN representations.
 
 ### Data Type Limits
 
