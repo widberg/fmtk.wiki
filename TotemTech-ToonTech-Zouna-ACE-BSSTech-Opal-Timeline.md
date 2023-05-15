@@ -1,6 +1,8 @@
 Not every platform for every game uses Zouna but at least one platform for each game does.
 
-See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Reverse-Engineering-Tools) for a list of tools for PC, GameCube, Wii, PlayStation, PlayStation 2, PlayStation 3, PlayStation Portable, and XBox 360 games
+See the [Reverse Engineering Tools page](https://github.com/widberg/fmtk/wiki/Reverse-Engineering-Tools) for a list of tools for PC, GameCube, Wii, PlayStation, PlayStation 2, PlayStation 3, PlayStation Portable, and XBox 360 games.
+
+See the [Engine History page](https://github.com/widberg/fmtk/wiki/Engine-History) for a more descriptive history of the engine.
 
 ## 2002
 
