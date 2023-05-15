@@ -1,4 +1,4 @@
-The resources on this page may be more or less relevant depending on the game. You should read all of these resources to establish a groundwork knowledge of TotemTech games. Most games are very similar so even if it doesn’t say the name of the game you’re modding, you should still check it out.
+The resources on this page may be more or less relevant depending on the game. You should read all of these resources to establish a groundwork knowledge of Zouna games. Most games are very similar so even if it doesn’t say the name of the game you’re modding, you should still check it out.
 
 ## Reading List
 
