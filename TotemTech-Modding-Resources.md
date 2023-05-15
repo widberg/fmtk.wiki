@@ -1,1 +1,1 @@
-Moved to https://GitHub.com/widberg/fmtk/wiki/Zouna-Modding-Resources
+Moved to https://github.com/widberg/fmtk/wiki/Zouna-Modding-Resources
