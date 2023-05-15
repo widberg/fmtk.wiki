@@ -6,17 +6,17 @@ Read the [How to Use the Command Line](https://github.com/widberg/fmtk/wiki/How-
 
 Read the [How To Help](https://github.com/widberg/fmtk/wiki/How-To-Help) entry.
 
-## Will this work with `X` TotemTech game?
+## Will this work with `X` Zouna game?
 
-Probably not out of the box. Most TotemTech games have similarities so you can probably get it to work with some modifications. I have no plans to work on any games besides FUEL so please do not ask me to add support for your game. I am happy to answer any questions you have but I will not do the work for you.
+Probably not out of the box. Most Zouna games have similarities so you can probably get it to work with some modifications. I have no plans to work on any games besides FUEL so please do not ask me to add support for your game. I am happy to answer any questions you have but I will not do the work for you.
 
 ## How do I use `X`?
 
 Each project has a `README.md` file with usage instructions and links to further resources. If you have a question not answered by either of those then open an issue on the project with your question so I can add the information and help future users.
 
-## I want to mod `X` TotemTech game.
+## I want to mod `X` Zouna game.
 
-Read the [TotemTech Modding Resources](https://github.com/widberg/fmtk/wiki/TotemTech-Modding-Resources) entry.
+Read the [Zouna Modding Resources](https://github.com/widberg/fmtk/wiki/Zouna-Modding-Resources) entry.
 
 ## What is the difference between the Read the Docs and FMTK Wiki?
 
