@@ -37,13 +37,13 @@ More general resources related to the game and its history.
 [Bugs and Glitches](https://github.com/widberg/fmtk/wiki/Bugs-and-Glitches)  
 [Adding Content](https://github.com/widberg/fmtk/wiki/Adding-Content)  
 
-### TotemTech Resources
+### Zouna Resources
 
 More general resources related to the game engine.
 
 [Engine History](https://github.com/widberg/fmtk/wiki/Engine-History)  
 [Special Values](https://github.com/widberg/fmtk/wiki/Special-Values)  
-[TotemTech Modding Resources](https://github.com/widberg/fmtk/wiki/TotemTech-Modding-Resources)  
+[Zouna Modding Resources](https://github.com/widberg/fmtk/wiki/Zouna-Modding-Resources)  
 
 ### FMTK Resources
 
