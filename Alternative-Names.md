@@ -53,7 +53,7 @@ d:\work\OffRoad\OffRoadM.pdb
 
 ## Possible Series of Events
 
-Prominent TotemTech Underground community member TwoSpacesSG has theorized a series of events that could have led to this name being used at some point during development. This is pure speculation on his part, but it is fun to imagine things so I'll include it here.
+Prominent Zouna Underground community member TwoSpacesSG has theorized a series of events that could have led to this name being used at some point during development. This is pure speculation on his part, but it is fun to imagine things so I'll include it here.
 
 * On the Polish presentation, the two companies present were EA and Ubisoft
 * EA has bought the rights to Acclaim's Burnout series, so I wonder if they've also done the same with Acclaim's ATV Quad Power Racing series, and ATV Outlawed was their attempted continuation
