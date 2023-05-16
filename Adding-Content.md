@@ -765,3 +765,70 @@ UnlockNeed VEHICLE MESH_ID_MUSCLE_ROAD_7 ALWAYS
 
 
 # Static Models
+
+
+
+# Races
+
+```plaintext
+EMD_Begin
+EMD_SetName "(1)canyon:0:3km"
+//Mettre le nombre de tours (Circuits ou Baja uniquement)
+EMD_SetNbLoop 0
+//Choisir le nombre de concurrents IA
+EMD_SetNbIA 0
+// Mettre le temps imparti (Time Attack)
+EMD_SetTimer 217.701859
+// Mettre le bonus de temps imparti au Checkpoint (Time Attack)
+EMD_SetTimerCheckBonus 0.000000
+// Type de m�t�o
+EMD_SetWeatherScenario 0
+// Type de la course (7 = baja, 0 = automatique)
+EMD_SetRaceScenario 5
+EMD_SetRaceMode -1
+//Type de vehicule IA dans la course
+EMD_SetFilterIA 
+//Type de vehicule interdit pour le joueur
+EMD_SetPlayerForbiddenVehiculeFilter 
+//Positions depart.Checkpoints.arriv�e
+EMD_SetStartPos -51100.027344 0.000000 -31345.333984
+EMD_SetStartRot -0.000000 -1.690226 -0.000000 1.000000
+EMD_SetEndPos -52845.171875 0.000000 -32190.599609
+EMD_SetEndRot -0.000000 -2.782822 -0.000000 1.000000
+EMD_SetAIElasticParam 1.800000 0.350000 200.000000
+EMD_SetCheckpoint -51517.000000 0.000000 -31503.482422 -0.000000 -2.976444 -0.000000 1.000000 1
+EMD_SetCheckpoint -51932.347656 0.000000 -31645.767578 -0.000000 -1.831399 -0.000000 1.000000 1
+EMD_SetCheckpoint -52342.644531 0.000000 -31818.992188 -0.000000 -2.498092 -0.000000 1.000000 1
+EMD_SetCheckpoint -52806.339844 0.000000 -31946.167969 -0.000000 -1.735945 -0.000000 1.000000 1
+EMD_End
+```
+
+```plaintext
+EMD_Begin
+EMD_SetName "Career Race 43"
+//Mettre le nombre de tours (Circuits ou Baja uniquement)
+EMD_SetNbLoop 0
+//Choisir le nombre de concurrents IA
+EMD_SetNbIA 4
+// Mettre le temps imparti (Time Attack)
+EMD_SetTimer 0.000000
+// Mettre le bonus de temps imparti au Checkpoint (Time Attack)
+EMD_SetTimerCheckBonus 0.000000
+// Type de m�t�o
+EMD_SetWeatherScenario 2070
+// Type de la course (7 = baja, 0 = automatique)
+EMD_SetRaceScenario 7
+// Mode de la course (-1 = undefined, 0=AB, 1=Check, 2=KnockOut 3=TimeTrial 4=Circuit 5=Baja 6= Raid)
+EMD_SetRaceMode 5
+//Type de vehicule IA dans la course
+EMD_SetFilterIA 5 5 5 5 
+//Type de vehicule interdit pour le joueur
+EMD_SetPlayerForbiddenVehiculeFilter 0 1 2 3 4 
+//Positions depart.Checkpoints.arriv�e
+EMD_SetStartPos -22688.046875 2730.851563 54455.816406
+EMD_SetStartRot 0.167971 0.614905 -0.073807 1.000000
+EMD_SetEndPos -15479.056641 1870.795898 56386.863281
+EMD_SetEndRot 0.149250 1.099918 -0.093779 1.000000
+EMD_SetAIElasticParam 2.000000 0.500000 500.000000
+EMD_End
+```
