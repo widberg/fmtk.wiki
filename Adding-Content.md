@@ -879,3 +879,15 @@ EMD_SetEndRot 0.149250 1.099918 -0.093779 1.000000
 EMD_SetAIElasticParam 2.000000 0.500000 500.000000
 EMD_End
 ```
+
+```plaintext
+AddHubCHallengeRaces "Mountain 2" "Career race 43" 3671 6016
+AddMissionSurfaceType "Career race 43" 930 2954
+AddMissionParam "Career race 43" "NONE" 15 16 "C#35_W#65" 0.3 "C#10_W#30" 0.1 NONE NONE
+AddMissionCarOnline "Career race 43" "NONE"
+AddMissionNeededVehicle "Career race 43" MESH_ID_TRUCK_OFF_2 NONE NONE NONE
+AddMissionFuel "Career race 43" 4000 0 0
+AddMissionTime "Career race 43" 102 0 0 NONE
+AddMissionIASpeed "Career race 43" NONE NONE
+AddNbMaxOnlineVehicle "Career race 43" NONE
+```
