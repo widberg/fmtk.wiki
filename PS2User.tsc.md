@@ -12,6 +12,6 @@ EnableDebugTools
 // **********************************************
 ```
 
-On PC, the `PS2User.tsc` file does not exist but it can be created manually and the game will load it when necessary. To run the script on PC one must hold down the **Shift (Right), Shift (Left), Control (Right), and Control (Left) keys** at the same time. My keyboard is unable to hold down all four of these keys at the same time. The [Key-Test Keyboard test online tool](https://en.key-test.ru/) can be used to test if your keyboard can hold down all four of these keys simultaneously.
+On PC, the `PS2User.tsc` file does not exist but it can be created manually and the game will load it when necessary. To run the script on PC one must hold down the **Shift (Right), Shift (Left), Control (Right), and Control (Left) keys** at the same time. My keyboard is unable to hold down all four of these keys at the same time; the [Key-Test Keyboard test online tool](https://en.key-test.ru/) can be used to test if your keyboard can hold down these keys simultaneously.
 
 On consoles, it is presumed that one must hold down the trigger buttons on the controller due to the command name.
