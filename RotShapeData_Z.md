@@ -1,11 +1,12 @@
 [ImFUEL RotShapeData_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/RotShapeData_Z.hexpat)
 
 ```cpp
-struct RotShapeData_Z : ResourceObject_Z {
-    std::uint32_t one;
-        // Always 1
-    PascalArray<std::uint16_t> shorts;
-    std::uint8_t padding[shorts.size * 28];
-        // 0xFF
+struct RotShapeData_Z : ObjectDatas_Z {
+    ObjectDatasFlags flags;
+    /// Same size as origins in the corresponding RotShape_Z
+    DynArray_Z<u16> zeros;
+    std::assert(all_eq(zeros, 0), "!all_eq(zeros, 0)");
+    u8 pad[zeros.size * 28];
+    std::assert(all_eq(pad, 0xFF), "!all_eq(pad, 0xFF)");
 };
 ```
