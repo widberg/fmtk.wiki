@@ -6,7 +6,7 @@ struct RotShape_Z : Object_Z {
     PascalArray<Vec3f> origins;
         // origins.size = material_indices.size
         // center of each rotshape
-    float u1;
+    float zero;
         // Always 0?
     PascalArray<std::uint32_t> material_indices;
         // material_indices.size = origins.size
