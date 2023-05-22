@@ -1,6 +1,12 @@
 The `dfe` file found in the root game directory is used by SecuROM, the copy protection the game uses. It is purportedly an encrypted archive of game data that is only accessible upon successfully authenticating ownership of the game.
 
+See also: [SecuROM](https://github.com/widberg/fmtk/wiki/SecuROM)
+
 ## dfe file resources
+
+### [Tron: Evolution Mod Documentation SecuROM](https://tem.nekz.me/reversed/securom.html#data-file-encryption-dfe)
+
+Check what SecuROM does with these files. They could just be useless garbage as they also seem to appear in different games with the exact same size.
 
 ### [neolurk wiki SecuROM](https://neolurk.org/wiki/SecuROM)
 
