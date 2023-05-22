@@ -3,18 +3,21 @@
 
 ```cpp
 struct RotShape_Z : Object_Z {
-    PascalArray<Vec3f> verticies;
-        // verticies.size = ints.size
+    PascalArray<Vec3f> origins;
+        // origins.size = material_indices.size
+        // center of each rotshape
     float u1;
         // Always 0?
-    PascalArray<std::uint32_t> ints;
-        // ints.size = verticies.size
+    PascalArray<std::uint32_t> material_indices;
+        // material_indices.size = origins.size
         // Always full of 0s?
-        // materials index?
+        // materials index of each rotshape
     PascalArray<Vec3f> sizes;
-        // sizes.size = 2 * ints.size
+        // sizes.size = 2 * origins.size
+        // sizes of each rotshape
     PascalArray<Vec2f> texcoords;
-        // texcoords.size = 2 * sizes.size
+        // texcoords.size = 4 * origins.size
+        // texcoords of corners of each rotshape
     PascalArray<crc32_t> materialCRC32s;
         // Typically only 1
     float scale;
