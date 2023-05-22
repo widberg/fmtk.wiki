@@ -10,6 +10,7 @@ struct RotShape_Z : Object_Z {
     PascalArray<std::uint32_t> ints;
         // ints.size = verticies.size
         // Always full of 0s?
+        // materials index?
     PascalArray<Vec3f> sizes;
         // sizes.size = 2 * ints.size
     PascalArray<Vec2f> texcoords;
