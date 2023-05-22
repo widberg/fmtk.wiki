@@ -12,3 +12,5 @@ Patching this check out of the game will trigger Games for Windows Live's integr
 It is surprisingly easy to launch the game without `SecuLauncher.exe` by returning from the function in the game that does this memory-mapped file check with a value of 1. One might expect more stringent copy protection that is less easily defeated.
 
 SecuROM has a support FAQ for FUEL: https://support.securom.com/pop_fuel.html
+
+See also: [dfe](https://github.com/widberg/fmtk/wiki/dfe)
