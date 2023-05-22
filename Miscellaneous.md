@@ -32,6 +32,7 @@ More general resources related to the game and its history.
 [DPad Cheats](https://github.com/widberg/fmtk/wiki/DPad-Cheats)  
 [Stunts](https://github.com/widberg/fmtk/wiki/Stunts)  
 [SecuROM](https://github.com/widberg/fmtk/wiki/SecuROM)  
+[XLive](https://github.com/widberg/fmtk/wiki/XLive)  
 [SQL](https://github.com/widberg/fmtk/wiki/SQL)  
 [Offensive Word List](https://github.com/widberg/fmtk/wiki/Offensive-Word-List)  
 [Alternative Names](https://github.com/widberg/fmtk/wiki/Alternative-Names)  
