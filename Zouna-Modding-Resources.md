@@ -6,6 +6,7 @@ The resources on this page may be more or less relevant depending on the game. Y
 * [XeNTaX Wiki](http://wiki.xentax.com/index.php/Asobo_Studio_DPC_DPS) - There are some links at the bottom you might find useful too
 * [Chum World wiki](https://github.com/Jellonator/chum-world/wiki) - Early BigFile format specification and some amazing object format specifications
 * [FMTK FAQ](https://github.com/widberg/fmtk/wiki/FAQ) - See if your question has already been answered before contacting me
+* [Tron: Evolution Mod Documentation](https://tem.nekz.me/index.html) - Only the SecuROM and XLive pages are related to FUEL but its all cool
 
 ## Watchlist
 
