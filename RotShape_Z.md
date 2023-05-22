@@ -18,5 +18,7 @@ struct RotShape_Z : Object_Z {
         // Typically only 1
     float scale;
     std::uint16_t billboardMode;
+        // 0 - Y-axis
+        // 1 - All axis
 };
 ```
