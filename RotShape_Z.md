@@ -12,11 +12,11 @@ struct RotShape_Z : Object_Z {
         // material_indices.size = origins.size
         // Always full of 0s?
         // materials index of each rotshape
-    PascalArray<Vec3f[2]> sizes;
-        // sizes.size = origins.size
+    PascalArray<Vec3f> sizes;
+        // sizes.size = 2 * origins.size
         // sizes of each rotshape
-    PascalArray<Vec2f[4]> texcoords;
-        // texcoords.size = origins.size
+    PascalArray<Vec2f> texcoords;
+        // texcoords.size = 4 * origins.size
         // texcoords of corners of each rotshape
     PascalArray<crc32_t> materialCRC32s;
         // Typically only 1
