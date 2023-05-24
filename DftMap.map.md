@@ -1,5 +1,7 @@
 Default controls mapping
 
+See also: [Registry ControlsZZ](https://github.com/widberg/fmtk/wiki/Registry#controlszz)
+
 ```cpp
 // ImHex pattern
 // DftMap_map.hexpat
