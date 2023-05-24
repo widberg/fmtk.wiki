@@ -14,6 +14,7 @@ In this buffer, the `DWORD` at offset `0x4` represents a `hWnd`, the
 | WinSound_Z Setup |
 | D3D_Renderer_Z Setup |
 | WinInput_Z Setup |
+| Registry Setup |
 | SDX Setup - No References |
 | WinMovie_Z Setup |
 
