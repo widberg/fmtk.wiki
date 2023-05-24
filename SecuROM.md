@@ -7,7 +7,7 @@ Upon launching, the game attempts to [`OpenFileMappingW`](https://learn.microsof
 In this buffer, the `DWORD` at offset `0x4` represents a `hWnd`, the 
 `DWORD` at offset `0x10` represents a `Msg`, and the `DWORD` at offset `0x4C` represents an `lParam`. Notably the `lParam` member is not copied from the memory-mapped file; instead, it is set to `0x0` before the calls to [`SendMessageA`](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-sendmessagea). No other data in the structure is accessed. The return value and lParam parameter of [`SendMessageA`](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-sendmessagea) is always ignored. This behavior is known as a "spot check." The [Tron: Evolution Mod Documentation on SecuROM](https://tem.nekz.me/reversed/securom.html#spot-check) has more information about spot checks.
 
-| Spot Location |
+| SendMessageA Call Location |
 | --- |
 | WinPopup_Z Setup |
 | Registry/config.opt Access |
