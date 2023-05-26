@@ -1,3 +1,17 @@
-[font_debug.py](https://gist.github.com/widberg/d4010fdf5b99ee91eda1adec00c28ebe#file-font_debug-py)
+The font used to draw some debug views, such as the one associated with the command `DisplaySoundInfo`, is not found in a BigFile; instead, it is packed into the executable as an array of bytes representing the pixels of each character. This data can be represented using the following ImHex pattern:
 
-![font_debug.bmp](https://i.imgur.com/5LcpprQ.png)
+```cpp
+struct Character {
+    u8 pixels[8 * 8];
+};
+
+struct FontDebug_Z {
+    Character characters[255 - 32];
+};
+```
+
+An index in the characters array represents the extended ASCII value of that character minus 32 since the first 32 characters in the extended ASCII range are skipped due to being non-printable control characters; therefore the range of ASCII values represented by the characters array is `[32-254]`. Notably, `255` is missing from the range, this is a non-breaking space character and is not printable but no special case is made for it like the other non-printable characters. If one of the non-printable control characters before `32` is in a string to be printed, it is skipped and no space is left for it. The pixel data per character is stored as an 8 by 8 row-major matrix where a value of zero represents a black pixel and a non-zero value represents a white pixel.
+
+The script [font_debug.py](https://gist.github.com/widberg/d4010fdf5b99ee91eda1adec00c28ebe#file-font_debug-py) will produce a `font_debug.bmp` file from the printable characters in the debug font.
+
+![font_debug.bmp](https://i.imgur.com/ZEcuXJn.png)
