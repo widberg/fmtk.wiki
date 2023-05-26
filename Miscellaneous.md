@@ -26,26 +26,27 @@ Tables of values that are useful to have at hand while reverse engineering the g
 
 More general resources related to the game and its history.
 
-[Data Classes](https://github.com/widberg/fmtk/wiki/Data-Classes)  
-[Coordinate Systems](https://github.com/widberg/fmtk/wiki/Coordinate-Systems)  
-[PATCH_FLAGS](https://github.com/widberg/fmtk/wiki/PATCH_FLAGS)  
-[DPad Cheats](https://github.com/widberg/fmtk/wiki/DPad-Cheats)  
 [Stunts](https://github.com/widberg/fmtk/wiki/Stunts)  
 [SecuROM](https://github.com/widberg/fmtk/wiki/SecuROM)  
 [XLive](https://github.com/widberg/fmtk/wiki/XLive)  
 [SQL](https://github.com/widberg/fmtk/wiki/SQL)  
-[Offensive Word List](https://github.com/widberg/fmtk/wiki/Offensive-Word-List)  
 [Alternative Names](https://github.com/widberg/fmtk/wiki/Alternative-Names)  
 [Bugs and Glitches](https://github.com/widberg/fmtk/wiki/Bugs-and-Glitches)  
 [Adding Content](https://github.com/widberg/fmtk/wiki/Adding-Content)  
 
 ### Zouna Resources
 
-More general resources related to the game engine.
+More general resources related to the game engine. Entries in this category are more applicable to other games than most entries.
 
 [Engine History](https://github.com/widberg/fmtk/wiki/Engine-History)  
 [Special Values](https://github.com/widberg/fmtk/wiki/Special-Values)  
 [Zouna Modding Resources](https://github.com/widberg/fmtk/wiki/Zouna-Modding-Resources)  
+[Debug Font](https://github.com/widberg/fmtk/wiki/Debug-Font)  
+[Offensive Word List](https://github.com/widberg/fmtk/wiki/Offensive-Word-List)  
+[PATCH_FLAGS](https://github.com/widberg/fmtk/wiki/PATCH_FLAGS)  
+[DPad Cheats](https://github.com/widberg/fmtk/wiki/DPad-Cheats)  
+[Coordinate Systems](https://github.com/widberg/fmtk/wiki/Coordinate-Systems)  
+[Data Classes](https://github.com/widberg/fmtk/wiki/Data-Classes)  
 
 ### FMTK Resources
 
