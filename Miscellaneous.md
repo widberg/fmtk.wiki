@@ -47,6 +47,7 @@ More general resources related to the game engine. Entries in this category are 
 [DPad Cheats](https://github.com/widberg/fmtk/wiki/DPad-Cheats)  
 [Coordinate Systems](https://github.com/widberg/fmtk/wiki/Coordinate-Systems)  
 [Data Classes](https://github.com/widberg/fmtk/wiki/Data-Classes)  
+[WinConsole_Z](https://github.com/widberg/fmtk/wiki/WinConsole_Z)  
 
 ### FMTK Resources
 
