@@ -89,7 +89,6 @@ See the [Engine History page](https://github.com/widberg/fmtk/wiki/Engine-Histor
   - [fat_lin.bms](https://gist.github.com/widberg/ce89e61d2020f30a622e30de4dfa9b2d#file-fat_lin-bms) - `.FAT` and `.LIN` QuickBMS extractor script
 * Warning: Code De La Route - Black Sheep
   - Only Wii uses Zouna
-  - [csc.1sc](https://gist.github.com/widberg/28b754af89eb7e24ed152c588c2985b4#file-csc-1sc) - `.csc` 010 Editor decryptor/encryptor script
 
 ## 2009
 
