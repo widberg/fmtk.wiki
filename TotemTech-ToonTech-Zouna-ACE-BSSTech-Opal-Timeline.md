@@ -20,7 +20,7 @@ See the [Engine History page](https://github.com/widberg/fmtk/wiki/Engine-Histor
   - [Chum World](https://github.com/Jellonator/chum-world)
 * Spirits & Spells (Castleween) (Mahou no Pumpkin) - Wanadoo
   - Only PS2/GCN use Zouna
-  - GCN version has names
+  - PS2/GCN versions have names
 
 ## 2003
 
