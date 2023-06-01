@@ -34,7 +34,7 @@ More general resources related to the game and its history.
 [Alternative Names](https://github.com/widberg/fmtk/wiki/Alternative-Names)  
 [Bugs and Glitches](https://github.com/widberg/fmtk/wiki/Bugs-and-Glitches)  
 [Adding Content](https://github.com/widberg/fmtk/wiki/Adding-Content)  
-[Hidden Races](https://github.com/widberg/fmtk/wiki/Hidden-Races)  
+[Hidden Missions](https://github.com/widberg/fmtk/wiki/Hidden-Missions)  
 
 ### Zouna Resources
 
