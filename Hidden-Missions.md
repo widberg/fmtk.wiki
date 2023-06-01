@@ -4,7 +4,7 @@ A video for each of the hidden missions can be found in the [FUEL (2009) Asobo -
 
 ## `CR42-Chec-BJ`
 
-Located in the Firemoor Fields region. Start gate at `(-15805.786133, 2417.266113, 58477.617188)`. `EMD_HideStartEnd` is used so the gates are invisible. The `CR42-Chec-*` race that is actually used in the game is `CR42-Chec-CT`.
+Located in the Firemoor Fields region. Start gate at `(-15805.786133, 2417.266113, 58477.617188)`. `EMD_HideStartEnd` is used so the gates are invisible. The `CR42-Chec-*` mission that is actually used in the game is `CR42-Chec-CT`.
 
 [![CR42-Chec-BJ Thumbnail](https://img.youtube.com/vi/i-JtSPl-V5g/0.jpg)](https://youtu.be/i-JtSPl-V5g)
 
