@@ -15,3 +15,5 @@ Located in the Stargazers' Heights region. Start gate at `(-15805.786133, 2417.2
 ## `CR_Tutotest2`
 
 Located in the Redrock Bluffs region. Start gate at `(50511.191406, 1098.989746, 49937.539063)`. `EMD_HideStartEnd` is not used so the gates are visible.
+
+[![CR_Tutotest2 Thumbnail](https://img.youtube.com/vi/6J_TEnvEV3o/0.jpg)](https://youtu.be/6J_TEnvEV3o)
