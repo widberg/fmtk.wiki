@@ -4,7 +4,7 @@ In addition to the [Indian Missions](https://github.com/widberg/fmtk/wiki/indian
 
 Located in the Firemoor Fields region. Start gate at `(-15805.786133, 2417.266113, 58477.617188)`. `EMD_HideStartEnd` is used so the gates are invisible. The `CR42-Chec-*` race that is actually used in the game is `CR42-Chec-CT`.
 
-https://youtu.be/i-JtSPl-V5g
+[![CR42-Chec-BJ Thumbnail](https://img.youtube.com/vi/i-JtSPl-V5g/0.jpg)](https://youtu.be/i-JtSPl-V5g)
 
 ## `CR_Tutotest1`
 
