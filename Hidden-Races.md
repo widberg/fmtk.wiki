@@ -1,8 +1,8 @@
 In addition to the [Indian Missions](https://github.com/widberg/fmtk/wiki/indianMissions.tsc), there are 3 "hidden" races that do not belong to a hub and must be found in freeride. Unlike the Indian Missions, no files need to be edited to access these, they are uncommented and in the same file as the normal career races, `GameTsc\Story\miss_official.tsc`. Like the Indian Missions, these behave like edited races.
 
-## CR42-Chec-BJ
+## `CR42-Chec-BJ`
 
-Located in the Firemoor Fields region. Start gate at `(-15805.786133, 2417.266113, 58477.617188)`. `EMD_HideStartEnd` is used so the gates are invisible.
+Located in the Firemoor Fields region. Start gate at `(-15805.786133, 2417.266113, 58477.617188)`. `EMD_HideStartEnd` is used so the gates are invisible. The `CR42-Chec-*` race that is actually used in the game is `CR42-Chec-CT`.
 
 ## `CR_Tutotest1`
 
