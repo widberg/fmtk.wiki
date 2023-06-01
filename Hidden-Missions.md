@@ -10,6 +10,8 @@ Located in the Firemoor Fields region. Start gate at `(-15805.786133, 2417.26611
 
 Located in the Stargazers' Heights region. Start gate at `(-15805.786133, 2417.266113, 58477.617188)`. `EMD_HideStartEnd` is used so the gates are invisible.
 
+[![CR_Tutotest1 Thumbnail](https://img.youtube.com/vi/3_6cz-wqn2c/0.jpg)](https://youtu.be/3_6cz-wqn2c)
+
 ## `CR_Tutotest2`
 
 Located in the Redrock Bluffs region. Start gate at `(50511.191406, 1098.989746, 49937.539063)`. `EMD_HideStartEnd` is not used so the gates are visible.
