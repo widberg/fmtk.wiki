@@ -14,6 +14,10 @@ Ideally, we should also hide the raw binary data but we might need to save that 
 
 All of the core functionality should be implemented in a library separate from the CLI or GUI.
 
+# Lazy Evaluation
+
+Initial parse should only produce "descriptions" that can later be dereferenced to retrieve the underlying data and parse it.
+
 # Shadow Types
 
 A lowest common denominator representation of all the versions of each class. This is what gets serialized/deserialized to/from JSON. Should improve compatibility between tools for each game. Some features are only available in certain versions, if an unavailable feature is used then there should be a serialization warning.
