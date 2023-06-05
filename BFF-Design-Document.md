@@ -6,7 +6,7 @@ An opinionated BigFile tool.
 
 In general, the tool should be more forgiving than its predecessor. Prefer warnings to errors, don't give up extracting a BigFile due to one bad object, etc... It should be more performant, read/write from/to files less, use buffered readers/writers, allocate less memory, allow the choice of BSON, etc...
 
-The CRC-32 representation of names in file names should be in fixed-width hexadecimal numbers. Name files should allow signed/unsigned/hexadecimal hashes, the format can be declared with a pragma or a command-line option. Asobo's signed format should be the default.
+Folder names should be whatever the user wants, store the object name in the `object.json` file. Name files should allow signed/unsigned/hexadecimal hashes, the format can be declared with a pragma or a command-line option. Asobo's signed format should be the default.
 
 The LZRS compression should be considered an implementation detail and there is no reason to allow still-compressed data to be dumped.
 
