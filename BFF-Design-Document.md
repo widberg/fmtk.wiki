@@ -14,6 +14,21 @@ Ideally, we should also hide the raw binary data but we might need to save that 
 
 All of the core functionality should be implemented in a library separate from the CLI or GUI.
 
+# Directory Structure
+
+```plaintext
+USA1.DPC.d
+|- manifest.json
+|- objects
+   |- whatever_name_you_want.UserDefine_Z.d
+   |  |- object.json
+   |  |- data.txt
+   |- whatever_name_i_want.Mesh_Z.d
+      |- object.json
+```
+
+You can name the folders whatever you want since the `object.json` file has the object name.
+
 # Shadow Types
 
 A lowest common denominator representation of all the versions of each class. This is what gets serialized/deserialized to/from JSON. Should improve compatibility between tools for each game. Some features are only available in certain versions, if an unavailable feature is used then there should be a serialization warning.
