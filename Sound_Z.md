@@ -2,6 +2,33 @@
 [ImFUEL Sound_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Sound_Z.hexpat)
 
 ```cpp
+bitfield SoundFlags {
+    /// The sound is not playing when this is 1
+    PAUSED : 1;
+    /// dwFlags, DSBPLAY_LOOPING is passed to IDirectSoundBuffer8::Play if 1
+    LOOPING : 1;
+    /// Calls IDirectSoundBuffer8::SetPan when updating the sound if this is 0
+    PAN : 1;
+    padding : 13;
+};
+
+struct Sound_Z_LinkHeader : ResourceObject_Z {
+    u32 sample_rate;
+    u32 sound_data_size;
+    SoundFlags flags;
+    std::assert(flags.PAUSED == 1, "flags.PAUSED != 1");
+};
+
+struct Sound_Z : Sound_Z_LinkHeader {
+    /// Raw signed 16-bit PCM, little-endian, 1 channel audio data
+    u8 data[sound_data_size];
+};
+```
+
+<details><summary>SoundZAlt</summary>
+<p>
+
+```cpp
 struct Sound_Z_Header : ResourceObject_Z {
     std::uint32_t sampleRate;
 // The following fields only exist if sample rate > 0
@@ -26,3 +53,6 @@ struct Sound_Z {
         // Raw signed 16-bit PCM, little-endian, 1 channel audio data
 };
 ```
+
+</p>
+</details>
