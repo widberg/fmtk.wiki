@@ -7,8 +7,9 @@ bitfield SoundFlags {
     PAUSED : 1;
     /// dwFlags, DSBPLAY_LOOPING is passed to IDirectSoundBuffer8::Play if 1
     LOOPING : 1;
+    /// Mono when 0, Stereo when 1
     /// Calls IDirectSoundBuffer8::SetPan when updating the sound if this is 0
-    PAN : 1;
+    STEREO : 1;
     padding : 13;
 };
 
@@ -20,7 +21,7 @@ struct Sound_Z_LinkHeader : ResourceObject_Z {
 };
 
 struct Sound_Z : Sound_Z_LinkHeader {
-    /// Raw signed 16-bit PCM, little-endian, 1 channel audio data
+    /// Raw signed 16-bit PCM, little-endian audio data
     u8 data[sound_data_size];
 };
 ```
@@ -35,13 +36,7 @@ struct Sound_Z_Header : ResourceObject_Z {
 // Should always exist in latest version
     std::uint32_t dataSize;
         // Size of the data
-    std::uint16_t soundType;
-        // Potentially flags or format
-        // Values used in FUEL:
-        //   * 1
-        //   * 3
-        //   * 5
-        //   * 7
+    std::uint16_t soundFlags;
 // older versions have 2 extra bytes for aligment
     std::uint16_t zero;
 };
