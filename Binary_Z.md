@@ -25,3 +25,57 @@ struct Internal {
     std::uint32_t lookup[width * width / 16];
 };
 ```
+
+```cpp
+#define CHUNK_SIZE (4)
+
+struct LookupDescription {
+    std::uint16_t horizon : 12;
+    std::uint32_t altitudes_index : 20;
+};
+
+struct AltitudePack {
+    std::uint8_t odd : 4;
+    std::uint8_t even : 4;
+};
+
+union Altitudes {
+    AltitudePack (*packed)[8];
+    std::uint8_t (*unpacked)[16];
+};
+
+// height at (x, y) is horizon + altitude
+// the horizon is the lowest height in a chunk
+// altitude is the distance above the horizon
+// if the maximum height in a chunk is < 2^4 more than the horizon, a packed altitude is used
+// otherwise, unpacked altidute is used
+// packed altitudes have 16 bits of height and unpacked have 20
+// so the maximum height is (2^20)-1
+float lookup_float(std::uint32_t x, std::uint32_t y, std::uint32_t lookup_desc_width,
+                  std::uint32_t unpacked_altitudes_size, Altitudes altitudes,
+                  LookupDescription *lookup) {
+  LookupDescription lookup_desc = lookup[(x / CHUNK_SIZE) + lookup_desc_width * (y / CHUNK_SIZE)];
+  //  0  1  2  3
+  //  4  5  6  7
+  //  8  9 10 11
+  // 12 13 14 15
+  std::uint32_t offset = x % CHUNK_SIZE + (CHUNK_SIZE * (y % CHUNK_SIZE));
+
+  std::uint8_t altitude;
+  if (lookup_desc.altitudes_index < unpacked_altitudes_size) {
+    // end of the float data
+    // half size float data
+    // n and n + 1 share the same byte where n is even
+    // then we mask/shift to get the 4 bits for even or odd
+    AltitudePack altitude_pack = altitudes.packed[lookup_desc.altitudes_index][offset / 2]
+    altitude = x % 2 == 0 ? altitude_pack.even : altitude_pack.odd;
+  } else {
+    // beginning of the float data
+    // full size float data
+    // 8 bits per offset
+    altitude = altitudes.unpacked[lookup_desc.altitudes_index - unpacked_altitudes_size][offset];
+  }
+  
+  return lookup_desc.horizon + altitude;
+}
+```
