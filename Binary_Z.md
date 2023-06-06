@@ -39,11 +39,6 @@ struct AltitudePack {
     std::uint8_t even : 4;
 };
 
-union Altitudes {
-    AltitudePack (*packed)[8];
-    std::uint8_t (*unpacked)[16];
-};
-
 // height at (x, y) is horizon + altitude
 // the horizon is the lowest height in a chunk
 // altitude is the distance above the horizon
@@ -52,7 +47,7 @@ union Altitudes {
 // packed altitudes have 16 bits of height and unpacked have 20
 // so the maximum height is (2^20)-1
 float lookup_float(std::uint32_t x, std::uint32_t y, std::uint32_t lookup_desc_width,
-                  std::uint32_t unpacked_altitudes_size, Altitudes altitudes,
+                  std::uint32_t packed_altitudes_size, void* altitudes,
                   LookupDescription *lookup) {
   LookupDescription lookup_desc = lookup[(x / CHUNK_SIZE) + lookup_desc_width * (y / CHUNK_SIZE)];
   //  0  1  2  3
@@ -61,19 +56,22 @@ float lookup_float(std::uint32_t x, std::uint32_t y, std::uint32_t lookup_desc_w
   // 12 13 14 15
   std::uint32_t offset = x % CHUNK_SIZE + (CHUNK_SIZE * (y % CHUNK_SIZE));
 
+  AltitudePack (*altitudes_packed)[8] = reinterpret_cast<AltitudePack (*)[8]>(altitudes);
+
   std::uint8_t altitude;
-  if (lookup_desc.altitudes_index < unpacked_altitudes_size) {
+  if (lookup_desc.altitudes_index < packed_altitudes_size) {
     // end of the float data
     // half size float data
     // n and n + 1 share the same byte where n is even
     // then we mask/shift to get the 4 bits for even or odd
-    AltitudePack altitude_pack = altitudes.packed[lookup_desc.altitudes_index][offset / 2]
+    AltitudePack altitude_pack = altitudes_packed[lookup_desc.altitudes_index][offset / 2]
     altitude = x % 2 == 0 ? altitude_pack.even : altitude_pack.odd;
   } else {
     // beginning of the float data
     // full size float data
     // 8 bits per offset
-    altitude = altitudes.unpacked[lookup_desc.altitudes_index - unpacked_altitudes_size][offset];
+    std::uint8_t (*altitudes_unpacked)[16] = reinterpret_cast<std::uint8_t (*)[16]>(altitudes_packed + packed_altitudes_size);
+    altitude = altitudes_unpacked[lookup_desc.altitudes_index - packed_altitudes_size][offset];
   }
   
   return lookup_desc.horizon + altitude;
