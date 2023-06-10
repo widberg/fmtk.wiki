@@ -2,6 +2,8 @@
 
 The [zouna_utf8.py](https://gist.github.com/widberg/64a19a2708aefd8861a0b268df54c3ed#file-zouna_utf8-py) script can convert between UTF-8 bytes and Zouna font character IDs.
 
+The [SamuraiOndo/fonts_zeditor](https://github.com/SamuraiOndo/fonts_zeditor) repository can edit font files.
+
 ```cpp
 struct Character {
     /// Index in the material_names table of the material with this character
