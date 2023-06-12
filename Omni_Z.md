@@ -5,12 +5,11 @@ Omni Light
 
 ```cpp
 struct Omni_Z : Object_Z {
-    Mat4f scaleMat;
-    Mat4f translationMat;
-    Mat4f trsMat;
-    crc32_t materialAnimCRC320;
-        // Observed to contain a materialAnimCRC32
-    crc32_t materialAnimCRC321;
-        // Observed to contain zero
+    std::assert(type == ObjectType::Omni_Z, "type != ObjectType::Omni_Z");
+    Mat4f scale_matrix;
+    Mat4f translation_matrix;
+    Mat4f trs_mat;
+    Name_Z material_anim_name0;
+    Name_Z material_anim_name1;
 };
 ```
