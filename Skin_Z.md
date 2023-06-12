@@ -17,7 +17,7 @@ struct Skin_Z : Object_Z {
         // always 0
     float oneAndAHalf;
         // always 1.5
-    std::uint32_t dataCount;
+    std::uint32_t bone_names_count;
         // always 21
     PascalArray<struct SkinSection {
         PascalArray<struct SkinSubsection {
@@ -25,7 +25,7 @@ struct Skin_Z : Object_Z {
             crc32_t animationNodeName1;
             crc32_t animationNodeName2;
             crc32_t animationNodeName3;
-            crc32_t names[dataCount];
+            crc32_t bone_names[bone_names_count];
         }> skinSubsections;
     }> skinSections;
         // skinSections.size = meshCRC32s.size
