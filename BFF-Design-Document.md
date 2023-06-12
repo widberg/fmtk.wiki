@@ -14,6 +14,10 @@ Ideally, we should also hide the raw binary data but we might need to save that 
 
 All of the core functionality should be implemented in a library separate from the CLI or GUI.
 
+# Nightly Builds
+
+Nightly builds should be available. Regularly tested against BFs from every game.
+
 # Directory Structure
 
 ```plaintext
