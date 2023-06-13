@@ -1,5 +1,7 @@
 [ImFUEL LodData_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/LodData_Z.hexpat)
 
+This is a [Data Class](https://github.com/widberg/fmtk/wiki/Data-Classes).
+
 ```cpp
 struct LodData_Z : ResourceObject_Z {
     std::uint32_t flags;
