@@ -2,6 +2,8 @@
 [zouna-templates-docs wall-e/Skel_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/wall-e/Skel_Z.bt)  
 [ImFUEL Skel_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Skel_Z.hexpat)
 
+This is a [Data Class](https://github.com/widberg/fmtk/wiki/Data-Classes).
+
 ```cpp
 struct Skel_Z : ResourceObject_Z {
     std::uint32_t flags;
