@@ -11,6 +11,8 @@ The [surface_z_visualizer.py](https://gist.github.com/widberg/b77afd0c656b98dadb
 
 Collection of quadratic 3D Bezier patches
 
+This has an associated [Data Class](https://github.com/widberg/fmtk/wiki/Data-Classes).
+
 ```cpp
 struct Surface_Z : Object_Z {
     PascalArray<Vec3f> vertices;
