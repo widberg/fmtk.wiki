@@ -2,6 +2,8 @@
 [zouna-templates-docs wall-e/LightData_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/wall-e/LightData_Z.bt)  
 [ImFUEL LightData_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/LightData_Z.hexpat)
 
+This is a [Data Class](https://github.com/widberg/fmtk/wiki/Data-Classes).
+
 ```cpp
 struct LightData_Z : ResourceObject_Z {
     std::uint32_t objectDatas;
