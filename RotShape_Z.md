@@ -1,6 +1,8 @@
 [Chum World ROTSHAPE](https://github.com/Jellonator/chum-world/wiki/ROTSHAPE)  
 [ImFUEL RotShape_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/RotShape_Z.hexpat)
 
+This has an associated [Data Class](https://github.com/widberg/fmtk/wiki/Data-Classes).
+
 ```cpp
 enum BillboardMode : u16 {
     /// The sprite's Y rotation will be adjusted so that it faces the camera. Viewing the sprite from the top or bottom will break the illusion.
