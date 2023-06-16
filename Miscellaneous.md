@@ -13,6 +13,7 @@ Notes about the purpose of files, directories, and registry keys used by the gam
 [IgaCells.tsc](https://github.com/widberg/fmtk/wiki/IgaCells.tsc)  
 [PS2User.tsc](https://github.com/widberg/fmtk/wiki/PS2User.tsc)  
 [indianMissions.tsc](https://github.com/widberg/fmtk/wiki/indianMissions.tsc)  
+[FuelUpdate.exe](https://github.com/widberg/fmtk/wiki/FuelUpdate.exe)  
 
 ### Reference Tables
 
