@@ -1,5 +1,7 @@
 The versions of the 32-bit Cyclic Redundancy Check hashing function on this page are not unique to Asobo but are notable in that they differ from [the standard set by IEEE 802.3](https://www.xilinx.com/support/documentation/application_notes/xapp209.pdf).
 
+[CRC-64](#CRC-64)
+
 ## Primary CRC-32
 
 The code below is one of many possible implementations of Asobo’s primary 32-bit Cyclic Redundancy Check hashing function. The function in FUEL uses a C-style string but I prefer the readability of the range-based for loop so I used a C++ standard library string in my implementation. This implementation will be referred to as "CRC-32" in the documentation as this is the primary implementation and is used in all cases except save game checksums.
@@ -152,3 +154,5 @@ def main():
 if __name__ == '__main__':
     main()
 ```
+
+# CRC-64
