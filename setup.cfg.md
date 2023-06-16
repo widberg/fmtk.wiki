@@ -88,6 +88,10 @@ struct SetupCfg {
 SetupCfg setup_cfg @ 0x0;
 ```
 
+## `game_name`
+
+See also: [Pixar Demos](https://github.com/widberg/fmtk/wiki/Pixar-Demos)
+
 ## `available_languages`
 
 See also: [trtext](https://github.com/widberg/fmtk/wiki/trtext) and [Registry UserLanguageID](https://github.com/widberg/fmtk/wiki/Registry#userlanguageid)
