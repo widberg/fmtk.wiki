@@ -1,5 +1,7 @@
-`L"/p %Ix /r "`
+The file `FuelUpdate.exe` does not actually come with the game; this page describes how it would have worked based on the code that is in the game.
 
-[`ShellExecuteW`](https://learn.microsoft.com/en-us/windows/win32/api/shellapi/nf-shellapi-shellexecutew)
+Among other conditions, if `XLiveGetUpdateInformation` `@5022` returns a positive value, the game attempts to update itself. This is done by launching a new process that takes the currently running game process handle as a command-line parameter. This process is launched using [`ShellExecuteW`](https://learn.microsoft.com/en-us/windows/win32/api/shellapi/nf-shellapi-shellexecutew) with the open verb.
 
-`ShellExecuteW(0, L"open", File, Parameters, 0, 5);`
+The exact function call is `ShellExecuteW(NULL, L"open", File, Parameters, NULL, SW_SHOW);`. At the time of calling, the value of `File` is `L"FuelUpdate.exe"` and the value of `Parameters` is `L"/p %Ix /r "` where the `%Ix` format specifier has been replaced with the hexadecimal representation of a duplicate of the currently running `FUEL.exe` processes handle.
+
+Presumably, the `/p` option is short for "process". The `/r` could be for "restart", meaning that `FuelUpdate.exe` would restart the game after updating it.
