@@ -4,4 +4,4 @@ If `XLiveGetUpdateInformation` `@5022` returns a positive value, the game attemp
 
 The exact function call is `ShellExecuteW(NULL, L"open", File, Parameters, NULL, SW_SHOW);`. At the time of calling, the value of `File` is the path to the update directory concatenated with `L"FuelUpdate.exe"` and the value of `Parameters` is `L"/p %Ix /r "` where the `%Ix` format specifier has been replaced with the hexadecimal representation of a duplicate of the currently running `FUEL.exe` processes handle.
 
-Presumably, the `/p` option is short for "process". The `/r` could be for "restart", meaning that `FuelUpdate.exe` would restart the game after updating it.
+Presumably, the `/p` option is short for "process" given that it accepts a process handle as a value. The `/r` could be for "restart", meaning that `FuelUpdate.exe` would restart the game after updating it.
