@@ -8,7 +8,7 @@ The first condition for the "HELIPORT" button to appear is the `game_name` field
 0000A77F:17->90
 ```
 
-The other condition is that the `nCmdShow` argument of [`ShowWindow`](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-showwindow) must be patched from its hard-coded value of `0` to `1` so the button actually shows up. This requirement can be patched with the following x32dbg patch file.
+The other condition is that the `nCmdShow` argument of [`ShowWindow`](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-showwindow) must be patched from its hard-coded value of `SW_HIDE` to `SW_SHOWNORMAL` so the button actually shows up. This requirement can be patched with the following x32dbg patch file.
 
 ```plaintext
 >gamesetup.exe
