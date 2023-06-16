@@ -15,5 +15,7 @@ The other condition is that the `nCmdShow` argument of [`ShowWindow`](https://le
 0000A781:00->01
 ```
 
+Since `GameSetup.exe` loads text strings from [`trtext`](https://github.com/widberg/fmtk/wiki/trtext) and this feature was not intended to be accessed normally, the name of the button and window use unrelated translation strings and do not make sense in this context. As we can see from the screenshot from WALL-E bellow, the button is intended to be called "Bonuses" and the title of the pop-up window should be "Launch demo".
+
 ![FUEL Pixar Demos Menu](https://i.imgur.com/g4IqAVb.png)
 ![WALL-E Pixar Demos Menu](https://i.imgur.com/B6smfxK.png)
