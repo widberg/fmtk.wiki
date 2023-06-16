@@ -36,6 +36,7 @@ More general resources related to the game and its history.
 [Bugs and Glitches](https://github.com/widberg/fmtk/wiki/Bugs-and-Glitches)  
 [Adding Content](https://github.com/widberg/fmtk/wiki/Adding-Content)  
 [Hidden Missions](https://github.com/widberg/fmtk/wiki/Hidden-Missions)  
+[Pixar Demos](https://github.com/widberg/fmtk/wiki/Pixar-Demos)  
 
 ### Zouna Resources
 
