@@ -1,6 +1,6 @@
 The Cars and Ratatouille demos from the WALL-E game disc can be launched using FUEL's `GameSetup.exe` with minor changes. If the necessary conditions are met then a button labeled "HELIPORT" will appear in the `GameSetup.exe` window. Upon clicking the button a smaller window will pop up with the title "Please wait while the shaders are being processed." and two buttons in it titled "Cars Demo" and "Ratatouille Demo". These buttons will be greyed out if the corresponding demo is not installed, otherwise, they are clickable and will launch the respective demo.
 
-The first condition for the "HELIPORT" button to appear is the `game_name` field in [setup.cfg](https://github.com/widberg/fmtk/wiki/setup.cfg) must be `L"Demo"`. This requirement can be patched out with the following x32dbg patch file.
+The first condition for the "HELIPORT" button to appear is the `game_name` field in [setup.cfg](https://github.com/widberg/fmtk/wiki/setup.cfg) must be `L"Demo"`. This requirement can be patched out with the following x32dbg patch file, which nops out the check.
 
 ```plaintext
 >gamesetup.exe
