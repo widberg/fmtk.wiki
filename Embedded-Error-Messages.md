@@ -1,4 +1,4 @@
-In addition to the [`trtext`](https://github.com/widberg/fmtk/wiki/trtext) strings, there is a set of error message strings embedded in the binary itself. These messages are looked up using the `trtext` ID (row) and message index (column). If the result of a lookup is one of the empty squares then the result will be `"Add an Error message in ErrorLangugage_Z.cpp"`.
+In addition to the [`trtext`](https://github.com/widberg/fmtk/wiki/trtext) strings, a set of error message strings are embedded in the binary itself. These messages are looked up using the `trtext` ID (row) and message index (column). If the result of a lookup is one of the empty squares then the result will be `"Add an Error message in ErrorLangugage_Z.cpp"`. This table was dumped from the Steam release of the game, but funnily enough, the Russian error message strings are missing in the Russian version of the game as well.
 
 | `trtext` ID / Message Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
