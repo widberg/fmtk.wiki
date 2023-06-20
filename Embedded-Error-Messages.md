@@ -1,4 +1,4 @@
-If one of the empty squares is the result of a lookup then the result will be `"Add an Error message in ErrorLangugage_Z.cpp"`.
+In addition to the [`trtext`](https://github.com/widberg/fmtk/wiki/trtext) strings, there is a set of error message strings embedded in the binary itself. These messages are looked up using the `trtext` ID (row) and message index (column). If the result of a lookup is one of the empty squares then the result will be `"Add an Error message in ErrorLangugage_Z.cpp"`.
 
 | `trtext` ID / Message Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
