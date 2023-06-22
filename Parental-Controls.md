@@ -58,7 +58,7 @@ A cleaned-up pseudo-code for this procedure follows
 
 ```cpp
 bool VerifyAccess() {
-    IGameExplorer *pIGameExplorer;
+    IGameExplorer *pIGameExplorer = NULL;
     if (CoCreateInstance(CLSID_GameExplorer, NULL, CLSCTX_INPROC_SERVER, IID_PPV_ARGS(&pIGameExplorer)) < 0 || !pIGameExplorer)
         return true;
     bool pfHasAccess = false;
