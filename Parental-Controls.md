@@ -17,7 +17,7 @@ bool VerifyAccess() {
     pIGameExplorer->Release();
     if (result < 0 || pfHasAccess)
         return true;
-    // Fatal error box
+    ShowFatalErrorBox(/* parental controls error message */)
     return false
 }
 ```
