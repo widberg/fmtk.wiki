@@ -5,3 +5,5 @@
 `GameExplorer` `{9A5EA990-3034-4D6F-9128-01F3C61022BC}` `gameux.h`
 
 `IGameExplorer` `{E7B2FB72-D728-49B3-A5F2-18EBF5F1349E}` `gameux.h`
+
+`CoCreateInstance(__uuidof(GameExplorer), NULL, CLSCTX_INPROC_SERVER, __uuidof(IGameExplorer), IID_PPV_ARGS(&pIGameExplorer))`
