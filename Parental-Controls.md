@@ -4,6 +4,8 @@ On startup, FUEL will check that parental controls are properly set to allow the
 
 The text in this window is retrieved from the [embedded error messages](https://github.com/widberg/fmtk/wiki/Embedded-Error-Messages).
 
+A cleaned-up pseudo-code for this procedure follows
+
 ```cpp
 bool VerifyAccess() {
     IGameExplorer *pIGameExplorer;
@@ -15,7 +17,7 @@ bool VerifyAccess() {
     pIGameExplorer->Release();
     if (result < 0 || pfHasAccess)
         return true;
-    ShowFatalErrorBox(/* parental controls error message */)
+    MessageBoxW(/* parental controls error message */)
     return false
 }
 ```
