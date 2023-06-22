@@ -2,13 +2,17 @@ On startup, FUEL will check that parental controls are properly set to allow the
 
 # Error Message
 
-![Parental Control - This game is restricted according to parental control.](https://i.imgur.com/A6wYrV5.png)
+![Parental Control - This game is restricted according to parental control.](https://i.imgur.com/nYUaXpn.png)
 
 The text in this window is retrieved from the [embedded error messages](https://github.com/widberg/fmtk/wiki/Embedded-Error-Messages).
 
 # GDB
 
-The `__GDF_THUMBNAIL` resource is the same icon as the executable. The `__GDF_XML` resource follows
+The `__GDF_THUMBNAIL` resource is the same icon as the executable.
+
+![__GDF_THUMBNAIL](https://i.imgur.com/tJblZ75.png)
+
+The `__GDF_XML` resource follows
 
 ```xml
 <?xml version="1.0" encoding="utf-16"?>
