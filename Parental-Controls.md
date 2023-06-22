@@ -6,4 +6,7 @@
 
 `IGameExplorer` `{E7B2FB72-D728-49B3-A5F2-18EBF5F1349E}` `gameux.h`
 
-`CoCreateInstance(__uuidof(GameExplorer), NULL, CLSCTX_INPROC_SERVER, __uuidof(IGameExplorer), IID_PPV_ARGS(&pIGameExplorer))`
+```cpp
+IGameExplorer *pIGameExplorer;
+CoCreateInstance(CLSID_GameExplorer, NULL, CLSCTX_INPROC_SERVER, IID_PPV_ARGS(&pIGameExplorer))
+```
