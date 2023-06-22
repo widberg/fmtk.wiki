@@ -7,15 +7,17 @@
 `IGameExplorer` `{E7B2FB72-D728-49B3-A5F2-18EBF5F1349E}` `gameux.h`
 
 ```cpp
-IGameExplorer *pIGameExplorer;
-if (CoCreateInstance(CLSID_GameExplorer, NULL, CLSCTX_INPROC_SERVER, IID_PPV_ARGS(&pIGameExplorer)) < 0 || !pIGameExplorer)
-    return true;
-bool pfHasAccess = false;
-bstrGDFBinaryPath = SysAllocString(psz);
-HRESULT result = pIGameExplorer->VerifyAccess(bstrGDFBinaryPath, &pfHasAccess);
-pIGameExplorer->Release();
-if (result < 0 || pfHasAccess)
-    return true;
-// Fatal error box
-return false
+bool VerifyAccess() {
+    IGameExplorer *pIGameExplorer;
+    if (CoCreateInstance(CLSID_GameExplorer, NULL, CLSCTX_INPROC_SERVER, IID_PPV_ARGS(&pIGameExplorer)) < 0 || !pIGameExplorer)
+        return true;
+    bool pfHasAccess = false;
+    bstrGDFBinaryPath = SysAllocString(psz);
+    HRESULT result = pIGameExplorer->VerifyAccess(bstrGDFBinaryPath, &pfHasAccess);
+    pIGameExplorer->Release();
+    if (result < 0 || pfHasAccess)
+        return true;
+    // Fatal error box
+    return false
+}
 ```
