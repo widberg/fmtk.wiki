@@ -1,10 +1,4 @@
-[`CoCreateInstance`](https://learn.microsoft.com/en-us/windows/win32/api/combaseapi/nf-combaseapi-cocreateinstance)
-
-[`VerifyAccess`](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/legacy/ee419032(v=vs.85))
-
-`GameExplorer` `{9A5EA990-3034-4D6F-9128-01F3C61022BC}` `gameux.h`
-
-`IGameExplorer` `{E7B2FB72-D728-49B3-A5F2-18EBF5F1349E}` `gameux.h`
+On startup, FUEL will check that parental controls are properly set to allow the game to run. If not then the game exits immediately. It does this check by using [`CoCreateInstance`](https://learn.microsoft.com/en-us/windows/win32/api/combaseapi/nf-combaseapi-cocreateinstance) to obtain an [IGameExplorer](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/legacy/ee415254(v=vs.85)). It then calls [`VerifyAccess`](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/legacy/ee419032(v=vs.85)) using the command-line string that ran the game.
 
 ```cpp
 bool VerifyAccess() {
@@ -12,7 +6,7 @@ bool VerifyAccess() {
     if (CoCreateInstance(CLSID_GameExplorer, NULL, CLSCTX_INPROC_SERVER, IID_PPV_ARGS(&pIGameExplorer)) < 0 || !pIGameExplorer)
         return true;
     bool pfHasAccess = false;
-    bstrGDFBinaryPath = SysAllocString(psz);
+    OLECHAR *bstrGDFBinaryPath = SysAllocString(/* command-line */);
     HRESULT result = pIGameExplorer->VerifyAccess(bstrGDFBinaryPath, &pfHasAccess);
     pIGameExplorer->Release();
     if (result < 0 || pfHasAccess)
@@ -21,3 +15,8 @@ bool VerifyAccess() {
     return false
 }
 ```
+
+| Class Name | UUID | Header File |
+| --- | --- | --- |
+| `GameExplorer` | `{9A5EA990-3034-4D6F-9128-01F3C61022BC}` | `gameux.h` |
+| `IGameExplorer` | `{E7B2FB72-D728-49B3-A5F2-18EBF5F1349E}` | `gameux.h` |
