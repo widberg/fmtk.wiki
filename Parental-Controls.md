@@ -8,5 +8,14 @@
 
 ```cpp
 IGameExplorer *pIGameExplorer;
-CoCreateInstance(CLSID_GameExplorer, NULL, CLSCTX_INPROC_SERVER, IID_PPV_ARGS(&pIGameExplorer))
+if (CoCreateInstance(CLSID_GameExplorer, NULL, CLSCTX_INPROC_SERVER, IID_PPV_ARGS(&pIGameExplorer)) < 0 || !pIGameExplorer)
+    return true;
+bool pfHasAccess = false;
+bstrGDFBinaryPath = SysAllocString(psz);
+HRESULT result = pIGameExplorer->VerifyAccess(bstrGDFBinaryPath, &pfHasAccess);
+pIGameExplorer->Release();
+if (result < 0 || pfHasAccess)
+    return true;
+// Fatal error box
+return false
 ```
