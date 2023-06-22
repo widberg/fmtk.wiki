@@ -1,6 +1,8 @@
-On startup, FUEL will check that parental controls are properly set to allow the game to run. If not then the game exits immediately. It does this check by using [`CoCreateInstance`](https://learn.microsoft.com/en-us/windows/win32/api/combaseapi/nf-combaseapi-cocreateinstance) to obtain an [IGameExplorer](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/legacy/ee415254(v=vs.85)). It then calls [`VerifyAccess`](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/legacy/ee419032(v=vs.85)) using the command-line string that ran the game. If any of the function calls fail or the parental controls are not set up to allow access then the check fails and the game closes.
+On startup, FUEL will check that parental controls are properly set to allow the game to run. If not then a message is shown and the game exits immediately. It does this check by using [`CoCreateInstance`](https://learn.microsoft.com/en-us/windows/win32/api/combaseapi/nf-combaseapi-cocreateinstance) to obtain an [IGameExplorer](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/legacy/ee415254(v=vs.85)). It then calls [`VerifyAccess`](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/legacy/ee419032(v=vs.85)) using the command-line string that ran the game. If any of the function calls fail or the parental controls are not set up to allow access then the check fails, a message is shown, and the game closes.
 
 ![Parental Control - This game is restricted according to parental control.](https://i.imgur.com/A6wYrV5.png)
+
+The text in this window is retrieved from the [embedded error messages](https://github.com/widberg/fmtk/wiki/Embedded-Error-Messages).
 
 ```cpp
 bool VerifyAccess() {
