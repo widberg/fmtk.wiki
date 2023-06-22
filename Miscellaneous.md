@@ -38,6 +38,7 @@ More general resources related to the game and its history.
 [Hidden Missions](https://github.com/widberg/fmtk/wiki/Hidden-Missions)  
 [Pixar Demos](https://github.com/widberg/fmtk/wiki/Pixar-Demos)  
 [Embedded Error Messages](https://github.com/widberg/fmtk/wiki/Embedded-Error-Messages)  
+[Parental Controls](https://github.com/widberg/fmtk/wiki/Parental-Controls)  
 
 ### Zouna Resources
 
