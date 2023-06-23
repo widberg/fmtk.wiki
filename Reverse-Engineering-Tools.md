@@ -66,4 +66,5 @@ Tools for XBox 360 games
 Databases
 
 * [MagNumDB](https://www.magnumdb.com/)
+* [The On-Line Encyclopedia of Integer Sequences® (OEIS®)](https://oeis.org/)
 * [debugging.games](http://debugging.games)
