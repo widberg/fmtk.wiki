@@ -73,10 +73,6 @@ The [fuel-brute repository](https://github.com/widberg/fuel-brute) is being used
 
 The word class is used to refer to one of the classes defined on the [Asobo Classes](https://github.com/widberg/fmtk/wiki/Asobo-Classes) page.
 
-## Endianness
-
-All fields are little-endian unless specified otherwise.
-
 ## Padding
 
 All top level structures (PrimaryHeader, Block, Pool Manifest, and Object) are padded with either 0x00 or 0xFF to a size that is a multiple of 2048. Blocks are padded with 0x00 and all other top level structures are padded with 0xFF. The functions to calculate the padded size of a section and the size of the padding are:
