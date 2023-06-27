@@ -525,7 +525,7 @@ Describes TWORLDREF dependencies. Only USA1.DPC in FUEL has one of these that is
 An IWR file consists of a list of entries as follows:
 
 ```text
-<std::string friendlyName><\n>
+<std::string linkName><\n>
 <std::string worldReferncePath><\n>
 <for each dependency>
 <\t><std::string dependencyPath><\n>
