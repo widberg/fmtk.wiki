@@ -47,7 +47,7 @@ Other versions of the BigFile format are partially specified on the [XeNTaX Wiki
 | Xbox | DXB | Big |
 | Xbox 360 | D36 | Big |
 | GameCube | DGC | Big |
-| WII | DRV | Big |
+| Wii | DRV | Big |
 
 ## Considerations For CRC32 And LZ
 
