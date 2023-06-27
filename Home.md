@@ -10,7 +10,7 @@ Welcome to the FMTK wiki!
 
 ### For FMTK Developers
 
-[Asobo DPC File Format Specification](https://github.com/widberg/fmtk/wiki/Asobo-DPC-File-Format-Specification)  
+[Asobo BigFile Format Specification](https://github.com/widberg/fmtk/wiki/Asobo-BigFile-Format-Specification)  
 [Asobo Classes](https://github.com/widberg/fmtk/wiki/Asobo-Classes)  
 [Asobo File Format Idioms](https://github.com/widberg/fmtk/wiki/Asobo-File-Format-Idioms)  
 [Asobo CRC32](https://github.com/widberg/fmtk/wiki/Asobo-CRC32)  
