@@ -39,15 +39,15 @@ Other versions of the BigFile format are partially specified on the [XeNTaX Wiki
 | Platform | Extension | Endianness |
 | --- | --- | --- |
 | PC | DPC | Little |
-| PlayStation 2 | DPS | Little |
-| Xbox | DXB | Big |
-| PSP | DPP | Little |
-| WII | DRV | Big |
-| Xbox 360 | D36 | Big |
 | Mac i386 | DMC | Little |
 | Mac PPC | DBM | Big |
+| PlayStation 2 | DPS | Little |
 | PlayStation 3 | DP3 | Big |
+| PSP | DPP | Little |
+| Xbox | DXB | Big |
+| Xbox 360 | D36 | Big |
 | GameCube | DGC | Big |
+| WII | DRV | Big |
 
 ## Considerations For CRC32 And LZ
 
