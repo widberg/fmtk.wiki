@@ -409,13 +409,13 @@ struct PoolObject
 
 # Associated File Types
 
-## NPC
+## NXX
 
-Names PC
+Names XX
 
-Plaintext table of Asobo CRC32 hashes and their human readable strings. CRC32 Hashes are represented as signed 32bit integers despite internally being used as unsigned 32bit integers. The distinction between signed and unsigned is important because the hashing algorithm makes use of the right shift operation which compiles to different machine code instructions for signed and unsigned integers. It is unclear why the NPC format uses signed integers when the BigFile format uses unsigned integers but my guess is that `fprintf` is used with the `%d` format specifier in their internal build tools because somebody didn’t want to lookup the unsigned integer format specifier.
+Plaintext table of Asobo CRC32 hashes and their human readable strings. CRC32 Hashes are represented as signed 32bit integers despite internally being used as unsigned 32bit integers. The distinction between signed and unsigned is important because the hashing algorithm makes use of the right shift operation which compiles to different machine code instructions for signed and unsigned integers. It is unclear why the NXX format uses signed integers when the BigFile format uses unsigned integers but my guess is that `fprintf` is used with the `%d` format specifier in their internal build tools because somebody didn’t want to lookup the unsigned integer format specifier.
 
-An NPC file consists of a list of names formatted as follows:
+An NXX file consists of a list of names formatted as follows:
 
 ```text
 <std::int32_t hash> "<std::string name>"<\n>
@@ -435,9 +435,9 @@ Sample:
 
 ```
 
-## LPC
+## LXX
 
-Layout PC
+Layout XX
 
 Describes the contents of a BigFile archive. Analogous to a PDB file for an EXE.
 
