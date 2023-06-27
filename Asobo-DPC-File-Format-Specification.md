@@ -6,33 +6,48 @@ Treat this document as if it were a tattered notebook you found while rummaging 
 
 It is strongly recommended that you read this document in its entirety before using it as a reference because the minimal comments and arbitrary names are better understood in the context of the whole specification. I often exclude the full sequence of structs containing a variable for the sake of brevity; this is most common with size and count variables. If you are unsure of where a variable is oncoming from, it is most likely in the struct's associated header member or a description struct, such as Block Description, that is not directly in its ancestry. For this reason, a passing familiarity with the structures specified in this document is required and I would encourage you to read the whole document.
 
-## What Is A DPC File?
+## What Is A BigFile File?
 
-The Data PC files used in FUEL are asset archives that contain serialized class objects such as textures, models, animations, sounds, particle systems, etc. Internally these types of files are called BigFiles.
+The BigFile files used in FUEL are asset archives that contain serialized class objects such as textures, models, animations, sounds, particle systems, etc. Internally these types of files are called BigFiles.
 
-## History of the DPC File
+## History of the BigFile
 
 A fully specified older version of the BigFile format can be found on the [Chum World wiki](https://github.com/Jellonator/chum-world/wiki/BigFile). A more recent, but still old, version of the BigFile format can be found at [zouna-templates-docs/templates/Rat/PC/Asobo DXX v1.06.63.0X.bt](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/Rat/PC/Asobo%20DXX%20v1.06.63.0X.bt).
 
 See also: [Engine History](https://github.com/widberg/fmtk/wiki/Engine-History)
 
-## DPC Binary Template/Pattern
+## BigFile Binary Template/Pattern
 
-An ImHex pattern for the DPC format can be found in the [ImFUEL repository](https://github.com/widberg/ImFUEL/blob/master/patterns/DPC.hexpat).
+An ImHex pattern for the BigFile format can be found in the [ImFUEL repository](https://github.com/widberg/ImFUEL/blob/master/patterns/DPC.hexpat).
 
-## DPC Tool
+## BigFile Tool
 
-I have created a tool to work with DPC files: https://github.com/widberg/dpc.
+I have created a tool to work with BigFiles: https://github.com/widberg/dpc.
 
-## DPC Associated File Types
+## BigFile Associated File Types
 
-File types related to DPC files in FUEL and other Asobo games are specified [at the end of this document](#associated-file-types).
+File types related to BigFiles in FUEL and other Asobo games are specified [at the end of this document](#associated-file-types).
 
-## DPC File Versions
+## BigFile File Versions
 
-This page only specifies DPC versions v1.220.50.07 to v1.381.67.09 inclusive.
+This page only specifies BigFile versions v1.220.50.07 to v1.381.67.09 inclusive.
 
-Other versions of the DPC format are partially specified on the [XeNTaX Wiki](https://wiki.xentax.com/index.php/Asobo_Studio_DPC_DPS).
+Other versions of the BigFile format are partially specified on the [XeNTaX Wiki](https://wiki.xentax.com/index.php/Asobo_Studio_DPC_DPS).
+
+## BigFile Platforms
+
+| Platform | Extension | Endianness |
+| --- | --- | --- |
+| PC | DPC | Little |
+| PlayStation 2 | DPS | Little |
+| Xbox | DXB | Big |
+| PSP | DPP | Little |
+| WII | DRV | Big |
+| Xbox 360 | D36 | Big |
+| Mac i386 | DMC | Little |
+| Mac PPC | DBM | Big |
+| PlayStation 3 | DP3 | Big |
+| GameCube | DGC | Big |
 
 ## Considerations For CRC32 And LZ
 
@@ -44,7 +59,7 @@ For more information about what work still needs to be done, see the [BigFile Ne
 
 ## Uniform Object Locator
 
-A path to an object in a DPC.
+A path to an object in a BigFile.
 
 The [fuel-brute repository](https://github.com/widberg/fuel-brute) is being used to research possible ways to recover the Uniform Object Locator from the CRC32 hash.
 
@@ -82,10 +97,10 @@ std::uint32_t calculatePaddingSize(std::uint32_t unpaddedSize)
 
 See the [BigFile Load Procedure entry](https://github.com/widberg/fmtk/wiki/BigFile-Load-Procedure) for more information about how the game loads BigFiles.
 
-# DPC File
+# BigFile File
 
 ```cpp
-struct DPCFile
+struct BigFile
 {
     PrimaryHeader primaryHeader;
 // Block Sector
@@ -118,12 +133,12 @@ struct PrimaryHeader
         //   * "v1.220.50.07 - Asobo Studio - Internal Cross Technology"
     std::uint32_t isNotRTC;
         // RTC = real time cinematics
-        // 1 if the DPC file is not located in the RTC directory
-        // 0 if the DPC file is located in the RTC directory
+        // 1 if the BigFile is not located in the RTC directory
+        // 0 if the BigFile is located in the RTC directory
     std::uint32_t blockCount;
-        // Number of blocks in the DPC file
+        // Number of blocks in the BigFile
         // This field cannot be 0
-        // Empty DPCs are illegal and when one is encountered an error screen is displayed and the game is hard locked
+        // Empty BigFiles are illegal and when one is encountered an error screen is displayed and the game is hard locked
     std::uint32_t blockWorkingBufferCapacityEven;
         // Used as the capacity of an internal byte vector for BigFileLoader_Z
         // uses raw malloc
@@ -220,7 +235,7 @@ struct PrimaryHeader
     char incrediBuilderString[128];
         // https://en.wikipedia.org/wiki/Incredibuild
         // Filled with 0xFF if there is no incredibuilder data
-        // Irrelevant to decoding the DPC format
+        // Irrelevant to decoding the BigFile format
         // All variables prefixed by incrediBuilder may safely be filled with null bytes
     std::uint8_t padding[64];
         // 64 0xFF bytes
@@ -362,13 +377,13 @@ struct ReferenceRecord
         // Corresponds to an index of objectsCRC32s in the pool manifest
         // Overwritten at runtime with a calculated value
         // Some number is added to each objectsCRC32index
-        // The same number is added to all objectsCRC32indexs in the same DPC
+        // The same number is added to all objectsCRC32indexs in the same BigFile
         // The added number is constant across multiple runs
-    std::uint16_t placeholderDPCIndex;
+    std::uint16_t placeholderBigFileIndex;
         // Always 0
-        // Over written at runtime with the DPC's index
-        // A DPC's index represents when it was loaded in the load order
-        // First DPC to load will have 0, second will have 1, and so on
+        // Over written at runtime with the BigFile's index
+        // A BigFile's index represents when it was loaded in the load order
+        // First BigFile to load will have 0, second will have 1, and so on
     std::uint16_t objectsCRC32Count;
         // Never 0
         // Number of elements in objectsCRC32 to iterate over starting at objectsCRC32StartingIndex
@@ -390,7 +405,7 @@ struct ReferenceRecord
 struct PoolObject
 {
     ObjectHeader objectHeader;
-        // If objectHeader.crc32 is identical to an objectHeader.crc32 in another DPC then the two objectHeaders MUST be identical.
+        // If objectHeader.crc32 is identical to an objectHeader.crc32 in another BigFile then the two objectHeaders MUST be identical.
     std::uint8_t data[dataSize];
     std::uint8_t padding[calculatePaddingSize(sizeof(ObjectHeader) + dataSize)];
 };
@@ -402,7 +417,7 @@ struct PoolObject
 
 Names PC
 
-Plaintext table of Asobo CRC32 hashes and their human readable strings. CRC32 Hashes are represented as signed 32bit integers despite internally being used as unsigned 32bit integers. The distinction between signed and unsigned is important because the hashing algorithm makes use of the right shift operation which compiles to different machine code instructions for signed and unsigned integers. It is unclear why the NPC format uses signed integers when the DPC format uses unsigned integers but my guess is that `fprintf` is used with the `%d` format specifier in their internal build tools because somebody didn’t want to lookup the unsigned integer format specifier.
+Plaintext table of Asobo CRC32 hashes and their human readable strings. CRC32 Hashes are represented as signed 32bit integers despite internally being used as unsigned 32bit integers. The distinction between signed and unsigned is important because the hashing algorithm makes use of the right shift operation which compiles to different machine code instructions for signed and unsigned integers. It is unclear why the NPC format uses signed integers when the BigFile format uses unsigned integers but my guess is that `fprintf` is used with the `%d` format specifier in their internal build tools because somebody didn’t want to lookup the unsigned integer format specifier.
 
 An NPC file consists of a list of names formatted as follows:
 
@@ -428,7 +443,7 @@ Sample:
 
 Layout PC
 
-Describes the contents of a DPC archive. Analogous to a PDB file for an EXE.
+Describes the contents of a BigFile archive. Analogous to a PDB file for an EXE.
 
 ```text
 BlockSectorPaddingSize 1344
@@ -474,9 +489,9 @@ EndSortShaders
 
 ```
 
-## DPC.LAYOUT
+## DXX.LAYOUT
 
-Data PC Layout
+Data XX Layout
 
 Older format of LPC files.
 
@@ -545,7 +560,7 @@ DB:>LEVELS>COURSES1>QUARTIER_1>3DNODEGEOMETRY>CR04.TWORLDREF
 
 ## JPG
 
-It's just a jpg image file. Idk why it's there. Identical except for the filename which changes to match the DPC it goes to. Only in the world folder for Monopoly. 
+It's just a jpg image file. Idk why it's there. Identical except for the filename which changes to match the BigFile it goes to. Only in the world folder for Monopoly. 
 
 Sample:
 
