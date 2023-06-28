@@ -1,4 +1,4 @@
-## `MESH_ID_TRAFFIC_TRUCK`
+## `TRAFFIC_TRUCK`
 
 These are the Doppler trucks. It shows up as a test vehicle in the menu.
 
