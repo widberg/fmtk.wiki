@@ -6,6 +6,8 @@ These are the Doppler trucks. It shows up as a test vehicle in the menu.
 
 ## `VEH_TEST_1`
 
+The Bullfrog
+
 ![20230628194027_1](https://github.com/widberg/fmtk/assets/6676723/75556cb1-b3af-4d5a-98d4-f680adbfbfe2)
 
 ## `VEH_TEST_2`
