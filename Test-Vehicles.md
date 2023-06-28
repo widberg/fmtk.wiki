@@ -7,5 +7,3 @@
 ## `VEH_TEST_4`
 
 ## `VEH_TEST_5`
-
-## `VEH_TEST_6`
