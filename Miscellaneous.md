@@ -39,6 +39,7 @@ More general resources related to the game and its history.
 [Pixar Demos](https://github.com/widberg/fmtk/wiki/Pixar-Demos)  
 [Embedded Error Messages](https://github.com/widberg/fmtk/wiki/Embedded-Error-Messages)  
 [Parental Controls](https://github.com/widberg/fmtk/wiki/Parental-Controls)  
+[Test Vehicles](https://github.com/widberg/fmtk/wiki/Test-Vehicles)  
 
 ### Zouna Resources
 
