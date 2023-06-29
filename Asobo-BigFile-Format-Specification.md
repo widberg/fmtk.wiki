@@ -39,6 +39,7 @@ Other versions of the BigFile format are partially specified on the [XeNTaX Wiki
 | Platform | Extension | Endianness |
 | --- | --- | --- |
 | PC | DPC | Little |
+| UWP | DUA | Little |
 | Mac i386 | DMC | Little |
 | Mac PPC | DBM | Big |
 | PlayStation 2 | DPS | Little |
@@ -48,6 +49,7 @@ Other versions of the BigFile format are partially specified on the [XeNTaX Wiki
 | Xbox 360 | D36 | Big |
 | GameCube | DGC | Big |
 | Wii | DRV | Big |
+| Switch | DNX | Little |
 
 ## Considerations For CRC32 And LZ
 
