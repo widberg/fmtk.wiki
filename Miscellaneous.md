@@ -40,6 +40,7 @@ More general resources related to the game and its history.
 [Embedded Error Messages](https://github.com/widberg/fmtk/wiki/Embedded-Error-Messages)  
 [Parental Controls](https://github.com/widberg/fmtk/wiki/Parental-Controls)  
 [Test Vehicles](https://github.com/widberg/fmtk/wiki/Test-Vehicles)  
+[Respawn Behavior](https://github.com/widberg/fmtk/wiki/Respawn-Behavior)  
 
 ### Zouna Resources
 
