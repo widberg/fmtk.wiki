@@ -13,7 +13,7 @@ positon_is_out_of_bounds(vehicle->pos_x, vehicle->pos_z)
     || vehicle->d > 0.5
     || vehicle->d < -0.70700002
     || vehicle->e > 0.0
-    || meth_0x527bf0((int *)position_1, position, vehicle, vehicle)
+    || meth_0x527bf0(position, position, vehicle, vehicle)
 ```
 
 Somehow you can get it to save many positions without moving by moving a small amount so it saves where the current position and the position `10` units ahead are good, and then stay still. This is probably related to the `10` unit limit combined with the `10` unit projection along the forward vector leading to some interesting behavior when the player is not moving. This will cause the count to tick up by `2` as opposed to `3` because only the current position and `10`-unit projection will count, not the `5`-unit projection.
