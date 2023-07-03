@@ -24,4 +24,4 @@ There is a 5th, less likely, way the list will be cleared. The length of the lis
 
 ## On Death/Reset
 
-It will search the list backward for the farthest saved respawn within 100 units on death or reset. Whichever is farthest when the first saved respawn that is greater than or equal to `100` units away is encountered will be used. The saved respawn that is used and all saved respawns following it will be discarded from the list. If the list is empty or no saved respawns meet the criteria the death position will be used.
+It will search the list backward for the farthest saved respawn within `100` units on death or reset. Whichever is farthest when the first saved respawn that is greater than or equal to `100` units away is encountered will be used. The saved respawn that is used and all saved respawns following it will be discarded from the list. If the list is empty or no saved respawns meet the criteria the death position will be used.
