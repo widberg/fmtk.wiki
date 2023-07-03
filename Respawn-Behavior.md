@@ -7,15 +7,15 @@ Once every second the game will try to save the player's position three times, f
 If you are greater than or equal to `10` units from the last saved respawn and your current position is "good" for a saved respawn, then the position will be saved. The position will also be saved if the list is empty regardless of the checks, so if you somehow manage to end up underwater with an empty list then the current position will be saved underwater and you will end up in a respawn loop. A position is good if it is in bounds and on the ground (terrain and structures count, but the Trident on water does not) among other things. If the condition below is true, then the position is bad.
 
 ```cpp
-positon_is_out_of_bounds(vehicle->pos_x, vehicle->pos_z)
-|| vehicle->a < 0.0
-|| !meth_0x52e6d0(vehicle)
-|| vehicle->b < -30.0
-|| vehicle->c < 0.81900001
-|| vehicle->d > 0.5
-|| vehicle->d < -0.70700002
-|| vehicle->e > 0.0
-|| meth_0x527bf0(position, position, vehicle, vehicle)
+is_out_of_area(vehicle->pos_x, vehicle->pos_z)// Out-of-area
+    || vehicle->up.y < 0.0                      // Upsidedown
+    || !is_all_suspension_compressed(vehicle)   // Not on the ground
+    || vehicle->velocity.y < -30.0              // Falling
+    || vehicle->terrain_steepness < 0.81900001  // Steep terrain: 1 - horizontal, 0 - vertical
+    || vehicle->forward.y > 0.5                 // Facing too far up or down
+    || vehicle->forward.y < -0.70700002         // 1/sqrt(2)
+    || vehicle->underwater > 0.0                // In water
+    || is_colliding(position_1, position, vehicle, vehicle) )// Something physicsy is happening
 ```
 
 You can get it to save many positions without moving by saving where the current position and the position `10` units ahead are good, and then stay still. This is related to the `10` unit limit combined with the `10` unit projection along the forward vector leading to some interesting behavior when the player is not moving and both positions are good. This could be fixed by checking that the last saved position was strictly greater than `10` units away with a small epsilon to mitigate floating point rounding errors. This will cause the count to tick up by `2` per second as opposed to `3` because only the current position and `10`-unit projection will count, not the `5`-unit projection.
