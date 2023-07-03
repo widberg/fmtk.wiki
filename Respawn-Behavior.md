@@ -32,6 +32,8 @@ There is a 5th, less likely, way the list will be "cleared". The size of the lis
 
 So when it tries to look up the last item in the list using `positions[size-1]` it tries to access the element before the start of the list, which will at best be an erroneous out-of-bounds read and at worse be an access violation depending on how the buffer was allocated. After leaving the game running for several hours, `65535/2/3600=9.1hrs`, with the saved respawns counting up using the trick described above, the size overflowed and the game crashed with a `(C0000005, EXCEPTION_ACCESS_VIOLATION)` since the buffer was allocated at the beginning of a page and there was no accessible memory directly before that.
 
-## On Death/Reset
+## On Respawn
 
-It will search the list backward for the farthest saved respawn within `100` units on death or reset. Whichever is farthest when the first saved respawn that is greater than or equal to `100` units away is encountered will be used. The saved respawn that is used and all saved respawns following it will be discarded from the list. If the list is empty or no saved respawns meet the criteria the death position will be used.
+There are a few cases where the game will respawn you. Most notably when you die or reset, these will play the death rtc. Switching vehicles when you are in a bad position will reset you without the rtc.
+
+While searching for the position to respawn you at, the game will search the list backward for the farthest saved respawn within `100` units. Whichever is farthest when the first saved respawn that is greater than or equal to `100` units away is encountered will be used. The saved respawn that is used and all saved respawns following it will be discarded from the list. If the list is empty or no saved respawns meet the criteria the death position will be used.
