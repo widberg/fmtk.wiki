@@ -1,6 +1,6 @@
 ## On Save
 
-Every second the game will try to save the position three times, first with the player's current position and then again with the position `5` and `10` units away from the current position in the direction of the forward vector.
+Once, every second the game will try to save the position three times, first with the player's current position and then again with the position `5` and `10` units away from the current position in the direction of the forward vector.
 
 If you are greater than or equal to `10` units from the last saved respawn and your current position is "good" for a saved respawn, then the position will be saved. The position will also be saved if the list is empty regardless of the checks. A position is good if it is in bounds and on the ground (terrain and structures count, but the Trident on water does not) among other things. If the condition below is true, then the position is bad.
 
@@ -20,9 +20,13 @@ You can get it to save many positions without moving by saving where the current
 
 The exact series of events that leads to this behavior is that the player's current position is saved initially, then the position `10` units ahead is saved which is okay because it is far enough away from the last saved position (the current position), then the next second it will save the player's current position again which is okay because it is far enough away from the last saved position (the `10`-unit projection), this repeats forever.
 
+## On Clear
+
 The respawn list will be cleared if you (1) enter a hub, (2) use a helipad, (3) start a mission, or (4) are over `1000` units away from the last saved respawn.
 
-There is a 5th, less likely, way the list will be "cleared". The size of the list is stored in an `unsigned short` and there are no apparent checks for overflows. So, if you manage to fill the list, a size of `(2^16)-1`, and then add `1` more, the size of the list will overflow and go back to `0`; in this state, the game thinks that the list isn't empty but also that it has a size of `0`. So when it tries to look up the last item in the list using `positions[size-1]` it tries to access the element before the start of the list, which will at best be an erroneous out-of-bounds read and at worse be an access violation depending on how the buffer was allocated. After leaving the game running for several hours, `65535/2/3600=9.1hrs`, with the saved respawns counting up using the trick described above, the size overflowed and the game crashed with a `(C0000005, EXCEPTION_ACCESS_VIOLATION)` since the buffer was allocated at the beginning of a page and there was no accessible memory directly before that.
+There is a 5th, less likely, way the list will be "cleared". The size of the list is stored in an `unsigned short` and there are no apparent checks for overflows. So, if you manage to fill the list, a size of `(2^16)-1`, and then add `1` more, the size of the list will overflow and go back to `0`; in this state, the game thinks that the list isn't empty but also that it has a size of `0`. The reason the game thinks the list is not empty despite the size being `0` is that there are several size members that do not equal each other and the one that is used to check if the list is empty has not overflowed but the one used to index into the list has.
+
+So when it tries to look up the last item in the list using `positions[size-1]` it tries to access the element before the start of the list, which will at best be an erroneous out-of-bounds read and at worse be an access violation depending on how the buffer was allocated. After leaving the game running for several hours, `65535/2/3600=9.1hrs`, with the saved respawns counting up using the trick described above, the size overflowed and the game crashed with a `(C0000005, EXCEPTION_ACCESS_VIOLATION)` since the buffer was allocated at the beginning of a page and there was no accessible memory directly before that.
 
 ## On Death/Reset
 
