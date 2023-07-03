@@ -4,7 +4,7 @@ The way respawning works in FUEL is that as you are playing the game saves a lis
 
 Once every second the game will try to save the player's position three times, first with the player's current position and then again with the position `5` and `10` units away from the current position in the direction of the forward vector.
 
-If you are greater than or equal to `10` units from the last saved respawn and your current position is "good" for a saved respawn, then the position will be saved. The position will also be saved if the list is empty regardless of the checks, so if you somehow manage to end up underwater with an empty list then the current position will be saved underwater and you will end up in a respawn loop. A position is good if it is in bounds and on the ground (terrain and structures count, but the Trident on water does not) among other things. If the condition below is true, then the position is bad.
+If you are greater than or equal to `10` units from the last saved respawn and your current position is "good" for a saved respawn, then the position will be saved. The position will also be saved if the list is empty regardless of the checks, so if you somehow manage to end up underwater with an empty list then the current position will be saved underwater and you will end up in a respawn loop. A position is good if it is in bounds and on the ground (terrain and structures count, but the Trident on water does not) among other things. If the condition below is true, then the position is immediately discarded.
 
 ```cpp
 is_out_of_area(vehicle->pos_x, vehicle->pos_z)// Out-of-area
@@ -17,6 +17,8 @@ is_out_of_area(vehicle->pos_x, vehicle->pos_z)// Out-of-area
     || vehicle->underwater > 0.0                // In water
     || is_colliding(position_1, position, vehicle, vehicle)// Something physicsy is happening
 ```
+
+Following this condition, there are a few more checks. The integrity of the world is validated making sure that it only saves if the world exists where you are. If the vehicle's position is within `1` unit of the position trying to be saved then it will immediately succeed. Finally, if you are over `50` units above the terrain the position will not be saved, otherwise, it will be.
 
 You can get it to save many positions without moving by saving where the current position and the position `10` units ahead are good, and then stay still. This is related to the `10` unit limit combined with the `10` unit projection along the forward vector leading to some interesting behavior when the player is not moving and both positions are good. This could be fixed by checking that the last saved position was strictly greater than `10` units away with a small epsilon to mitigate floating point rounding errors. This will cause the count to tick up by `2` per second as opposed to `3` because only the current position and `10`-unit projection will count, not the `5`-unit projection.
 
