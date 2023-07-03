@@ -6,17 +6,19 @@ If you are greater than or equal to `10` units from the last saved respawn and y
 
 ```cpp
 positon_is_out_of_bounds(vehicle->pos_x, vehicle->pos_z)
-    || vehicle->a < 0.0
-    || !meth_0x52e6d0(vehicle)
-    || vehicle->b < -30.0
-    || vehicle->c < 0.81900001
-    || vehicle->d > 0.5
-    || vehicle->d < -0.70700002
-    || vehicle->e > 0.0
-    || meth_0x527bf0(position, position, vehicle, vehicle)
+|| vehicle->a < 0.0
+|| !meth_0x52e6d0(vehicle)
+|| vehicle->b < -30.0
+|| vehicle->c < 0.81900001
+|| vehicle->d > 0.5
+|| vehicle->d < -0.70700002
+|| vehicle->e > 0.0
+|| meth_0x527bf0(position, position, vehicle, vehicle)
 ```
 
-You can get it to save many positions without moving by moving a small amount so it saves where the current position and the position `10` units ahead are good, and then stay still. This is related to the `10` unit limit combined with the `10` unit projection along the forward vector leading to some interesting behavior when the player is not moving and both positions are good. It will save the player's current position, then it will save the position `10` units away which is okay because it is far enough away from the last saved position (the current position), then the next second it will save the player's current position again which is okay because it is far enough away from the last saved position (the `10`-unit projection), this repeats forever. This could be fixed by checking that the last saved position was strictly greater than `10` units away. This will cause the count to tick up by `2` as opposed to `3` because only the current position and `10`-unit projection will count, not the `5`-unit projection.
+You can get it to save many positions without moving by saving where the current position and the position `10` units ahead are good, and then stay still. This is related to the `10` unit limit combined with the `10` unit projection along the forward vector leading to some interesting behavior when the player is not moving and both positions are good. This could be fixed by checking that the last saved position was strictly greater than `10` units away. This will cause the count to tick up by `2` per second as opposed to `3` because only the current position and `10`-unit projection will count, not the `5`-unit projection.
+
+The exact series of events that leads to this behavior is that the player's current position is saved initially, then the position `10` units ahead is saved which is okay because it is far enough away from the last saved position (the current position), then the next second it will save the player's current position again which is okay because it is far enough away from the last saved position (the `10`-unit projection), this repeats forever.
 
 The respawn list will be cleared if you (1) enter a hub, (2) use a helipad, (3) start a mission, or (4) are over `1000` units away from the last saved respawn.
 
