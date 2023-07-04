@@ -1,6 +1,6 @@
 See the [Tron: Evolution Mod Documentation on XLive](https://tem.nekz.me/reversed/xlive.html) and the [PCGamingWiki Games for Windows - LIVE entry](https://www.pcgamingwiki.com/wiki/Games_for_Windows_-_LIVE) for more information.
 
-The game can also handle updates using GFWL via [FuelUpdate.exe](https://github.com/widberg/fmtk/wiki/FuelUpdate.exe).
+The game can also handle updates using GFWL via [FuelUpdate.exe](FuelUpdate.exe).
 
 [XLive Exports (Ordinal <-> Symbol Name)](https://gitlab.com/GlitchyScripts/xlivelessness/-/blob/master/xlivelessness/xlive_exports.def)
 
