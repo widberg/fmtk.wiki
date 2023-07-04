@@ -51,7 +51,7 @@ It is a replacement for Games For Windows / Games For Windows Live (GFWL). That 
 
 It is not yet possible to play FUEL multiplayer with another person using XLiveLessNess. While you will connect to the hub and the game will display as online, it is not possible to connect to another player in freeride or career races. Even if both players appear as connected to the hub, a session created by one player will never be found by the other. The open XLiveLessNessissue [Add direct IP joining / invitations](https://gitlab.com/GlitchyScripts/xlivelessness/-/issues/9) should help things here.
 
-The following patch to XLiveLessNess is required to make it to the main menu since the game looks up the achievements but XLiveLessNess returns uninitalized data by default. This could also be patched on the game's side of things but doing it in XLiveLessNess feels cleaner.
+The following patch to XLiveLessNess is required to make it to the main menu since the game looks up the achievements but XLiveLessNess returns uninitalized data by default. There is no plan to [support achievements in XLiveLessNess](https://gitlab.com/GlitchyScripts/xlivelessness/-/wikis/FAQ-for-Users#can-i-add-friends-can-i-send-private-messages-to-other-users-can-i-earn-achievements).
 
 ```diff
 diff --git a/xlivelessness/xlive/xlive.cpp b/xlivelessness/xlive/xlive.cpp
@@ -75,7 +75,7 @@ index 3ff1dd4..93b4543 100644
  
 ```
 
-Furthermore, if you try to enter an online match the game will try to use voice chat and crash since xlivelessness does not support this. This can be circumvented by noping out the function starting at `00875040` in the US version, or `0085ADF0` in the RU version.
+Furthermore, if you try to enter an online match the game will try to use voice chat and crash since xlivelessness does not support this. The open XLiveLessNess issue (Add Voice Chat support)[https://gitlab.com/GlitchyScripts/xlivelessness/-/issues/8] is tracking voice chat support. In the meantime, this can be circumvented by noping out the function starting at `00875040` in the US version, or `0085ADF0` in the RU version.
 
 Attempting to access the leaderboards will also crash the game but that is not necessary for multiplayer.
 
