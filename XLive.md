@@ -12,6 +12,7 @@ It is a replacement for Games For Windows / Games For Windows Live (GFWL). That 
 
 * [XLLN Wiki](https://gitlab.com/GlitchyScripts/xlivelessness/-/wikis/home)
 * [XLLN FAQ](https://gitlab.com/GlitchyScripts/xlivelessness/-/wikis/FAQ-for-Users)
+* [XLLN Discord](https://discord.gg/9fhY3ucmAf)
 * [XLive Exports (Ordinal <-> Symbol Name)](https://gitlab.com/GlitchyScripts/xlivelessness/-/blob/master/xlivelessness/xlive_exports.def)
 * [Previously on GitHub - Archived](https://github.com/GlitchyScripts/xlivelessness)
 
