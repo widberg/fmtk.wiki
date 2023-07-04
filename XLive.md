@@ -51,7 +51,7 @@ Originally a [DLL replacement for GTA IV](https://gtaforums.com/topic/388658-rel
 
 It is not yet possible to play FUEL multiplayer with another person using XLiveLessNess. While you will connect to the hub and the game will display as online, it is not possible to connect to another player in freeride or career races. Even if both players appear as connected to the hub, a session created by one player will never be found by the other. The open XLiveLessNess issue [Add direct IP joining / invitations](https://gitlab.com/GlitchyScripts/xlivelessness/-/issues/9) should help things here.
 
-The following patch to XLiveLessNess is required to make it to the main menu since the game looks up the achievements but XLiveLessNess returns uninitalized data by default. There is no plan to [support achievements in XLiveLessNess](https://gitlab.com/GlitchyScripts/xlivelessness/-/wikis/FAQ-for-Users#can-i-add-friends-can-i-send-private-messages-to-other-users-can-i-earn-achievements).
+The following patch to XLiveLessNess is required to make it to the main menu since the game looks up the achievements but XLiveLessNess returns uninitialized data by default. There is no plan to [support achievements in XLiveLessNess](https://gitlab.com/GlitchyScripts/xlivelessness/-/wikis/FAQ-for-Users#can-i-add-friends-can-i-send-private-messages-to-other-users-can-i-earn-achievements).
 
 ```diff
 diff --git a/xlivelessness/xlive/xlive.cpp b/xlivelessness/xlive/xlive.cpp
