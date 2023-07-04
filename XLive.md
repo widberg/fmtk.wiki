@@ -6,5 +6,6 @@ Originally a [DLL replacement for GTA IV](https://gtaforums.com/topic/388658-rel
 
 * [XLLN - xlivelessness - A complete Games For Windows Live rewrite](https://gitlab.com/GlitchyScripts/xlivelessness)
   - [XLLN Wiki](https://gitlab.com/GlitchyScripts/xlivelessness/-/wikis/home)
+  - [XLLN FAQ](https://gitlab.com/GlitchyScripts/xlivelessness/-/wikis/FAQ-for-Users)
   - [Previously on GitHub - Archived](https://github.com/GlitchyScripts/xlivelessness)
 * [Age of Empires Online xlive bypass with online multiplayer](https://github.com/ellepereira/aoeo)
