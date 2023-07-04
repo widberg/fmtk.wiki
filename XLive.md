@@ -1,4 +1,4 @@
-See the [Tron: Evolution Mod Documentation on XLive](https://tem.nekz.me/reversed/xlive.html) for more information.
+See the [Tron: Evolution Mod Documentation on XLive](https://tem.nekz.me/reversed/xlive.html) and the [PCGamingWiki Games for Windows - LIVE entry](https://www.pcgamingwiki.com/wiki/Games_for_Windows_-_LIVE) for more information.
 
 ## XLiveLess
 
