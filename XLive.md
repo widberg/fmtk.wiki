@@ -4,6 +4,38 @@ The game can also handle updates using GFWL via [FuelUpdate.exe](https://github.
 
 [XLive Exports (Ordinal <-> Symbol Name)](https://gitlab.com/GlitchyScripts/xlivelessness/-/blob/master/xlivelessness/xlive_exports.def)
 
+## FUEL.exe.cfg
+
+This is a configuration file used by GFWL to retrieve information about the game.
+
+US
+
+```xml
+<Liveconfig>
+    <titleid>434D082F</titleid> 
+    <titleversion>10000084</titleversion> 
+    <lankey>FEEFF00D01020304506071728a8da99d</lankey> 
+    <enableCrossPlatformSystemLink>false</enableCrossPlatformSystemLink> 
+  <OriginalXliveTarget>2.0.0673.0</OriginalXliveTarget>
+</Liveconfig> 
+
+```
+
+RU
+
+```xml
+<Liveconfig>
+    <titleid>434D082F</titleid> 
+    <titleversion>10000085</titleversion> 
+    <lankey>FEEFF00D01020304506071728a8da99d</lankey> 
+    <enableCrossPlatformSystemLink>false</enableCrossPlatformSystemLink> 
+  <OriginalXliveTarget>2.0.0687.0</OriginalXliveTarget>
+</Liveconfig> 
+
+```
+
+There are two differences between the regions (1) `titleversion` is `10000084` in US and `10000085` in RU, and `OriginalXliveTarget` is `2.0.0673.0` in US and `2.0.0687.0` in RU.
+
 ## XLiveLess
 
 Originally a [DLL replacement for GTA IV](https://gtaforums.com/topic/388658-relgtaiv-xliveless/), XLiveLess has grown to become a staple in the Games For Windows Live space. Most GFWL games have a modification of this to patch out the GFWL requirement due to the service being awful, and [FUEL is no exception](https://steamcommunity.com/sharedfiles/filedetails/?id=268031297) ([PCGamingWiki Fuel GFWL Fix (XliveLess)](https://community.pcgamingwiki.com/files/file/2392-fuel-gfwl-fix-xliveless/)). Both the original XLiveLess and the one for FUEL do the bare minimum to stub out the xlive.dll exports meaning that basically none of the original GFWL functionality will work. There are projects which aim to maintain online functionality in addition to the expected XLiveLess features.
@@ -17,7 +49,7 @@ It is a replacement for Games For Windows / Games For Windows Live (GFWL). That 
 * [Discord](https://discord.gg/9fhY3ucmAf)
 * [Previously on GitHub - Archived](https://github.com/GlitchyScripts/xlivelessness)
 
-It is not yet possible to play fuel multiplayer with another person using XLiveLessNess. While you will connect to the hub and the game will display as online, it is not possible to connect to another player in freeride or career races. Even if both players appear as connected to the hub, a session created by one player will never be found by the other. The open XLiveLessNessissue [Add direct IP joining / invitations](https://gitlab.com/GlitchyScripts/xlivelessness/-/issues/9) may help things here.
+It is not yet possible to play fuel multiplayer with another person using XLiveLessNess. While you will connect to the hub and the game will display as online, it is not possible to connect to another player in freeride or career races. Even if both players appear as connected to the hub, a session created by one player will never be found by the other. The open XLiveLessNessissue [Add direct IP joining / invitations](https://gitlab.com/GlitchyScripts/xlivelessness/-/issues/9) should help things here.
 
 The following patch to XLiveLessNess is required to make it to the main menu since the game looks up the achievements but XLiveLessNess returns uninitalized data by default. This could also be patched on the game's side of things but doing it in XLiveLessNess feels cleaner.
 
