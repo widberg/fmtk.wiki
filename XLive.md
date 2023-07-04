@@ -43,6 +43,19 @@ index 3ff1dd4..93b4543 100644
 
 Furthermore, if you try to enter an online match the game will try to use voice chat and crash since xlivelessness does not support this. This can be circumvented by noping out the function starting at `00875040` in the US version, or `0085ADF0` in the RU version.
 
+Attempting to access the leaderboards will also crash the game but that is not necessary for multiplayer.
+
+An x32dbg patch file for the US version of FUEL for the voice chat and leaderboards follows
+
+```plaintext
+>FUEL.exe
+0072F020:51->C2
+0072F021:53->04
+0072F022:55->00
+0084B620:B8->C3
+00875040:55->C3
+```
+
 ### [Age of Empires Online xlive bypass with online multiplayer](https://github.com/ellepereira/aoeo)
 
 Far more incomplete than XLiveLessNess and specific to Age of Empires Online.
