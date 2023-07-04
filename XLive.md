@@ -79,7 +79,7 @@ Furthermore, if you try to enter an online match the game will try to use voice 
 
 Attempting to access the leaderboards will also crash the game but that is not necessary for multiplayer.
 
-An x32dbg patch file for the US version of FUEL for the voice chat and leaderboards follows; this should be an [XLLN-Modules module](https://gitlab.com/GlitchyScripts/xlln-modules) but the game doesn't work well enough to justify that just yet.
+An x32dbg patch file for the US version of FUEL for the voice chat and leaderboards follows; this should be an [XLLN-Modules module](https://gitlab.com/GlitchyScripts/xlln-modules) but the game doesn't work well enough with XLiveLessNess to justify that just yet.
 
 ```plaintext
 >FUEL.exe
@@ -89,6 +89,8 @@ An x32dbg patch file for the US version of FUEL for the voice chat and leaderboa
 0084B620:B8->C3
 00875040:55->C3
 ```
+
+XLiveLessNess is the most complete project in the "replace xlive.dll" market and will be the first thing I reach for when I decide to get FUEL working without GFWL, whenever that may be.
 
 ### [Age of Empires Online xlive bypass with online multiplayer](https://github.com/ellepereira/aoeo)
 
