@@ -17,7 +17,7 @@ It is a replacement for Games For Windows / Games For Windows Live (GFWL). That 
 * [Discord](https://discord.gg/9fhY3ucmAf)
 * [Previously on GitHub - Archived](https://github.com/GlitchyScripts/xlivelessness)
 
-It is not yet possible to play fuel multiplayer with another person using XLiveLessNess. While you will connect to the hub and the game will display as online, it is not possible to connect to another player in freeride or career races.
+It is not yet possible to play fuel multiplayer with another person using XLiveLessNess. While you will connect to the hub and the game will display as online, it is not possible to connect to another player in freeride or career races. Even if both players appear as connected to the hub, a session created by one player will never be found by the other. The open XLiveLessNessissue [Add direct IP joining / invitations](https://gitlab.com/GlitchyScripts/xlivelessness/-/issues/9) may help things here.
 
 The following patch to XLiveLessNess is required to make it to the main menu since the game looks up the achievements but XLiveLessNess returns uninitalized data by default. This could also be patched on the game's side of things but doing it in XLiveLessNess feels cleaner.
 
@@ -47,7 +47,7 @@ Furthermore, if you try to enter an online match the game will try to use voice 
 
 Attempting to access the leaderboards will also crash the game but that is not necessary for multiplayer.
 
-An x32dbg patch file for the US version of FUEL for the voice chat and leaderboards follows
+An x32dbg patch file for the US version of FUEL for the voice chat and leaderboards follows; this should be an [XLLN-Module](https://gitlab.com/GlitchyScripts/xlln-modules) but the game doesn't work well enough to justify that just yet.
 
 ```plaintext
 >FUEL.exe
