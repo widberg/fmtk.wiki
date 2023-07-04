@@ -40,7 +40,7 @@ There are two differences between the regions (1) `titleversion` is `10000084` i
 
 Originally a [DLL replacement for GTA IV](https://gtaforums.com/topic/388658-relgtaiv-xliveless/), XLiveLess has grown to become a staple in the Games For Windows Live space. Most GFWL games have a modification of this to patch out the GFWL requirement due to the service being awful, and [FUEL is no exception](https://steamcommunity.com/sharedfiles/filedetails/?id=268031297) ([PCGamingWiki Fuel GFWL Fix (XliveLess)](https://community.pcgamingwiki.com/files/file/2392-fuel-gfwl-fix-xliveless/)). Both the original XLiveLess and the one for FUEL do the bare minimum to stub out the xlive.dll exports meaning that basically none of the original GFWL functionality will work. However, there are projects which aim to maintain online functionality in addition to the expected XLiveLess features.
 
-### [XLiveLessNess](https://gitlab.com/GlitchyScripts/xlivelessness)
+## [XLiveLessNess](https://gitlab.com/GlitchyScripts/xlivelessness)
 
 > It is a replacement for Games For Windows / Games For Windows Live (GFWL). That is (for clarity), you cannot use XLiveLessNess and GFWL at the same time. Xliveless is a different project and is not the same thing as XLiveLessNess. Xliveless does not restore any online functionality and has limited support for attempting to replicate GFWL functionality which leads to issues or crashes in the games themselves. XLLN tries to replicate GFWL functionality such that the game itself does not know it is not actually running on the real GFWL.
 
@@ -92,6 +92,6 @@ An x32dbg patch file for the US version of FUEL for the voice chat and leaderboa
 
 XLiveLessNess is the most complete project in the "replace xlive.dll" market and will be the first thing I reach for when I decide to get FUEL working without GFWL, whenever that may be.
 
-### [Age of Empires Online xlive bypass with online multiplayer](https://github.com/ellepereira/aoeo)
+## [Age of Empires Online xlive bypass with online multiplayer](https://github.com/ellepereira/aoeo)
 
 Far more incomplete than XLiveLessNess and specific to Age of Empires Online.
