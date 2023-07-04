@@ -17,6 +17,8 @@ It is a replacement for Games For Windows / Games For Windows Live (GFWL). That 
 * [Discord](https://discord.gg/9fhY3ucmAf)
 * [Previously on GitHub - Archived](https://github.com/GlitchyScripts/xlivelessness)
 
+It is not yet possible to play fuel multiplayer with another person using XLiveLessNess. While you will connect to the hub and the game will display as online, it is not possible to connect to another player in freeride or career races.
+
 The following patch to XLiveLessNess is required to make it to the main menu since the game looks up the achievements but XLiveLessNess returns uninitalized data by default. This could also be patched on the game's side of things but doing it in XLiveLessNess feels cleaner.
 
 ```diff
