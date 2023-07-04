@@ -77,7 +77,7 @@ index 3ff1dd4..93b4543 100644
 
 Furthermore, if you try to enter an online match the game will try to use voice chat and crash since xlivelessness does not support this. The open XLiveLessNess issue [Add Voice Chat support](https://gitlab.com/GlitchyScripts/xlivelessness/-/issues/8) is tracking voice chat support. In the meantime, this can be circumvented by noping out the function starting at `00875040` in the US version, or `0085ADF0` in the RU version.
 
-Attempting to access the leaderboards will also crash the game but that is not necessary for multiplayer. Also when returning to freeride in single player the game will crash without the patches due to accessing the leaderboards.
+Attempting to access the leaderboards will also crash the game but that is not necessary for multiplayer. When returning to freeride in single player the game will crash without the patches due to accessing the leaderboards.
 
 An x32dbg patch file for the US version of FUEL for the voice chat and leaderboards follows; this should be an [XLLN-Modules module](https://gitlab.com/GlitchyScripts/xlln-modules) but the game doesn't work well enough with XLiveLessNess to justify that just yet.
 
