@@ -3,7 +3,7 @@
 [zouna-templates-docs wall-e/SkinPc_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/wall-e/SkinPc_Z.bt)  
 [ImFUEL Skin_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Skin_Z.hexpat)
 
-This has an associated [Data Class](https://github.com/widberg/fmtk/wiki/Data-Classes).
+This has an associated [Data Class](Data-Classes).
 
 ```cpp
 struct Skin_Z : Object_Z {

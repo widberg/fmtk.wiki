@@ -53,11 +53,11 @@ Other versions of the BigFile format are partially specified on the [XeNTaX Wiki
 
 ## Considerations For CRC32 And LZ
 
-All references in this specification to the CRC32 hashing function refer to the [Asobo CRC32 implementation](https://github.com/widberg/fmtk/wiki/Asobo-CRC32). Similarly, all references in this specification to the LZ compression algorithm refer to the [Asobo LZ implementation](https://github.com/widberg/fmtk/wiki/Asobo-LZ-Compression).
+All references in this specification to the CRC32 hashing function refer to the [Asobo CRC32 implementation](Asobo-CRC32). Similarly, all references in this specification to the LZ compression algorithm refer to the [Asobo LZ implementation](Asobo-LZ-Compression).
 
 ## What’s Left?
 
-For more information about what work still needs to be done, see the [BigFile Needs Work entry](https://github.com/widberg/fmtk/wiki/BigFile-Needs-Work).
+For more information about what work still needs to be done, see the [BigFile Needs Work entry](BigFile-Needs-Work).
 
 ## Uniform Object Locator
 
@@ -69,11 +69,11 @@ The [fuel-brute repository](https://github.com/widberg/fuel-brute) is being used
 
 ## Shared Structures
 
-[Asobo File Format Idioms](https://github.com/widberg/fmtk/wiki/Asobo-File-Format-Idioms)
+[Asobo File Format Idioms](Asobo-File-Format-Idioms)
 
 ## Classes
 
-The word class is used to refer to one of the classes defined on the [Asobo Classes](https://github.com/widberg/fmtk/wiki/Asobo-Classes) page.
+The word class is used to refer to one of the classes defined on the [Asobo Classes](Asobo-Classes) page.
 
 ## Padding
 
@@ -93,7 +93,7 @@ std::uint32_t calculatePaddingSize(std::uint32_t unpaddedSize)
 
 ## Load Procedure
 
-See the [BigFile Load Procedure entry](https://github.com/widberg/fmtk/wiki/BigFile-Load-Procedure) for more information about how the game loads BigFiles.
+See the [BigFile Load Procedure entry](BigFile-Load-Procedure) for more information about how the game loads BigFiles.
 
 # BigFile File
 

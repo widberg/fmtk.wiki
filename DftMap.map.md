@@ -1,6 +1,6 @@
 Default controls mapping
 
-See also: [Registry ControlsZZ](https://github.com/widberg/fmtk/wiki/Registry#controlszz)
+See also: [Registry ControlsZZ](Registry#controlszz)
 
 ```cpp
 // ImHex pattern

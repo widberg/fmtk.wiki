@@ -1,6 +1,6 @@
 The `dfe` file found in the root game directory is used by SecuROM, the copy protection the game uses. It is purportedly an encrypted archive of game data that is only accessible upon successfully authenticating ownership of the game.
 
-See also: [SecuROM](https://github.com/widberg/fmtk/wiki/SecuROM)
+See also: [SecuROM](SecuROM)
 
 ## dfe file resources
 

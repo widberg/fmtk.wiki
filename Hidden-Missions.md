@@ -1,4 +1,4 @@
-In addition to the [Indian Missions](https://github.com/widberg/fmtk/wiki/indianMissions.tsc), there are `3` "hidden" missions that do not belong to a hub and must be found in freeride. Unlike the Indian Missions, no files need to be edited to access these, they are uncommented and in the same file as the normal career races, `GameTsc\Story\miss_official.tsc`. Like the Indian Missions, these behave like edited races.
+In addition to the [Indian Missions](indianMissions.tsc), there are `3` "hidden" missions that do not belong to a hub and must be found in freeride. Unlike the Indian Missions, no files need to be edited to access these, they are uncommented and in the same file as the normal career races, `GameTsc\Story\miss_official.tsc`. Like the Indian Missions, these behave like edited races.
 
 A video for each of the hidden missions can be found in the [FUEL (2009) Asobo - Hidden Missions playlist](https://youtube.com/playlist?list=PLoyC0DLgt9Tz52mQZrDJfmZsfl_QEdqX8), or by clicking on the image in each section.
 

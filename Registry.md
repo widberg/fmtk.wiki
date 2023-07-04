@@ -1,6 +1,6 @@
 FUEL and some other Zouna games store some configuration data in the [Windows Registry](https://en.wikipedia.org/wiki/Windows_Registry). The root key for FUEL is `HKEY_CURRENT_USER\SOFTWARE\FUEL`.
 
-Certain values in the registry are able to be overridden by the [config.opt file](https://github.com/widberg/fmtk/wiki/config.opt). Some other games do not use the registry at all.
+Certain values in the registry are able to be overridden by the [config.opt file](config.opt). Some other games do not use the registry at all.
 
 # Keys
 
@@ -10,7 +10,7 @@ The value of `BitmapEnable` depends on the checkboxes `Enable Normal Maps`, `Ena
 
 ## InvertYAxis
 
-This key is read by the game but is not editable in `GameSetup.exe`. A value of `1` inverts the Y-Axis movement of the camera. This is separate from the `OPTIONS` -> `CONTROLS` -> `SETTINGS` -> `Camera Y Axis` `Inverted` option, which is stored in the [save file](https://github.com/widberg/fmtk/wiki/Asobo-Save-Game-File-Format-Specification). The registry value and `Camera Y Axis` value stack together. If both are inverted then they cancel out and it is as if the camera Y-Axis is not inverted. The arrow key camera controls are always inverted regardless of either setting.
+This key is read by the game but is not editable in `GameSetup.exe`. A value of `1` inverts the Y-Axis movement of the camera. This is separate from the `OPTIONS` -> `CONTROLS` -> `SETTINGS` -> `Camera Y Axis` `Inverted` option, which is stored in the [save file](Asobo-Save-Game-File-Format-Specification). The registry value and `Camera Y Axis` value stack together. If both are inverted then they cancel out and it is as if the camera Y-Axis is not inverted. The arrow key camera controls are always inverted regardless of either setting.
 
 ## MouseSensitivity
 
@@ -18,7 +18,7 @@ This key is read by the game but is not editable in `GameSetup.exe`. The movemen
 
 ## NbPlayer
 
-This key is read by the game but is not editable in `GameSetup.exe`. After the game reads the value, it is immediately discarded since the game loads controls from the [save file](https://github.com/widberg/fmtk/wiki/Asobo-Save-Game-File-Format-Specification) and not the registry. However, `GameSetup.exe` uses this to determine the number of [`ControlsZZ`](#controlszz) subkeys.
+This key is read by the game but is not editable in `GameSetup.exe`. After the game reads the value, it is immediately discarded since the game loads controls from the [save file](Asobo-Save-Game-File-Format-Specification) and not the registry. However, `GameSetup.exe` uses this to determine the number of [`ControlsZZ`](#controlszz) subkeys.
 
 ## PadsSensitivity
 
@@ -26,7 +26,7 @@ This key is read by the game but is not editable in `GameSetup.exe`. This value 
 
 ## UserLanguageID
 
-The value for this key corresponds to a [`trtext` ID](https://github.com/widberg/fmtk/wiki/trtext).
+The value for this key corresponds to a [`trtext` ID](trtext).
 
 | UserLanguageID | `trtext` ID | Language |
 | --- | --- | --- |
@@ -74,7 +74,7 @@ If the value of this key is `0` then the same flags variable as `VideoShadowMap`
 
 ## VideoHDRI
 
-This value is a boolean that cannot be set using `GameSetup.exe` by default, it is possible to edit the [setup.cfg file](https://github.com/widberg/fmtk/wiki/setup.cfg) such that a checkbox controlling this registry key appears in the video settings. The game looks normal with the default value of `1`. With a value of `0`, the game looks overexposed and several meshes are invisible. Recompiling shaders with the value of `0` does not seem to help. Clicking `Play` or `Quit` in `GameSetup.exe` sets this value to `1` by default, it is possible to change this default value in the [setup.cfg file](https://github.com/widberg/fmtk/wiki/setup.cfg).
+This value is a boolean that cannot be set using `GameSetup.exe` by default, it is possible to edit the [setup.cfg file](setup.cfg) such that a checkbox controlling this registry key appears in the video settings. The game looks normal with the default value of `1`. With a value of `0`, the game looks overexposed and several meshes are invisible. Recompiling shaders with the value of `0` does not seem to help. Clicking `Play` or `Quit` in `GameSetup.exe` sets this value to `1` by default, it is possible to change this default value in the [setup.cfg file](setup.cfg).
 
 ## VideoMode
 
@@ -112,7 +112,7 @@ The value for this key is the index in the `Texture Quality` drop-down in `GameS
 
 # ControlsZZ
 
-Note that while by default the registry for FUEL contains these subkeys, they have no effect since the controls are loaded from the [save file](https://github.com/widberg/fmtk/wiki/Asobo-Save-Game-File-Format-Specification). The game contains all the logic to load the controls from the registry as described below but does not. Other games allow the controls to be changed using `GameSetup.exe`, FUEL only allows the controls to be changed via an in-game menu. `NbPlayer` can be set to `0` and `Controls00` deleted without effect.
+Note that while by default the registry for FUEL contains these subkeys, they have no effect since the controls are loaded from the [save file](Asobo-Save-Game-File-Format-Specification). The game contains all the logic to load the controls from the registry as described below but does not. Other games allow the controls to be changed using `GameSetup.exe`, FUEL only allows the controls to be changed via an in-game menu. `NbPlayer` can be set to `0` and `Controls00` deleted without effect.
 
 The subkey `ControlsZZ`, where `ZZ` is in the range `[0, NbPlayer)`, has a number of subkeys matching the pattern `Control.XX.YY.Primary/Secondary` where `XX` is in the range `[0, NbContext)` and `YY` is in the range `[0, 32)`. By default `NbPlayer` has a value of `1` and `NbContext` has a value of `3`. Not all possible permutations are used by default.
 

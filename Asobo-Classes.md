@@ -1,6 +1,6 @@
 # Information
 
-The same warning about accuracy from the [Asobo BigFile Format Specification](https://github.com/widberg/fmtk/wiki/Asobo-BigFile-Format-Specification) entry applies to the class format pages. I recommend reading that entry first. The class specifications are regarding the serialized format found in BigFiles **NOT** the C++ object structure.
+The same warning about accuracy from the [Asobo BigFile Format Specification](Asobo-BigFile-Format-Specification) entry applies to the class format pages. I recommend reading that entry first. The class specifications are regarding the serialized format found in BigFiles **NOT** the C++ object structure.
 
 # Older Versions
 
@@ -8,7 +8,7 @@ While there are some noticeable differences, [the Chum World wiki](https://githu
 
 # Shared Structure Definitions
 
-In addition to the usual [Asobo File Format Idioms](https://github.com/widberg/fmtk/wiki/Asobo-File-Format-Idioms), the following structures are shared by some of the object formats. Furthermore, the [Keyframer Classes](https://github.com/widberg/fmtk/wiki/Keyframer-Classes) are used extensively in objects like [Animation_Z](https://github.com/widberg/fmtk/wiki/Animation_Z), [MaterialAnim_Z](https://github.com/widberg/fmtk/wiki/MaterialAnim_Z), [Particles_Z](https://github.com/widberg/fmtk/wiki/Particles_Z), and [Rtc_Z](https://github.com/widberg/fmtk/wiki/Rtc_Z).
+In addition to the usual [Asobo File Format Idioms](Asobo-File-Format-Idioms), the following structures are shared by some of the object formats. Furthermore, the [Keyframer Classes](Keyframer-Classes) are used extensively in objects like [Animation_Z](Animation_Z), [MaterialAnim_Z](MaterialAnim_Z), [Particles_Z](Particles_Z), and [Rtc_Z](Rtc_Z).
 
 ```cpp
 struct Vec2f {
@@ -172,49 +172,49 @@ struct Object_Z { // > 98
 
 # Data Classes
 
-The engine uses a paradigm called [Data Classes](https://github.com/widberg/fmtk/wiki/Data-Classes) which is important to understand when working with BigFiles.
+The engine uses a paradigm called [Data Classes](Data-Classes) which is important to understand when working with BigFiles.
 
 # Classes
 
 | Class Name | Status |
 |------------|-----------|
-| [Animation_Z](https://github.com/widberg/fmtk/wiki/Animation_Z) | Solvedish |
-| [Binary_Z](https://github.com/widberg/fmtk/wiki/Binary_Z) | **Solved**✔️ |
-| [Bitmap_Z](https://github.com/widberg/fmtk/wiki/Bitmap_Z) | **Tooled**🎉 |
-| [Camera_Z](https://github.com/widberg/fmtk/wiki/Camera_Z) | **Tooled**🎉 |
-| [CollisionVol_Z](https://github.com/widberg/fmtk/wiki/CollisionVol_Z) | **Tooled**🎉 |
-| [Fonts_Z](https://github.com/widberg/fmtk/wiki/Fonts_Z) | **Tooled**🎉 |
-| [GameObj_Z](https://github.com/widberg/fmtk/wiki/GameObj_Z) | **Tooled**🎉 |
-| [GenWorld_Z](https://github.com/widberg/fmtk/wiki/GenWorld_Z) | **Solved**✔️ |
-| [GwRoad_Z](https://github.com/widberg/fmtk/wiki/GwRoad_Z) | **Tooled**🎉 |
-| [Keyframer*_Z](https://github.com/widberg/fmtk/wiki/Keyframer-Classes) | **Solved**✔️ |
-| [Light_Z](https://github.com/widberg/fmtk/wiki/Light_Z) | ~~Unused~~ |
-| [LightData_Z](https://github.com/widberg/fmtk/wiki/LightData_Z) | **Tooled**🎉 |
-| [Lod_Z](https://github.com/widberg/fmtk/wiki/Lod_Z) | **Tooled**🎉 |
-| [LodData_Z](https://github.com/widberg/fmtk/wiki/LodData_Z) | **Tooled**🎉 |
-| [Material_Z](https://github.com/widberg/fmtk/wiki/Material_Z) | Solvedish |
-| [MaterialAnim_Z](https://github.com/widberg/fmtk/wiki/MaterialAnim_Z) | Solvedish |
-| [MaterialObj_Z](https://github.com/widberg/fmtk/wiki/MaterialObj_Z) | **Tooled**🎉 |
-| [Mesh_Z](https://github.com/widberg/fmtk/wiki/Mesh_Z) | **Solved**✔️ |
-| [MeshData_Z](https://github.com/widberg/fmtk/wiki/MeshData_Z) | **Tooled**🎉 |
-| [Node_Z](https://github.com/widberg/fmtk/wiki/Node_Z) | **Tooled**🎉 |
-| [Omni_Z](https://github.com/widberg/fmtk/wiki/Omni_Z) | **Tooled**🎉 |
-| [Particles_Z](https://github.com/widberg/fmtk/wiki/Particles_Z) | Solvedish |
-| [ParticlesData_Z](https://github.com/widberg/fmtk/wiki/ParticlesData_Z) | **Solved**✔️ |
-| [RotShape_Z](https://github.com/widberg/fmtk/wiki/RotShape_Z) | **Tooled**🎉 |
-| [RotShapeData_Z](https://github.com/widberg/fmtk/wiki/RotShapeData_Z) | **Tooled**🎉 |
-| [Rtc_Z](https://github.com/widberg/fmtk/wiki/Rtc_Z) | Solvedish |
-| [Skel_Z](https://github.com/widberg/fmtk/wiki/Skel_Z) | **Solved**✔️ |
-| [Skin_Z](https://github.com/widberg/fmtk/wiki/Skin_Z) | **Solved**✔️ |
-| [Sound_Z](https://github.com/widberg/fmtk/wiki/Sound_Z) | **Tooled**🎉 |
-| [Spline_Z](https://github.com/widberg/fmtk/wiki/Spline_Z) | **Solved**✔️ |
-| [SplineGraph_Z](https://github.com/widberg/fmtk/wiki/SplineGraph_Z) | **Solved**✔️ |
-| [Surface_Z](https://github.com/widberg/fmtk/wiki/Surface_Z) | Solvedish |
-| [SurfaceDatas_Z](https://github.com/widberg/fmtk/wiki/SurfaceDatas_Z) | **Solved**✔️ |
-| [UserDefine_Z](https://github.com/widberg/fmtk/wiki/UserDefine_Z) | **Tooled**🎉 |
-| [Warp_Z](https://github.com/widberg/fmtk/wiki/Warp_Z) | **Tooled**🎉 |
-| [World_Z](https://github.com/widberg/fmtk/wiki/World_Z) | Solvedish |
-| [WorldRef_Z](https://github.com/widberg/fmtk/wiki/WorldRef_Z) | **Solved**✔️ |
+| [Animation_Z](Animation_Z) | Solvedish |
+| [Binary_Z](Binary_Z) | **Solved**✔️ |
+| [Bitmap_Z](Bitmap_Z) | **Tooled**🎉 |
+| [Camera_Z](Camera_Z) | **Tooled**🎉 |
+| [CollisionVol_Z](CollisionVol_Z) | **Tooled**🎉 |
+| [Fonts_Z](Fonts_Z) | **Tooled**🎉 |
+| [GameObj_Z](GameObj_Z) | **Tooled**🎉 |
+| [GenWorld_Z](GenWorld_Z) | **Solved**✔️ |
+| [GwRoad_Z](GwRoad_Z) | **Tooled**🎉 |
+| [Keyframer*_Z](Keyframer-Classes) | **Solved**✔️ |
+| [Light_Z](Light_Z) | ~~Unused~~ |
+| [LightData_Z](LightData_Z) | **Tooled**🎉 |
+| [Lod_Z](Lod_Z) | **Tooled**🎉 |
+| [LodData_Z](LodData_Z) | **Tooled**🎉 |
+| [Material_Z](Material_Z) | Solvedish |
+| [MaterialAnim_Z](MaterialAnim_Z) | Solvedish |
+| [MaterialObj_Z](MaterialObj_Z) | **Tooled**🎉 |
+| [Mesh_Z](Mesh_Z) | **Solved**✔️ |
+| [MeshData_Z](MeshData_Z) | **Tooled**🎉 |
+| [Node_Z](Node_Z) | **Tooled**🎉 |
+| [Omni_Z](Omni_Z) | **Tooled**🎉 |
+| [Particles_Z](Particles_Z) | Solvedish |
+| [ParticlesData_Z](ParticlesData_Z) | **Solved**✔️ |
+| [RotShape_Z](RotShape_Z) | **Tooled**🎉 |
+| [RotShapeData_Z](RotShapeData_Z) | **Tooled**🎉 |
+| [Rtc_Z](Rtc_Z) | Solvedish |
+| [Skel_Z](Skel_Z) | **Solved**✔️ |
+| [Skin_Z](Skin_Z) | **Solved**✔️ |
+| [Sound_Z](Sound_Z) | **Tooled**🎉 |
+| [Spline_Z](Spline_Z) | **Solved**✔️ |
+| [SplineGraph_Z](SplineGraph_Z) | **Solved**✔️ |
+| [Surface_Z](Surface_Z) | Solvedish |
+| [SurfaceDatas_Z](SurfaceDatas_Z) | **Solved**✔️ |
+| [UserDefine_Z](UserDefine_Z) | **Tooled**🎉 |
+| [Warp_Z](Warp_Z) | **Tooled**🎉 |
+| [World_Z](World_Z) | Solvedish |
+| [WorldRef_Z](WorldRef_Z) | **Solved**✔️ |
 
 Status meanings in order of increasing completeness:
 

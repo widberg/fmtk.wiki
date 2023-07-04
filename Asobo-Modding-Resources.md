@@ -1,1 +1,1 @@
-This page was moved to [TotemTech Modding Resources](https://github.com/widberg/fmtk/wiki/TotemTech-Modding-Resources).
+This page was moved to [TotemTech Modding Resources](TotemTech-Modding-Resources).

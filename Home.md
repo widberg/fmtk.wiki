@@ -2,7 +2,7 @@ Welcome to the FMTK wiki!
 
 [Zouna Underground Discord](https://discord.gg/CQgMNbYeUR) - Community for modding Asobo and other games  
 [Unofficial FUEL Discord](https://discord.gg/8uJVY9mWZT) - Community for FUEL  
-[FAQ](https://github.com/widberg/fmtk/wiki/FAQ) - Frequently Asked Questions
+[FAQ](FAQ) - Frequently Asked Questions
 
 ### For FMTK Users and Mod Developers
 
@@ -10,13 +10,13 @@ Welcome to the FMTK wiki!
 
 ### For FMTK Developers
 
-[Asobo BigFile Format Specification](https://github.com/widberg/fmtk/wiki/Asobo-BigFile-Format-Specification)  
-[Asobo Classes](https://github.com/widberg/fmtk/wiki/Asobo-Classes)  
-[Asobo File Format Idioms](https://github.com/widberg/fmtk/wiki/Asobo-File-Format-Idioms)  
-[Asobo CRC32](https://github.com/widberg/fmtk/wiki/Asobo-CRC32)  
-[Asobo LZ Compression](https://github.com/widberg/fmtk/wiki/Asobo-LZ-Compression)  
-[Asobo Arithmetic Coding Compression](https://github.com/widberg/fmtk/wiki/Asobo-Arithmetic-Coding-Compression)  
-[Asobo Save Game File Format Specification](https://github.com/widberg/fmtk/wiki/Asobo-Save-Game-File-Format-Specification)  
-[Asobo Audio Formats](https://github.com/widberg/fmtk/wiki/Asobo-Audio-Formats)  
-[TotemTech/ToonTech/Zouna/ACE/BSSTech/Opal Timeline](https://github.com/widberg/fmtk/wiki/TotemTech-ToonTech-Zouna-ACE-BSSTech-Opal-Timeline)  
-[Miscellaneous](https://github.com/widberg/fmtk/wiki/Miscellaneous)  
+[Asobo BigFile Format Specification](Asobo-BigFile-Format-Specification)  
+[Asobo Classes](Asobo-Classes)  
+[Asobo File Format Idioms](Asobo-File-Format-Idioms)  
+[Asobo CRC32](Asobo-CRC32)  
+[Asobo LZ Compression](Asobo-LZ-Compression)  
+[Asobo Arithmetic Coding Compression](Asobo-Arithmetic-Coding-Compression)  
+[Asobo Save Game File Format Specification](Asobo-Save-Game-File-Format-Specification)  
+[Asobo Audio Formats](Asobo-Audio-Formats)  
+[TotemTech/ToonTech/Zouna/ACE/BSSTech/Opal Timeline](TotemTech-ToonTech-Zouna-ACE-BSSTech-Opal-Timeline)  
+[Miscellaneous](Miscellaneous)  

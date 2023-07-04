@@ -3,7 +3,7 @@
 [zouna-templates-docs wall-e/MeshPc_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/wall-e/MeshPc_Z.bt)  
 [ImFUEL Mesh_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Mesh_Z.hexpat)
 
-This has an associated [Data Class](https://github.com/widberg/fmtk/wiki/Data-Classes).
+This has an associated [Data Class](Data-Classes).
 
 # Mesh_Z_Header
 

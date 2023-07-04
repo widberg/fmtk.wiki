@@ -46,9 +46,9 @@ d:\work\OffRoad\OffRoadM.pdb
   - A target age range of 18-34 years old
   - "Static & Dynamic - Global" advertisements in-game
   - The game in the screenshot looks closer to FUEL upon release than Grand Raid Offroad in development indicating that this name was used between Grand Raid Offroad and FUEL
-* [SQL](https://github.com/widberg/fmtk/wiki/SQL)
+* [SQL](SQL)
   - A reference to the name in the game's executable
-* [setup.cfg](https://github.com/widberg/fmtk/wiki/setup.cfg#bitmap)
+* [setup.cfg](setup.cfg#bitmap)
   - A reference to the name in `GameSetup.exe`'s `setup.cfg` file
 
 ## Possible Series of Events

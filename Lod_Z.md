@@ -3,7 +3,7 @@
 [zouna-templates-docs wall-e/Lod_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/wall-e/Lod_Z.bt)  
 [ImFUEL Lod_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Lod_Z.hexpat)
 
-This has an associated [Data Class](https://github.com/widberg/fmtk/wiki/Data-Classes).
+This has an associated [Data Class](Data-Classes).
 
 ```cpp
 struct Lod_Z : Object_Z {

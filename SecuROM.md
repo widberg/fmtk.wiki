@@ -17,10 +17,10 @@ In this buffer, the `DWORD` at offset `0x4` represents a `hWnd`, the `DWORD` at 
 | SDX Setup - No References |
 | WinMovie_Z Setup |
 
-Patching this check out of the game will trigger Games for Windows Live's integrity check and exit the game with an error message. This can be circumvented by also patching the integrity check out of `xlive.dll`, see the [XLive entry](https://github.com/widberg/fmtk/wiki/XLive).
+Patching this check out of the game will trigger Games for Windows Live's integrity check and exit the game with an error message. This can be circumvented by also patching the integrity check out of `xlive.dll`, see the [XLive entry](XLive).
 
 It is surprisingly easy to launch the game without `SecuLauncher.exe` by returning from the function in the game that does this memory-mapped file check with a value of 1. One might expect more stringent copy protection that is less easily defeated. It's odd how the game is seemingly doing everything except actually running the spot checks.
 
 SecuROM has a support FAQ for FUEL: https://support.securom.com/pop_fuel.html
 
-See also: [dfe](https://github.com/widberg/fmtk/wiki/dfe)
+See also: [dfe](dfe)

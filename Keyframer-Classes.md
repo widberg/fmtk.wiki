@@ -1,4 +1,4 @@
-These Keyframer classes are used extensively in objects like [Animation_Z](https://github.com/widberg/fmtk/wiki/Animation_Z), [MaterialAnim_Z](https://github.com/widberg/fmtk/wiki/MaterialAnim_Z), [Particles_Z](https://github.com/widberg/fmtk/wiki/Particles_Z), and [Rtc_Z](https://github.com/widberg/fmtk/wiki/Rtc_Z). They are not themselves found as objects in BigFiles.
+These Keyframer classes are used extensively in objects like [Animation_Z](Animation_Z), [MaterialAnim_Z](MaterialAnim_Z), [Particles_Z](Particles_Z), and [Rtc_Z](Rtc_Z). They are not themselves found as objects in BigFiles.
 
 ## Interpolation Techniques
 

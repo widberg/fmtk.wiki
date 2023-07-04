@@ -1,10 +1,10 @@
 ## How do I Use the Command Line?
 
-Read the [How to Use the Command Line](https://github.com/widberg/fmtk/wiki/How-to-Use-the-Command-Line) entry.
+Read the [How to Use the Command Line](How-to-Use-the-Command-Line) entry.
 
 ## How Can I Help?
 
-Read the [How To Help](https://github.com/widberg/fmtk/wiki/How-To-Help) entry.
+Read the [How To Help](How-To-Help) entry.
 
 ## Will this work with `X` Zouna game?
 
@@ -16,7 +16,7 @@ Each project has a `README.md` file with usage instructions and links to further
 
 ## I want to mod `X` Zouna game.
 
-Read the [Zouna Modding Resources](https://github.com/widberg/fmtk/wiki/Zouna-Modding-Resources) entry.
+Read the [Zouna Modding Resources](Zouna-Modding-Resources) entry.
 
 ## What is the difference between the Read the Docs and FMTK Wiki?
 
@@ -32,7 +32,7 @@ I was 8 years old when this game was released and did not have the required dedi
 
 ## What's the story behind the logo?
 
-Read the [Logo Lore](https://github.com/widberg/fmtk/wiki/Logo-Lore) entry.
+Read the [Logo Lore](Logo-Lore) entry.
 
 ## Why Is the Wiki Formatted the Way That It Is?
 
@@ -40,8 +40,8 @@ The formatting style of this wiki is largely stolen from the [Chum World wiki](h
 
 ## Where Is the Edit History for the Wiki?
 
-The edit history for the wiki can be found on the [History page](https://github.com/widberg/fmtk/wiki/_history).
+The edit history for the wiki can be found on the [History page](_history).
 
 ## Is there a style guide for the wiki?
 
-The style guide for the wiki can be found on the [Style Guide page](https://github.com/widberg/fmtk/wiki/Style-Guide).
+The style guide for the wiki can be found on the [Style Guide page](Style-Guide).

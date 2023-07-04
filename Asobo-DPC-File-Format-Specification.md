@@ -1,1 +1,1 @@
-This page has been moved to [Asobo BigFile Format Specification](https://github.com/widberg/fmtk/wiki/Asobo-BigFile-Format-Specification).
+This page has been moved to [Asobo BigFile Format Specification](Asobo-BigFile-Format-Specification).

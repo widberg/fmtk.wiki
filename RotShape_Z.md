@@ -1,7 +1,7 @@
 [Chum World ROTSHAPE](https://github.com/Jellonator/chum-world/wiki/ROTSHAPE)  
 [ImFUEL RotShape_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/RotShape_Z.hexpat)
 
-This has an associated [Data Class](https://github.com/widberg/fmtk/wiki/Data-Classes).
+This has an associated [Data Class](Data-Classes).
 
 ```cpp
 enum BillboardMode : u16 {

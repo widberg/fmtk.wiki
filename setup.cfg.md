@@ -90,15 +90,15 @@ SetupCfg setup_cfg @ 0x0;
 
 ## `game_name`
 
-See also: [Pixar Demos](https://github.com/widberg/fmtk/wiki/Pixar-Demos)
+See also: [Pixar Demos](Pixar-Demos)
 
 ## `available_languages`
 
-See also: [trtext](https://github.com/widberg/fmtk/wiki/trtext) and [Registry UserLanguageID](https://github.com/widberg/fmtk/wiki/Registry#userlanguageid)
+See also: [trtext](trtext) and [Registry UserLanguageID](Registry#userlanguageid)
 
 ## Bitmap
 
-The 800x285 bitmap data stored in the `bitmap` variable is shown below. This bitmap is presumably the one stored in the file referenced by `bitmap_path`, `"U:\Docs\Licences_Projets\ATV_OUTLAWED\ART\INTERFACE\INTERFACE_PAGES\Image installeur\800x285.bmp"`, this string references "ATV Outlawed," a [potential candidate for the game's name](https://github.com/widberg/fmtk/wiki/Alternative-Names).
+The 800x285 bitmap data stored in the `bitmap` variable is shown below. This bitmap is presumably the one stored in the file referenced by `bitmap_path`, `"U:\Docs\Licences_Projets\ATV_OUTLAWED\ART\INTERFACE\INTERFACE_PAGES\Image installeur\800x285.bmp"`, this string references "ATV Outlawed," a [potential candidate for the game's name](Alternative-Names).
 
 ![FUEL Bitmap](https://i.imgur.com/d1RFQRW.png)
 

@@ -1,7 +1,7 @@
 [Chum World PARTICLES](https://github.com/Jellonator/chum-world/wiki/PARTICLES)  
 [ImFUEL Particles_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Particles_Z.hexpat)
 
-This has an associated [Data Class](https://github.com/widberg/fmtk/wiki/Data-Classes).
+This has an associated [Data Class](Data-Classes).
 
 ```cpp
 bitfield ParticlesEmitter_Z_Flags {
