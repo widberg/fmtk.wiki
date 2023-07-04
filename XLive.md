@@ -2,6 +2,8 @@ See the [Tron: Evolution Mod Documentation on XLive](https://tem.nekz.me/reverse
 
 The game can also handle updates using GFWL via [FuelUpdate.exe](https://github.com/widberg/fmtk/wiki/FuelUpdate.exe).
 
+[XLive Exports (Ordinal <-> Symbol Name)](https://gitlab.com/GlitchyScripts/xlivelessness/-/blob/master/xlivelessness/xlive_exports.def)
+
 ## XLiveLess
 
 Originally a [DLL replacement for GTA IV](https://gtaforums.com/topic/388658-relgtaiv-xliveless/), XLiveLess has grown to become a staple in the Games For Windows Live space. Most GFWL games have a modification of this to patch out the GFWL requirement due to the service being awful, and [FUEL is no exception](https://steamcommunity.com/sharedfiles/filedetails/?id=268031297) ([PCGamingWiki Fuel GFWL Fix (XliveLess)](https://community.pcgamingwiki.com/files/file/2392-fuel-gfwl-fix-xliveless/)). Both the original XLiveLess and the one for FUEL do the bare minimum to stub out the xlive.dll exports meaning that basically none of the original GFWL functionality will work. There are projects which aim to maintain online functionality in addition to the expected XLiveLess features.
@@ -10,10 +12,9 @@ Originally a [DLL replacement for GTA IV](https://gtaforums.com/topic/388658-rel
 
 It is a replacement for Games For Windows / Games For Windows Live (GFWL). That is (for clarity), you cannot use XLiveLessNess and GFWL at the same time. Xliveless is a different project and is not the same thing as XLiveLessNess. Xliveless does not restore any online functionality and has limited support for attempting to replicate GFWL functionality which leads to issues or crashes in the games themselves. XLLN tries to replicate GFWL functionality such that the game itself does not know it is not actually running on the real GFWL.
 
-* [XLLN Wiki](https://gitlab.com/GlitchyScripts/xlivelessness/-/wikis/home)
-* [XLLN FAQ](https://gitlab.com/GlitchyScripts/xlivelessness/-/wikis/FAQ-for-Users)
-* [XLLN Discord](https://discord.gg/9fhY3ucmAf)
-* [XLive Exports (Ordinal <-> Symbol Name)](https://gitlab.com/GlitchyScripts/xlivelessness/-/blob/master/xlivelessness/xlive_exports.def)
+* [Wiki](https://gitlab.com/GlitchyScripts/xlivelessness/-/wikis/home)
+* [FAQ](https://gitlab.com/GlitchyScripts/xlivelessness/-/wikis/FAQ-for-Users)
+* [Discord](https://discord.gg/9fhY3ucmAf)
 * [Previously on GitHub - Archived](https://github.com/GlitchyScripts/xlivelessness)
 
 The following patch is required to make it to the main menu since the game looks up the achievements but xlivelessness returns uninitalized data by default.
