@@ -81,3 +81,7 @@ Sometimes water will render over leaves or far smoke renders over near smoke.
 ## Bad Bridge Collision
 
 Sometimes trucks will drive through the bridges if you aren't close enough for collision to be enabled.
+
+## Flattened Terrain No Collision
+
+Sometimes when running under a debugger, the flattened terrain will render but not be collideable. Instead you will fall through it/drive over it on the height map terrain.
