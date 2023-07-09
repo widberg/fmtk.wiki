@@ -36,7 +36,7 @@ RU
 
 There are two differences between the regions (1) `titleversion` is `10000084` in US and `10000085` in RU and (2) `OriginalXliveTarget` is `2.0.0673.0` in US and `2.0.0687.0` in RU. It makes sense that these are higher in RU than US since the Russian release was later.
 
-## XLiveLess
+## [XLiveLess](https://gtaforums.com/topic/388658-relgtaiv-xliveless/)
 
 Originally a [DLL replacement for GTA IV](https://gtaforums.com/topic/388658-relgtaiv-xliveless/), XLiveLess has grown to become a staple in the Games For Windows Live space. Most GFWL games have a modification of this to patch out the GFWL requirement due to the service being awful, and [FUEL is no exception](https://steamcommunity.com/sharedfiles/filedetails/?id=268031297) ([PCGamingWiki Fuel GFWL Fix (XliveLess)](https://community.pcgamingwiki.com/files/file/2392-fuel-gfwl-fix-xliveless/)). Both the original XLiveLess and the one for FUEL do the bare minimum to stub out the xlive.dll exports meaning that basically none of the original GFWL functionality will work. However, there are projects which aim to maintain online functionality in addition to the expected XLiveLess features.
 
