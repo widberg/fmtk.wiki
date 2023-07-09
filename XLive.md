@@ -42,7 +42,7 @@ Originally a [DLL replacement for GTA IV](https://gtaforums.com/topic/388658-rel
 
 ## [XLiveLessNess](https://gitlab.com/GlitchyScripts/xlivelessness)
 
-> It is a replacement for Games For Windows / Games For Windows Live (GFWL). That is (for clarity), you cannot use XLiveLessNess and GFWL at the same time. Xliveless is a different project and is not the same thing as XLiveLessNess. Xliveless does not restore any online functionality and has limited support for attempting to replicate GFWL functionality which leads to issues or crashes in the games themselves. XLLN tries to replicate GFWL functionality such that the game itself does not know it is not actually running on the real GFWL.
+> It is a replacement for Games For Windows / Games For Windows Live (GFWL). That is (for clarity), you cannot use XLiveLessNess and GFWL at the same time. Xliveless is a different project and is not the same thing as XLiveLessNess. Xliveless does not restore any online functionality and has limited support for attempting to replicate GFWL functionality which leads to issues or crashes in the games themselves. XLLN tries to replicate GFWL functionality such that the game itself does not know it is not actually running on the real GFWL. - [What is XLiveLessNess / XLLN?](https://gitlab.com/GlitchyScripts/xlivelessness/-/wikis/FAQ-for-Users#what-is-xlivelessness-xlln)
 
 * [Wiki](https://gitlab.com/GlitchyScripts/xlivelessness/-/wikis/home)
 * [FAQ](https://gitlab.com/GlitchyScripts/xlivelessness/-/wikis/FAQ-for-Users)
