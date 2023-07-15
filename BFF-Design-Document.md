@@ -18,6 +18,10 @@ All of the core functionality should be implemented in a library separate from t
 
 Nightly builds should be available. Regularly tested against BFs from every game.
 
+# Try Your Best Mode
+
+Try every available object parser and use the first success. Only an error if all fail.
+
 # Directory Structure
 
 ```plaintext
