@@ -1,5 +1,7 @@
 [ImFUEL GwRoad_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/GwRoad_Z.hexpat)
 
+See also: [Map](Map)
+
 ```cpp
 struct GwRoad_Z : ResourceObject_Z {
     // thiscall 007DAAF0
