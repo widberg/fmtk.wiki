@@ -1,5 +1,7 @@
 [ImFUEL GenWorld_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/GenWorld_Z.hexpat)
 
+See also: [Map](Map)
+
 ```cpp
 struct Category {
     /// Always 1
