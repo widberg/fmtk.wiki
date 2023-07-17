@@ -1,6 +1,8 @@
 [Chum World TXT](https://github.com/Jellonator/chum-world/wiki/TXT)  
 [ImFUEL Binary_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Binary_Z.hexpat)
 
+See also: [Map](Map)
+
 ```cpp
 struct Binary_Z : ResourceObject_Z {
     DynArray_Z<u8> data;
