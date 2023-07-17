@@ -31,6 +31,7 @@ More general resources related to the game and its history.
 [Stunts](Stunts)  
 [SecuROM](SecuROM)  
 [XLive](XLive)  
+[Networking](Networking)  
 [SQL](SQL)  
 [Alternative Names](Alternative-Names)  
 [Bugs and Glitches](Bugs-and-Glitches)  
