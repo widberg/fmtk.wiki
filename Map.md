@@ -1,0 +1,9 @@
+FUEL's map data is stored in [Binary_Z](Binary_Z) objects. There is a program to decode these files into images in the [fuel-map](https://github.com/widberg/fuel-map/) repository's [heightmap directory](https://github.com/widberg/fuel-map/tree/master/heightmap). There are pre-decoded images in the [binary_maps directory](https://github.com/widberg/fuel-map/tree/master/docs/binary_maps).
+
+Despite [common belief](https://www.youtube.com/watch?v=HhyyUiYQolA), the world is not generated in real-time in the same way that a game like Minecraft is. There are many low-resolution map objects that describe the height and terrain type. Then at runtime, these objects are indexed into and blended between to get the values for the high-definition world. This does not mean the whole world was hand-crafted, procedural generation was used in the process of generating these pre-baked maps. In addition to these low-resolution maps, some hand-placed fine adjustments to the heights can be added using the [GenWorld_Z](GenWorld_Z) cA_FlatSurfaces field; these will flatten out an area and adjust the angle, often at the beginning and end of races.
+
+While objects are placed randomly according to the [AutoMesh](https://fmtk.readthedocs.io/en/latest/fuelautomesh.html) rules, object placement can be disabled for a volume using the [GenWorld_Z](GenWorld_Z) cancel_object_placement field, usually along the race path in addition to at the beginning and end of races. Roads automatically cancel object placement.
+
+The roads are also pre-baked in the [GwRoad_Z](GwRoad_Z) object. This specifies the road type and points to connect with that type of road. [Rivers are roads](https://www.youtube.com/watch?v=pop8pQlWwQo) in this system.
+
+All of this pre-baked information is taken into account when generating the terrain, roads, and objects you see in the world.
