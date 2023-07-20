@@ -1,7 +1,6 @@
 Welcome to the FMTK wiki!
 
 [Zouna Underground Discord](https://discord.gg/CQgMNbYeUR) - Community for modding Asobo and other games  
-[Unofficial FUEL Discord](https://discord.gg/8uJVY9mWZT) - Community for FUEL  
 [FAQ](FAQ) - Frequently Asked Questions
 
 ### For FMTK Users and Mod Developers
