@@ -14,7 +14,7 @@ Ideally, we should also hide the raw binary data but we might need to save that 
 
 All of the core functionality should be implemented in a library separate from the CLI or GUI.
 
-# Nightly Builds
+# ✓ Nightly Builds
 
 Nightly builds should be available. Regularly tested against BFs from every game.
 
@@ -95,50 +95,50 @@ Should also be able to pick a separate number to write to the file.
 
 Use the raw class data instead of re-packing the processed data.
 
-# Types
+# ✓ Types
 
-## BigFile
+## ✓ BigFile
 
 Version agnostic BigFile interface
 
-## Binary Structures
+## ✓ Binary Structures
 
 A library of frequently seen structures shared between many classes.
 
-### Name_Z
+- [x] Name_Z
 
 Representable by a `String` or `u32`.
 
-### FixedVec
+- [x] FixedVec
 
 Fixed length array
 
-### Rect
+- [x] Rect
 
-### Color
+- [x] Color
 
-### Sphere_Z
+- [x] Sphere_Z
 
-### RangeBeginEnd
+- [x] RangeBeginEnd
 
-### RangeBeginSize
+- [x] RangeBeginSize
 
-### DynArray_Z
+- [x] DynArray_Z
 
-### PascalString
+- [x] PascalString
 
-### PascalStringNULL
+- [x] PascalStringNULL
 
-### FixedStringNULL
+- [x] FixedStringNULL
 
-### NumeratorFloat
+- [x] NumeratorFloat
 
 Divides the backing type by a fixed value.
 
-### SignedNormalFloat
+- [x] SignedNormalFloat
 
 Like in the mesh vertices normals/tangents. This will normalize the number between -1 and 1 inclusive.
 
-### Option
+- [x] Option
 
-### [x] Map_Z
+- [x] Map_Z
