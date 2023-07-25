@@ -141,4 +141,4 @@ Like in the mesh vertices normals/tangents. This will normalize the number betwe
 
 ### Option
 
-### Map_Z
+### [x] Map_Z
