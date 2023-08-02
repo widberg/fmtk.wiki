@@ -1,5 +1,3 @@
-[zouna-templates-docs rat/LightData_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/rat/LightData_Z.bt)  
-[zouna-templates-docs wall-e/LightData_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/wall-e/LightData_Z.bt)  
 [ImFUEL LightData_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/LightData_Z.hexpat)
 
 This is a [Data Class](Data-Classes).
