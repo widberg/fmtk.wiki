@@ -1,6 +1,4 @@
 [Chum World SKIN](https://github.com/Jellonator/chum-world/wiki/SKIN)  
-[zouna-templates-docs rat/SkinPc_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/rat/SkinPc_Z.bt)  
-[zouna-templates-docs wall-e/SkinPc_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/wall-e/SkinPc_Z.bt)  
 [ImFUEL Skin_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Skin_Z.hexpat)
 
 This has an associated [Data Class](Data-Classes).
