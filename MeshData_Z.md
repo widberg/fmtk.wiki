@@ -1,5 +1,3 @@
-[zouna-templates-docs rat/MeshDataPc_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/rat/MeshDataPc_Z.bt)  
-[zouna-templates-docs wall-e/MeshDataPc_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/wall-e/MeshDataPc_Z.bt)  
 [ImFUEL MeshData_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/MeshData_Z.hexpat)
 
 This is a [Data Class](Data-Classes).
