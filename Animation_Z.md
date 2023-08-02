@@ -1,6 +1,4 @@
 [Chum World ANIMATION](https://github.com/Jellonator/chum-world/wiki/ANIMATION)  
-[zouna-templates-docs Rat/Animation_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/Rat/Animation_Z.bt)  
-[zouna-templates-docs WALL-E/Animation_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/WALL-E/Animation_Z.bt)  
 [ImFUEL Animation_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Animation_Z.hexpat)
 
 ```cpp
