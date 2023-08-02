@@ -1,6 +1,4 @@
 [Chum World NODE](https://github.com/Jellonator/chum-world/wiki/NODE)  
-[zouna-templates-docs rat/Node_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/rat/Node_Z.bt)  
-[zouna-templates-docs wall-e/Node_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/wall-e/Node_Z.bt)  
 [ImFUEL Node_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Node_Z.hexpat)
 
 ```cpp
