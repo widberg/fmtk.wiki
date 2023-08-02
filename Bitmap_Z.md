@@ -1,6 +1,4 @@
 [Chum World BITMAP](https://github.com/Jellonator/chum-world/wiki/BITMAP)  
-[zouna-templates-docs Rat/Bitmap_z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/Rat/Bitmap_z.bt)  
-[zouna-templates-docs WALL-E/Bitmap_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/WALL-E/Bitmap_Z.bt)  
 [ImFUEL Bitmap_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Bitmap_Z.hexpat)
 
 Additional reading https://docs.microsoft.com/en-us/windows/win32/direct3ddds/dds-header
