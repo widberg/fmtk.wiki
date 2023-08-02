@@ -1,6 +1,4 @@
 [Chum World COLLISIONVOL](https://github.com/Jellonator/chum-world/wiki/COLLISIONVOL)  
-[zouna-templates-docs rat/CollisionVol_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/rat/CollisionVol_Z.bt)  
-[zouna-templates-docs wall-e/CollisionVol_Z](https://github.com/SabeMP/zouna-templates-docs/blob/master/templates/wall-e/CollisionVol_Z.bt)  
 [ImFUEL CollisionVol_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/CollisionVol_Z.hexpat)
 
 ```cpp
