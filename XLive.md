@@ -36,6 +36,92 @@ RU
 
 There are two differences between the regions (1) `titleversion` is `10000084` in US and `10000085` in RU and (2) `OriginalXliveTarget` is `2.0.0673.0` in US and `2.0.0687.0` in RU. It makes sense that these are higher in RU than US since the Russian release was later.
 
+## Imports
+
+FUEL imports the following functions from `xlive.dll`
+
+| Ordinal | Identifier |
+| --- | --- |
+| 3 | XSocketCreate |
+| 4 | XSocketClose |
+| 5 | XSocketShutdown |
+| 6 | XSocketIOCTLSocket |
+| 7 | XSocketSetSockOpt |
+| 11 | XSocketBind |
+| 12 | XSocketConnect |
+| 13 | XSocketListen |
+| 18 | XSocketRecv |
+| 20 | XSocketRecvFrom |
+| 22 | XSocketSend |
+| 24 | XSocketSendTo |
+| 26 | XSocketInet_Addr |
+| 37 | XSocketHTONL |
+| 38 | XSocketNTOHS |
+| 39 | XSocketNTOHL |
+| 40 | XSocketHTONS |
+| 51 | XNetStartup |
+| 52 | XNetCleanup |
+| 55 | XNetRegisterKey |
+| 56 | XNetUnregisterKey |
+| 57 | XNetXnAddrToInAddr |
+| 62 | XNetInAddrToString |
+| 63 | XNetUnregisterInAddr |
+| 65 | XNetConnect |
+| 66 | XNetGetConnectStatus |
+| 651 | XNotifyGetNext |
+| 652 | XNotifyPositionUI |
+| 1082 | XGetOverlappedExtendedError |
+| 1083 | XGetOverlappedResult |
+| 5002 | XLiveRender |
+| 5003 | XLiveUninitialize |
+| 5008 | XHVCreateEngine |
+| 5022 | XLiveGetUpdateInformation |
+| 5024 | XLiveUpdateSystem |
+| 5030 | XLivePreTranslateMessage |
+| 5031 | XLiveSetDebugLevel |
+| 5034 | XLiveProtectData |
+| 5035 | XLiveUnprotectData |
+| 5036 | XLiveCreateProtectedDataContext |
+| 5038 | XLiveCloseProtectedDataContext |
+| 5215 | XShowGuideUI |
+| 5251 | XCloseHandle |
+| 5252 | XShowGamerCardUI |
+| 5254 | XCancelOverlapped |
+| 5256 | XEnumerate |
+| 5260 | XShowSigninUI |
+| 5261 | XUserGetXUID |
+| 5262 | XUserGetSigninState |
+| 5263 | XUserGetName |
+| 5264 | XUserAreUsersFriends |
+| 5265 | XUserCheckPrivilege |
+| 5270 | XNotifyCreateListener |
+| 5276 | XUserSetProperty |
+| 5278 | XUserWriteAchievements |
+| 5280 | XUserCreateAchievementEnumerator |
+| 5284 | XUserCreateStatsEnumeratorByRank |
+| 5286 | XUserCreateStatsEnumeratorByXuid |
+| 5291 | XUserResetStatsViewAllUsers |
+| 5292 | XUserSetContextEx |
+| 5293 | XUserSetPropertyEx |
+| 5297 | XLiveInitializeEx |
+| 5300 | XSessionCreate |
+| 5310 | XOnlineStartup |
+| 5311 | XOnlineCleanup |
+| 5312 | XFriendsCreateEnumerator |
+| 5314 | XUserMuteListQuery |
+| 5315 | XInviteGetAcceptedInfo |
+| 5316 | XInviteSend |
+| 5317 | XSessionWriteStats |
+| 5318 | XSessionStart |
+| 5321 | XSessionSearch |
+| 5326 | XSessionJoinRemote |
+| 5327 | XSessionJoinLocal |
+| 5329 | XSessionFlushStats |
+| 5330 | XSessionDelete |
+| 5331 | XUserReadProfileSettings |
+| 5332 | XSessionEnd |
+| 5336 | XSessionLeaveRemote |
+
 ## [XLiveLess](https://gtaforums.com/topic/388658-relgtaiv-xliveless/)
 
 Originally a [DLL replacement for GTA IV](https://gtaforums.com/topic/388658-relgtaiv-xliveless/), XLiveLess has grown to become a staple in the Games For Windows Live space. Most GFWL games have a modification of this to patch out the GFWL requirement due to the service being awful, and [FUEL is no exception](https://steamcommunity.com/sharedfiles/filedetails/?id=268031297) ([PCGamingWiki Fuel GFWL Fix (XliveLess)](https://community.pcgamingwiki.com/files/file/2392-fuel-gfwl-fix-xliveless/)). Both the original XLiveLess and the one for FUEL do the bare minimum to stub out the xlive.dll exports meaning that basically none of the original GFWL functionality will work. However, there are projects which aim to maintain online functionality in addition to the expected XLiveLess features.
