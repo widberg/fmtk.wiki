@@ -76,7 +76,7 @@ FUEL uses the following exported functions from `xlive.dll`. The "XLLN Status" c
 | 5003 | XLiveUninitialize | ✔️ |
 | 5008 | XHVCreateEngine | ✔️ |
 | 5022 | XLiveGetUpdateInformation | ✔️ |
-| 5024 | XLiveUpdateSystem | ❌ |
+| 5024 | XLiveUpdateSystem | ❌ (this is not very important) |
 | 5030 | XLivePreTranslateMessage | ✔️ |
 | 5031 | XLiveSetDebugLevel | ✔️ |
 | 5034 | XLiveProtectData | ✔️ |
@@ -96,8 +96,8 @@ FUEL uses the following exported functions from `xlive.dll`. The "XLLN Status" c
 | 5265 | XUserCheckPrivilege | ✔️ |
 | 5270 | XNotifyCreateListener | ✔️ |
 | 5276 | XUserSetProperty | ❌ |
-| 5278 | XUserWriteAchievements | ❌ |
-| 5280 | XUserCreateAchievementEnumerator | ❌ |
+| 5278 | XUserWriteAchievements | ❌ (this is not very important) |
+| 5280 | XUserCreateAchievementEnumerator | ❌ (this is not very important) |
 | 5284 | XUserCreateStatsEnumeratorByRank | ✔️ |
 | 5286 | XUserCreateStatsEnumeratorByXuid | ✔️ |
 | 5291 | XUserResetStatsViewAllUsers | ❌ |
