@@ -1,5 +1,1 @@
-See also: [XLive](XLive)
-
-FUEL uses port `3074` over UDP.
-
-In the future, this page will contain protocol information and a [Wireshark dissector](https://wiki.wireshark.org/Lua/Dissectors).
+[XLive](XLive) is used for matchmaking and facilitating peer-to-peer communication. Since the online functionality is peer-to-peer, the "server" is included in the game binary. FUEL uses port `3074` over UDP. In the future, this page will contain protocol information and a [Wireshark dissector](https://wiki.wireshark.org/Lua/Dissectors).
