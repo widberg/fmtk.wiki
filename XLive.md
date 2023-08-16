@@ -38,7 +38,7 @@ There are two differences between the regions (1) `titleversion` is `10000084` i
 
 ## Exports
 
-FUEL uses the following exported functions from `xlive.dll`. The "XLiveLessNess Status" column represents the completeness of the XLiveLessNess implementation of the function. ✔️ means that an honest attempt was made to implement the function, not necessarily that the function works as intended. ❌ means that the function is a `TODO` item, either entirely or in specific cases.
+FUEL uses the following exported functions from `xlive.dll`. The "XLiveLessNess Status" column represents the completeness of the [XLiveLessNess](#xlivelessness) implementation of the function. ✔️ means that an honest attempt was made to implement the function, not necessarily that the function works as intended. ❌ means that the function is a `TODO` item, either entirely or in specific cases.
 
 | Ordinal | Identifier | XLiveLessNess Status |
 | --- | --- | --- |
