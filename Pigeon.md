@@ -115,6 +115,13 @@ export_name: export_type
     [ docspec ];
 ```
 
+# Event
+
+```plaintext
+event event_name: event_callback_function_type
+    [ docspec ];
+```
+
 # History
 
 `.history.api`
