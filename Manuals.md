@@ -1,6 +1,6 @@
 Original PDFs of the game manuals.
 
-Importantly, these manuals contain subsets of the [FUELETICA font](FUELETICA) in a vector format which is much higher quality than the low-resolution rasterized version of the font found in the game's BigFiles. Other fonts used in these PDFs include [Blue Highway](https://www.dafont.com/blue-highway.font), [Segoe](https://learn.microsoft.com/en-us/typography/font-list/segoe-ui), [Steak](https://www.dafont.com/steak.font), [TimesNewRomanPSMT](https://fontsgeek.com/timesnewromanpsmt-font) and [Helvetica Neue](https://fontsgeek.com/helvetica-neue-font). Finally, there are two special symbol fonts Convection Symbol (Which includes glyphs for controller buttons and an Xbox 360 logo) and KEYCharUKPLAIN (Includes keyboard keys).
+Importantly, these manuals contain subsets of the [FUELETICA font](FUELETICA) in a vector format which is much higher quality than the low-resolution rasterized version of the font found in the game's BigFiles. Other fonts used in these PDFs include [Blue Highway](https://www.dafont.com/blue-highway.font), [Segoe](https://learn.microsoft.com/en-us/typography/font-list/segoe-ui), [Steak](https://www.dafont.com/steak.font), [TimesNewRomanPSMT](https://fontsgeek.com/timesnewromanpsmt-font) and [Helvetica Neue](https://fontsgeek.com/helvetica-neue-font). Finally, there are two special symbol fonts Convection Symbol (which includes glyphs for controller buttons and an Xbox 360 logo) and KEYCharUKPLAIN (includes keyboard keys).
 
 | Language | Manual |
 | --- | --- |
