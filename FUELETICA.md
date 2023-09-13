@@ -1,4 +1,6 @@
-[Manuals](Manuals). Since only information about glyphs and glyph combinations used in the PDF is stored in the PDF. `FUELETICABlackOblique`.
+FUELETICA is the distressed blocky font found in the menus. More specifically the font used is FUELETICABlackOblique, where FUELETICA is the [font family](https://fonts.google.com/knowledge/glossary/family_or_type_family_or_font_family), [black](https://www.insidersoftware.com/whats-in-a-font-name) refers to the thickness of the glyphs, and [oblique](https://fonts.google.com/knowledge/glossary/oblique) refers to the slanted nature of the glyphs. This font is also used in the game's [manuals](Manuals).
+
+Since the font is embedded in the manuals as a vector font, we can extract it using [FontForge](https://fontforge.org/) at a higher quality than the rasterized version found in the game files. Only information about glyphs and glyph combinations used in the PDF is stored in the manual PDFs; therefore, we cannot extract the entire font from a PDF. However, since we have several PDFs across different languages that use different glyphs we can extract the subset of the font included in each PDF and merge them together for a more complete font. This font will still be incomplete but better than the extracted font from any individual PDF.
 
 [FUELETICABlackOblique.sfd](https://mega.nz/file/47snzBIS#e7ixBUmIln7WFHGVkl59XK1y3s0pDweUHdkLiFmJFNY)  
 [FUELETICABlackOblique.ttf](https://mega.nz/file/dj1Cma6I#ZYyLuPNE14orGEMr5id6C9oQIe3Fvn3U3cXEgW_3mfg)  
