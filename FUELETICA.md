@@ -2,6 +2,8 @@ FUELETICA is the distressed blocky font found in the menus. More specifically th
 
 Since the font is embedded in the manuals as a vector font, we can extract it using [FontForge](https://fontforge.org/) at a higher quality than the rasterized version found in the game files. Only information about glyphs and glyph combinations used in the PDF is stored in the manual PDFs; therefore, we cannot extract the entire font from a PDF. However, since we have several PDFs across different languages that use different glyphs we can extract the subset of the font included in each PDF and merge them together for a more complete font. This font will still be incomplete but better than the extracted font from any individual PDF.
 
+Merged fonts
+
 [FUELETICABlackOblique.sfd](https://mega.nz/file/47snzBIS#e7ixBUmIln7WFHGVkl59XK1y3s0pDweUHdkLiFmJFNY)  
 [FUELETICABlackOblique.ttf](https://mega.nz/file/dj1Cma6I#ZYyLuPNE14orGEMr5id6C9oQIe3Fvn3U3cXEgW_3mfg)  
 
