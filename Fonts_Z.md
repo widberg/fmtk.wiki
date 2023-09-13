@@ -24,3 +24,5 @@ struct Fonts_Z : ResourceObject_Z {
     DynArray_Z<Name_Z> material_names;
 };
 ```
+
+See also: [Debug Font](Debug-Font) and [FUELETICA](FUELETICA)
