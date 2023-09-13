@@ -1,3 +1,5 @@
+`setup.ini`
+
 ```ini
 [Startup]
 EnableLangDlg=Y
