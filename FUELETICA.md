@@ -11,7 +11,7 @@ The merged font contains the following glpyhs
 
 ![output](https://github.com/widberg/fmtk/assets/6676723/ee269a5b-f3b8-414d-9f8e-79e0b6e7d3a0)
 
-Notable omissions are the lowercase "j" and "q". These can be found in the rasterized font atlas bellow.
+Notable omissions are the lowercase "j" and "q". These can be found in the rasterized font atlas below.
 
 Rasterized FUELETICA font atlases extracted from game files
 
