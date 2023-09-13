@@ -7,6 +7,12 @@ Merged fonts
 [FUELETICABlackOblique.sfd](https://mega.nz/file/47snzBIS#e7ixBUmIln7WFHGVkl59XK1y3s0pDweUHdkLiFmJFNY)  
 [FUELETICABlackOblique.ttf](https://mega.nz/file/dj1Cma6I#ZYyLuPNE14orGEMr5id6C9oQIe3Fvn3U3cXEgW_3mfg)  
 
+The merged font contains the following glpyhs
+
+![output](https://github.com/widberg/fmtk/assets/6676723/ee269a5b-f3b8-414d-9f8e-79e0b6e7d3a0)
+
+Notable omissions are the lowercase "j" and "q". These can be found in the rasterized font atlas bellow.
+
 Rasterized FUELETICA font atlases extracted from game files
 
 ![data0](https://github.com/widberg/fmtk/assets/6676723/fb580a76-3424-44bd-afe2-67d0242be9a9)  
