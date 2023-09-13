@@ -1,4 +1,4 @@
-FUEL's InstallSheild `ProductGUID` is `F51FF206-2273-4B3E-A90A-4752AE288C12`. The `C:\Program Files (x86)\InstallShield Installation Information\{F51FF206-2273-4B3E-A90A-4752AE288C12}` directory contains copied installation information.
+Physical copies of FUEL for PC use InstallShield. FUEL's InstallShield `ProductGUID` is `F51FF206-2273-4B3E-A90A-4752AE288C12`. The `C:\Program Files (x86)\InstallShield Installation Information\{F51FF206-2273-4B3E-A90A-4752AE288C12}` directory contains copied installation information.
 
 Famously, Ratatouille and WALL-E shared the same `ProductGUID`, `B94C6815-7BCC-4124-AC39-9208A06FFFA7`. This made it hard to install both games simultaneously since if you already had one of them installed, attempting to install the other would prompt you to uninstall the first game.
 
