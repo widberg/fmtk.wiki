@@ -43,6 +43,9 @@ More general resources related to the game and its history.
 [Parental Controls](Parental-Controls)  
 [Test Vehicles](Test-Vehicles)  
 [Respawn Behavior](Respawn-Behavior)  
+[FUELETICA](FUELETICA)  
+[Manuals](Manuals)  
+[InstallShield](InstallShield)  
 
 ### Zouna Resources
 
