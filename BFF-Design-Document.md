@@ -18,6 +18,10 @@ All of the core functionality should be implemented in a library separate from t
 
 Nightly builds should be available. Regularly tested against BFs from every game.
 
+# Perfect mode
+
+`--perfect`. Store extra info for byte-for-byte recreation.
+
 # Try Your Best Mode
 
 Try every available object parser and use the first success. Only an error if all fail. Some way to evaluate a BigFile to see if an existing object form works for all objects of that type in the BigFile.
