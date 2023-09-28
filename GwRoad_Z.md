@@ -16,8 +16,8 @@ struct GwRoad_Z : ResourceObject_Z {
     struct Road {
         std::uint8_t type;
         PascalArray<struct Point {
-            std::int32_t encodedVec2fData0;
-            std::int8_t encodedVec2fData1;
+            std::int32_t a;
+            std::uint8_t b;
                 // see decode_vec2f_data below
         }, std::uint16_t> points;
     } roads[roadCount];
@@ -43,13 +43,13 @@ struct GwRoad_Z : ResourceObject_Z {
 
 Function to decode the encodedVec2fData
 
-Note the use of signed integers. This is important because the right shifts must be arithmetic for the bit hacks to work.
+Note the use of signed integers. This is important because the right shifts must be arithmetic for the bit hacks to work. `p.b` should not be sign extended.
 
 ```cpp
 Vec2f decode_vec2f_data(const Point p) {
-    std::int32_t a = _byteswap_ulong(p.encodedVec2fData0);
+    std::int32_t a = _byteswap_ulong(p.a); // p.a should be big endian
     std::int32_t x = a >> 12;
-    std::int32_t y = ((p.encodedVec2fData1 | (a << 8)) << 12) >> 12;
+    std::int32_t y = ((p.b | (a << 8)) << 12) >> 12;
     return Vec2f { x / 4.0, y / 4.0 };
 }
 ```
