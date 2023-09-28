@@ -2,6 +2,8 @@
 
 See also: [Map](Map)
 
+GenWorld Road
+
 ```cpp
 struct GwRoad_Z : ResourceObject_Z {
     // thiscall 007DAAF0
