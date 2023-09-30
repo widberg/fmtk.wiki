@@ -7,4 +7,4 @@ The opening narration is as follows
 > The seas rose, the sun scorched the earth, and the people fled  
 > Some remain behind
 
-The name `VIDGMPL` was initially seen in Ratatouille. Before FUEL this video featured a montage of gameplay clips and not an edited trailer. In Sitting Ducks there was a video called `TRAILER.pss` which featured a montage of gameplay clips despite the name.
+The name `VIDGMPL` was initially seen in Ratatouille. Before FUEL this video featured a montage of gameplay clips and not an edited trailer. In Sitting Ducks there was a video called `TRAILER.PSS` which featured a montage of gameplay clips despite the name. In the PC version of Sitting Ducks the game attempts to play `TRAILER.avi` and fails, which results in the music restarting unexpectedly.
