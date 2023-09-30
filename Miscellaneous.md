@@ -14,6 +14,7 @@ Notes about the purpose of files, directories, and registry keys used by the gam
 [PS2User.tsc](PS2User.tsc)  
 [indianMissions.tsc](indianMissions.tsc)  
 [FuelUpdate.exe](FuelUpdate.exe)  
+[VIDGMPL.bik](VIDGMPL.bik)  
 
 ### Reference Tables
 
