@@ -1,0 +1,8 @@
+This video plays when you sit on the game's opening screen for too long without interacting with it. The video features several externally rendered cinematic clips of races and environments along with the output of the `MakeFlyVideo` command. The `MakeFlyVideo` part is where the camera seemingly zooms across the whole map quickly after the narrator finishes speaking and before the singing kicks in. The song used is [Burn My Shadow](https://www.youtube.com/watch?v=D-0aAxaQ2wo) by [UNKLE](https://en.wikipedia.org/wiki/Unkle) a British musical outfit who have contributed music to many other games as well.
+
+The words the narrator says are as follows
+
+> These were once fertile lands  
+> Until weather waged war on them  
+> The seas rose, the sun scorched the earth, and the people fled  
+> Some remain behind
