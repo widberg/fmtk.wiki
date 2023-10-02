@@ -1,23 +1,23 @@
 Tools for general use
 
-* [Noesis](http://richwhitehouse.com/index.php?content=inc_projects.php&showproject=91)
-* [Ghidra](https://ghidra-sre.org/)
-* [Cutter](https://cutter.re/)
-* [CyberChef](https://gchq.github.io/CyberChef/)
-* [010 Editor](https://www.sweetscape.com/010editor/)
-* [ImHex](https://github.com/WerWolv/ImHex)
-* [Graphics/Texture finders and viewers](https://forum.xentax.com/viewtopic.php?t=15540)
-* [QuickBMS](http://aluigi.altervista.org/quickbms.htm)
-* [3D Model Researcher](http://mr.game-viewer.org/)
-* [Raw texture previewer/converter](https://forum.xentax.com/viewtopic.php?t=16461)
-* [Windows Sysinternals Strings](https://docs.microsoft.com/en-us/sysinternals/downloads/strings)
-* [findstr](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/findstr)
-* [Signsrch](http://aluigi.altervista.org/mytoolz.htm#signsrch)
-* [Kuriimu2](https://github.com/FanTranslatorsInternational/Kuriimu2)
-* [ReClassEx](https://github.com/ajkhoury/ReClassEx)
-* [Detect It Easy](https://github.com/horsicq/Detect-It-Easy)
-* [Nauz File Detector](https://github.com/horsicq/Nauz-File-Detector)
-* [Hobbits](https://github.com/Mahlet-Inc/hobbits)
+* [Noesis](http://richwhitehouse.com/index.php?content=inc_projects.php&showproject=91) - Scriptable file visualizer, exporter, and importer
+* [Ghidra](https://ghidra-sre.org/) - Disasembler and decompiler
+* [Cutter](https://cutter.re/) - Disasembler and decompiler
+* [CyberChef](https://gchq.github.io/CyberChef/) - Online scriptable data manipulator
+* [010 Editor](https://www.sweetscape.com/010editor/) - Scriptable hex editor
+* [ImHex](https://github.com/WerWolv/ImHex) - Scriptable hex editor and data visualizer
+* [Graphics/Texture finders and viewers](https://forum.xentax.com/viewtopic.php?t=15540) - Tools to find and visualize graphics data in files
+* [QuickBMS](http://aluigi.altervista.org/quickbms.htm) - Scriptable data manipulator
+* [3D Model Researcher](http://mr.game-viewer.org/) - Find and visualize 3D mesh data in files
+* [Raw texture previewer/converter](https://forum.xentax.com/viewtopic.php?t=16461) - Find and visualize graphics data in files
+* [Windows Sysinternals Strings](https://docs.microsoft.com/en-us/sysinternals/downloads/strings) - Find and filter strings in files
+* [findstr](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/findstr) - Find and filter strings in files
+* [Signsrch](http://aluigi.altervista.org/mytoolz.htm#signsrch) - Find and identify common byte patterns in files
+* [Kuriimu2](https://github.com/FanTranslatorsInternational/Kuriimu2) - General-purpose game translation project manager and toolkit for authors of fan translations and game mods
+* [ReClassEx](https://github.com/ajkhoury/ReClassEx) - Structure editor
+* [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) - Detect file types and what tools were used to build them
+* [Nauz File Detector](https://github.com/horsicq/Nauz-File-Detector) - Detect compiler and linker
+* [Hobbits](https://github.com/Mahlet-Inc/hobbits) - Scriptable hex editor and data visualizer
 
 Tools for PC games
 
