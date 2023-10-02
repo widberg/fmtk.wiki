@@ -43,3 +43,7 @@ Other projects:
 * [amrshaheen61/APT_DPC_Tool](https://github.com/amrshaheen61/APT_DPC_Tool) - A Plague Tale: Innocence/Requiem DPC tool
 * [SabeMP/zouna-templates-docs](https://github.com/SabeMP/zouna-templates-docs) - 010 Editor templates for Asobo formats
 * [SamuraiOndo/fonts_zeditor](https://github.com/SamuraiOndo/fonts_zeditor) - Fonts_Z Editor
+
+## Tools
+
+[Reverse Engineering Tools](https://github.com/widberg/fmtk/wiki/Reverse-Engineering-Tools) - Tools for reverse engineering various platforms
