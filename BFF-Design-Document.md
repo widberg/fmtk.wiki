@@ -1,23 +1,5 @@
 # BFF
 
-An opinionated BigFile tool.
-
-# Philosophy
-
-In general, the tool should be more forgiving than its predecessor. Prefer warnings to errors, don't give up extracting a BigFile due to one bad object, etc... It should be more performant, read/write from/to files less, use buffered readers/writers, allocate less memory, allow the choice of BSON, etc...
-
-Folder names should be whatever the user wants, store the object name in the `object.json` file. Name files should allow signed/unsigned/hexadecimal hashes, the format can be declared with a pragma or a command-line option. Asobo's signed format should be the default.
-
-The LZRS compression should be considered an implementation detail and there is no reason to allow still-compressed data to be dumped.
-
-Ideally, we should also hide the raw binary data but we might need to save that to speed up processing.
-
-All of the core functionality should be implemented in a library separate from the CLI or GUI.
-
-# ✓ Nightly Builds
-
-Nightly builds should be available. Regularly tested against BFs from every game.
-
 # Perfect mode
 
 `--perfect`. Store extra info for byte-for-byte recreation.
@@ -83,17 +65,7 @@ Should infer endianness/platform from the file extension. Should infer which bac
 
 Version number to treat the BigFile as having.
 
-##### Endianness Override
-
 ##### Platform Override
-
-##### Raw
-
-Dump only the raw class data and not the processed data.
-
-##### Names File
-
-A name file to automatically annotate the objects with.
 
 ### Create
 
@@ -107,58 +79,4 @@ Should also be able to pick a separate number to write to the file.
 
 ##### IncrediBuilder String Override
 
-##### Endianness Override
-
 ##### Platform Override
-
-##### Raw
-
-Use the raw class data instead of re-packing the processed data.
-
-# ✓ Types
-
-## ✓ BigFile
-
-Version agnostic BigFile interface
-
-## ✓ Binary Structures
-
-A library of frequently seen structures shared between many classes.
-
-- [x] Name_Z
-
-Representable by a `String` or `u32`.
-
-- [x] FixedVec
-
-Fixed length array
-
-- [x] Rect
-
-- [x] Color
-
-- [x] Sphere_Z
-
-- [x] RangeBeginEnd
-
-- [x] RangeBeginSize
-
-- [x] DynArray_Z
-
-- [x] PascalString
-
-- [x] PascalStringNULL
-
-- [x] FixedStringNULL
-
-- [x] NumeratorFloat
-
-Divides the backing type by a fixed value.
-
-- [x] SignedNormalFloat
-
-Like in the mesh vertices normals/tangents. This will normalize the number between -1 and 1 inclusive.
-
-- [x] Option
-
-- [x] Map_Z
