@@ -41,30 +41,30 @@ Tools for PC games
 
 Tools for GameCube games
 
-* [gcit](http://www.wiibackupmanager.co.uk/gcit.html)
-* [Ghidra GameCube Loader](https://github.com/Cuyler36/Ghidra-GameCube-Loader)
-* [ghidra-gekko-broadway-lang](https://github.com/aldelaro5/ghidra-gekko-broadway-lang)
+* [gcit](http://www.wiibackupmanager.co.uk/gcit.html) - Extract and create GameCube disk images
+* [Ghidra GameCube Loader](https://github.com/Cuyler36/Ghidra-GameCube-Loader) - Ghidra plugin for working with GameCube executables
+* [ghidra-gekko-broadway-lang](https://github.com/aldelaro5/ghidra-gekko-broadway-lang) - Ghidra plugin for the GameCube ISA
 
 Tools for Wii games
 
-* [NKit + Wii Partitions](https://vimm.net/vault/?p=nkit)
-* [wit](https://wit.wiimm.de/wit/)
-* [Ghidra GameCube Loader](https://github.com/Cuyler36/Ghidra-GameCube-Loader)
-* [ghidra-gekko-broadway-lang](https://github.com/aldelaro5/ghidra-gekko-broadway-lang)
+* [NKit + Wii Partitions](https://vimm.net/vault/?p=nkit) - Partitions needed to extract Wii disk images
+* [wit](https://wit.wiimm.de/wit/) - Extract and create Wii disk images
+* [Ghidra GameCube Loader](https://github.com/Cuyler36/Ghidra-GameCube-Loader) - Ghidra plugin for working with GameCube executables
+* [ghidra-gekko-broadway-lang](https://github.com/aldelaro5/ghidra-gekko-broadway-lang) - Ghidra plugin for the GameCube ISA
 
 Tools for PlayStation/PlayStation 2/PlayStation 3/PlayStation Portable games
 
-* [7zip](https://www.7-zip.org/) or any tool capable of opening ISO files
-* [ghidra_psx_ldr](https://github.com/lab313ru/ghidra_psx_ldr)
+* [7zip](https://www.7-zip.org/) or any tool capable of opening ISO files - Extract and create PlayStation disk images
+* [ghidra_psx_ldr](https://github.com/lab313ru/ghidra_psx_ldr) - Ghidra plugin for working with PlayStation executables
 
 Tools for XBox 360 games
 
-* [Xbox 360 Image Browser](https://digiex.net/threads/xbox-360-image-browser-2-9-0-350-xiso-browser-and-extractor.3136/)
-* [extract-xiso](https://github.com/XboxDev/extract-xiso)
-* [XEXLoaderWV](https://github.com/zeroKilo/XEXLoaderWV)
+* [Xbox 360 Image Browser](https://digiex.net/threads/xbox-360-image-browser-2-9-0-350-xiso-browser-and-extractor.3136/) - Extract and create Xbox 360 disk images
+* [extract-xiso](https://github.com/XboxDev/extract-xiso) - Extract and create Xbox disk images
+* [XEXLoaderWV](https://github.com/zeroKilo/XEXLoaderWV) - Ghidra plugin for working with Xbox executables
 
 Databases
 
-* [MagNumDB](https://www.magnumdb.com/)
+* [MagNumDB](https://www.magnumdb.com/) - Magic number database
 * [The On-Line Encyclopedia of Integer Sequences® (OEIS®)](https://oeis.org/)
-* [debugging.games](http://debugging.games)
+* [debugging.games](http://debugging.games) - Debug symbols for lots of games
