@@ -39,10 +39,6 @@ USA1.DPC.d
 
 You can name the folders whatever you want since the `object.json` file has the object name.
 
-# Timestamping
-
-If the tool is too slow on large BigFiles we could keep track of the edit times of the processed data and only re-build them into class objects if they have been touched.
-
 # CLI
 
 Should infer endianness/platform from the file extension. Should infer which backend to use from the version number in the BigFile.
