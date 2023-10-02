@@ -1,9 +1,5 @@
 # BFF
 
-# Perfect mode
-
-`--perfect`. Store extra info for byte-for-byte recreation.
-
 # Directory Structure
 
 ```plaintext
