@@ -8,22 +8,6 @@
 
 Try every available object parser and use the first success. Only an error if all fail. Some way to evaluate a BigFile to see if an existing object form works for all objects of that type in the BigFile.
 
-# Export Strategy
-
-choose binary, JSON, or rich and it will try to do the one you selected or fall back to a more basic one if that fails.
-
-### Binary
-
-The decompressed/depooled object from the BigFile without any post-processing.
-
-### JSON
-
-A single JSON object representing the object
-
-### Rich
-
-Common file formats representing the object. May be multiple files.
-
 # Directory Structure
 
 ```plaintext
