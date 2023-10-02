@@ -14,29 +14,3 @@ USA1.DPC.d
 ```
 
 You can name the folders whatever you want since the `object.json` file has the object name.
-
-# CLI
-
-## Subcommands
-
-### Extract
-
-#### Options
-
-##### Version Number Override
-
-Version number to treat the BigFile as having.
-
-##### Platform Override
-
-### Create
-
-##### Version Number Override
-
-Version number to treat the BigFile as having when building objects.
-
-##### Version String Override
-
-Should also be able to pick a separate number to write to the file.
-
-##### Platform Override
