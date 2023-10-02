@@ -32,7 +32,7 @@ File types related to BigFiles in FUEL and other Asobo games are specified [at t
 
 This page only specifies BigFile versions v1.220.50.07 to v1.381.67.09 inclusive.
 
-Other versions of the BigFile format are partially specified on the [XeNTaX Wiki](https://wiki.xentax.com/index.php/Asobo_Studio_DPC_DPS).
+Other versions of the BigFile format are partially specified on the [XeNTaX Wiki](https://web.archive.org/web/20220526214248/http://wiki.xentax.com/index.php/Asobo_Studio_DPC_DPS).
 
 ## BigFile Platforms
 
