@@ -39,17 +39,9 @@ USA1.DPC.d
 
 You can name the folders whatever you want since the `object.json` file has the object name.
 
-# Shadow Types
-
-A lowest common denominator representation of all the versions of each class. This is what gets serialized/deserialized to/from JSON. Should improve compatibility between tools for each game. Some features are only available in certain versions, if an unavailable feature is used then there should be a serialization warning. Maybe multiple shadow types per object type since some objects change a lot between versions.
-
 # Timestamping
 
 If the tool is too slow on large BigFiles we could keep track of the edit times of the processed data and only re-build them into class objects if they have been touched.
-
-# GUI
-
-If you can do it with the CLI or by editing the manifest you should be able to do it with the GUI.
 
 # CLI
 
