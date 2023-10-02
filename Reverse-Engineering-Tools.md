@@ -21,23 +21,23 @@ Tools for general use
 
 Tools for PC games
 
-* [Luke Stackwalker](http://lukestackwalker.sourceforge.net/)
-* [x64dbg](https://x64dbg.com/#start)
-* [apitrace](https://apitrace.github.io/)
-* [Ninja Ripper](https://gamebanana.com/tools/5638)
-* [Dependency Walker](http://www.dependencywalker.com/)
-* [Process Monitor](https://docs.microsoft.com/en-us/sysinternals/downloads/procmon)
-* [ScyllaHide](https://github.com/x64dbg/ScyllaHide)
-* [Frida](https://github.com/frida/frida)
-* [RenderDoc](https://renderdoc.org/)
-* [Resource Hacker](http://www.angusj.com/resourcehacker/)
-* [Rivatuner Statistics Server](https://www.guru3d.com/files-details/rtss-rivatuner-statistics-server-download.html)
-* [ret-sync](https://github.com/bootleg/ret-sync)
-* [VMPDump](https://github.com/0xnobody/vmpdump)
-* [OllyDbg](https://www.ollydbg.de/)
-* [ODbgScript](http://odbgscript.sourceforge.net/)
-* [VMProtect 2.0x Unpacker v1.0.txt](https://github.com/ThomasThelen/OllyDbg-Scripts/blob/master/VMProtect/VMProtect%202.0x%20Unpacker%20v1.0.txt)
-* [Process Dump](http://split-code.com/processdump.html)
+* [Luke Stackwalker](http://lukestackwalker.sourceforge.net/) - Capture stack traces and sort by time spent
+* [x64dbg](https://x64dbg.com/#start) - x86/x64 debugger
+* [apitrace](https://apitrace.github.io/) - Trace graphics API calls
+* [Ninja Ripper](https://gamebanana.com/tools/5638) - Extract mesh and texture data from a running game
+* [Dependency Walker](http://www.dependencywalker.com/) - View a tree of dll imports
+* [Process Monitor](https://docs.microsoft.com/en-us/sysinternals/downloads/procmon) - Trace Windows API calls
+* [ScyllaHide](https://github.com/x64dbg/ScyllaHide) - Evade anti-debug
+* [Frida](https://github.com/frida/frida) - Scriptable debugger and instrumentation
+* [RenderDoc](https://renderdoc.org/) - Debug graphics libraries
+* [Resource Hacker](http://www.angusj.com/resourcehacker/) - View and edit embedded resources in PE files
+* [Rivatuner Statistics Server](https://www.guru3d.com/files-details/rtss-rivatuner-statistics-server-download.html) - Set framerate cap
+* [ret-sync](https://github.com/bootleg/ret-sync) - Sync reverse engineering tools
+* [VMPDump](https://github.com/0xnobody/vmpdump) - VMP devirtualizer
+* [OllyDbg](https://www.ollydbg.de/) - x86 Debugger
+* [ODbgScript](http://odbgscript.sourceforge.net/) - Scripting plugin for OllyDebug
+* [VMProtect 2.0x Unpacker v1.0.txt](https://github.com/ThomasThelen/OllyDbg-Scripts/blob/master/VMProtect/VMProtect%202.0x%20Unpacker%20v1.0.txt) - OllyDbg script to devirtualize running VMP process
+* [Process Dump](http://split-code.com/processdump.html) - Dump running process as PEs to disk
 
 Tools for GameCube games
 
