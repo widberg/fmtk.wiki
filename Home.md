@@ -18,4 +18,5 @@ Welcome to the FMTK wiki!
 [Asobo Save Game File Format Specification](Asobo-Save-Game-File-Format-Specification)  
 [Asobo Audio Formats](Asobo-Audio-Formats)  
 [TotemTech/ToonTech/Zouna/ACE/BSSTech/Opal Timeline](TotemTech-ToonTech-Zouna-ACE-BSSTech-Opal-Timeline)  
+[Zouna Modding Resources](https://github.com/widberg/fmtk/wiki/Zouna-Modding-Resources)  
 [Miscellaneous](Miscellaneous)  
