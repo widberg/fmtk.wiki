@@ -32,6 +32,7 @@ See the [Engine History page](Engine-History) for a more descriptive history of 
 * Sitting Ducks - Asobo
   - Only PS2/PC use Zouna
   - [atk](https://github.com/widberg/atk)
+  - [DuckHax-CLI](https://github.com/chebureki/DuckHax-CLI)
 * The Mummy: The Animated Series - Asobo
   - [atk](https://github.com/widberg/atk)
 
