@@ -85,7 +85,7 @@ See the [Engine History page](Engine-History) for a more descriptive history of 
   - [csc.1sc](https://gist.github.com/widberg/28b754af89eb7e24ed152c588c2985b4#file-csc-1sc) - `.csc` 010 Editor decryptor/encryptor script
 * Shaun White Snowboarding/Shaun White Snowboarding: Road Trip - Ubisoft Montreal
   - Only PS2/PSP/Wii use Zouna
-  - PS2 Version has names and layouts
+  - PS2/PSP version has names
   - [Wii prototype available](https://archive.org/details/ShaunWhiteSnowboardingRoadTripPrototype)
   - [fat_lin.bms](https://gist.github.com/widberg/ce89e61d2020f30a622e30de4dfa9b2d#file-fat_lin-bms) - `.FAT` and `.LIN` QuickBMS extractor script
 * Warning: Code De La Route - Black Sheep
