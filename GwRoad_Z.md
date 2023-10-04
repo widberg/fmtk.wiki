@@ -41,7 +41,14 @@ struct GwRoad_Z : ResourceObject_Z {
 };
 ```
 
-Function to decode the encodedVec2fData
+Function to decode the encodedVec2fData, 2 packed 20-bit signed integers this takes 5 bytes which is 3 less than the 8 it would take to store 2 floats. Sign extend and divide by 4 to get the float value.
+
+```plaintext
+a           b
+01 23 45 67 89
+\_____/\_____/
+   x      y
+```
 
 Note the use of signed integers. This is important because the right shifts must be arithmetic for the bit hacks to work. `p.b` should not be sign extended.
 
@@ -49,7 +56,7 @@ Note the use of signed integers. This is important because the right shifts must
 Vec2f decode_vec2f_data(const Point p) {
     std::int32_t a = _byteswap_ulong(p.a); // p.a should be big endian
     std::int32_t x = a >> 12;
-    std::int32_t y = ((p.b | (a << 8)) << 12) >> 12;
+    std::int32_t y = (((a << 20) >> 12) | p.b);
     return Vec2f { x / 4.0, y / 4.0 };
 }
 ```
