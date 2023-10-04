@@ -116,7 +116,7 @@ See the [Engine History page](Engine-History) for a more descriptive history of 
 * Toy Story 3 - Asobo
   - Only PS2/PSP use Zouna
   - [dpc](https://github.com/widberg/dpc)
-* Racket Sports/Racket Sports Party - Asobo
+* Racquet Sports/Racket Sports Party - Asobo
 * Happy Neuron Academy - Black Sheep
   - [csc.1sc](https://gist.github.com/widberg/28b754af89eb7e24ed152c588c2985b4#file-csc-1sc) - `.csc` 010 Editor decryptor/encryptor script
 
