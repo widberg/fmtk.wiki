@@ -35,12 +35,14 @@ See the [Engine History page](Engine-History) for a more descriptive history of 
   - [DuckHax-CLI](https://github.com/chebureki/DuckHax-CLI)
 * The Mummy: The Animated Series - Asobo
   - [atk](https://github.com/widberg/atk)
+  - [DuckHax-CLI](https://github.com/chebureki/DuckHax-CLI)
 
 ## 2005
 
 * CT Special Forces: Fire for effect (Nemesis Strike) - Asobo
   - [atk](https://github.com/widberg/atk)
   - [ratprotoext](https://github.com/SamuraiOndo/ratprotoext) - Prototype DGC extractor
+  - [garfield_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-garfield_big_file-hexpat)
 
 ## 2006
 
@@ -50,6 +52,7 @@ See the [Engine History page](Engine-History) for a more descriptive history of 
   - PC version has pp001.tsc source spreadsheet
   - [atk](https://github.com/widberg/atk)
   - [ratprotoext](https://github.com/SamuraiOndo/ratprotoext) - Prototype DGC extractor
+  - [garfield_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-garfield_big_file-hexpat)
 * Championsheep Rally - Black Sheep
   - [Championsheep Rally v1.0 SHEEP EDITOR v0.01](https://www.gamecopyworld.com/games/pc_championsheep_rally.shtml#Championsheep%20Rally%20v1.0%20SHEEP%20EDITOR%20v0.01) (use an ad blocker)
   - [atk](https://github.com/widberg/atk)
@@ -62,6 +65,7 @@ See the [Engine History page](Engine-History) for a more descriptive history of 
   - GameCube version has debug symbols
   - GameCube prototype available
     - [ratprotoext](https://github.com/SamuraiOndo/ratprotoext) - Prototype DGC extractor
+    - [garfield_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-garfield_big_file-hexpat)
   - [QuickBMS](https://aluigi.altervista.org/quickbms.htm#others) - Asobo Ratatouille
   - [atk](https://github.com/widberg/atk)
   - [dpc](https://github.com/widberg/dpc)
