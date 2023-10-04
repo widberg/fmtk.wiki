@@ -130,6 +130,7 @@ See the [Engine History page](Engine-History) for a more descriptive history of 
 * Kinect Rush: A Disney-Pixar Adventure - Asobo
   - PC version has names and layouts
   - PC version has pp001.tsc and Curves.tsc source spreadsheets
+  - [rush_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-rush_big_file-hexpat)
 
 ## 2014
 
