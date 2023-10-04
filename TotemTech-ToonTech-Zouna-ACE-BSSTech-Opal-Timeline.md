@@ -13,11 +13,13 @@ See the [Engine History page](Engine-History) for a more descriptive history of 
   - GameCube and PlayStation 2 versions have names
   - Prototype build (PS2) is available
   - [Chum World](https://github.com/Jellonator/chum-world)
+  - [duck_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-duck_big_file-hexpat)
 * SpongeBob SquarePants: Revenge of the Flying Dutchman - BigSky
   - Only PS2/GCN use Zouna
   - GameCube version has some C++ headers with enums
   - GameCube and PlayStation 2 versions have names
   - [Chum World](https://github.com/Jellonator/chum-world)
+  - [duck_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-duck_big_file-hexpat)
 * Spirits & Spells (Castleween) (Mahou no Pumpkin) - Wanadoo
   - Only PS2/GCN use Zouna
   - PS2/GCN versions have names
@@ -26,6 +28,7 @@ See the [Engine History page](Engine-History) for a more descriptive history of 
 
 * Super Farm - Asobo
   - PC (Microsoft Store) version has names and layouts
+  - [duck_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-duck_big_file-hexpat)
 
 ## 2004
 
@@ -33,9 +36,11 @@ See the [Engine History page](Engine-History) for a more descriptive history of 
   - Only PS2/PC use Zouna
   - [atk](https://github.com/widberg/atk)
   - [DuckHax-CLI](https://github.com/chebureki/DuckHax-CLI)
+  - [duck_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-duck_big_file-hexpat)
 * The Mummy: The Animated Series - Asobo
   - [atk](https://github.com/widberg/atk)
   - [DuckHax-CLI](https://github.com/chebureki/DuckHax-CLI)
+  - [garfield_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-garfield_big_file-hexpat)
 
 ## 2005
 
