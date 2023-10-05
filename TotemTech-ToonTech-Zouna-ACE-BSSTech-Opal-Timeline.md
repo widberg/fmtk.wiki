@@ -23,6 +23,7 @@ See the [Engine History page](Engine-History) for a more descriptive history of 
 * Spirits & Spells (Castleween) (Mahou no Pumpkin) - Wanadoo
   - Only PS2/GCN use Zouna
   - PS2/GCN versions have names
+  - [duck_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-duck_big_file-hexpat)
 
 ## 2003
 
