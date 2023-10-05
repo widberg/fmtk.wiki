@@ -256,7 +256,8 @@ struct BlockDescription
         // NEEDS WORK
     std::uint32_t crc32;
         // CRC32 hash of the name of the first object in the block
-    std::uint32_t zero;
+    std::uint32_t checksum;
+        // This used to be the Alternative CRC32 hash of the block without padding in previous versions
         // Always 0
 };
 ```
