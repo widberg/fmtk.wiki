@@ -6,7 +6,7 @@ Questions I still want answers to:
   - Size?
   - Type?
   - Ratio? - anything bellow or equal to 20%/25% is not compressed floor the ratio before the comparison ✅
-  - The first object in a block is rarely compressed. This is to minimize the offset.
+  - The first object in a block is rarely compressed. Is this to minimize the offset? probably not
 
 # Header
 
