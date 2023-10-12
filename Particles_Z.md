@@ -1,5 +1,5 @@
 [Chum World PARTICLES](https://github.com/Jellonator/chum-world/wiki/PARTICLES)  
-[ImFUEL Particles_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Particles_Z.hexpat)
+[ImZouna Particles_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/Particles_Z.hexpat)
 
 This has an associated [Data Class](Data-Classes).
 

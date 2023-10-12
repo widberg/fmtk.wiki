@@ -1,4 +1,4 @@
-[ImFUEL SplineGraph_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/SplineGraph_Z.hexpat)
+[ImZouna SplineGraph_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/SplineGraph_Z.hexpat)
 
 The [spline_z_visualizer.py](https://gist.github.com/widberg/9e4a41227f3af1640e0d4c7127dc0cdd#file-spline_z_visualizer-py) script is able to visualize `Spline_Z` and `SplineGraph_Z` data using Matplotlib. There is some SVG parsing code that is not used in the final game that appears to be related to this.
 

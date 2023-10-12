@@ -1,5 +1,5 @@
 [Chum World LOD](https://github.com/Jellonator/chum-world/wiki/LOD)  
-[ImFUEL Lod_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Lod_Z.hexpat)
+[ImZouna Lod_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/Lod_Z.hexpat)
 
 This has an associated [Data Class](Data-Classes).
 

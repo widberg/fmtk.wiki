@@ -1,4 +1,4 @@
-[ImFUEL WorldRef_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/WorldRef_Z.hexpat)
+[ImZouna WorldRef_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/WorldRef_Z.hexpat)
 
 See also: [IWR File Format](Asobo-DPC-File-Format-Specification#iwr)
 

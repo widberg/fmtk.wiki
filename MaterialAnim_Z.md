@@ -1,5 +1,5 @@
 [Chum World MATERIALANIM](https://github.com/Jellonator/chum-world/wiki/MATERIALANIM)  
-[ImFUEL MaterialAnim_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/MaterialAnim_Z.hexpat)
+[ImZouna MaterialAnim_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/MaterialAnim_Z.hexpat)
 
 ```rust
 bitfield MaterialAnimFlags {

@@ -1,5 +1,5 @@
 [Chum World TXT](https://github.com/Jellonator/chum-world/wiki/TXT)  
-[ImFUEL Binary_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Binary_Z.hexpat)
+[ImZouna Binary_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/Binary_Z.hexpat)
 
 See also: [Map](Map)
 

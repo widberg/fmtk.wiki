@@ -1,4 +1,4 @@
-[ImFUEL LodData_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/LodData_Z.hexpat)
+[ImZouna LodData_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/LodData_Z.hexpat)
 
 This is a [Data Class](Data-Classes).
 

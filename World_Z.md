@@ -1,5 +1,5 @@
 [Chum World WORLD](https://github.com/Jellonator/chum-world/wiki/WORLD)  
-[ImFUEL World_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/World_Z.hexpat)
+[ImZouna World_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/World_Z.hexpat)
 
 ```cpp
 struct World_Z : ResourceObject_Z {

@@ -1,5 +1,5 @@
 [Chum World USERDEFINE](https://github.com/Jellonator/chum-world/wiki/USERDEFINE)  
-[ImFUEL UserDefine_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/UserDefine_Z.hexpat)
+[ImZouna UserDefine_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/UserDefine_Z.hexpat)
 
 ```cpp
 struct UserDefine_Z : ResourceObject_Z {

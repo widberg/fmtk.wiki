@@ -18,7 +18,7 @@ See also: [Engine History](Engine-History)
 
 ## BigFile Binary Template/Pattern
 
-An ImHex pattern for the BigFile format can be found in the [ImFUEL repository](https://github.com/widberg/ImFUEL/blob/master/patterns/DPC.hexpat).
+An ImHex pattern for the BigFile format can be found in the [ImZouna repository](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/DPC.hexpat).
 
 ## BigFile Tool
 

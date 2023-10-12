@@ -1,5 +1,5 @@
 [Chum World MATERIALOBJ](https://github.com/Jellonator/chum-world/wiki/MATERIALOBJ)  
-[ImFUEL MaterialObj_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/MaterialObj_Z.hexpat)
+[ImZouna MaterialObj_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/MaterialObj_Z.hexpat)
 
 ```cpp
 struct MaterialObj_Z : ResourceObject_Z {

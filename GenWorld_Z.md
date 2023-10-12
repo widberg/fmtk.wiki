@@ -1,4 +1,4 @@
-[ImFUEL GenWorld_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/GenWorld_Z.hexpat)
+[ImZouna GenWorld_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/GenWorld_Z.hexpat)
 
 See also: [Map](Map)
 

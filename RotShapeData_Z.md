@@ -1,4 +1,4 @@
-[ImFUEL RotShapeData_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/RotShapeData_Z.hexpat)
+[ImZouna RotShapeData_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/RotShapeData_Z.hexpat)
 
 This is a [Data Class](Data-Classes).
 

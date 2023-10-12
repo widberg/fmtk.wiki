@@ -1,4 +1,4 @@
-[ImFUEL Skel_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Skel_Z.hexpat)
+[ImZouna Skel_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/Skel_Z.hexpat)
 
 This is a [Data Class](Data-Classes).
 

@@ -1,4 +1,4 @@
-[ImFUEL Rtc_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Rtc_Z.hexpat)
+[ImZouna Rtc_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/Rtc_Z.hexpat)
 
 Real-time cinematic
 

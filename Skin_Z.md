@@ -1,5 +1,5 @@
 [Chum World SKIN](https://github.com/Jellonator/chum-world/wiki/SKIN)  
-[ImFUEL Skin_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Skin_Z.hexpat)
+[ImZouna Skin_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/Skin_Z.hexpat)
 
 This has an associated [Data Class](Data-Classes).
 

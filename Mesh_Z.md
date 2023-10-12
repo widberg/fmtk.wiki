@@ -1,5 +1,5 @@
 [Chum World MESH](https://github.com/Jellonator/chum-world/wiki/MESH)  
-[ImFUEL Mesh_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Mesh_Z.hexpat)
+[ImZouna Mesh_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/Mesh_Z.hexpat)
 
 This has an associated [Data Class](Data-Classes).
 

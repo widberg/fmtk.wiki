@@ -1,5 +1,5 @@
 [Chum World SOUND](https://github.com/Jellonator/chum-world/wiki/SOUND)  
-[ImFUEL Sound_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Sound_Z.hexpat)
+[ImZouna Sound_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/Sound_Z.hexpat)
 
 ```cpp
 bitfield SoundFlags {

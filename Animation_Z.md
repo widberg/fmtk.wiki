@@ -1,5 +1,5 @@
 [Chum World ANIMATION](https://github.com/Jellonator/chum-world/wiki/ANIMATION)  
-[ImFUEL Animation_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Animation_Z.hexpat)
+[ImZouna Animation_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/Animation_Z.hexpat)
 
 ```cpp
 struct Animation_Z : ResourceObject_Z {

@@ -1,4 +1,4 @@
-[ImFUEL ParticlesData_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/ParticlesData_Z.hexpat)
+[ImZouna ParticlesData_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/ParticlesData_Z.hexpat)
 
 This is a [Data Class](Data-Classes).
 

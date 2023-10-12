@@ -1,5 +1,5 @@
 [Chum World BITMAP](https://github.com/Jellonator/chum-world/wiki/BITMAP)  
-[ImFUEL Bitmap_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Bitmap_Z.hexpat)
+[ImZouna Bitmap_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/Bitmap_Z.hexpat)
 
 Additional reading https://docs.microsoft.com/en-us/windows/win32/direct3ddds/dds-header
 

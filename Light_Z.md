@@ -1,5 +1,5 @@
 [Chum World LIGHT](https://github.com/Jellonator/chum-world/wiki/LIGHT)  
-[ImFUEL Light_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Light_Z.hexpat)
+[ImZouna Light_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/Light_Z.hexpat)
 
 The class Light_Z is not found in any BigFiles shipped with the game; however, the game still has logic to handle objects of this class.
 

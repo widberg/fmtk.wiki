@@ -1,4 +1,4 @@
-[ImFUEL MeshData_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/MeshData_Z.hexpat)
+[ImZouna MeshData_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/MeshData_Z.hexpat)
 
 This is a [Data Class](Data-Classes).
 

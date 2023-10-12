@@ -1,5 +1,5 @@
 [Chum World COLLISIONVOL](https://github.com/Jellonator/chum-world/wiki/COLLISIONVOL)  
-[ImFUEL CollisionVol_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/CollisionVol_Z.hexpat)
+[ImZouna CollisionVol_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/CollisionVol_Z.hexpat)
 
 ```cpp
 struct CollisionVolInfo {

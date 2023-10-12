@@ -1,5 +1,5 @@
 [Chum World SURFACE](https://github.com/Jellonator/chum-world/wiki/SURFACE)  
-[ImFUEL Surface_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Surface_Z.hexpat)
+[ImZouna Surface_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/Surface_Z.hexpat)
 
 [Wikipedia Bézier surface](https://en.wikipedia.org/wiki/B%C3%A9zier_surface)
 

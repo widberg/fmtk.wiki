@@ -1,4 +1,4 @@
-[ImFUEL Fonts_Z](https://github.com/widberg/ImFUEL/blob/master/patterns/Fonts_Z.hexpat)
+[ImZouna Fonts_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/Fonts_Z.hexpat)
 
 The [zouna_utf8.py](https://gist.github.com/widberg/64a19a2708aefd8861a0b268df54c3ed#file-zouna_utf8-py) script can convert between UTF-8 bytes and Zouna font character IDs.
 
