@@ -1,4 +1,4 @@
-In addition to the [Sound_Z DPC Objects](Sound_Z), there are a number of other audio formats supported by FUEL and other Asobo games. The first and least interesting is the `.wav` Waveform Audio File Format. This format can be read by any standard audio playback tool. The second and considerably more interesting format is the `.aif` Audio Interchange Format (presumably this is the meaning). Finally and most interestingly, there is the `.sdx` Sound BigFile. Instructions on how to open the latter two formats are supplied below.
+In addition to the [Sound_Z BigFile Objects](Sound_Z), there are a number of other audio formats supported by FUEL and other Asobo games. The first and least interesting is the `.wav` Waveform Audio File Format. This format can be read by any standard audio playback tool. The second and considerably more interesting format is the `.aif` Audio Interchange Format (presumably this is the meaning). Next, `.joe` is a format used in the PS2 versions of UP and WALL-E. Then, `.vai` which is used in the GameCube version of Ratatouille. Finally and most interestingly, there is the `.sdx` Sound BigFile. Instructions on how to play the formats are supplied below.
 
 It is worth noting that the `.aif` file extension is not unique to Asobo. There is an existing popular audio format developed by Apple in 1988 that uses the extensions `.aif`, `.aiff`, and `.aifc`. The Apple format is distinct from the Asobo format and the two are not interchangeable. This may lead to confusion when researching the format so I wanted to make note of that early on.
 
@@ -6,7 +6,7 @@ An important note is that when the game tries to load an `.aif` file and the fil
 
 Finally, FUEL only actually uses the `.wav` format of the three additional formats listed above. There are no `.aif` files supplied with the game; however, the game does initially look for the `.aif` version of each of the `.wav` files shipped with the game before falling back to the `.wav` version as described above. There are several `.sdx` files located in the `MUSIC\DIALOG` directory. These files contain dialogue from a previous Asobo game, "Sitting Ducks", and are not related to FUEL. Despite the lack of used `.aif` and `.sdx` files, the game still appears to have the necessary functionality to load these formats. Because of this, I believe that it is appropriate to document the formats here.
 
-## How to play `.aif` and `.sdx` files
+## How to play `.aif`, `.joe`, `.vai`, and `.sdx` files
 
 ### Step 1: Install foobar2000
 
@@ -24,7 +24,15 @@ This step is only required to open `.sdx` files not `.aif` files. Download the [
 
 #### `.aif`
 
-To open an `.aif` file in foobar2000 you must change the extension from `.aif` to `.laif` this is because there is another audio format with the extension `.aif`, as described in the introduction to this entry, and foobar2000 needs the hint to use the Asobo format and not the existing format. Once renamed you can drag and drop the file into foobar2000 to load and play it.
+To open an `.aif` file in foobar2000 you must change the extension from `.aif` to `.laif` this is because there is another audio format with the extension `.aif`, as described in the introduction to this entry, and foobar2000 needs the hint to use the Asobo format and not the existing format. Once renamed you can drag and drop the file into foobar2000 to load and play it. vgmstream handles this format in the [aif_asobo.c source file](https://github.com/vgmstream/vgmstream/blob/master/src/meta/aif_asobo.c).
+
+#### `.joe`
+
+No changes are necessary for vgmstream to handle this file. vgmstream handles this format in the [ps2_joe.c source file](https://github.com/vgmstream/vgmstream/blob/master/src/meta/aif_asobo.c).
+
+#### `.vai`
+
+No changes are necessary for vgmstream to handle this file. vgmstream handles this format in the [vai.c source file](https://github.com/vgmstream/vgmstream/blob/master/src/meta/aif_asobo.c).
 
 #### `.sdx`
 
