@@ -18,7 +18,7 @@ Find the "foobar2000 component" of [vgmstream](https://vgmstream.org/) under Win
 
 ### Step 3: Download the vgmstream TXTH file
 
-This step is only required to open `.sdx` files not `.aif` files. Download the [`.vgmstream.txth` file](https://gist.githubusercontent.com/widberg/2d1ef750dd43a20c1e3c8ba2ae0ef2c0/raw/473ddd97620f20c6c6e61df15bfdc89e2f06fd6b/.vgmstream.txth) to the directory containing the `.sdx` files. Make sure the file's name is `.vgmstream.txth`; the leading period is important, browsers like to remove that period when you download it.
+This step is only required to open `.sdx` files not `.aif`, `.joe`, or `.vai` files. Download the [`.vgmstream.txth` file](https://gist.githubusercontent.com/widberg/2d1ef750dd43a20c1e3c8ba2ae0ef2c0/raw/473ddd97620f20c6c6e61df15bfdc89e2f06fd6b/.vgmstream.txth) to the directory containing the `.sdx` files. Make sure the file's name is `.vgmstream.txth`; the leading period is important, browsers like to remove that period when you download it.
 
 ### Step 4: Open the files in foobar2000
 
@@ -28,11 +28,11 @@ To open an `.aif` file in foobar2000 you must change the extension from `.aif` t
 
 #### `.joe`
 
-No changes are necessary for vgmstream to handle this file. vgmstream handles this format in the [ps2_joe.c source file](https://github.com/vgmstream/vgmstream/blob/master/src/meta/aif_asobo.c).
+No changes are necessary for vgmstream to handle this file. vgmstream handles this format in the [ps2_joe.c source file](https://github.com/vgmstream/vgmstream/blob/master/src/meta/ps2_joe.c).
 
 #### `.vai`
 
-No changes are necessary for vgmstream to handle this file. vgmstream handles this format in the [vai.c source file](https://github.com/vgmstream/vgmstream/blob/master/src/meta/aif_asobo.c).
+No changes are necessary for vgmstream to handle this file. vgmstream handles this format in the [vai.c source file](https://github.com/vgmstream/vgmstream/blob/master/src/meta/vai.c).
 
 #### `.sdx`
 
