@@ -89,3 +89,7 @@ Sometimes when running under a debugger, the flattened terrain will render but n
 ## Ghost A-Frame Fence
 
 When hitting the 2 A-frame fences that line some dirt roads a third one will pop in.
+
+## Ghost Window Shutter
+
+The shutters on one of the house models are 1-sided and transparent stuff renders over them from one direction.
