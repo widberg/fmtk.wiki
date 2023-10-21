@@ -38,6 +38,7 @@ Tools for PC games
 * [ODbgScript](http://odbgscript.sourceforge.net/) - Scripting plugin for OllyDebug
 * [VMProtect 2.0x Unpacker v1.0.txt](https://github.com/ThomasThelen/OllyDbg-Scripts/blob/master/VMProtect/VMProtect%202.0x%20Unpacker%20v1.0.txt) - OllyDbg script to devirtualize running VMP process
 * [Process Dump](http://split-code.com/processdump.html) - Dump running process as PEs to disk
+* [Offbreak](https://aluigi.altervista.org/mytoolz.htm#offbreak) - Tool for debugging file access
 
 Tools for GameCube games
 
