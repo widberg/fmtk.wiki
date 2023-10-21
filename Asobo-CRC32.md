@@ -118,7 +118,8 @@ crc32_table = [
     0xAFB010B1, 0xAB710D06, 0xA6322BDF, 0xA2F33668, 0xBCB4666D, 0xB8757BDA, 0xB5365D03, 0xB1F740B4,
 ]
 
-# Python doesn't have lower() for a single char, let's make our own
+# Python doesn't have lower() for a single ASCII char and the lower it does have works on Unicode strings
+# let's make our own that works the way the game does
 def tolower(c):
     if c >= 0x41 and c <= 0x5A:
         c += 0x20
