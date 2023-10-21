@@ -1,4 +1,6 @@
-Tools for general use
+This is a list of every tool I have ever used while reverse engineering Zouna games.
+
+## Tools for general use
 
 * [Noesis](http://richwhitehouse.com/index.php?content=inc_projects.php&showproject=91) - Scriptable file visualizer, exporter, and importer
 * [Ghidra](https://ghidra-sre.org/) - Disasembler and decompiler
@@ -19,7 +21,7 @@ Tools for general use
 * [Nauz File Detector](https://github.com/horsicq/Nauz-File-Detector) - Detect compiler and linker
 * [Hobbits](https://github.com/Mahlet-Inc/hobbits) - Scriptable hex editor and data visualizer
 
-Tools for PC games
+## Tools for PC games
 
 * [Luke Stackwalker](http://lukestackwalker.sourceforge.net/) - Capture stack traces and sort by time spent
 * [x64dbg](https://x64dbg.com/#start) - x86/x64 debugger
@@ -40,32 +42,32 @@ Tools for PC games
 * [Process Dump](http://split-code.com/processdump.html) - Dump running process as PEs to disk
 * [Offbreak](https://aluigi.altervista.org/mytoolz.htm#offbreak) - Tool for debugging file access
 
-Tools for GameCube games
+## Tools for GameCube games
 
 * [gcit](https://gbatemp.net/download/gamecube-iso-tool.33956/) - Extract and create GameCube disk images
 * [Ghidra GameCube Loader](https://github.com/Cuyler36/Ghidra-GameCube-Loader) - Ghidra plugin for working with GameCube executables
 * [ghidra-gekko-broadway-lang](https://github.com/aldelaro5/ghidra-gekko-broadway-lang) - Ghidra plugin for the GameCube ISA
 
-Tools for Wii games
+## Tools for Wii games
 
 * [NKit + Wii Partitions](https://vimm.net/vault/?p=nkit) - Partitions needed to extract Wii disk images
 * [wit](https://wit.wiimm.de/wit/) - Extract and create Wii disk images
 * [Ghidra GameCube Loader](https://github.com/Cuyler36/Ghidra-GameCube-Loader) - Ghidra plugin for working with GameCube executables
 * [ghidra-gekko-broadway-lang](https://github.com/aldelaro5/ghidra-gekko-broadway-lang) - Ghidra plugin for the GameCube ISA
 
-Tools for PlayStation/PlayStation 2/PlayStation 3/PlayStation Portable games
+## Tools for PlayStation/PlayStation 2/PlayStation 3/PlayStation Portable games
 
 * [7zip](https://www.7-zip.org/) or any tool capable of opening ISO files - Extract and create PlayStation disk images
 * [ghidra_psx_ldr](https://github.com/lab313ru/ghidra_psx_ldr) - Ghidra plugin for working with PlayStation executables
 
-Tools for XBox 360 games
+## Tools for XBox 360 games
 
 * [Xbox 360 Image Browser](https://digiex.net/threads/xbox-360-image-browser-2-9-0-350-xiso-browser-and-extractor.3136/) - Extract and create Xbox 360 disk images
 * [extract-xiso](https://github.com/XboxDev/extract-xiso) - Extract and create Xbox disk images
 * [XEXLoaderWV](https://github.com/zeroKilo/XEXLoaderWV) - Ghidra plugin for working with Xbox executables
 
-Databases
+## Databases
 
 * [MagNumDB](https://www.magnumdb.com/) - Magic number database
-* [The On-Line Encyclopedia of Integer Sequences® (OEIS®)](https://oeis.org/)
+* [The On-Line Encyclopedia of Integer Sequences® (OEIS®)](https://oeis.org/) - Easily searchable list of numbers
 * [debugging.games](http://debugging.games) - Debug symbols for lots of games
