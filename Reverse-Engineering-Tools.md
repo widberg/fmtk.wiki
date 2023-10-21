@@ -42,7 +42,7 @@ Tools for PC games
 
 Tools for GameCube games
 
-* [gcit](http://www.wiibackupmanager.co.uk/gcit.html) - Extract and create GameCube disk images
+* [gcit](https://gbatemp.net/download/gamecube-iso-tool.33956/) - Extract and create GameCube disk images
 * [Ghidra GameCube Loader](https://github.com/Cuyler36/Ghidra-GameCube-Loader) - Ghidra plugin for working with GameCube executables
 * [ghidra-gekko-broadway-lang](https://github.com/aldelaro5/ghidra-gekko-broadway-lang) - Ghidra plugin for the GameCube ISA
 
