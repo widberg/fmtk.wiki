@@ -1,4 +1,4 @@
-This is a list of every tool I have ever used while reverse engineering Zouna games.
+This is a list of every free tool I have ever used while reverse engineering Zouna games. I like some of them more than others but they have all been useful.
 
 ## Tools for general use
 
