@@ -15,6 +15,7 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [Windows Sysinternals Strings](https://docs.microsoft.com/en-us/sysinternals/downloads/strings) - Find and filter strings in files
 * [findstr](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/findstr) - Find and filter strings in files
 * [Signsrch](http://aluigi.altervista.org/mytoolz.htm#signsrch) - Find and identify common byte patterns in files
+  - [signsrch.sig](https://gist.github.com/widberg/e362bb3897396d83c4440bdfbaddfd01#file-signsrch-sig) - My personal `signsrch.sig` with a few extra signatures
 * [Kuriimu2](https://github.com/FanTranslatorsInternational/Kuriimu2) - General-purpose game translation project manager and toolkit for authors of fan translations and game mods
 * [ReClassEx](https://github.com/ajkhoury/ReClassEx) - Structure editor
 * [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) - Detect file types and what tools were used to build them
