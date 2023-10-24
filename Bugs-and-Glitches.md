@@ -93,3 +93,7 @@ When hitting the 2 A-frame fences that line some dirt roads a third one will pop
 ## Ghost Window Shutter
 
 The shutters on one of the house models are 1-sided and transparent stuff renders over them from one direction.
+
+## Firefly Bumper Duplication
+
+Every time you crash into something with the Firefly, the front bumper is left behind, even if it has already fallen off.
