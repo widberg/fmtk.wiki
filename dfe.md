@@ -37,3 +37,16 @@ Data Files
 SecuROMTM (version 7 or higher) also offers a security feature for data files. DFE (Data File Encryption) gives you the
 opportunity to wrap several data files into one DFE container. These files then can only be accessed if the encrypted
 executable file has been launched successfully. 
+
+## Decryption
+
+WIP Decryption notes
+
+```cpp
+int __cdecl sub_5FC027(unsigned int key, unsigned char *c) {
+  *c ^= key + BYTE1(key) + BYTE2(key) + HIBYTE(key);
+  key = __ROR4__(key, *c);
+  key += (((((*c << 8) | *c) << 8) | *c) << 8) | *c;
+  return __ROR4__(key, 1); // return value becomes next key
+}
+```
