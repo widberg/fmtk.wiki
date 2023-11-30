@@ -46,7 +46,7 @@ WIP Decryption notes. Since the file is never actually opened this is very hard 
 int __cdecl xor_decrypt(unsigned int key, unsigned char *c) {
     *c ^= key + BYTE1(key) + BYTE2(key) + HIBYTE(key);
     key = __ROR4__(key, *c);
-    key += (((((*c << 8) | *c) << 8) | *c) << 8) | *c;
+    key += (((((*c << 24) | *c) << 16) | *c) << 8) | *c;
     return __ROR4__(key, 1); // return value becomes next key
 }
 
