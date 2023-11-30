@@ -60,8 +60,7 @@ void decrypt_dfe(unsigned int xor_key, unsigned int tea_key[4], unsigned char *c
     }
 
     for (size_t i = 0; i < compressed_size / 8; ++i) {
-        unsigned int *_c = c + i * 2;
-        tea_decrypt(tea_key, _c, _c + 1); // in and out are always the same for an in-place decryption
+        tea_decrypt(tea_key, c + i * 8, c + i * 8); // in and out are always the same for an in-place decryption
     }
 
     if (is_compressed) {
