@@ -4,6 +4,10 @@ The game itself does not appear to open the `dfe` file. `SecuLauncher.exe` has a
 
 See also: [SecuROM](SecuROM)
 
+## [Hanzhiyun's "CD-free", a victory for pirates?](https://blog.csdn.net/vbvan/article/details/2017780)
+
+The encrypted data of SecuRom is stored in dfe. It is first compressed using zlib, then encrypted using TEA (QQ uses this algorithm to encrypt local message files), and finally a simple algorithm XOR is used. The dfe in Hanzhiyun contains 194 pieces of data, which totals 16979441 bytes after decompression.
+
 ## dfe file resources
 
 ### [Tron: Evolution Mod Documentation SecuROM](https://tem.nekz.me/reversed/securom.html#data-file-encryption-dfe)
