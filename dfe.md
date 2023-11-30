@@ -2,7 +2,7 @@ The `dfe` file found in the root game directory is used by SecuROM, the copy pro
 
 The game itself does not appear to open the `dfe` file. `SecuLauncher.exe` has a string `%s\data_dfe_%08x%08x%08x%08x` which matches the [Tron: Evolution Mod Documentation on SecuROM's dfe files](https://tem.nekz.me/reversed/securom.html#data-file-encryption-dfe) but no files of this form are ever created. The game will launch and run fine without this file.
 
-`SecuLauncher.exe` contains signatures for `zinflate_lengthStarts`, `zinflate_distanceStarts`, and `TEA encryption/decryption`, which matches the claims of [Hanzhiyun's (汉之云的) "CD-free", a victory for pirates?](https://blog.csdn.net/vbvan/article/details/2017780).
+`SecuLauncher.exe` contains signatures for `zinflate_lengthStarts`, `zinflate_distanceStarts`, and `TEA encryption/decryption`, which matches the claims of [Hanzhiyun's (汉之云的) "CD-free", a victory for pirates?](https://blog.csdn.net/vbvan/article/details/2017780). It has the same decryption algorithm as on the [TEA Wikipedia page](https://en.wikipedia.org/wiki/Tiny_Encryption_Algorithm) including the same constants.
 
 See also: [SecuROM](SecuROM)
 
@@ -13,7 +13,7 @@ See also: [SecuROM](SecuROM)
 [Xuan-Yuan Sword: The Cloud of Han](https://store.steampowered.com/app/1870140/XuanYuan_Sword_The_Cloud_of_Han/)  
 [Xuanyuan Sword: Han Zhiyun](https://zh.wikipedia.org/zh-hans/%E8%BB%92%E8%BD%85%E5%8A%8D%E5%A4%96%E5%82%B3_%E6%BC%A2%E4%B9%8B%E9%9B%B2)  
 
-The encrypted data of SecuRom is stored in dfe. It is first compressed using zlib, then encrypted using TEA (QQ uses this algorithm to encrypt local message files), and finally a simple algorithm XOR is used. The dfe in Hanzhiyun contains 194 pieces of data, which totals 16979441 bytes after decompression.
+The encrypted data of SecuRom is stored in dfe. It is first compressed using zlib, then encrypted using [TEA](https://en.wikipedia.org/wiki/Tiny_Encryption_Algorithm) (QQ uses this algorithm to encrypt local message files), and finally a simple algorithm XOR is used. The dfe in Hanzhiyun contains 194 pieces of data, which totals 16979441 bytes after decompression.
 
 ### [Tron: Evolution Mod Documentation SecuROM](https://tem.nekz.me/reversed/securom.html#data-file-encryption-dfe)
 
