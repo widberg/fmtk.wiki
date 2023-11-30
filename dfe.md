@@ -40,7 +40,7 @@ executable file has been launched successfully.
 
 ## Decryption
 
-WIP Decryption notes
+WIP Decryption notes. Since the file is never actually opened this is very hard to debug. Finding the keys statically is hard because of all the obfuscation used around the function calls.
 
 ```cpp
 int __cdecl xor_decrypt(unsigned int key, unsigned char *c) {
