@@ -68,3 +68,8 @@ void decrypt_dfe(unsigned int xor_key, unsigned int tea_key[4], unsigned char *c
     }
 }
 ```
+
+
+```cpp
+wsprintf(MultiByteStr, "%s\\data_dfe_%08x%08x%08x%08x", DATA_DFE_PATH, dfe_entry_index, checksum, found, dfe_entry_order);
+```
