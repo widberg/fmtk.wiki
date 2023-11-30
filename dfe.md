@@ -2,6 +2,8 @@ The `dfe` file found in the root game directory is used by SecuROM, the copy pro
 
 The game itself does not appear to open the `dfe` file. `SecuLauncher.exe` has a string `%s\data_dfe_%08x%08x%08x%08x` which matches the [Tron: Evolution Mod Documentation on SecuROM's dfe files](https://tem.nekz.me/reversed/securom.html#data-file-encryption-dfe) but no files of this form are ever created. The game will launch and run fine without this file.
 
+`SecuLauncher.exe` contains signatures for `zinflate_lengthStarts`, `zinflate_distanceStarts`, and `TEA encryption/decryption`, which matches the claims of [Hanzhiyun's (汉之云的) "CD-free", a victory for pirates?](https://blog.csdn.net/vbvan/article/details/2017780).
+
 See also: [SecuROM](SecuROM)
 
 ## dfe file resources
