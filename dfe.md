@@ -1,5 +1,7 @@
 The `dfe` file found in the root game directory is used by SecuROM, the copy protection the game uses. It is purportedly an encrypted archive of game data that is only accessible upon successfully authenticating ownership of the game.
 
+The game itself does not appear to open the `dfe` file. `SecuLauncher.exe` has a string `%s\data_dfe_%08x%08x%08x%08x` which matches the Tron Wiki but no files of this form are ever created.
+
 See also: [SecuROM](SecuROM)
 
 ## dfe file resources
