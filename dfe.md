@@ -56,7 +56,7 @@ void zinflate_wrapper(unsigned char *c, unsigned int decompressed_size, unsigned
 
 void decrypt_dfe(unsigned int xor_key, unsigned int tea_key[4], unsigned char *c, unsigned int decompressed_size, unsigned int compressed_size, bool is_compressed) {
     for (size_t i = 0; i < compressed_size; ++i) {
-        xor_decrypt(xor_key, c + i);
+        xor_key = xor_decrypt(xor_key, c + i);
     }
 
     for (size_t i = 0; i < compressed_size / 8; ++i) {
