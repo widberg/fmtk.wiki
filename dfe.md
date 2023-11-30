@@ -43,10 +43,29 @@ executable file has been launched successfully.
 WIP Decryption notes
 
 ```cpp
-int __cdecl sub_5FC027(unsigned int key, unsigned char *c) {
-  *c ^= key + BYTE1(key) + BYTE2(key) + HIBYTE(key);
-  key = __ROR4__(key, *c);
-  key += (((((*c << 8) | *c) << 8) | *c) << 8) | *c;
-  return __ROR4__(key, 1); // return value becomes next key
+int __cdecl xor_decrypt(unsigned int key, unsigned char *c) {
+    *c ^= key + BYTE1(key) + BYTE2(key) + HIBYTE(key);
+    key = __ROR4__(key, *c);
+    key += (((((*c << 8) | *c) << 8) | *c) << 8) | *c;
+    return __ROR4__(key, 1); // return value becomes next key
+}
+
+void tea_decrypt(unsigned int key[4], unsigned int in[2], unsigned int out[2]); // decrypt 8 bytes with TEA
+
+void zinflate_wrapper(unsigned char *c, unsigned int decompressed_size, unsigned int compressed_size);
+
+void decrypt_dfe(unsigned int xor_key, unsigned int tea_key[4], unsigned char *c, unsigned int decompressed_size, unsigned int compressed_size, bool is_compressed) {
+    for (size_t i = 0; i < compressed_size; ++i) {
+        xor_decrypt(xor_key, c + i);
+    }
+
+    for (size_t i = 0; i < compressed_size / 8; ++i) {
+        unsigned int *_c = c + i * 2;
+        tea_decrypt(tea_key, _c, _c + 1); // in and out are always the same for an in-place decryption
+    }
+
+    if (is_compressed) {
+        zinflate_wrapper(c, decompressed_size, compressed_size);
+    }
 }
 ```
