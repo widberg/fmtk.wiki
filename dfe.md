@@ -6,7 +6,10 @@ See also: [SecuROM](SecuROM)
 
 ## dfe file resources
 
-## [Hanzhiyun's "CD-free", a victory for pirates?](https://blog.csdn.net/vbvan/article/details/2017780)
+## [Hanzhiyun's (汉之云的) "CD-free", a victory for pirates?](https://blog.csdn.net/vbvan/article/details/2017780)
+
+[Xuan-Yuan Sword: The Cloud of Han](https://store.steampowered.com/app/1870140/XuanYuan_Sword_The_Cloud_of_Han/)  
+[Xuanyuan Sword: Han Zhiyun](https://zh.wikipedia.org/zh-hans/%E8%BB%92%E8%BD%85%E5%8A%8D%E5%A4%96%E5%82%B3_%E6%BC%A2%E4%B9%8B%E9%9B%B2)  
 
 The encrypted data of SecuRom is stored in dfe. It is first compressed using zlib, then encrypted using TEA (QQ uses this algorithm to encrypt local message files), and finally a simple algorithm XOR is used. The dfe in Hanzhiyun contains 194 pieces of data, which totals 16979441 bytes after decompression.
 
