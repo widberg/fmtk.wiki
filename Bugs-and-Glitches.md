@@ -88,7 +88,7 @@ Sometimes when running under a debugger, the flattened terrain will render but n
 
 ## Ghost A-Frame Fence
 
-When hitting the 2 A-frame fences that line some dirt roads a third one will pop in. This stopped happening to me.
+When hitting the 2 A-frame fences that line some dirt roads a third one will pop in. This only happens for the fences placed on a certain road type, like the one at (6148.37, -21667.72). The same fence can spawn on a different road type too but this guy doesn't happen for those fences.
 
 ## Ghost Window Shutter
 
@@ -97,3 +97,7 @@ The shutters on one of the house models are 1-sided and transparent stuff render
 ## Firefly Bumper Duplication
 
 Every time you crash into something with the Firefly, the front bumper is left behind, even if it has already fallen off.
+
+## AutoSave Spinner Draws Over Mouse
+
+During the opening sequence the spinner on the autosave warning screen will draw over the mouse cursor.
