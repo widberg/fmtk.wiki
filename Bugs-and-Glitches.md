@@ -88,7 +88,7 @@ Sometimes when running under a debugger, the flattened terrain will render but n
 
 ## Ghost A-Frame Fence
 
-When hitting the 2 A-frame fences that line some dirt roads a third one will pop in.
+When hitting the 2 A-frame fences that line some dirt roads a third one will pop in. This stopped happening to me.
 
 ## Ghost Window Shutter
 
