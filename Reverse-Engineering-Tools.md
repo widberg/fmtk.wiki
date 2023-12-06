@@ -17,7 +17,6 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [Kuriimu2](https://github.com/FanTranslatorsInternational/Kuriimu2) - General-purpose game translation project manager and toolkit for authors of fan translations and game mods, it has a great raw image viewer
 * [ReClassEx](https://github.com/ajkhoury/ReClassEx) - Structure editor
 * [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) - Detect file types and what tools were used to build them
-* [Nauz File Detector](https://github.com/horsicq/Nauz-File-Detector) - Detect compiler and linker
 * [Hobbits](https://github.com/Mahlet-Inc/hobbits) - Scriptable hex editor and data visualizer
 
 ## Tools for PC games
