@@ -8,15 +8,13 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [CyberChef](https://gchq.github.io/CyberChef/) - Online scriptable data manipulator
 * [010 Editor](https://www.sweetscape.com/010editor/) - Scriptable hex editor
 * [ImHex](https://github.com/WerWolv/ImHex) - Scriptable hex editor and data visualizer
-* [Graphics/Texture finders and viewers](https://forum.xentax.com/viewtopic.php?t=15540) - Tools to find and visualize graphics data in files
 * [QuickBMS](http://aluigi.altervista.org/quickbms.htm) - Scriptable data manipulator
 * [3D Model Researcher](http://mr.game-viewer.org/) - Find and visualize 3D mesh data in files
-* [Raw texture previewer/converter](https://forum.xentax.com/viewtopic.php?t=16461) - Find and visualize graphics data in files
 * [Windows Sysinternals Strings](https://docs.microsoft.com/en-us/sysinternals/downloads/strings) - Find and filter strings in files
 * [findstr](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/findstr) - Find and filter strings in files
 * [Signsrch](http://aluigi.altervista.org/mytoolz.htm#signsrch) - Find and identify common byte patterns in files
   - [signsrch.sig](https://gist.github.com/widberg/e362bb3897396d83c4440bdfbaddfd01#file-signsrch-sig) - My personal `signsrch.sig` with a few extra signatures
-* [Kuriimu2](https://github.com/FanTranslatorsInternational/Kuriimu2) - General-purpose game translation project manager and toolkit for authors of fan translations and game mods
+* [Kuriimu2](https://github.com/FanTranslatorsInternational/Kuriimu2) - General-purpose game translation project manager and toolkit for authors of fan translations and game mods, it has a great raw image viewer
 * [ReClassEx](https://github.com/ajkhoury/ReClassEx) - Structure editor
 * [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) - Detect file types and what tools were used to build them
 * [Nauz File Detector](https://github.com/horsicq/Nauz-File-Detector) - Detect compiler and linker
