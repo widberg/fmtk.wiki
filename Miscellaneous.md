@@ -47,6 +47,7 @@ More general resources related to the game and its history.
 [FUELETICA](FUELETICA)  
 [Manuals](Manuals)  
 [InstallShield](InstallShield)  
+[Terrain Materials](https://github.com/widberg/fmtk/wiki/Terrain-Materials)  
 
 ### Zouna Resources
 
