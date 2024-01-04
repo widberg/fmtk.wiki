@@ -1,4 +1,8 @@
-# [`rand`](https://en.cppreference.com/w/c/numeric/random/rand)
+# `rand`
+
+[microsoft.com `rand`](https://learn.microsoft.com/en-us/cpp/c-runtime-library/reference/rand?view=msvc-170)  
+[cppreference.com `rand`](https://en.cppreference.com/w/c/numeric/random/rand)  
+[Understanding the algorithm of Visual C++'s rand() function](https://stackoverflow.com/questions/6793065/understanding-the-algorithm-of-visual-cs-rand-function)  
 
 Observed being called by `WeatherManager_G`.
 
