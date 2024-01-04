@@ -21,6 +21,8 @@ int rand() {
 
 [Lehmer random number generator](https://en.wikipedia.org/wiki/Lehmer_random_number_generator)
 
+Gets called way more often than `rand`.
+
 ## Constants and Static State
 
 ```cpp
@@ -38,7 +40,7 @@ static int m_iY;
 static int m_iV[32];
 ```
 
-## `InitRandomSeed`
+## `InitRandomSeed` Command
 
 ```cpp
 char CallbackInitRandomSeed() {
