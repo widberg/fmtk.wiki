@@ -62,7 +62,6 @@ char CallbackInitRandomSeed() {
 ```cpp
 double Random_Z::ran1() {
   if (idum <= 0 || !m_iY) {
-
     idum = -idum;
     if (idum < 1)
       idum = 1;
