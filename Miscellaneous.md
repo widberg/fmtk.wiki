@@ -63,6 +63,7 @@ More general resources related to the game engine. Entries in this category are 
 [Coordinate Systems](Coordinate-Systems)  
 [Data Classes](Data-Classes)  
 [WinConsole_Z](WinConsole_Z)  
+[Randomness](https://github.com/widberg/fmtk/wiki/Randomness)  
 
 ### FMTK Resources
 
