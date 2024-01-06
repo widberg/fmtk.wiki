@@ -45,7 +45,7 @@ Other versions of the BigFile format are partially specified on the [XeNTaX Wiki
 | PlayStation 2 | DPS | Little |
 | PlayStation 3 | DP3 | Big |
 | PSP | DPP | Little |
-| Xbox | DXB | Big |
+| Xbox | DXB | Little |
 | Xbox 360 | D36 | Big |
 | GameCube | DGC | Big |
 | Wii | DRV | Big |
