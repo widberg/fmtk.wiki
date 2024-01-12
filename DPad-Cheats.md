@@ -2,6 +2,23 @@ See also: [atk wiki WALL-E Debug Tools](https://github.com/widberg/atk/wiki/WALL
 
 DPad cheats are a series of DPad/Arrow key inputs that can be made on certain screens in the game to execute some action.
 
+```cpp
+// In Ratatouille LEFT and RIGHT are swapped.
+enum DPadCheatButton : std::int32_t {
+    UP = 2,
+    LEFT = 3,
+    DOWN = 4,
+    RIGHT = 5,
+    END = -1,
+};
+
+bool IsDPadCheatPressed(void *_this, ...);
+
+// Example
+if (IsDPadCheatPressed(gSomething, UP, UP, RIGHT, DOWN, END))
+    do_a_cheat();
+```
+
 ## Dialog_MainMenuFirst
 
 This menu is unused in the game.
