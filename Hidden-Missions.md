@@ -4,7 +4,7 @@ A video for each of the hidden missions can be found in the [FUEL (2009) Asobo -
 
 ## `CR42-Chec-BJ`
 
-Located in the Firemoor Fields region. Start gate at `(-15805.786133, 2417.266113, 58477.617188)`. `EMD_HideStartEnd` is used, so the gates are invisible. The `CR42-Chec-*` mission that is actually used in the game is `CR42-Chec-CT`, the "SUNTOWER SPEEDWAY" career race in Firemoor Fields.
+Located in the Firemoor Fields region. Start gate at `(47186.960938, 593.490601, 28920.480469)`. `EMD_HideStartEnd` is used, so the gates are invisible. The `CR42-Chec-*` mission that is actually used in the game is `CR42-Chec-CT`, the "SUNTOWER SPEEDWAY" career race in Firemoor Fields.
 
 [![CR42-Chec-BJ Thumbnail](https://img.youtube.com/vi/i-JtSPl-V5g/0.jpg)](https://youtu.be/i-JtSPl-V5g)
 
