@@ -18,7 +18,6 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [ReClassEx](https://github.com/ajkhoury/ReClassEx) - Structure editor
 * [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) - Detect file types and what tools were used to build them
 * [Hobbits](https://github.com/Mahlet-Inc/hobbits) - Scriptable hex editor and data visualizer
-* [Steamless](https://github.com/atom0s/Steamless) - Steamless is a DRM remover of the SteamStub variants
 
 ## Tools for PC games
 
@@ -40,6 +39,7 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [VMProtect 2.0x Unpacker v1.0.txt](https://github.com/ThomasThelen/OllyDbg-Scripts/blob/master/VMProtect/VMProtect%202.0x%20Unpacker%20v1.0.txt) - OllyDbg script to devirtualize running VMP process
 * [Process Dump](http://split-code.com/processdump.html) - Dump running process as PEs to disk
 * [Offbreak](https://aluigi.altervista.org/mytoolz.htm#offbreak) - Tool for debugging file access
+* [Steamless](https://github.com/atom0s/Steamless) - Steamless is a DRM remover of the SteamStub variants
 
 ## Tools for GameCube games
 
