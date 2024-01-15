@@ -18,6 +18,7 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [ReClassEx](https://github.com/ajkhoury/ReClassEx) - Structure editor
 * [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) - Detect file types and what tools were used to build them
 * [Hobbits](https://github.com/Mahlet-Inc/hobbits) - Scriptable hex editor and data visualizer
+* [Steamless](https://github.com/atom0s/Steamless) - Steamless is a DRM remover of the SteamStub variants
 
 ## Tools for PC games
 
