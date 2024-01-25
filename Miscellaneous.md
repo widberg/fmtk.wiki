@@ -22,7 +22,7 @@ Tables of values that are useful to have at hand while reverse engineering the g
 
 [Camp Details](Camp-Details)  
 [Vehicle Details](Vehicle-Details)  
-[Vehicle Class Details](https://github.com/widberg/fmtk/wiki/Vehicle-Class-Details)
+[Vehicle Class Details](Vehicle-Class-Details)  
 [Career Race Details](Career-Race-Details)  
 [Challenge Race Details](Challenge-Race-Details)  
 
