@@ -26,6 +26,7 @@ Tables of values that are useful to have at hand while reverse engineering the g
 [Vehicle Class Details](Vehicle-Class-Details)  
 [Career Race Details](Career-Race-Details)  
 [Challenge Race Details](Challenge-Race-Details)  
+[Terrain Materials](https://github.com/widberg/fmtk/wiki/Terrain-Materials)  
 
 ### FUEL Resources
 
@@ -49,7 +50,7 @@ More general resources related to the game and its history.
 [FUELETICA](FUELETICA)  
 [Manuals](Manuals)  
 [InstallShield](InstallShield)  
-[Terrain Materials](https://github.com/widberg/fmtk/wiki/Terrain-Materials)  
+[Demo](Demo)  
 
 ### Zouna Resources
 
