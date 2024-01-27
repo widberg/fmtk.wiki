@@ -15,6 +15,7 @@ Notes about the purpose of files, directories, and registry keys used by the gam
 [indianMissions.tsc](indianMissions.tsc)  
 [FuelUpdate.exe](FuelUpdate.exe)  
 [VIDGMPL.bik](VIDGMPL.bik)  
+[IntelLaptopGamingF.dll](IntelLaptopGamingF.dll)  
 
 ### Reference Tables
 
