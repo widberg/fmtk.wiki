@@ -1,0 +1,3 @@
+Despite being unlisted, the FUEL demo on Steam can still be installed for free even if you never owned it. The "Install" button on the [SteamDB page for FUEL - Demo](https://steamdb.info/app/12850/) will direct you to [`steam://install/12850`](steam://install/12850), which your browser will open with Steam to install the demo.
+
+Alternatively, you can use [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD). After setting up SteamCMD and logging in, you can install the demo using the `app_update 12850 validate` command.
