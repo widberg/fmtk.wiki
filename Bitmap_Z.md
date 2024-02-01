@@ -88,11 +88,11 @@ struct Bitmap_Z_Header
     ubyte bitmapType;
     uint16 zero;
     float u7;
-    ubyte dxtVersion0;
+    ubyte inputpixelFormat;
     ubyte mipMapCount;
     ubyte u2;
     ubyte u3;
-    ubyte dxtVersion1;
+    ubyte pixelFormat;
     ubyte u4;
 } bitmap;
 ```
@@ -159,8 +159,8 @@ struct Bitmap_Z_Header_Alt // 13
     std::uint32_t zero0;
     std::uint8_t u3;
         // Always 3
-    std::uint8_t dxtVersion0;
-        // 16, 14, 7
+    std::uint8_t pixelFormat;
+        // See table
     std::uint8_t u4;
         // 0, 2
     std::uint16_t zero1;
@@ -175,11 +175,11 @@ struct Bitmap_Z_Alt
     std::uint32_t zero;
     std::uint32_t unknown0;
         // 60
-    std::uint16_t unknown1;
-        // 7
+    std::uint16_t pixelFormat;
+        // See table
     std::uint8_t unknown2;
         // 4
     std::uint8_t data[data_size - 19];
-        // DXT1 or DXT5 compressed image data based on dxtVersion0
+        // image data based on pixelFormat
 };
 ```
