@@ -42,12 +42,10 @@ struct Bitmap_Z_Header : ResourceObject_Z { // 32
         // sometimes -1 or -2
         // x + y + u7
         // result of addition is often -1.0
-    std::uint8_t inputDXTVersion;
+    std::uint8_t inputpixelFormat;
         // Unused?
-        // 14 - DXT1
-        // 16 - DXT5
-        // 0 - multiple input files
-        // always matchs dxtVersion1 except for the cube map
+        // See table
+        // always matchs pixelFormat except for the cube map
     std::uint8_t mipMapCount;
     std::uint8_t four;
         // Unused?
