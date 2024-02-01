@@ -105,9 +105,9 @@ struct Bitmap_Z_Header
 
 | `pixelFormat` | type | bytes per pixel |
 | --- | --- | --- |
-| 0 | BM_NONE | 0.0 |
-| 1 | BM_4 | 0.5 |
-| 2 | BM_8 | 1.0 |
+| 0<sup>†</sup> | BM_NONE | 0.0 |
+| 1<sup>†</sup> | BM_4 | 0.5 |
+| 2<sup>†</sup> | BM_8 | 1.0 |
 | 3<sup>†</sup> | | 0.0 |
 | 4<sup>†</sup> | | 0.0 |
 | 5<sup>†</sup> | | 0.0 |
@@ -116,27 +116,30 @@ struct Bitmap_Z_Header
 | 8 | BM_565 | 2.0 |
 | 9<sup>†</sup> | | 0.0 |
 | 10 | BM_4444 | 2.0 |
-| 11 | BM_1555 | 2.0 |
+| 11<sup>†</sup> | BM_1555 | 2.0 |
 | 12 | BM_8888 | 4.0 |
 | 13 | BM_888 | 3.0 |
 | 14 | BM_DXT1 | 0.5 |
 | 15 | BM_DXT3 | 1.0 |
 | 16 | BM_DXT5 | 1.0 |
 | 17 | BM_DXT5n | 1.0 |
-| 18 | BM_CTX1 | 0.5 |
-| 19 | BM_R16F | 2.0 |
+| 18<sup>†</sup> | BM_CTX1 | 0.5 |
+| 19<sup>†</sup> | BM_R16F | 2.0 |
 | 20 | BM_R32F | 4.0 |
-| 21 | BM_R16G16F | 4.0 |
-| 22 | BM_R32G32F | 8.0 |
+| 21<sup>†</sup> | BM_R16G16F | 4.0 |
+| 22<sup>†</sup> | BM_R32G32F | 8.0 |
 | 23 | BM_R16G16B16A16F | 8.0 |
 | 24 | BM_R32G32B32A32F | 16.0 |
-| 25 | BM_D24X8 | 4.0 |
+| 25<sup>†</sup> | BM_D24X8 | 4.0 |
 | 26 | BM_I8 | 1.0 |
-| 27 | BM_U12 | 1.5 |
-| 28 | BM_U16 | 2.0 |
-| 29 | BM_U16_CP0 | 2.0 |
+| 27<sup>†</sup> | BM_U12 | 1.5 |
+| 28<sup>†</sup> | BM_U16 | 2.0 |
+| 29<sup>†</sup> | BM_U16_CP0 | 2.0 |
 | 30 | BM_JPEG_FILE | 0.0 |
+
 <sup>†</sup> Not handled by the game
+
+The [`D3DXCreateTextureFromFileInMemory`](https://learn.microsoft.com/en-us/windows/win32/direct3d9/d3dxcreatetexturefromfileinmemory) function is used for `BM_JPEG_FILE`.
 
 ## Alternate Formats
 
