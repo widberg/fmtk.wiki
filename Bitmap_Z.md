@@ -57,9 +57,8 @@ struct Bitmap_Z_Header : ResourceObject_Z { // 32
         // 3 - normal
         // 0 - multiple input images
         // Always 3 except for the SHARED cubmap where it is 0
-    std::uint8_t dxtVersion;
-        // 14 - DXT1
-        // 16 - DXT5
+    std::uint8_t pixelFormat;
+        // See the table
         // used as a loop count
     std::uint8_t rdrRelated;
         // material related
