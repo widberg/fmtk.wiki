@@ -69,6 +69,13 @@ struct Bitmap_Z_Header : ResourceObject_Z { // 32
 };
 ```
 
+```cpp
+struct Bitmap_Z {
+    std::uint8_t data[__header.dataSize];
+        // image data based on pixelFormat
+};
+```
+
 <details>
   <summary>010 Editor Binary Template</summary>
 
@@ -142,15 +149,6 @@ The [`D3DXCreateTextureFromFileInMemory`](https://learn.microsoft.com/en-us/wind
 ## Alternate Formats
 
 Formats used in older BigFiles
-
-```cpp
-struct Bitmap_Z {
-    std::uint8_t data[__header.dataSize];
-        // DXT1 or DXT5 compressed image data based on dxtVersion0
-};
-```
-
-Alternate format:
 
 ```cpp
 struct Bitmap_Z_Header_Alt // 13
