@@ -10,6 +10,8 @@ Here's how it looks in game
 
 ![first](https://github.com/widberg/fmtk/assets/6676723/8c9f2623-a686-42ae-b8fd-d1dd2f0bab2a)
 
+The circular throbber does not appear to be embedded.
+
 ### Tribal [Throbber](https://en.wikipedia.org/wiki/Throbber)
 
 Once again the image looks weird.
@@ -20,4 +22,4 @@ And in-game
 
 ![20240205144839_1](https://github.com/widberg/fmtk/assets/6676723/895026d5-3fac-41ac-83be-15adb44d3eb8)
 
-And you can see the bug where the throbber is drawn over the cursor.
+And you can see the bug where the throbber is drawn over the cursor. The background image does not appear to be embedded.
