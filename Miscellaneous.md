@@ -51,6 +51,7 @@ More general resources related to the game and its history.
 [Manuals](Manuals)  
 [InstallShield](InstallShield)  
 [Demo](Demo)  
+[Stupid Half-Precision Floating-Point Conversion Table](Stupid-Half‐Precision-Floating‐Point-Conversion-Table)  
 
 ### Zouna Resources
 
