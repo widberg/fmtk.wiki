@@ -1,0 +1,1 @@
+https://godbolt.org/z/nqTzMTe4q
