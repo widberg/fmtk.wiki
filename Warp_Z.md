@@ -20,3 +20,39 @@ struct Warp_Z : ResourceObject_Z {
     std::assert(anim_frames.size == 0, "anim_frames.size != 0");
 };
 ```
+
+Faces made up of hardcoded indices of the vertices array.
+
+```plaintext
+<0, 1, 2, 3>
+<4, 5, 6, 7>
+<1, 2, 5, 6>
+<0, 1, 4, 5>
+<2, 3, 6, 7>
+<0, 3, 4, 7>
+```
+
+Given the sample vertices from USA1.DPC's Warp_Z
+
+```plaintext
+(-50.0, -50.0,  50.0)
+(-50.0, -50.0, -50.0)
+( 50.0, -50.0, -50.0)
+( 50.0, -50.0,  50.0)
+(-50.0,  50.0,  50.0)
+(-50.0,  50.0, -50.0)
+( 50.0,  50.0, -50.0)
+( 50.0,  50.0,  50.0)
+```
+
+The cube could look something like this
+
+```plaintext
+4------7.
+|`.    | `.
+|  `5--+---6
+|   |  |   |
+0---+--3.  |
+ `. |    `.|
+   `1------2
+```
