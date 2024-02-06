@@ -423,3 +423,7 @@ D3DVERTEXELEMENT9 TornadoSmokeVertex_Z_GetDecl[] = {
     D3DDECL_END()
 };
 ```
+
+## Shader Cache
+
+The shader cache is stored at `%AppData%\FUEL\cache` which is `C:\Users\widberg\AppData\Roaming\FUEL\cache` on my system. An example filename in this directory is `ground#ph_gbuffer#40d7df818d#.psc`. In this file name `ground` is the basename of the shader source file without the extension. `ph_gbuffer` is the name of the shader used in the executable. `40d7df818d` is the primary CRC32 hash of the defines, shader source, and some other stuff added together, and [`vsprintf`](https://cplusplus.com/reference/cstdio/vsprintf/) formatted with `"%0x8d#"`. And of course `#` is a separator to avoid false positive hash matches, another solution to this problem would have been to prepend the length of the strings.
