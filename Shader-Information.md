@@ -1,10 +1,25 @@
 ## Shaders
 
+The shader source files can be found in the `shaders` directory in the root game directory.
 
+Only `43` bytes are stack allocated for the shader file name with the extension. Since these are hardcoded into the executable and none of them overrun this buffer it is not a big deal.
+
+### Definitions Utility Function
+
+There is a utility function that fills a string buffer with shader definitions based on the preset index.
+
+| Preset | Definitions |
+| --- | --- |
+| 0 | "bRadiosity+bRadiosityNormal" |
+| 2 | "bRadiosity+bVLight+bRadiosityNormal" |
+| 3 | "bVLight" |
+| 4 | "bRadiosity+bRadiosityNormal+bShadowMap" |
+| 5 | "bShadowMap" |
+| 7 | "bShadowMap" |
 
 ## Shader Cache
 
-The shader cache is stored at `%AppData%\FUEL\cache` which on my system is `C:\Users\widberg\AppData\Roaming\FUEL\cache`. An example filename in this directory is `ground#ph_gbuffer#40d7df818d#.psc`. In this file name `ground` is the basename of the shader source file without the extension. `ph_gbuffer` is the name of the shader used in the executable. `40d7df818d` is the primary CRC32 hash of the basename, shader name, and each of the defines, except for `bCompil`, taken individually added together, all [`vsprintf`](https://cplusplus.com/reference/cstdio/vsprintf/) formatted with `"%0x8d#"`. And of course `#` is a separator to avoid false positive hash matches, another solution to this problem would have been to prepend the length of the strings. Finally, the file extension `psc` is used for pixel shaders, and `vsc` is used for vertex shaders; presumably the "c" stands for cache.
+The shader cache is stored at `%AppData%\FUEL\cache` which on my system is `C:\Users\widberg\AppData\Roaming\FUEL\cache`. An example filename in this directory is `ground#ph_gbuffer#40d7df818d#.psc`. In this file name `ground` is the basename of the shader source file without the extension; only `128` bytes are stack allocated for this buffer and the length is not checked. `ph_gbuffer` is the name of the shader used in the executable; only `24` bytes are stack allocated for this buffer and the length is not checked. `40d7df818d` is the primary CRC32 hash of the basename, shader name, and each of the defines, except for `bCompil`, taken individually added together, all [`vsprintf`](https://cplusplus.com/reference/cstdio/vsprintf/) formatted with `"%0x8d#"`. And of course `#` is a separator to avoid false positive hash matches, another solution to this problem would have been to prepend the length of the strings. Finally, the file extension `psc` is used for pixel shaders, and `vsc` is used for vertex shaders; presumably the "c" stands for cache.
 
 When constructing a shader, if a cache entry is found, it is used; otherwise, the shader is compiled and cached so that it will be loaded from the cache the next time.
 
