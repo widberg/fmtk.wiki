@@ -4,7 +4,7 @@ The shader source files can be found in the `shaders` directory in the root game
 
 Only `43` bytes are stack allocated for the shader file name with the extension relative to the `shaders` directory. Since these are hardcoded into the executable and none of them overrun this buffer it is not a big deal.
 
-### Definitions Utility Function
+### Definitions Utility Functions
 
 There is a utility function that fills a string buffer with shader definitions based on the preset index.
 
@@ -16,6 +16,21 @@ There is a utility function that fills a string buffer with shader definitions b
 | 4 | "bRadiosity+bRadiosityNormal+bShadowMap" |
 | 5 | "bShadowMap" |
 | 7 | "bShadowMap" |
+
+There is another function that first calls the previous function and then appends more flags based on bits set in another parameter. Here is the list of masks and which definitions they add in the order that the definitions are appended.
+
+| Mask | Definitions |
+| --- | --- |
+| 0x002 | "+bEnvmap" |
+| 0x010 | "+bSpecular" |
+| 0x008 | "+bNormal+bCompression" |
+| 0x020 | "+bNormalLocal+bCompression" |
+| 0x004 | "+bOcclusion" |
+| 0x080 | "+bAddNormalLocal+bCompression" |
+| 0x040 | "+bDirt" |
+| 0x100 | "+bCubemap" |
+
+This second utility function only succeeds for certain combinations of preset, index, and constant. This is used in loops to gate whether a shader is generated for certain indices and is rather complicated.
 
 ### Shader Cache
 
