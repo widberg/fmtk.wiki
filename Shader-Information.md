@@ -2,6 +2,12 @@
 
 
 
+## Shader Cache
+
+The shader cache is stored at `%AppData%\FUEL\cache` which on my system is `C:\Users\widberg\AppData\Roaming\FUEL\cache`. An example filename in this directory is `ground#ph_gbuffer#40d7df818d#.psc`. In this file name `ground` is the basename of the shader source file without the extension. `ph_gbuffer` is the name of the shader used in the executable. `40d7df818d` is the primary CRC32 hash of the basename, shader name, and each of the defines, except for `bCompil`, taken individually added together, all [`vsprintf`](https://cplusplus.com/reference/cstdio/vsprintf/) formatted with `"%0x8d#"`. And of course `#` is a separator to avoid false positive hash matches, another solution to this problem would have been to prepend the length of the strings. Finally, the file extension `psc` is used for pixel shaders, and `vsc` is used for vertex shaders; presumably the "c" stands for cache.
+
+When constructing a shader, if a cache entry is found, it is used; otherwise, the shader is compiled and cached so that it will be loaded from the cache the next time.
+
 ## Vertex Declarations
 
 In Direct3D 9 vertex declarations are defined by an array of [`D3DVERTEXELEMENT9`](https://learn.microsoft.com/en-us/windows/win32/direct3d9/d3dvertexelement9) structures.
@@ -423,7 +429,3 @@ D3DVERTEXELEMENT9 TornadoSmokeVertex_Z_GetDecl[] = {
     D3DDECL_END()
 };
 ```
-
-## Shader Cache
-
-The shader cache is stored at `%AppData%\FUEL\cache` which is `C:\Users\widberg\AppData\Roaming\FUEL\cache` on my system. An example filename in this directory is `ground#ph_gbuffer#40d7df818d#.psc`. In this file name `ground` is the basename of the shader source file without the extension. `ph_gbuffer` is the name of the shader used in the executable. `40d7df818d` is the primary CRC32 hash of the defines, shader source, and some other stuff added together, and [`vsprintf`](https://cplusplus.com/reference/cstdio/vsprintf/) formatted with `"%0x8d#"`. And of course `#` is a separator to avoid false positive hash matches, another solution to this problem would have been to prepend the length of the strings.
