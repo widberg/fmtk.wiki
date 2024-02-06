@@ -53,6 +53,7 @@ More general resources related to the game and its history.
 [Demo](Demo)  
 [Stupid Half-Precision Floating-Point Conversion Table](Stupid-Half‐Precision-Floating‐Point-Conversion-Table)  
 [LoadingDraw_C](LoadingDraw_C)  
+[Binary Information](Binary-Information)  
 
 ### Zouna Resources
 
