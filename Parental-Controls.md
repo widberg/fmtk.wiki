@@ -76,3 +76,5 @@ bool VerifyAccess() {
 | --- | --- | --- |
 | `GameExplorer` | `{9A5EA990-3034-4D6F-9128-01F3C61022BC}` | `gameux.h` |
 | `IGameExplorer` | `{E7B2FB72-D728-49B3-A5F2-18EBF5F1349E}` | `gameux.h` |
+
+The command-line is generated during startup using [`GetCommandLineA`](https://learn.microsoft.com/en-us/windows/win32/api/processenv/nf-processenv-getcommandlinea) and [`_splitpath`](https://learn.microsoft.com/en-us/cpp/c-runtime-library/reference/splitpath-wsplitpath?view=msvc-170) to get the executable name, it ends up looking like `"\"FUEL.exe\""`. The title of the error message box is index `15` in the [Embedded Error Messages](Embedded-Error-Messages) and the body is index `14`. In English this would be "Parental Control" and "This game is restricted according to parental control." respectively.
