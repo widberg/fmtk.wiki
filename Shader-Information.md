@@ -1,3 +1,7 @@
+## Shaders
+
+
+
 ## Vertex Declarations
 
 In Direct3D 9 vertex declarations are defined by an array of [`D3DVERTEXELEMENT9`](https://learn.microsoft.com/en-us/windows/win32/direct3d9/d3dvertexelement9) structures.
@@ -132,7 +136,7 @@ D3DVERTEXELEMENT9 RotshapeVertex_Z_GetShadowDecl[] = {
 
 ### VertexND_Z::GetDecl()
 
-```
+```c
 D3DVERTEXELEMENT9 VertexND_Z_GetDecl[] = {
     { 0u, 0u, D3DDECLTYPE_FLOAT3, D3DDECLMETHOD_DEFAULT, D3DDECLUSAGE_POSITION, 0u },
     { 0u, 12u, D3DDECLTYPE_D3DCOLOR, D3DDECLMETHOD_DEFAULT, D3DDECLUSAGE_POSITION, 1u },
