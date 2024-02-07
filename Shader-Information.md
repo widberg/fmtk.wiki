@@ -38,6 +38,14 @@ The shader cache is stored at `%AppData%\FUEL\cache` which on my system is `C:\U
 
 When constructing a shader, if a cache entry is found, it is used; otherwise, the shader is compiled and cached so that it will be loaded from the cache the next time.
 
+### Shader Instantiations
+
+Bear with me, this gets complicated. As the shaders are loaded, they get inserted into a tree-like structure where each node is a singly linked list that points to a subtree and the next node at the current level. The nodes also store an index, the metric by which the linked list is sorted, and a pointer to a shader instantiation if it is a leaf node. All leaf nodes have a depth of 5. With that in mind, a shader instantiation in this tree can be found via a "path" through the tree of length 5, i.e., `[7, 43, 0, 0, 1]` denoting which index at each level to follow.
+
+Now, what is a shader instantiation? A shader instantiation is a vertex declaration, see below, and an array of up to `3` vertex shader, pixel shader pairs. So, in addition to the path we should consider an index in this array.
+
+A JSON file containing a synthesized (pointers resolved and useless info stripped) version of this in memory tree can be found at [synthesized_shader_tree.json](https://gist.github.com/widberg/f427cb69271e80e2571ae1706610f874#file-synthesized_shader_tree-json). This contains all paths, filenames, shader names, vertex declarations, and shader definitions. Fair warning there are `17093` unique paths, so this file is huge. The scripts and pattern I used to generate this can be found at [dump_shader_pointers.js/shader_tree.hexpat/synthesize_shader_tree.py](https://gist.github.com/widberg/92d4f2e70b2b6ee5c67cde813efd3913).
+
 ## Vertex Declarations
 
 In Direct3D 9 vertex declarations are defined by an array of [`D3DVERTEXELEMENT9`](https://learn.microsoft.com/en-us/windows/win32/direct3d9/d3dvertexelement9) structures.
