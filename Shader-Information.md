@@ -2,7 +2,7 @@
 
 The shader source files can be found in the `shaders` directory in the root game directory.
 
-Only `43` bytes are stack allocated for the shader file name with the extension relative to the `shaders` directory. Since these are hardcoded into the executable and none of them overrun this buffer it is not a big deal. Files with the extension `phl` and `vhl` are pixel shader and vertex shader [HLSL](https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-writing-shaders-9) source code; the "hl" in the extensions is assumed to be short for HLSL. Files with `h` as the extension are header files which are not themselves shaders but include shared definitions and will be included in shader source code. There is also a `fx.psh` file with the contents `Deprecated: Delete this file ( use fx.phl instead )	`, no other files have this extension.
+Only `43` bytes are stack allocated for the shader file name with the extension relative to the `shaders` directory. Since these are hardcoded into the executable and none of them overrun this buffer it is not a big deal. Files with the extension `phl` and `vhl` are pixel shader and vertex shader [HLSL](https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-writing-shaders-9) source code; the "hl" in the extensions is assumed to be short for HLSL. Files with `h` as the extension are header files which are not themselves shaders but include shared definitions and will be included in shader source code. There is also a `fx.psh` file with the contents `Deprecated: Delete this file ( use fx.phl instead )	`, no other files have this extension (`psh` = pixel shader?, maybe the old extension they used).
 
 ### Definitions Utility Functions
 
