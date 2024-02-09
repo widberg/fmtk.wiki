@@ -668,9 +668,8 @@ Servers\ServerGame\ServerGame_G.h
 
 Class Informer results
 
-```plaintext
 |00951D88|1|type_info|type_info: |
-|| --- | --- | --- | --- ||
+| --- | --- | --- | --- |
 |00953204|3|pcharNode|pcharNode: DNameNode;|
 |009531E4|3|pDNameNode|pDNameNode: DNameNode;|
 |009531D4|3|charNode|charNode: DNameNode;|
@@ -1475,4 +1474,3 @@ Class Informer results
 |009D0900|13|AGW_Gulches|AGW_Gulches: AGW_TerraForms;|
 |009C9B34|38|ABC_ScriptManager|ABC_ScriptManager: |
 |009C5624|20|ABC_Agent|ABC_Agent: BaseObject_Z;|
-```
