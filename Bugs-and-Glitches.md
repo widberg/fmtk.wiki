@@ -84,7 +84,7 @@ Sometimes trucks will drive through the bridges if you aren't close enough for c
 
 ## Flattened Terrain No Collision
 
-Sometimes when running under a debugger, the flattened terrain will render but not be collideable. Instead you will fall through it/drive over it on the height map terrain. Changing the vehicle seems to trigger this?
+Sometimes when running under a debugger, the flattened terrain will render but not be collideable. Instead, you will fall through it/drive over it on the height map terrain. This happens when having a breakpoint on where the vehicle params pointer is copied, and other times too I guess.
 
 ## Ghost A-Frame Fence
 
