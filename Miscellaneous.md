@@ -16,7 +16,7 @@ Notes about the purpose of files, directories, and registry keys used by the gam
 [FuelUpdate.exe](FuelUpdate.exe)  
 [VIDGMPL.bik](VIDGMPL.bik)  
 [IntelLaptopGamingF.dll](IntelLaptopGamingF.dll)  
-[VehicleParams.tsc](VehicleParams.tsc)  
+[VehiclesParam.tsc](VehiclesParam.tsc)  
 
 ### Reference Tables
 
