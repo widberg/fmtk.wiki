@@ -101,7 +101,7 @@ FUEL uses the following exported functions from `xlive.dll`. The "XLiveLessNess 
 | 5284 | XUserCreateStatsEnumeratorByRank | ✔️ |
 | 5286 | XUserCreateStatsEnumeratorByXuid | ✔️ |
 | 5291 | XUserResetStatsViewAllUsers | ❌ |
-| 5292 | XUserSetContextEx | ❌ (`dwContextId (0x00008001)` not handled) |
+| 5292 | XUserSetContextEx | ❌ (`dwContextId (0x00008001)` `X_CONTEXT_PRESENCE` not handled) |
 | 5293 | XUserSetPropertyEx | ❌ |
 | 5297 | XLiveInitializeEx | ✔️ (`pPii->wLivePortOverride` not handled but we do not need it) |
 | 5300 | XSessionCreate | ✔️ |
