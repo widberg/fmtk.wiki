@@ -137,44 +137,7 @@ Originally a [DLL replacement for GTA IV](https://gtaforums.com/topic/388658-rel
 
 It is not yet possible to play FUEL multiplayer with another person using XLiveLessNess. While you will connect to the hub and the game will display as online, it is not possible to connect to another player in freeride or career races. Even if both players appear as connected to the hub, a session created by one player will never be found by the other. The closed XLiveLessNess issue [Add direct IP joining / invitations](https://gitlab.com/GlitchyScripts/xlivelessness/-/issues/9) improved things here, but FUEL multiplayer still does not work. The continuing issues with multiplayer are likely due to the large number of [networking-related TODOs](#exports). See also: [Networking](Networking)
 
-The following patch to XLiveLessNess is required to make it to the main menu since the game looks up the achievements but XLiveLessNess returns uninitialized data by default. There is no plan to [support achievements in XLiveLessNess](https://gitlab.com/GlitchyScripts/xlivelessness/-/wikis/FAQ-for-Users#can-i-add-friends-can-i-send-private-messages-to-other-users-can-i-earn-achievements).
-
-```diff
-diff --git a/xlivelessness/xlive/xlive.cpp b/xlivelessness/xlive/xlive.cpp
-index 3ff1dd4..93b4543 100644
---- a/xlivelessness/xlive/xlive.cpp
-+++ b/xlivelessness/xlive/xlive.cpp
-@@ -932,6 +932,14 @@ DWORD WINAPI XEnumerate(HANDLE hEnum, void *pvBuffer, DWORD cbBuffer, DWORD *pcI
- 		EnterCriticalSection(&xlive_critsec_xuser_achievement_enumerators);
- 		if (xlive_xuser_achievement_enumerators.count(hEnum)) {
- 			foundEnumerator = true;
-+			auto xachievementDetailsVector = xlive_xuser_achievement_enumerators[hEnum];
-+			uint32_t maxResults = cbBuffer / sizeof(XACHIEVEMENT_DETAILS);
-+			uint32_t numberOfResults = 0;
-+
-+			while (numberOfResults < maxResults) {
-+				XACHIEVEMENT_DETAILS* achievementDetails = &((XACHIEVEMENT_DETAILS*)pvBuffer)[numberOfResults++];
-+				memset(achievementDetails, 0, sizeof(XACHIEVEMENT_DETAILS));
-+			}
- 
- 			LeaveCriticalSection(&xlive_critsec_xuser_achievement_enumerators);
- 
-```
-
-Furthermore, if you try to enter an online match the game will try to use voice chat and crash since XLiveLessNess does not support this. The open XLiveLessNess issue [Add Voice Chat support](https://gitlab.com/GlitchyScripts/xlivelessness/-/issues/8) is tracking voice chat support. In the meantime, this can be circumvented by noping out the function starting at `00875040` in the US version, or `0085ADF0` in the RU version.
-
-Attempting to access the leaderboards will also crash the game but that is not necessary for multiplayer. When returning to freeride in single player the game will crash without the patches due to accessing the leaderboards.
-
-An x32dbg patch file for the US version of FUEL for the voice chat and leaderboards follows; this should be an [XLLN-Modules module](https://gitlab.com/GlitchyScripts/xlln-modules) but the game doesn't work well enough with XLiveLessNess to justify that just yet.
-
-```plaintext
->FUEL.exe
-0072F020:51->C2
-0072F021:53->04
-0072F022:55->00
-0084B620:B8->C3
-00875040:55->C3
-```
+There is a FUEL module in the [XLLN-Modules repository](https://gitlab.com/GlitchyScripts/xlln-modules) that fixes some crashes. The first crash this fixes is when during startup, the game looks up the achievements and assumes there will always be at least one, but XLiveLessNess returns uninitialized data by default. There is no plan to [support achievements in XLiveLessNess](https://gitlab.com/GlitchyScripts/xlivelessness/-/wikis/FAQ-for-Users#can-i-add-friends-can-i-send-private-messages-to-other-users-can-i-earn-achievements). Secondly, attempting to access the leaderboards will also crash the game but that is not necessary for multiplayer. When returning to freeride from a race in single-player the game will crash without the patches due to accessing the leaderboards.
 
 XLiveLessNess is the most complete project in the "replace xlive.dll" market and will be the first thing I reach for when I decide to get FUEL working without GFWL, whenever that may be.
 
