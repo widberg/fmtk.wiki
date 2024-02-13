@@ -40,87 +40,87 @@ There are two differences between the regions (1) `titleversion` is `10000084` i
 
 FUEL uses the following exported functions from `xlive.dll`. The "XLiveLessNess Status" column represents the completeness of the [XLiveLessNess](#xlivelessness) implementation of the function. ✔️ means that an honest attempt was made to implement the function, not necessarily that the function works as intended. ❌ means that the function is a `TODO` item, either entirely or in specific cases.
 
-| Ordinal | Identifier | XLiveLessNess Status |
-| --- | --- | --- |
-| 3 | XSocketCreate | ✔️ |
-| 4 | XSocketClose | ✔️ |
-| 5 | XSocketShutdown | ✔️ |
-| 6 | XSocketIOCTLSocket | ✔️ |
-| 7 | XSocketSetSockOpt | ✔️ |
-| 11 | XSocketBind | ✔️ |
-| 12 | XSocketConnect | ✔️ |
-| 13 | XSocketListen | ✔️ |
-| 18 | XSocketRecv | ✔️ |
-| 20 | XSocketRecvFrom | ✔️ |
-| 22 | XSocketSend | ✔️ |
-| 24 | XSocketSendTo | ✔️ |
-| 26 | XSocketInet_Addr | ✔️ |
-| 37 | XSocketHTONL | ✔️ |
-| 38 | XSocketNTOHS | ✔️ |
-| 39 | XSocketNTOHL | ✔️ |
-| 40 | XSocketHTONS | ✔️ |
-| 51 | XNetStartup | ✔️ |
-| 52 | XNetCleanup | ✔️ |
-| 55 | XNetRegisterKey | ✔️ |
-| 56 | XNetUnregisterKey | ✔️ |
-| 57 | XNetXnAddrToInAddr | ✔️ |
-| 62 | XNetInAddrToString | ✔️ |
-| 63 | XNetUnregisterInAddr | ❌ (`UnregisterSecureAddr`) |
-| 65 | XNetConnect | ❌ |
-| 66 | XNetGetConnectStatus | ❌ |
-| 651 | XNotifyGetNext | ✔️ |
-| 652 | XNotifyPositionUI | ✔️ |
-| 1082 | XGetOverlappedExtendedError | ✔️ |
-| 1083 | XGetOverlappedResult | ✔️ |
-| 5002 | XLiveRender | ✔️ |
-| 5003 | XLiveUninitialize | ✔️ |
-| 5008 | XHVCreateEngine | ✔️ |
-| 5022 | XLiveGetUpdateInformation | ✔️ |
-| 5024 | XLiveUpdateSystem | ❌ (this is not very important) |
-| 5030 | XLivePreTranslateMessage | ✔️ |
-| 5031 | XLiveSetDebugLevel | ✔️ |
-| 5034 | XLiveProtectData | ✔️ |
-| 5035 | XLiveUnprotectData | ✔️ |
-| 5036 | XLiveCreateProtectedDataContext | ✔️ |
-| 5038 | XLiveCloseProtectedDataContext | ✔️ |
-| 5215 | XShowGuideUI | ✔️ |
-| 5251 | XCloseHandle | ✔️ |
-| 5252 | XShowGamerCardUI | ✔️ |
-| 5254 | XCancelOverlapped | ❌ |
-| 5256 | XEnumerate | ✔️ |
-| 5260 | XShowSigninUI | ✔️ |
-| 5261 | XUserGetXUID | ✔️ |
-| 5262 | XUserGetSigninState | ✔️ |
-| 5263 | XUserGetName | ✔️ |
-| 5264 | XUserAreUsersFriends | ✔️ |
-| 5265 | XUserCheckPrivilege | ✔️ |
-| 5270 | XNotifyCreateListener | ✔️ |
-| 5276 | XUserSetProperty | ❌ |
-| 5278 | XUserWriteAchievements | ❌ (this is not very important) |
-| 5280 | XUserCreateAchievementEnumerator | ❌ (this is not very important) |
-| 5284 | XUserCreateStatsEnumeratorByRank | ✔️ |
-| 5286 | XUserCreateStatsEnumeratorByXuid | ✔️ |
-| 5291 | XUserResetStatsViewAllUsers | ❌ |
-| 5292 | XUserSetContextEx | ❌ (`dwContextId (0x00008001)` `X_CONTEXT_PRESENCE` not handled) |
-| 5293 | XUserSetPropertyEx | ❌ |
-| 5297 | XLiveInitializeEx | ✔️ (`pPii->wLivePortOverride` not handled but we do not need it) |
-| 5300 | XSessionCreate | ✔️ |
-| 5310 | XOnlineStartup | ✔️ |
-| 5311 | XOnlineCleanup | ✔️ |
-| 5312 | XFriendsCreateEnumerator | ✔️ |
-| 5314 | XUserMuteListQuery | ✔️ |
-| 5315 | XInviteGetAcceptedInfo | ✔️ |
-| 5316 | XInviteSend | ❌ |
-| 5317 | XSessionWriteStats | ❌ |
-| 5318 | XSessionStart | ✔️ |
-| 5321 | XSessionSearch | ✔️ (search criteria not handled but we do not need it) |
-| 5326 | XSessionJoinRemote | ✔️ (always says "Not enough slots" but this is likely due to a problem somewhere else) |
-| 5327 | XSessionJoinLocal | ✔️ (always says "Not enough slots" but this is likely due to a problem somewhere else) |
-| 5329 | XSessionFlushStats | ❌ |
-| 5330 | XSessionDelete | ❌ |
-| 5331 | XUserReadProfileSettings | ✔️ |
-| 5332 | XSessionEnd | ❌ |
-| 5336 | XSessionLeaveRemote | ❌ |
+| Ordinal | Identifier | XLiveLessNess Status | Priority |
+| --- | --- | --- | --- |
+| 3 | XSocketCreate | ✔️ |  |
+| 4 | XSocketClose | ✔️ |  |
+| 5 | XSocketShutdown | ✔️ |  |
+| 6 | XSocketIOCTLSocket | ✔️ |  |
+| 7 | XSocketSetSockOpt | ✔️ |  |
+| 11 | XSocketBind | ✔️ |  |
+| 12 | XSocketConnect | ✔️ |  |
+| 13 | XSocketListen | ✔️ |  |
+| 18 | XSocketRecv | ✔️ |  |
+| 20 | XSocketRecvFrom | ✔️ |  |
+| 22 | XSocketSend | ✔️ |  |
+| 24 | XSocketSendTo | ✔️ |  |
+| 26 | XSocketInet_Addr | ✔️ |  |
+| 37 | XSocketHTONL | ✔️ |  |
+| 38 | XSocketNTOHS | ✔️ |  |
+| 39 | XSocketNTOHL | ✔️ |  |
+| 40 | XSocketHTONS | ✔️ |  |
+| 51 | XNetStartup | ✔️ |  |
+| 52 | XNetCleanup | ✔️ |  |
+| 55 | XNetRegisterKey | ✔️ |  |
+| 56 | XNetUnregisterKey | ✔️ |  |
+| 57 | XNetXnAddrToInAddr | ✔️ |  |
+| 62 | XNetInAddrToString | ✔️ |  |
+| 63 | XNetUnregisterInAddr | ❌ (`UnregisterSecureAddr`) | High |
+| 65 | XNetConnect | ❌ | High |
+| 66 | XNetGetConnectStatus | ❌ | High |
+| 651 | XNotifyGetNext | ✔️ |  |
+| 652 | XNotifyPositionUI | ✔️ |  |
+| 1082 | XGetOverlappedExtendedError | ✔️ |  |
+| 1083 | XGetOverlappedResult | ✔️ |  |
+| 5002 | XLiveRender | ✔️ |  |
+| 5003 | XLiveUninitialize | ✔️ |  |
+| 5008 | XHVCreateEngine | ✔️ |  |
+| 5022 | XLiveGetUpdateInformation | ✔️ |  |
+| 5024 | XLiveUpdateSystem | ❌ | Low |
+| 5030 | XLivePreTranslateMessage | ✔️ |  |
+| 5031 | XLiveSetDebugLevel | ✔️ |  |
+| 5034 | XLiveProtectData | ✔️ |  |
+| 5035 | XLiveUnprotectData | ✔️ |  |
+| 5036 | XLiveCreateProtectedDataContext | ✔️ |  |
+| 5038 | XLiveCloseProtectedDataContext | ✔️ |  |
+| 5215 | XShowGuideUI | ✔️ |  |
+| 5251 | XCloseHandle | ✔️ |  |
+| 5252 | XShowGamerCardUI | ✔️ |  |
+| 5254 | XCancelOverlapped | ❌ | Medium |
+| 5256 | XEnumerate | ✔️ |  |
+| 5260 | XShowSigninUI | ✔️ |  |
+| 5261 | XUserGetXUID | ✔️ |  |
+| 5262 | XUserGetSigninState | ✔️ |  |
+| 5263 | XUserGetName | ✔️ |  |
+| 5264 | XUserAreUsersFriends | ✔️ |  |
+| 5265 | XUserCheckPrivilege | ✔️ |  |
+| 5270 | XNotifyCreateListener | ✔️ |  |
+| 5276 | XUserSetProperty | ❌ | Low |
+| 5278 | XUserWriteAchievements | ❌ | Low |
+| 5280 | XUserCreateAchievementEnumerator | ❌ | Low |
+| 5284 | XUserCreateStatsEnumeratorByRank | ✔️ |  |
+| 5286 | XUserCreateStatsEnumeratorByXuid | ✔️ |  |
+| 5291 | XUserResetStatsViewAllUsers | ❌ | Low |
+| 5292 | XUserSetContextEx | ❌ (`dwContextId (0x00008001)` `X_CONTEXT_PRESENCE` not handled) | Low |
+| 5293 | XUserSetPropertyEx | ❌ | Low |
+| 5297 | XLiveInitializeEx | ✔️ (`pPii->wLivePortOverride` not handled but we do not need it) |  |
+| 5300 | XSessionCreate | ✔️ |  |
+| 5310 | XOnlineStartup | ✔️ |  |
+| 5311 | XOnlineCleanup | ✔️ |  |
+| 5312 | XFriendsCreateEnumerator | ✔️ |  |
+| 5314 | XUserMuteListQuery | ✔️ |  |
+| 5315 | XInviteGetAcceptedInfo | ✔️ |  |
+| 5316 | XInviteSend | ❌ | Low |
+| 5317 | XSessionWriteStats | ❌ | Low |
+| 5318 | XSessionStart | ✔️ |  |
+| 5321 | XSessionSearch | ✔️ (search criteria not handled but we do not need it) |  |
+| 5326 | XSessionJoinRemote | ✔️ (always says "Not enough slots" but this is likely due to a problem somewhere else) |  |
+| 5327 | XSessionJoinLocal | ✔️ (always says "Not enough slots" but this is likely due to a problem somewhere else) |  |
+| 5329 | XSessionFlushStats | ❌ | Low |
+| 5330 | XSessionDelete | ❌ | High |
+| 5331 | XUserReadProfileSettings | ✔️ |  |
+| 5332 | XSessionEnd | ❌ | High |
+| 5336 | XSessionLeaveRemote | ❌ | High |
 
 ## [XLiveLess](https://gtaforums.com/topic/388658-relgtaiv-xliveless/)
 
