@@ -7,7 +7,6 @@ uint16_t xlive_base_port = 0;
 uint16_t xlive_base_port_broadcast_spacing_start = 2000;
 uint16_t xlive_base_port_broadcast_spacing_increment = 100;
 uint16_t xlive_base_port_broadcast_spacing_end = 2400;
-HANDLE xlive_base_port_mutex = 0;
 uint16_t xlive_port_online = 3074;
 uint16_t xlive_port_system_link = 0;
 ```
