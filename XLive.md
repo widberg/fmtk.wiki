@@ -139,6 +139,8 @@ It is not yet possible to play FUEL multiplayer with another person using XLiveL
 
 There is a FUEL module in the [XLLN-Modules repository](https://gitlab.com/GlitchyScripts/xlln-modules) that fixes some crashes. The first crash this fixes is when during startup, the game looks up the achievements and assumes there will always be at least one, but XLiveLessNess returns uninitialized data by default. There is no plan to [support achievements in XLiveLessNess](https://gitlab.com/GlitchyScripts/xlivelessness/-/wikis/FAQ-for-Users#can-i-add-friends-can-i-send-private-messages-to-other-users-can-i-earn-achievements). Secondly, attempting to access the leaderboards will also crash the game but that is not necessary for multiplayer. When returning to freeride from a race in single-player the game will crash without the patches due to accessing the leaderboards.
 
+This module also contains some quality-of-life improvements such as allowing XLLN base port to work, launching the game without the SecuROM launcher, and multiple instances of the game to run at once.
+
 XLiveLessNess is the most complete project in the "replace xlive.dll" market and will be the first thing I reach for when I decide to get FUEL working without GFWL, whenever that may be.
 
 ## [Age of Empires Online xlive bypass with online multiplayer](https://github.com/ellepereira/aoeo)
