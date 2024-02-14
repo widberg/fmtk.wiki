@@ -141,7 +141,7 @@ There is a FUEL module in the [XLLN-Modules repository](https://gitlab.com/Glitc
 
 This module also contains some quality-of-life improvements such as allowing XLLN base port to work, launching the game without the SecuROM launcher, and multiple instances of the game to run at once.
 
-For `xlive_user_auto_login_p1...` to work you also need to enable `xlive_auto_login_on_xliveinitialize` if you don't want a prompt asking you to log in on startup.
+For `xlive_user_auto_login_p1...` to work you also need to enable `xlive_auto_login_on_xliveinitialize` if you don't want a prompt asking you to log in on startup. Also, `xlive_xhv_engine_enabled` must be enabled or the game will crash when going online because the voice XHV engine is expected to be there.
 
 XLiveLessNess is the most complete project in the "replace xlive.dll" market and will be the first thing I reach for when I decide to get FUEL working without GFWL, whenever that may be.
 
