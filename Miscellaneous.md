@@ -28,6 +28,7 @@ Tables of values that are useful to have at hand while reverse engineering the g
 [Career Race Details](Career-Race-Details)  
 [Challenge Race Details](Challenge-Race-Details)  
 [Terrain Materials](https://github.com/widberg/fmtk/wiki/Terrain-Materials)  
+[AI Names](AI-Names)  
 
 ### FUEL Resources
 
