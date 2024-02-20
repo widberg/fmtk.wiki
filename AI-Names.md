@@ -1,4 +1,4 @@
-The AI names come from the trtext. Starting at ID 1500 and ending at 1573 inclusive. This range is hardcoded in several places and needs to be updated everywhere to avoid issues.
+The AI names come from the trtext. Starting at ID 1500 and ending at 1573 inclusive. This range is hardcoded in several places and needs to be updated everywhere to avoid issues. This list is shuffled with an inlined [`Random::ran2()`](Randomness#randomran2) before picking the names.
 
 | trtext ID | String |
 | --- | --- |
