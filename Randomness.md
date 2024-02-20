@@ -35,9 +35,9 @@ static const double AM    = (1.0f/IM); // 1.0f/0x7FFFFFFF = 4.6566129e-10
 static const double EPS   = 1.2e-7f;
 static const double RNMX  = (1.0f-EPS); // 0.99999988
 
-static int idum;
-static int m_iY;
-static int m_iV[32];
+static int idum = 0;
+static int m_iY = 0;
+static int m_iV[32] = {};
 ```
 
 ## `InitRandomSeed` Command
@@ -91,5 +91,27 @@ double Random_Z::ran1() {
   if (temp > RNMX)
     return RNMX;
   return temp;
+}
+```
+
+# `Random::ran2()`
+
+Usually inlined and rarely used compared to the other random functions.
+
+## Constants and Static State
+
+```cpp
+static int idum2 = 0.5;
+static int m_iY2 = 2.0;
+```
+
+## `Random::ran2()`
+
+```cpp
+double Random_Z::ran1() {
+  float f = (idum2 * 8.2145452 + m_iY2) * 1.4154547;
+  unsigned int r = *(unsigned int*)&f & 0x7FFFFF | 0x3F800000; // 1.X
+  idum2 = *(float*)&r - 1.0; // 0.X
+  return idum2;
 }
 ```
