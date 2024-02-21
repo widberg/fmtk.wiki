@@ -28,7 +28,6 @@ Tables of values that are useful to have at hand while reverse engineering the g
 [Career Race Details](Career-Race-Details)  
 [Challenge Race Details](Challenge-Race-Details)  
 [Terrain Materials](https://github.com/widberg/fmtk/wiki/Terrain-Materials)  
-[AI Names](AI-Names)  
 
 ### FUEL Resources
 
@@ -57,6 +56,7 @@ More general resources related to the game and its history.
 [LoadingDraw_C](LoadingDraw_C)  
 [Binary Information](Binary-Information)  
 [Shader Information](Shader-Information)  
+[AI](AI)  
 
 ### Zouna Resources
 
