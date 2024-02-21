@@ -1,4 +1,10 @@
-The AI names come from the trtext. Starting at ID 1500 and ending at 1573 inclusive. This range is hardcoded in several places and needs to be updated everywhere to avoid issues. This list is shuffled with an inlined [`Random::ran2()`](Randomness#randomran2) before picking the names.
+## Appearance
+
+Everything about the AI players' appearance is randomized except their body, they will always have body 1 which is white.
+
+## Names
+
+The AI names come from the trtext starting at ID 1500 and ending at 1573 inclusive. This range is hardcoded in several places and needs to be updated everywhere to avoid issues. This list is shuffled with an inlined [`Random::ran2()`](Randomness#randomran2) before picking the names. Names are limited to 31 characters and a null-terminator. The helicopter name in the Chopper Chase challenges is the string `"helico"` which is hardcoded in the executable and not a trtext.
 
 | trtext ID | String |
 | --- | --- |
