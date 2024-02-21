@@ -117,10 +117,10 @@ FUEL uses the following exported functions from `xlive.dll`. The "XLiveLessNess 
 | 5326 | XSessionJoinRemote | ✔️ (always says "Not enough slots" but this is likely due to a problem somewhere else) |  |
 | 5327 | XSessionJoinLocal | ✔️ (always says "Not enough slots" but this is likely due to a problem somewhere else) |  |
 | 5329 | XSessionFlushStats | ❌ | Low |
-| 5330 | XSessionDelete | ❌ | High |
+| 5330 | XSessionDelete | ❌ | Medium |
 | 5331 | XUserReadProfileSettings | ✔️ |  |
-| 5332 | XSessionEnd | ❌ | High |
-| 5336 | XSessionLeaveRemote | ❌ | High |
+| 5332 | XSessionEnd | ❌ | Medium |
+| 5336 | XSessionLeaveRemote | ❌ | Medium |
 
 ## [XLiveLess](https://gtaforums.com/topic/388658-relgtaiv-xliveless/)
 
