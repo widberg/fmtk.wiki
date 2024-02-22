@@ -54,7 +54,7 @@ Sections
 
 ### Matched Patterns
 
-IDA claims that there are a lot of library functions from `Microsoft VisualC 2-14/net runtime`. [Detect-It-Easy](https://github.com/horsicq/Detect-It-Easy) gives the following.
+IDA claims that there are a lot of library functions from `Microsoft VisualC 2-14/net runtime`. `"Microsoft Visual C++ Runtime Library", 73744` can be found in the code. [Detect-It-Easy](https://github.com/horsicq/Detect-It-Easy) gives the following.
 
 ```plaintext
 PE32
