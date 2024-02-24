@@ -139,7 +139,7 @@ It is not yet possible to play FUEL multiplayer with another person using XLiveL
 
 There is a FUEL module in the [XLLN-Modules repository](https://gitlab.com/GlitchyScripts/xlln-modules) that fixes some crashes. The first crash this fixes is when during startup, the game looks up the achievements and assumes there will always be at least one, but XLiveLessNess returns uninitialized data by default. There is no plan to [support achievements in XLiveLessNess](https://gitlab.com/GlitchyScripts/xlivelessness/-/wikis/FAQ-for-Users#can-i-add-friends-can-i-send-private-messages-to-other-users-can-i-earn-achievements). Secondly, the module fixes a crash where attempting to access the leaderboards will also crash the game. Finally, the module fixes a crash when `xlive_xhv_engine_enabled` is disabled.
 
-This module also contains some quality-of-life improvements such as allowing XLLN base port to work, launching the game without the SecuROM launcher, and multiple instances of the game to run at once.
+This module also contains some quality-of-life improvements such as allowing you to launch the game without the SecuROM launcher and allowing multiple instances of the game to run at once.
 
 For `xlive_user_auto_login_p1...` in the configuration file to work you also need to enable `xlive_auto_login_on_xliveinitialize` if you don't want a prompt asking you to log in on startup; however, enabling this seems to break XLLN (the XLLN window stops responding and printing log messages) this may be due to some `XOVERLAPPED` problems since FUEL uses the `pXOverlapped` argument to `XUserReadProfileSettings`.
 
