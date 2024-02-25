@@ -141,7 +141,7 @@ There is a FUEL module in the [XLLN-Modules repository](https://gitlab.com/Glitc
 
 This module also contains some quality-of-life improvements such as allowing you to launch the game without the SecuROM launcher and allowing multiple instances of the game to run at once.
 
-For `xlive_user_auto_login_p1...` in the configuration file to work you also need to enable `xlive_auto_login_on_xliveinitialize` if you don't want a prompt asking you to log in on startup; however, enabling this seems to break XLLN (the XLLN window stops responding and printing log messages) this may be due to some `XOVERLAPPED` problems since FUEL uses the `pXOverlapped` argument to `XUserReadProfileSettings`.
+For `xlive_user_auto_login_p1...` in the configuration file to work you also need to enable `xlive_auto_login_on_xliveinitialize` if you don't want a prompt asking you to log in on startup.
 
 XLiveLessNess is the most complete project in the "replace xlive.dll" market and will be the first thing I reach for when I decide to get FUEL working without GFWL, whenever that may be.
 
