@@ -12,6 +12,6 @@
 
 `size` is the total size of all fields after it. `index` is incremented for every unique packet sent, retransmissions are not counted. `hash` is the lower `u16` of the RaceNet CRC-32 of all the data following it. If the `decompressedSize` is `24` or greater, the data is compressed; otherwise, the data is not compressed and can be read as is.
 
-Including the `size`, `hash`, and `decompressedSize` fields seems unnecessary considering the UDP header already contains a length and checksum.
+Including the `size` and `hash` fields seems unnecessary considering the UDP header already contains a length and checksum.
 
 The compression algorithm used comes from [Using PPMD for compression](https://www.codeproject.com/Articles/1180/Using-PPMD-for-compression) which itself is adapted from, but incompatible with, [Dmitry Shkarin's PPMdE](https://compression.ru/ds/). There is no additional header beyond the fields already listed above. The `nOrder` is `5` and `nSub` is `0x10000` bytes.
