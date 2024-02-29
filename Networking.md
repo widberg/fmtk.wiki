@@ -14,4 +14,4 @@
 
 Including the `size` and `hash` fields seems unnecessary considering the UDP header already contains a length and checksum.
 
-The compression algorithm used comes from [Using PPMD for compression](https://www.codeproject.com/Articles/1180/Using-PPMD-for-compression) which itself is adapted from, but incompatible with, [Dmitry Shkarin's PPMdE](https://compression.ru/ds/). There is no additional header beyond the fields already listed above. The `nOrder` is `5` and `nSub` is `0x10000` bytes.
+The compression algorithm used comes from [Using PPMD for compression](https://www.codeproject.com/Articles/1180/Using-PPMD-for-compression) which itself is adapted from, but incompatible with, [Dmitry Shkarin's PPMdE](https://compression.ru/ds/). There is no additional header beyond the fields already listed above. The `nOrder` is `5` and `nSub` is `0x10000` bytes (NOT MBytes).
