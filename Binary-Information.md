@@ -172,7 +172,7 @@ The binary is clearly compiled C++ source code and contains a significant amount
 
 There are a number of strings that resemble paths on the machine the executable was compiled.
 
-<summary>
+<details>
 ```console
 ..\Engine\Includes\ABC_Message_Engine.h
 ..\Engine\Includes\Anim_Symbol_Engine.h
@@ -666,11 +666,11 @@ Missions\Includes\OfflineMissionVolumeAgent_G.h
 Servers\Server_G.h
 Servers\ServerGame\ServerGame_G.h
 ```
-</summary>
+</details>
 
 Class Informer results
 
-<summary>
+<details>
 |00951D88|1|type_info|type_info: |
 | --- | --- | --- | --- |
 |00953204|3|pcharNode|pcharNode: DNameNode;|
@@ -1477,4 +1477,547 @@ Class Informer results
 |009D0900|13|AGW_Gulches|AGW_Gulches: AGW_TerraForms;|
 |009C9B34|38|ABC_ScriptManager|ABC_ScriptManager: |
 |009C5624|20|ABC_Agent|ABC_Agent: BaseObject_Z;|
-</summary>
+</details>
+
+Imports
+
+`dumpbin /IMPORTS FUEL.exe`
+
+<details>
+```console
+Microsoft (R) COFF/PE Dumper Version 14.39.33521.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+
+Dump of file FUEL.exe
+
+File Type: EXECUTABLE IMAGE
+
+  Section contains the following imports:
+
+    binkw32.dll
+                8E9448 Import Address Table
+                9F5114 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                   28 _BinkOpen@8
+                   19 _BinkGetError@0
+                   3E _BinkSetVolume@12
+                    F _BinkClose@4
+                   3C _BinkSetSoundTrack@8
+                   29 _BinkOpenDirectSound@4
+                   14 _BinkCopyToBufferRect@44
+                   24 _BinkGoto@12
+                   40 _BinkWait@4
+                   18 _BinkDoFrame@4
+                   35 _BinkSetMemory@8
+                   27 _BinkNextFrame@4
+                   2D _BinkPause@8
+                   3B _BinkSetSoundSystem@8
+                   3F _BinkShouldSkip@4
+
+    WS2_32.dll
+                8E93DC Import Address Table
+                9F50A8 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                      Ordinal     4
+                      Ordinal    23
+                      Ordinal    13
+                      Ordinal    16
+                      Ordinal    19
+                      Ordinal    20
+                      Ordinal    21
+                      Ordinal     8
+                      Ordinal    14
+                      Ordinal     2
+                      Ordinal     6
+                      Ordinal    11
+                      Ordinal    10
+                      Ordinal    17
+                      Ordinal    22
+                      Ordinal   111
+                      Ordinal     9
+                      Ordinal    15
+                      Ordinal   115
+                      Ordinal   116
+                      Ordinal    57
+                      Ordinal    52
+                      Ordinal     3
+
+    d3dx9_39.dll
+                8E9498 Import Address Table
+                9F5164 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                   CC D3DXMatrixLookAtRH
+                   CB D3DXMatrixLookAtLH
+                   CA D3DXMatrixInverse
+                   EC D3DXPlaneTransform
+                   E5 D3DXMatrixTranspose
+                   E6 D3DXOptimizeFaces
+                   7F D3DXFillTexture
+                   E7 D3DXOptimizeVertices
+                    E D3DXCompileShaderFromFileA
+                   9F D3DXGetShaderConstantTable
+                   62 D3DXCreateTextureFromFileInMemory
+
+    SHLWAPI.dll
+                8E92F4 Import Address Table
+                9F4FC0 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                   1B PathFileExistsA
+                   62 PathStripPathW
+
+    DSOUND.dll
+                8E9058 Import Address Table
+                9F4D24 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                      Ordinal     1
+                      Ordinal     9
+
+    d3d9.dll
+                8E9488 Import Address Table
+                9F5154 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                    0 D3DPERF_BeginEvent
+                    9 Direct3DCreate9
+                    1 D3DPERF_EndEvent
+
+    DINPUT8.dll
+                8E9050 Import Address Table
+                9F4D1C Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                    0 DirectInput8Create
+
+    XINPUT1_3.dll
+                8E943C Import Address Table
+                9F5108 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                      Ordinal     3
+                      Ordinal     2
+
+    xlive.dll
+                8E94DC Import Address Table
+                9F51A8 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                      Ordinal    24
+                      Ordinal     7
+                      Ordinal     5
+                      Ordinal  5030
+                      Ordinal    55
+                      Ordinal    57
+                      Ordinal    56
+                      Ordinal    65
+                      Ordinal  5330
+                      Ordinal  5251
+                      Ordinal    63
+                      Ordinal  5318
+                      Ordinal  5332
+                      Ordinal  5276
+                      Ordinal    62
+                      Ordinal  5263
+                      Ordinal  5326
+                      Ordinal  5336
+                      Ordinal  5293
+                      Ordinal  5292
+                      Ordinal     4
+                      Ordinal  5300
+                      Ordinal  5327
+                      Ordinal  5261
+                      Ordinal  5038
+                      Ordinal  5036
+                      Ordinal  5034
+                      Ordinal  5035
+                      Ordinal  5262
+                      Ordinal    22
+                      Ordinal  5031
+                      Ordinal  5003
+                      Ordinal   651
+                      Ordinal  5022
+                      Ordinal  5024
+                      Ordinal  1082
+                      Ordinal  5254
+                      Ordinal  5256
+                      Ordinal  5284
+                      Ordinal  5291
+                      Ordinal  5317
+                      Ordinal  5329
+                      Ordinal  5286
+                      Ordinal  5002
+                      Ordinal    52
+                      Ordinal  5270
+                      Ordinal  5311
+                      Ordinal   652
+                      Ordinal  5265
+                      Ordinal  5260
+                      Ordinal  5312
+                      Ordinal  5331
+                      Ordinal  1083
+                      Ordinal  5316
+                      Ordinal  5252
+                      Ordinal  5315
+                      Ordinal    20
+                      Ordinal    18
+                      Ordinal    11
+                      Ordinal    66
+                      Ordinal  5215
+                      Ordinal    40
+                      Ordinal    39
+                      Ordinal    13
+                      Ordinal     6
+                      Ordinal    26
+                      Ordinal    51
+                      Ordinal  5310
+                      Ordinal  5280
+                      Ordinal  5278
+                      Ordinal  5264
+                      Ordinal    38
+                      Ordinal    37
+                      Ordinal     3
+                      Ordinal    12
+                      Ordinal  5297
+                      Ordinal  5314
+                      Ordinal  5008
+                      Ordinal  5321
+
+    ODBC32.dll
+                8E92A4 Import Address Table
+                9F4F70 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                      Ordinal    24
+                      Ordinal    75
+                      Ordinal    39
+                      Ordinal    36
+                      Ordinal    13
+                      Ordinal    18
+                      Ordinal    12
+                      Ordinal    16
+                      Ordinal    43
+                      Ordinal    19
+                      Ordinal     9
+                      Ordinal    31
+                      Ordinal    41
+
+    WINMM.dll
+                8E93CC Import Address Table
+                9F5098 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                   A5 timeSetEvent
+                   A3 timeGetTime
+                   A4 timeKillEvent
+
+    COMCTL32.dll
+                8E9048 Import Address Table
+                9F4D14 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                      Ordinal    17
+
+    MSVFW32.dll
+                8E929C Import Address Table
+                9F4F68 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                      Ordinal     2
+
+    AVIFIL32.dll
+                8E901C Import Address Table
+                9F4CE8 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                   10 AVIFileOpenA
+                    E AVIFileInit
+                    6 AVIFileCreateStreamA
+                   1C AVISaveOptions
+                   16 AVIMakeCompressedStream
+                   36 AVIStreamSetFormat
+                   34 AVIStreamRelease
+                   13 AVIFileRelease
+                    9 AVIFileExit
+                   39 AVIStreamWrite
+
+    KERNEL32.dll
+                8E9078 Import Address Table
+                9F4D44 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                  147 GetDateFormatA
+                  1E0 GetTimeFormatA
+                  1BD GetStringTypeW
+                  1BA GetStringTypeA
+                  245 LCMapStringW
+                  244 LCMapStringA
+                  381 VirtualAlloc
+                   EE FlushFileBuffers
+                  1CA GetSystemTimeAsFileTime
+                  1E3 GetUserDefaultLCID
+                  174 GetLocaleInfoA
+                  143 GetCurrentProcessId
+                  1DF GetTickCount
+                  383 VirtualFree
+                  212 HeapCreate
+                   AF EnumSystemLocalesA
+                  214 HeapDestroy
+                  157 GetEnvironmentStringsW
+                   F7 FreeEnvironmentStringsW
+                  155 GetEnvironmentStrings
+                   F6 FreeEnvironmentStringsA
+                  229 InterlockedExchange
+                  2EE SetConsoleCtrlHandler
+                   C0 FatalAppExitA
+                  166 GetFileType
+                  324 SetHandleCount
+                  133 GetConsoleMode
+                  122 GetConsoleCP
+                  2D7 RtlUnwind
+                  1B9 GetStdHandle
+                  21C HeapSize
+                  239 IsDebuggerPresent
+                  34A SetUnhandledExceptionFilter
+                  241 IsValidLocale
+                  36E UnhandledExceptionFilter
+                  175 GetLocaleInfoW
+                  35E TerminateProcess
+                  146 GetCurrentThreadId
+                  364 TlsFree
+                  366 TlsSetValue
+                  363 TlsAlloc
+                  365 TlsGetValue
+                  23F IsValidCodePage
+                  193 GetOEMCP
+                   FD GetACP
+                  228 InterlockedDecrement
+                  22C InterlockedIncrement
+                  104 GetCPInfo
+                  21A HeapReAlloc
+                  30A SetCurrentDirectoryA
+                  313 SetEnvironmentVariableA
+                   CE FindClose
+                   DC FindNextFileA
+                  1E2 GetTimeZoneInformation
+                   C4 FileTimeToLocalFileTime
+                   C5 FileTimeToSystemTime
+                  1B7 GetStartupInfoA
+                  1A3 GetProcessHeap
+                  210 HeapAlloc
+                  1E9 GetVersionExA
+                  216 HeapFree
+                   B9 ExitProcess
+                  399 WriteConsoleA
+                   93 DuplicateHandle
+                  142 GetCurrentProcess
+                  111 GetCommandLineW
+                  28E OutputDebugStringW
+                   78 DebugBreak
+                  1E4 GetUserDefaultLangID
+                  145 GetCurrentThread
+                  371 UnmapViewOfFile
+                  268 MapViewOfFile
+                  281 OpenFileMappingW
+                  328 SetLastError
+                  17F GetModuleHandleA
+                  17E GetModuleFileNameW
+                  280 OpenFileMappingA
+                   54 CreateFileMappingA
+                  15E GetFileAttributesA
+                   BC ExpandEnvironmentStringsA
+                  14E GetDiskFreeSpaceExA
+                   4B CreateDirectoryA
+                  394 WideCharToMultiByte
+                  31B SetFilePointer
+                  31F SetFileTime
+                   83 DeleteFileA
+                  25C LocalFree
+                   F3 FormatMessageA
+                  163 GetFileSize
+                  3A4 WriteFile
+                  2B5 ReadFile
+                  165 GetFileTime
+                   53 CreateFileA
+                  2A3 QueryPerformanceCounter
+                  2A4 QueryPerformanceFrequency
+                  344 SetThreadPriority
+                  2D2 ResumeThread
+                  358 SuspendThread
+                   6F CreateThread
+                   BA ExitThread
+                  390 WaitForSingleObject
+                  2CF ResetEvent
+                  316 SetEvent
+                   4F CreateEventA
+                  204 GlobalMemoryStatus
+                  251 LeaveCriticalSection
+                   98 EnterCriticalSection
+                   81 DeleteCriticalSection
+                  388 VirtualQuery
+                  275 MultiByteToWideChar
+                  1C8 GetSystemTime
+                   F8 FreeLibrary
+                  1A0 GetProcAddress
+                  252 LoadLibraryA
+                  153 GetDriveTypeA
+                  176 GetLogicalDriveStringsA
+                  140 GetCurrentDirectoryA
+                  110 GetCommandLineA
+                  356 Sleep
+                   34 CloseHandle
+                  205 GlobalMemoryStatusEx
+                  171 GetLastError
+                  315 SetErrorMode
+                  28D OutputDebugStringA
+                  15A GetExitCodeProcess
+                   66 CreateProcessA
+                  310 SetEndOfFile
+                   3A CompareStringA
+                   3B CompareStringW
+                  135 GetConsoleOutputCP
+                  3A3 WriteConsoleW
+                  337 SetStdHandle
+                  17D GetModuleFileNameA
+                  2A7 RaiseException
+                   D2 FindFirstFileA
+                  223 InitializeCriticalSection
+
+    USER32.dll
+                8E9300 Import Address Table
+                9F4FCC Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                   61 CreateWindowExW
+                  24D SetCursor
+                  275 SetSystemCursor
+                  15A GetSysColor
+                   FF GetClientRect
+                  1B1 IsWindowVisible
+                  215 RedrawWindow
+                   60 CreateWindowExA
+                   1B CallWindowProcA
+                  256 SetFocus
+                  2BC UpdateWindow
+                  292 ShowWindow
+                  15D GetSystemMetrics
+                   C6 EndDialog
+                  193 InvalidateRect
+                  204 PostQuitMessage
+                  283 SetWindowPos
+                  280 SetWindowLongA
+                  16E GetWindowLongA
+                  111 GetDlgItem
+                  286 SetWindowTextA
+                   55 CreateDialogParamA
+                   8E DefWindowProcA
+                  13A GetMessageA
+                  24F SetCursorPos
+                  1BA LoadCursorA
+                   41 ClipCursor
+                  174 GetWindowRect
+                  231 ScreenToClient
+                  117 GetForegroundWindow
+                   97 DestroyMenu
+                  2A4 TrackPopupMenu
+                  10B GetCursorPos
+                   5E CreatePopupMenu
+                    8 AppendMenuA
+                   5D CreateMenu
+                  1E6 MessageBoxW
+                  1C0 LoadImageA
+                   40 ClientToScreen
+                  219 RegisterClassW
+                   DE EnumWindows
+                  177 GetWindowTextA
+                   A1 DispatchMessageA
+                  2AA TranslateMessage
+                  200 PeekMessageA
+                  299 SystemParametersInfoA
+                  23B SendMessageA
+                  1DF MessageBoxA
+                   8F DefWindowProcW
+                  28E ShowCursor
+
+    GDI32.dll
+                8E9064 Import Address Table
+                9F4D30 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                  1A5 GetStockObject
+                   39 CreateFontA
+                   47 CreatePen
+                   29 CreateBrushIndirect
+
+    ADVAPI32.dll
+                8E9000 Import Address Table
+                9F4CCC Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                  205 RegSetValueExW
+                  1F8 RegQueryValueExW
+                  1D2 RegCreateKeyExW
+                  1ED RegOpenKeyExW
+                  1CB RegCloseKey
+                  1E3 RegFlushKey
+
+    SHELL32.dll
+                8E92E8 Import Address Table
+                9F4FB4 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                  107 ShellExecuteA
+                  10B ShellExecuteW
+
+    ole32.dll
+                8E94C8 Import Address Table
+                9F5194 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                   10 CoCreateInstance
+                   60 CoSetProxyBlanket
+                   69 CoUninitialize
+                   3B CoInitialize
+
+    OLEAUT32.dll
+                8E92DC Import Address Table
+                9F4FA8 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                      Ordinal     6
+                      Ordinal     2
+
+  Summary
+
+       89000 .data
+      10E000 .rdata
+       41000 .reloc
+       65000 .rsrc
+      4E8000 .text
+```
+</details>
