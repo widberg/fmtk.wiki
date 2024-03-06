@@ -172,6 +172,7 @@ The binary is clearly compiled C++ source code and contains a significant amount
 
 There are a number of strings that resemble paths on the machine the executable was compiled.
 
+<summary>
 ```console
 ..\Engine\Includes\ABC_Message_Engine.h
 ..\Engine\Includes\Anim_Symbol_Engine.h
@@ -665,9 +666,11 @@ Missions\Includes\OfflineMissionVolumeAgent_G.h
 Servers\Server_G.h
 Servers\ServerGame\ServerGame_G.h
 ```
+</summary>
 
 Class Informer results
 
+<summary>
 |00951D88|1|type_info|type_info: |
 | --- | --- | --- | --- |
 |00953204|3|pcharNode|pcharNode: DNameNode;|
@@ -1474,3 +1477,4 @@ Class Informer results
 |009D0900|13|AGW_Gulches|AGW_Gulches: AGW_TerraForms;|
 |009C9B34|38|ABC_ScriptManager|ABC_ScriptManager: |
 |009C5624|20|ABC_Agent|ABC_Agent: BaseObject_Z;|
+</summary>
