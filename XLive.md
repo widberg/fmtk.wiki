@@ -95,14 +95,14 @@ FUEL uses the following exported functions from `xlive.dll`. The "XLiveLessNess 
 | 5264 | XUserAreUsersFriends | ✔️ |  |
 | 5265 | XUserCheckPrivilege | ✔️ |  |
 | 5270 | XNotifyCreateListener | ✔️ |  |
-| 5276 | XUserSetProperty | ❌ | Low |
+| 5276 | XUserSetProperty | ✔️ |  |
 | 5278 | XUserWriteAchievements | ❌ | Low |
-| 5280 | XUserCreateAchievementEnumerator | ❌ | Low |
+| 5280 | XUserCreateAchievementEnumerator | ✔️ |  |
 | 5284 | XUserCreateStatsEnumeratorByRank | ✔️ |  |
 | 5286 | XUserCreateStatsEnumeratorByXuid | ✔️ |  |
-| 5291 | XUserResetStatsViewAllUsers | ❌ | Low |
-| 5292 | XUserSetContextEx | ❌ (`dwContextId (0x00008001)` `X_CONTEXT_PRESENCE` not handled) | Low |
-| 5293 | XUserSetPropertyEx | ❌ | Low |
+| 5291 | XUserResetStatsViewAllUsers | ✔️ |  |
+| 5292 | XUserSetContextEx | ✔️ |  |
+| 5293 | XUserSetPropertyEx | ✔️ |  |
 | 5297 | XLiveInitializeEx | ✔️ (`pPii->wLivePortOverride` not handled but we do not need it) |  |
 | 5300 | XSessionCreate | ✔️ |  |
 | 5310 | XOnlineStartup | ✔️ |  |
