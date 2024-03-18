@@ -4,6 +4,10 @@ The game can also handle updates using GFWL via [FuelUpdate.exe](FuelUpdate.exe)
 
 [XLive Exports (Ordinal <-> Symbol Name)](https://gitlab.com/GlitchyScripts/xlivelessness/-/blob/master/xlivelessness/xlive_exports.def)
 
+## Original XLive
+
+You can still sign in to and use the original GFWL by [signing in via the Xbox app](https://answers.microsoft.com/en-us/xbox/forum/all/games-for-windows-live-sign-in/fe4519a0-d5cf-4089-aef3-f0f4758f11b4) before launching the game. Trying to sign in through the in-game HUD will not work if you are not already signed in via Xbox. The Games for Windows Marketplace program no longer allows you to log in so at this point you can only play games that were added to your account before GFWL was unceremoniously lobotomized. If you want more information or resources about the original `xlive.dll`, please don't hesitate to reach out.
+
 ## FUEL.exe.cfg
 
 This is a configuration file used by GFWL to retrieve information about the game.
