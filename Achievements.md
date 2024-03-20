@@ -1,1 +1,50 @@
-In FUEL, achievements are handled by Games for Windows - Live (see [XLive](XLive)).
+In FUEL, achievements are handled by Games for Windows - Live (see [XLive](XLive)). Video of me scrolling through the achievements in the original GFWL (https://www.youtube.com/watch?v=T4Jf1KiJh-c).
+
+| dwId | pwszLabel | pwszDescription | pwszUnachieved | dwImageId | dwCred | dwFlags.XACHIEVEMENT_TYPE | dwFlags.XACHIEVEMENT_DETAILS_SHOWUNACHIEVED |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 | Completion obsession syndrome | Now, go breathe some fresh air! | Now, go breathe some fresh air! | 20 | 40 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 53 | Underground brotherhood | Play and win 30 online custom races you haven't created. | Play and win 30 online custom races you haven't created. | 1 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 52 | Natural selection | Finish 30 online Career races ranked 1st. | Finish 30 online Career races ranked 1st. | 1 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 54 | A prophet in his own country | Finish ranked 1st on 10 online custom races you HAVE created. | Finish ranked 1st on 10 online custom races you HAVE created. | 1 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 46 | Salt over snow | In free ride, go from White Flats Camp to Pinwheels Ridge Camp without resorting to the chopper. |  | 4 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 0 |
+| 50 | Sand to stone | In free ride, go from Tsunami Reef Camp to Redrock Bluffs Camp without resorting to the chopper. |  | 14 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 0 |
+| 32 | Obsessional challenger | Win all 190 challenges. | Win all 190 challenges. | 9 | 90 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 31 | Regular challenger | Win 100 challenges. | Win 100 challenges. | 8 | 30 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 26 | Obsessional sightseer | Find and contemplate all 95 Vista Points. | Find and contemplate all 95 Vista Points. | 22 | 30 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 51 | Squadala, we're off! | Use heliports one hundred times. Faster than a magic carpet, huh? |  | 4 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 0 |
+| 23 | Obsessional collector | Own all 74 vehicles. | Own all 74 vehicles. | 15 | 30 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 35 | Obsessional painter | Collect 148 vehicle liveries. | Collect 148 vehicle liveries. | 12 | 30 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 25 | Regular sightseer | Find and contemplate 50 Vista Points. | Find and contemplate 50 Vista Points. | 21 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 30 | Hobbyist challenger | Win 30 challenges. | Win 30 challenges. | 7 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 11 | Hello, world! | In free ride, go from Offshore Shack Camp to Tsunami Reef Camp without resorting to the chopper. | In free ride, go from Offshore Shack Camp to Tsunami Reef Camp without resorting to the chopper. | 4 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 29 | Obsessional stargazer | Win all 216 Stars in career mode. | Win all 216 Stars in career mode. | 3 | 90 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 19 | Under the limelight | Win all three Stars on ‘All’s Well That Ends Well’. | Win all three Stars on ‘All’s Well That Ends Well’. | 1 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 38 | Gear freak | Own 72 pieces of gear for the driver in career mode. | Own 72 pieces of gear for the driver in career mode. | 18 | 30 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 16 | All your camps are belong to us | Unlock all 19 camps for great justice! | Unlock all 19 camps for great justice! | 5 | 30 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 37 | Gear buff | Own 48 pieces of gear for the driver in career mode. | Own 48 pieces of gear for the driver in career mode. | 17 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 28 | Regular stargazer | Win 120 Stars in career mode. | Win 120 Stars in career mode. | 2 | 30 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 34 | Regular painter | Collect 100 vehicle liveries. | Collect 100 vehicle liveries. | 11 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 18 | Path to glory | Win all three Stars on ‘Twisted Minds’. | Win all three Stars on ‘Twisted Minds’. | 1 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 22 | Regular collector | Own 40 vehicles. | Own 40 vehicles. | 14 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 44 | Globetrotter | Drive a cumulative total of 620 mi (1000 km) in free ride mode | Drive a cumulative total of 620 mi (1000 km) in free ride mode | 15 | 30 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 15 | DIY | Create a race using the race editor. | Create a race using the race editor. | 1 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 49 | Newton was right, after all! | Fall 150 meters. |  | 14 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 0 |
+| 43 | Safari adept | Drive a cumulative total of 310 mi (500 km) in free ride mode | Drive a cumulative total of 310 mi (500 km) in free ride mode | 14 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 24 | Hobbyist sightseer | Find and contemplate 10 Vista Points. | Find and contemplate 10 Vista Points. | 21 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 36 | Gear lover | Own 24 pieces of gear for the driver in career mode. | Own 24 pieces of gear for the driver in career mode. | 17 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 33 | Hobbyist painter | Collect 50 vehicle liveries. | Collect 50 vehicle liveries. | 11 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 41 | Black gold tycoon | Collect 500 oil drums on the field | Collect 500 oil drums on the field | 10 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 27 | Hobbyist stargazer | Win 40 Stars in career mode. | Win 40 Stars in career mode. | 1 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 45 | Rocket science | Travel 80 meters in a single jump. | Travel 80 meters in a single jump. | 14 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 14 | Here comes a new challenger! | Win a challenge. | Win a challenge. | 7 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 17 | Humble beginnings | Win all three Stars on ‘Riders on the Storm’. | Win all three Stars on ‘Riders on the Storm’. | 1 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 55 | Wriggling about | Perform 200 tricks (bikes and quads). | Perform 200 tricks (bikes and quads). | 14 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 21 | Hobbyist collector | Own 10 vehicles. | Own 10 vehicles. | 14 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 40 | Oil rig | Collect 100 oil drums on the field. | Collect 100 oil drums on the field. | 10 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 42 | A stroll in the park | Drive a cumulative total of 62 mi (100 km) in free ride mode | Drive a cumulative total of 62 mi (100 km) in free ride mode | 14 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 20 | One of each, please! | Own at least one vehicle of each type. | Own at least one vehicle of each type. | 14 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 13 | Open your eyes | Find and contemplate a Vista Point. | Find and contemplate a Vista Point. | 21 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 39 | Oil strike | Collect your first oil drum. | Collect your first oil drum. | 10 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 48 | Blind man's buff | Finish a career race ranked 1st without GPS. | Finish a career race ranked 1st without GPS. | 1 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 47 | 'Tis but a scratch! | Finish a career race ranked 1st without wrecking your ride. | Finish a career race ranked 1st without wrecking your ride. | 2 | 30 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+| 12 | Born under a lucky star | Win your first Star in career mode. | Win your first Star in career mode. | 1 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
