@@ -57,25 +57,25 @@ Table of `XACHIEVEMENT_DETAILS` values:
 | 47 | 'Tis but a scratch! | Finish a career race ranked 1st without wrecking your ride. | Finish a career race ranked 1st without wrecking your ride. | 2 | 30 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
 | 12 | Born under a lucky star | Win your first Star in career mode. | Win your first Star in career mode. | 1 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
 
-Icon used for each `dwImageId`:
+The achievement icons can be downloaded via the `printf("https://image-ssl.xboxlive.com/global/t.%x/ach/0/%x", dwTitleID, dwImageId)` style URLs, where `dwTitleID` is `434d082f` for FUEL and `dwImageId` is any of the values below in hex. There don't appear to be any icons for the "missing" `dwImageId`s on the server, for example https://image-ssl.xboxlive.com/global/t.434d082f/ach/0/6 results in a 404, at least for FUEL, I cannot speak for other games. There also does not appear to be any authentication requirement to request the icons, so it would be easy to mass scrape these if you know title ids and assume a range of `dwImageId` values to try. Icon used for each `dwImageId`:
 
 | dwImageId | Icon |
 | --- | --- |
-| 1 |  |
-| 2 |  |
-| 3 |  |
-| 4 |  |
-| 5 |  |
-| 7 |  |
-| 8 |  |
-| 9 |  |
-| 10 |  |
-| 11 |  |
-| 12 |  |
-| 14 |  |
-| 15 |  |
-| 17 |  |
-| 18 |  |
-| 20 |  |
-| 21 |  |
-| 22 |  |
+| 1 | ![1](https://github.com/widberg/fmtk/assets/6676723/feebd5de-9571-4736-99ef-6645cecc19a3) |
+| 2 | ![2](https://github.com/widberg/fmtk/assets/6676723/4bbd7212-914f-40b7-b1bb-5dd2b3a7d281) |
+| 3 | ![3](https://github.com/widberg/fmtk/assets/6676723/a34c8ae0-9f02-40eb-af8f-03eca96435fd) |
+| 4 | ![4](https://github.com/widberg/fmtk/assets/6676723/51550be1-2ed8-419e-a7ec-67e70473e04c) |
+| 5 | ![5](https://github.com/widberg/fmtk/assets/6676723/c77ff4ce-0b18-43a5-bab5-9cb149f1e623) |
+| 7 | ![7](https://github.com/widberg/fmtk/assets/6676723/fbfc18d5-1d6c-493a-8c71-642021e24e4d) |
+| 8 | ![8](https://github.com/widberg/fmtk/assets/6676723/98607428-c9d0-496f-82f8-75e791e1d581) |
+| 9 | ![9](https://github.com/widberg/fmtk/assets/6676723/66a2ec75-0eda-4457-a027-4ebf79f0c214) |
+| 10 | ![a](https://github.com/widberg/fmtk/assets/6676723/4f1e3927-9c12-4f52-bd8c-2f5a9f382872) |
+| 11 | ![b](https://github.com/widberg/fmtk/assets/6676723/bb926586-b96a-4c3b-99ee-520741ff747a) |
+| 12 | ![c](https://github.com/widberg/fmtk/assets/6676723/89624f66-565c-4877-a52f-e6ad5c1fe824) |
+| 14 | ![e](https://github.com/widberg/fmtk/assets/6676723/61879cdb-b76c-4a04-8304-e51bba6a616a) |
+| 15 | ![f](https://github.com/widberg/fmtk/assets/6676723/73c5f89c-0f2b-45b0-a4c2-cb26a12c5a3f) |
+| 17 | ![11](https://github.com/widberg/fmtk/assets/6676723/2f6c9f11-8804-44bb-a37a-a75c7cd2c1e6) |
+| 18 | ![12](https://github.com/widberg/fmtk/assets/6676723/d0c0cefb-cfd2-42d8-b33e-5df14b04bf79) |
+| 20 | ![14](https://github.com/widberg/fmtk/assets/6676723/e13ffa9a-fdf5-4e2d-9eaa-43e890720714) |
+| 21 | ![15](https://github.com/widberg/fmtk/assets/6676723/eeea1967-4cf7-4a50-8ff2-616661b40f1a) |
+| 22 | ![16](https://github.com/widberg/fmtk/assets/6676723/a03fee94-f77f-4964-9b32-6857f80b3d0a) |
