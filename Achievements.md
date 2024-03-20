@@ -1,4 +1,12 @@
-In FUEL, the 46 achievements are handled by Games for Windows - Live (see [XLive](XLive)). Video of me scrolling through the achievements in the original GFWL (https://www.youtube.com/watch?v=T4Jf1KiJh-c). [FUEL Fandom Wiki Achievements entry](https://fuel.fandom.com/wiki/Achievements).
+In FUEL, the 46 achievements are handled by Games for Windows - Live (see [XLive](XLive)). [FUEL Fandom Wiki Achievements entry](https://fuel.fandom.com/wiki/Achievements). Poorly stitched-together scroll of the achievement menu in GFWL:
+
+![achievements](https://github.com/widberg/fmtk/assets/6676723/fc4ae5f9-1543-4a68-aa17-70041ef7665e)
+
+View of an individual achievement:
+
+![achievment](https://github.com/widberg/fmtk/assets/6676723/2b35321b-0f4c-4ac6-90f7-18d1211086cf)
+
+Table of `XACHIEVEMENT_DETAILS` values:
 
 | dwId | pwszLabel | pwszDescription | pwszUnachieved | dwImageId | dwCred | dwFlags.XACHIEVEMENT_TYPE | dwFlags.XACHIEVEMENT_DETAILS_SHOWUNACHIEVED |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -48,6 +56,8 @@ In FUEL, the 46 achievements are handled by Games for Windows - Live (see [XLive
 | 48 | Blind man's buff | Finish a career race ranked 1st without GPS. | Finish a career race ranked 1st without GPS. | 1 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
 | 47 | 'Tis but a scratch! | Finish a career race ranked 1st without wrecking your ride. | Finish a career race ranked 1st without wrecking your ride. | 2 | 30 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
 | 12 | Born under a lucky star | Win your first Star in career mode. | Win your first Star in career mode. | 1 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+
+Icon used for each `dwImageId`:
 
 | dwImageId | Icon |
 | --- | --- |
