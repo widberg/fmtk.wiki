@@ -109,7 +109,7 @@ FUEL uses the following exported functions from `xlive.dll`. The "XLiveLessNess 
 | 5270 | XNotifyCreateListener | ✔️ |  |
 | 5276 | XUserSetProperty | ✔️ |  |
 | 5278 | XUserWriteAchievements | ❌ | Low |
-| 5280 | XUserCreateAchievementEnumerator | ✔️ |  |
+| 5280 | XUserCreateAchievementEnumerator | ✔️ (Clsoe to serving real achievement data) |  |
 | 5284 | XUserCreateStatsEnumeratorByRank | ✔️ |  |
 | 5286 | XUserCreateStatsEnumeratorByXuid | ✔️ |  |
 | 5291 | XUserResetStatsViewAllUsers | ✔️ |  |
