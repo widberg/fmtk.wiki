@@ -1,4 +1,6 @@
-In FUEL, the 46 achievements are handled by Games for Windows - Live (see [XLive](XLive)). [FUEL Fandom Wiki Achievements entry](https://fuel.fandom.com/wiki/Achievements). Miscellaneous scripts I used while researching this are available in the [FUEL Achievements Gist](https://gist.github.com/widberg/aef2e1a068cad55cf2cb342e20dc9044). Poorly stitched-together scroll of the achievement menu in GFWL:
+In FUEL, the 46 achievements are handled by Games for Windows - Live (see [XLive](XLive)). [FUEL Fandom Wiki Achievements entry](https://fuel.fandom.com/wiki/Achievements). Miscellaneous scripts I used while researching this are available in the [FUEL Achievements Gist](https://gist.github.com/widberg/aef2e1a068cad55cf2cb342e20dc9044). While researching this I found [GFWL Achievement Manager](http://www.dev-c.com/misc/gfwlam/) ([wemod forum post](https://community.wemod.com/t/games-for-windows-live-achievement-unlocker/1872)) which is cool and a similar approach could be used to dump achievement details XMLs from games in a more automated fashion.
+
+Poorly stitched-together scroll of the achievement menu in GFWL:
 
 ![achievements](https://github.com/widberg/fmtk/assets/6676723/fc4ae5f9-1543-4a68-aa17-70041ef7665e)
 
