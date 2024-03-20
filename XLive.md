@@ -8,6 +8,10 @@ The game can also handle updates using GFWL via [FuelUpdate.exe](FuelUpdate.exe)
 
 The original GFWL installer can be downloaded from [the PCGamingWiki Microsoft Games for Windows - LIVE software page](https://community.pcgamingwiki.com/files/file/1012-microsoft-games-for-windows-live/). You can still sign in to and use the original GFWL by [signing in via the Xbox app](https://answers.microsoft.com/en-us/xbox/forum/all/games-for-windows-live-sign-in/fe4519a0-d5cf-4089-aef3-f0f4758f11b4) ([Xbox App Microsoft Store page](https://apps.microsoft.com/detail/9mv0b5hzvk9z?hl=en-US&gl=US)) before launching the game. Trying to sign in through the in-game HUD will not work if you are not already signed in via Xbox. The Games for Windows Marketplace program no longer allows you to log in and is functionally useless so at this point you can only play games that were added to your account before GFWL was unceremoniously lobotomized. If you want more information or resources about the original `xlive.dll`, please don't hesitate to reach out.
 
+You can still access some game-related content outside of the game/marketplace using the Xbox website at the URL `printf("https://account.xbox.com/en-us/GameInfoHub?titleid=%d", dwTitleId)` where `dwTitleId` is `1129121839` (`434d082f` in decimal) for FUEL.
+
+I found an old project, [GFWL Protect Disabler](http://www.dev-c.com/misc/gfwlprotectdisabler/), which lets you run the original `xlive.dll` but with a lot of the protections disabled. It can be used with [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader).
+
 ## FUEL.exe.cfg
 
 This is a configuration file used by GFWL to retrieve information about the game.
