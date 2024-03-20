@@ -6,11 +6,17 @@ The game can also handle updates using GFWL via [FuelUpdate.exe](FuelUpdate.exe)
 
 ## Original XLive
 
-The original GFWL installer can be downloaded from [the PCGamingWiki Microsoft Games for Windows - LIVE software page](https://community.pcgamingwiki.com/files/file/1012-microsoft-games-for-windows-live/). You can still sign in to and use the original GFWL by [signing in via the Xbox app](https://answers.microsoft.com/en-us/xbox/forum/all/games-for-windows-live-sign-in/fe4519a0-d5cf-4089-aef3-f0f4758f11b4) ([Xbox App Microsoft Store page](https://apps.microsoft.com/detail/9mv0b5hzvk9z?hl=en-US&gl=US)) before launching the game. Trying to sign in through the in-game HUD will not work if you are not already signed in via Xbox. The Games for Windows Marketplace program no longer allows you to log in and is functionally useless so at this point you can only play games that were added to your account before GFWL was unceremoniously lobotomized. If you want more information or resources about the original `xlive.dll`, please don't hesitate to reach out.
+The original GFWL installer can be downloaded from [the PCGamingWiki Microsoft Games for Windows - LIVE software page](https://community.pcgamingwiki.com/files/file/1012-microsoft-games-for-windows-live/). You can still sign in to and use the original GFWL by [signing in via the Xbox app](https://answers.microsoft.com/en-us/xbox/forum/all/games-for-windows-live-sign-in/fe4519a0-d5cf-4089-aef3-f0f4758f11b4) ([Xbox App Microsoft Store page](https://apps.microsoft.com/detail/9mv0b5hzvk9z?hl=en-US&gl=US)) before launching the game. Trying to sign in through the in-game HUD will not work if you are not already signed in via Xbox. The Games for Windows Marketplace program no longer allows you to log in and is functionally useless; so at this point, you can only play games that were added to your account before GFWL was unceremoniously lobotomized.
 
-You can still access some game-related content outside of the game/marketplace using the Xbox website at the URL `printf("https://account.xbox.com/en-us/GameInfoHub?titleid=%d", dwTitleId)` where `dwTitleId` is `1129121839` (`434d082f` in decimal) for FUEL.
+If you want more information or resources about the original `xlive.dll`, please don't hesitate to reach out. Also, I found an old project, [GFWL Protect Disabler](http://www.dev-c.com/misc/gfwlprotectdisabler/), which lets you run the original `xlive.dll` but with a lot of the protections disabled. It can be used with [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader).
 
-I found an old project, [GFWL Protect Disabler](http://www.dev-c.com/misc/gfwlprotectdisabler/), which lets you run the original `xlive.dll` but with a lot of the protections disabled. It can be used with [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader).
+## Xbox Website Content
+
+You can still access some game-related content outside of the game/marketplace using the Xbox website at the URL `printf("https://account.xbox.com/en-us/GameInfoHub?titleid=%d", dwTitleId)` where `dwTitleId` is `1129121839` (`434d082f` in decimal) for FUEL. Despite being "NOT AVAILABLE SEPARATELY" there is still a [store page for FUEL on the Xbox website](https://www.xbox.com/en-US/games/store/fuel/c0smbmb1dwm4). There is also a neat bit of copy:
+
+> In an alternate present, vast swathes of America have become no-go areas as the devastating effects of global warming ravage the continent. Floods, storms, bush-fires, tornados and hurricanes have driven people from towns and cities into safe zones as extreme weather wreaks havoc, creating thousands of square miles of dangerous uninhabitable areas. People turn to renewable energy in the face of the destruction caused by global warming. But these danger zones become a playground for a new breed of racer. With a stockpile of fuel to be burned, adrenaline junkies head into the wilderness to compete against each other in spectacular races against themselves and the elements.
+
+This page also claims "Playable on: Xbox One, Xbox Series X|S" and "Capabilities: Online multiplayer (2-16), Xbox Live".
 
 ## FUEL.exe.cfg
 
