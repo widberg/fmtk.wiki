@@ -1,4 +1,4 @@
-In FUEL, achievements are handled by Games for Windows - Live (see [XLive](XLive)). Video of me scrolling through the achievements in the original GFWL (https://www.youtube.com/watch?v=T4Jf1KiJh-c).
+In FUEL, the 46 achievements are handled by Games for Windows - Live (see [XLive](XLive)). Video of me scrolling through the achievements in the original GFWL (https://www.youtube.com/watch?v=T4Jf1KiJh-c).
 
 | dwId | pwszLabel | pwszDescription | pwszUnachieved | dwImageId | dwCred | dwFlags.XACHIEVEMENT_TYPE | dwFlags.XACHIEVEMENT_DETAILS_SHOWUNACHIEVED |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -48,3 +48,24 @@ In FUEL, achievements are handled by Games for Windows - Live (see [XLive](XLive
 | 48 | Blind man's buff | Finish a career race ranked 1st without GPS. | Finish a career race ranked 1st without GPS. | 1 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
 | 47 | 'Tis but a scratch! | Finish a career race ranked 1st without wrecking your ride. | Finish a career race ranked 1st without wrecking your ride. | 2 | 30 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
 | 12 | Born under a lucky star | Win your first Star in career mode. | Win your first Star in career mode. | 1 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+
+| dwImageId | Icon |
+| --- | --- |
+| 1 |  |
+| 2 |  |
+| 3 |  |
+| 4 |  |
+| 5 |  |
+| 7 |  |
+| 8 |  |
+| 9 |  |
+| 10 |  |
+| 11 |  |
+| 12 |  |
+| 14 |  |
+| 15 |  |
+| 17 |  |
+| 18 |  |
+| 20 |  |
+| 21 |  |
+| 22 |  |
