@@ -1,4 +1,4 @@
-In FUEL, the 46 achievements are handled by Games for Windows - Live (see [XLive](XLive)). Video of me scrolling through the achievements in the original GFWL (https://www.youtube.com/watch?v=T4Jf1KiJh-c).
+In FUEL, the 46 achievements are handled by Games for Windows - Live (see [XLive](XLive)). Video of me scrolling through the achievements in the original GFWL (https://www.youtube.com/watch?v=T4Jf1KiJh-c). [FUEL Fandom Wiki Achievements entry](https://fuel.fandom.com/wiki/Achievements).
 
 | dwId | pwszLabel | pwszDescription | pwszUnachieved | dwImageId | dwCred | dwFlags.XACHIEVEMENT_TYPE | dwFlags.XACHIEVEMENT_DETAILS_SHOWUNACHIEVED |
 | --- | --- | --- | --- | --- | --- | --- | --- |
