@@ -1,5 +1,7 @@
 In FUEL, the 46 achievements are handled by Games for Windows - Live (see [XLive](XLive)). Miscellaneous scripts I used while researching this are available in the [FUEL Achievements Gist](https://gist.github.com/widberg/aef2e1a068cad55cf2cb342e20dc9044). While researching this I found [GFWL Achievement Manager](http://www.dev-c.com/misc/gfwlam/) ([wemod forum post](https://community.wemod.com/t/games-for-windows-live-achievement-unlocker/1872)) which is cool and a similar approach could be used to dump achievement details XMLs from games in a more automated fashion. You can view achievement progress online using the Xbox website at the URL `printf("https://account.xbox.com/en-us/GameInfoHub?titleid=%d&activetab=main:mainTab2", dwTitleId)` where `dwTitleId` is `1129121839` (`434d082f` in decimal) for FUEL.
 
+## Achievement List
+
 Poorly stitched-together scroll of the achievement menu in GFWL (sorted roughly in the order I achieved them, most recent at the top):
 
 ![achievements](https://github.com/widberg/fmtk/assets/6676723/fc4ae5f9-1543-4a68-aa17-70041ef7665e)
@@ -58,6 +60,8 @@ Table of `XACHIEVEMENT_DETAILS` values (sorted by `dwId` ascending, the actual d
 | 53 | Underground brotherhood | Play and win 30 online custom races you haven't created. | Play and win 30 online custom races you haven't created. | 1 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
 | 54 | A prophet in his own country | Finish ranked 1st on 10 online custom races you HAVE created. | Finish ranked 1st on 10 online custom races you HAVE created. | 1 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
 | 55 | Wriggling about | Perform 200 tricks (bikes and quads). | Perform 200 tricks (bikes and quads). | 14 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+
+## Achievement Icons
 
 The achievement icons can be downloaded via the `printf("https://image-ssl.xboxlive.com/global/t.%x/ach/0/%x", dwTitleID, dwImageId)` style URLs, where `dwTitleID` is `434d082f` for FUEL and `dwImageId` is any of the values below in hex. There don't appear to be any icons for the "missing" `dwImageId`s on the server, for example https://image-ssl.xboxlive.com/global/t.434d082f/ach/0/6 results in a 404, at least for FUEL, I cannot speak for other games. There also does not appear to be any authentication requirement to request the icons, so it would be easy to mass scrape these if you know title ids and assume a range of `dwImageId` values to try. Icon used for each `dwImageId`:
 
