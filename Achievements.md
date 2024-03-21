@@ -58,6 +58,7 @@ Table of `XACHIEVEMENT_DETAILS` values (sorted by `dwId` ascending, the actual d
 | 53 | Underground brotherhood | Play and win 30 online custom races you haven't created. | Play and win 30 online custom races you haven't created. | 1 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
 | 54 | A prophet in his own country | Finish ranked 1st on 10 online custom races you HAVE created. | Finish ranked 1st on 10 online custom races you HAVE created. | 1 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
 | 55 | Wriggling about | Perform 200 tricks (bikes and quads). | Perform 200 tricks (bikes and quads). | 14 | 15 | XACHIEVEMENT_TYPE_COMPLETION | 1 |
+
 The achievement icons can be downloaded via the `printf("https://image-ssl.xboxlive.com/global/t.%x/ach/0/%x", dwTitleID, dwImageId)` style URLs, where `dwTitleID` is `434d082f` for FUEL and `dwImageId` is any of the values below in hex. There don't appear to be any icons for the "missing" `dwImageId`s on the server, for example https://image-ssl.xboxlive.com/global/t.434d082f/ach/0/6 results in a 404, at least for FUEL, I cannot speak for other games. There also does not appear to be any authentication requirement to request the icons, so it would be easy to mass scrape these if you know title ids and assume a range of `dwImageId` values to try. Icon used for each `dwImageId`:
 
 | dwImageId | Icon |
