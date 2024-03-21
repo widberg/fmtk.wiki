@@ -65,7 +65,7 @@ FUEL uses the following exported functions from `xlive.dll`. The "XLiveLessNess 
 | 18 | XSocketRecv | ✔️ |  |
 | 20 | XSocketRecvFrom | ✔️ |  |
 | 22 | XSocketSend | ✔️ |  |
-| 24 | XSocketSendTo | ✔️ |  |
+| 24 | XSocketSendTo | ✔️ (Does not implicitly bind unbound sockets) |  |
 | 26 | XSocketInet_Addr | ✔️ |  |
 | 37 | XSocketHTONL | ✔️ |  |
 | 38 | XSocketNTOHS | ✔️ |  |
