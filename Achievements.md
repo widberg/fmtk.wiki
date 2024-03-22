@@ -2,7 +2,7 @@ In FUEL, the 46 achievements are handled by Games for Windows - Live (see [XLive
 
 ## Achievement List
 
-Poorly stitched-together scroll of the achievement menu in GFWL (sorted roughly in the order I achieved them, most recent at the top):
+Poorly stitched-together scroll of the achievement menu in GFWL (sorted in the order I achieved them, most recent at the top):
 
 ![achievements](https://github.com/widberg/fmtk/assets/6676723/fc4ae5f9-1543-4a68-aa17-70041ef7665e)
 
