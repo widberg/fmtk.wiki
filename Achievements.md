@@ -2,7 +2,7 @@ In FUEL, the 46 achievements are handled by Games for Windows - Live (see [XLive
 
 ## Achievement List
 
-Poorly stitched-together scroll of the achievement menu in GFWL (sorted in the order I achieved them, most recent at the top):
+Poorly stitched-together scroll of the achievement menu in GFWL (sorted in the order I achieved them, most recent at the top, ties broken by `dwId` higher IDs first):
 
 ![achievements](https://github.com/widberg/fmtk/assets/6676723/fc4ae5f9-1543-4a68-aa17-70041ef7665e)
 
@@ -10,7 +10,7 @@ View of an individual achievement:
 
 ![achievment](https://github.com/widberg/fmtk/assets/6676723/2b35321b-0f4c-4ac6-90f7-18d1211086cf)
 
-Table of `XACHIEVEMENT_DETAILS` values (sorted by `dwId` ascending, the actual data is sorted as in the screenshot above):
+Table of `XACHIEVEMENT_DETAILS` values (sorted by `dwId` ascending, the actual data is sorted roughly as in the screenshot above, it seems there are some differences when the `ftAchieved`s are equal. The enumerator data is likely sorted by the order achievements are written):
 
 | dwId | pwszLabel | pwszDescription | pwszUnachieved | dwImageId | dwCred | dwFlags.XACHIEVEMENT_TYPE | dwFlags.XACHIEVEMENT_DETAILS_SHOWUNACHIEVED |
 | --- | --- | --- | --- | --- | --- | --- | --- |
