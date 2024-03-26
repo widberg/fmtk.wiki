@@ -40,6 +40,7 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [Process Dump](http://split-code.com/processdump.html) - Dump running process as PEs to disk
 * [Offbreak](https://aluigi.altervista.org/mytoolz.htm#offbreak) - Tool for debugging file access
 * [Steamless](https://github.com/atom0s/Steamless) - Steamless is a DRM remover of the SteamStub variants
+* [ReClass.NET](https://github.com/ReClassNET/ReClass.NET) - Formatted memory viewer
 
 ## Tools for GameCube games
 
