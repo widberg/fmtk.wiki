@@ -2,6 +2,8 @@ See the [Tron: Evolution Mod Documentation on XLive](https://tem.nekz.me/reverse
 
 The game can also handle updates using GFWL via [FuelUpdate.exe](FuelUpdate.exe). For information about FUEL's achievements, see the [Achievements entry](Achievements). A cool table of the state of all the GFWL games can be found in the ["I compiled a full guide on GFWL" /r/GFWLive post by /u/crvyln](https://www.reddit.com/r/GFWLive/comments/16oy5nh/i_compiled_a_full_guide_on_gfwl/). A complete list of [XLive Exports (Ordinal <-> Symbol Name)](https://gitlab.com/GlitchyScripts/xlivelessness/-/blob/master/xlivelessness/xlive_exports.def).
 
+The title ID for FUEL on GFWL is `434d082f` and on Xbox 360 it is `434d080d`; since we are modding the PC game, we only care about the former.
+
 ## Original XLive
 
 The original GFWL installer can be downloaded from [the PCGamingWiki Microsoft Games for Windows - LIVE software page](https://community.pcgamingwiki.com/files/file/1012-microsoft-games-for-windows-live/). You can still sign in to and use the original GFWL by [signing in via the Xbox app](https://answers.microsoft.com/en-us/xbox/forum/all/games-for-windows-live-sign-in/fe4519a0-d5cf-4089-aef3-f0f4758f11b4) ([Xbox App Microsoft Store page](https://apps.microsoft.com/detail/9mv0b5hzvk9z?hl=en-US&gl=US)) before launching the game. Trying to sign in through the in-game HUD will not work if you are not already signed in via Xbox. The Games for Windows Marketplace program no longer allows you to log in and is functionally useless so you will need to acquire the game files from somewhere else.
