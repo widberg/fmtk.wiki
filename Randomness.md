@@ -21,6 +21,8 @@ int rand() {
 
 [Lehmer random number generator](https://en.wikipedia.org/wiki/Lehmer_random_number_generator)
 
+Similar to the `Ran1` that appears in the [Random_Z from MixedRealityToolkit/SpatialUnderstanding](https://github.com/microsoft/MixedRealityToolkit/blob/main/SpatialUnderstanding/Src/Engine/Random_Z.cpp).
+
 Gets called way more often than `rand`.
 
 ## Constants and Static State
