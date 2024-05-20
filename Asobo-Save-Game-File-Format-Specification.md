@@ -37,7 +37,7 @@ struct SaveGameData
 };
 ```
 
-The following is an 010 Editor template for the decompressed save data.
+The following is an 010 Editor template for the decompressed save data. One of the unnamed fields must be the trick count (when the guy does weird shit with his legs on bikes and quads).
 
 ```cpp
 struct AlignedCString
