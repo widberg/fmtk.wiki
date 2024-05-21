@@ -76,6 +76,7 @@ More general resources related to the game engine. Entries in this category are 
 [Data Classes](Data-Classes)  
 [WinConsole_Z](WinConsole_Z)  
 [Randomness](https://github.com/widberg/fmtk/wiki/Randomness)  
+[Binary Similarity](https://github.com/widberg/fmtk/wiki/Binary-Similarity)  
 
 ### FMTK Resources
 
