@@ -3,6 +3,15 @@ The `binkw32.dll` that comes with the Steam version of FUEL is from Bink 1.8s (r
 [Bink Development History](https://www.radgametools.com/bnkhist.htm#:~:text=Changes%20from%201.8r%20to%201.8s%20(01%2D25%2D2007))
 
 ```plaintext
+D:\SteamLibrary\steamapps\common\FUEL>md5sum binkw32.dll
+4321b58a3948a41ef1a6d256f3e06d92 *binkw32.dll
+
+D:\SteamLibrary\steamapps\common\FUEL>sha1sum binkw32.dll
+6ffd4e572e362964ce6291195d92edc5c159638d *binkw32.dll
+
+D:\SteamLibrary\steamapps\common\FUEL>sha256sum binkw32.dll
+2f33fe1c63f7fadb70a9fb090ea99188a7d85fe4c0d48e9f3493dc84a3caf18f *binkw32.dll
+
 D:\SteamLibrary\steamapps\common\FUEL> sigcheck -nobanner -a .\binkw32.dll
 D:\SteamLibrary\steamapps\common\FUEL\binkw32.dll:
         Verified:       Unsigned
