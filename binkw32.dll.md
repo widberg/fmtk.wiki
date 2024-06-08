@@ -1,4 +1,4 @@
-The `binkw32.dll` that comes with the Steam version of FUEL is from Bink 1.8s and the binary version is 1.8.19.0.
+The `binkw32.dll` that comes with the Steam version of FUEL is from Bink 1.8s (released 01-25-2007) and the binary version is 1.8.19.0.
 
 [Bink Development History](https://www.radgametools.com/bnkhist.htm#:~:text=Changes%20from%201.8r%20to%201.8s%20(01%2D25%2D2007))
 
