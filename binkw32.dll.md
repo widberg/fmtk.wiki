@@ -29,3 +29,10 @@ I cannot seem to find the Bink 1.8s SDK anywhere but I did find some stuff for B
 [rad.h](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/rad.h)  
 
 And for Bink 1.5y (2003-09-23) SDK and tools from [betaarchive.com](https://www.betaarchive.com/forum/viewtopic.php?t=23025) and [archive.org](https://archive.org/details/radtools-1.5y-2003) respectively.
+
+And for Bink 0.8e (1999-04-02) SDK from [aliens-vs-predator](https://github.com/miohtama/aliens-vs-predator)
+
+[bink.c](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/bink.c)  
+[bink.h](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/bink.h)  
+[bink_Rad.h](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/bink_Rad.h)  
+[RAD.H](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/RAD.H)  
