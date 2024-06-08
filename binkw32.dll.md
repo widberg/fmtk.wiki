@@ -60,3 +60,5 @@ I cannot find the Bink 1.8s SDK anywhere but I found some stuff for other versio
 | 1.9i (2008-10-31) (Xbox) | [Hengle/misc_microsoft_gamedev_source_code](https://github.com/Hengle/misc_microsoft_gamedev_source_code) | [Bink/xbox](https://github.com/Hengle/misc_microsoft_gamedev_source_code/tree/master/misc_microsoft_gamedev_source_code/misc_microsoft_gamedev_source_code/extlib/Bink/xbox) |
 
 Files I can't download because I'm not Chinese: https://www.programmerall.com/article/9401563813/ (https://pan.baidu.com/s/1nv5Pm2H Key: 5sx9), https://www.ymcn.org/280985.html
+
+N.B. I tripped and learned too much while assembling this page. See [IgaCells.tsc](IgaCells.tsc).
