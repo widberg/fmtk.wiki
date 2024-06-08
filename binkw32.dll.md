@@ -26,6 +26,13 @@ I cannot seem to find the Bink 1.8s SDK anywhere but I did find some stuff for B
 
 [BinkSDK](https://github.com/osfarrapos/spree/tree/master/project2/Library/BinkSDK)
 
+And for Bink 1.8w (2007-07-13) from [SourceEngine2007](https://github.com/VSES/SourceEngine2007)
+
+[bink.h](https://github.com/VSES/SourceEngine2007/blob/master/src_main/common/bink/bink.h)  
+[binkw32.dll](https://github.com/VSES/SourceEngine2007/blob/master/game/bin/binkw32.dll)  
+[binkw32.lib](https://github.com/VSES/SourceEngine2007/blob/master/src_main/lib/common/binkw32.lib)  
+[radbase.h](https://github.com/VSES/SourceEngine2007/blob/master/src_main/common/bink/radbase.h)  
+
 And for Bink 1.0p (2000-06-26) from [Jedi-Academy](https://github.com/grayj/Jedi-Academy) and [jedi-outcast](https://github.com/ioquake/jedi-outcast)
 
 [bink.h](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/bink.h)  
@@ -38,5 +45,7 @@ And for Bink 0.8e (1999-04-02) SDK from [aliens-vs-predator](https://github.com/
 
 [bink.c](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/bink.c)  
 [bink.h](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/bink.h)  
+[binkw32.dll](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/binkw32.dll)  
+[binkw32.lib](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/binkw32.lib)  
 [bink_Rad.h](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/bink_Rad.h)  
 [RAD.H](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/RAD.H)  
