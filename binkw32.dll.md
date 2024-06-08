@@ -28,4 +28,4 @@ I cannot seem to find the Bink 1.8s SDK anywhere but I did find some stuff for B
 [binkw32.lib](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/binkw32.lib)  
 [rad.h](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/rad.h)  
 
-[betaarchive.com Bink 1.5y (2003-09-23)](https://www.betaarchive.com/forum/viewtopic.php?t=23025)
+And for Bink 1.5y (2003-09-23) from [betaarchive.com](https://www.betaarchive.com/forum/viewtopic.php?t=23025)
