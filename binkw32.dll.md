@@ -1,4 +1,4 @@
-The `binkw32.dll` that comes with the Steam version of FUEL is from Bink 1.8s (released 01-25-2007) and the binary version is 1.8.19.0.
+The `binkw32.dll` that comes with the Steam version of FUEL is from Bink 1.8s (released 2007-01-25) and the binary version is 1.8.19.0.
 
 [Bink Development History](https://www.radgametools.com/bnkhist.htm#:~:text=Changes%20from%201.8r%20to%201.8s%20(01%2D25%2D2007))
 
@@ -27,3 +27,5 @@ I cannot seem to find the Bink 1.8s SDK anywhere but I did find some stuff for B
 [bink.h](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/bink.h)  
 [binkw32.lib](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/binkw32.lib)  
 [rad.h](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/rad.h)  
+
+[betaarchive.com Bink 1.5y (2003-09-23)](https://www.betaarchive.com/forum/viewtopic.php?t=23025)
