@@ -74,43 +74,18 @@ And for Bink 0.8e (1999-04-02) SDK from [aliens-vs-predator](https://github.com/
 [bink_Rad.h](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/bink_Rad.h)  
 [RAD.H](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/RAD.H)  
 
-And for Bink 0.9h (1999-09-02) SDK from [Monopoly](https://github.com/RetailGameSourceCode/Monopoly)
-
-[Bink](https://github.com/RetailGameSourceCode/Monopoly/tree/master/Source/Bink)
-
-And for Bink 1.5g (2002-05-15) SDK from (Xbox) [kelly-slaters-pro-surfer](https://github.com/historicalsource/kelly-slaters-pro-surfer) and (PC) [HoAE_Evolution_Engine](https://github.com/IlyaBisec/HoAE_Evolution_Engine/blob/unchanged_neo/COSSACKS2/Bink/)
-
-[BINK.H](https://github.com/historicalsource/kelly-slaters-pro-surfer/blob/main/NVL/XBOX/BINK.H)  
-[RAD.H](https://github.com/historicalsource/kelly-slaters-pro-surfer/blob/main/NVL/XBOX/RAD.H)  
-[radbase.h](https://github.com/historicalsource/kelly-slaters-pro-surfer/blob/main/NVL/XBOX/radbase.h)  
-
-And for Bink 1.5L (2002-09-25) SDK from (GameCube) [shr.tar](https://github.com/RolphWoggom/shr.tar) and [Simpsons](https://github.com/FlexodMR/Simpsons)
-
-[GameCube/Bink](https://github.com/RolphWoggom/shr.tar/blob/master/Simpsons%20Hit%26Run/game/libs/sdks/GameCube/Bink)
-
-And for Bink 1.5s (2003-01-14) SDK from (Xbox) [shr.tar](https://github.com/RolphWoggom/shr.tar) and [Simpsons](https://github.com/FlexodMR/Simpsons)
-
-[XBox/Bink](https://github.com/RolphWoggom/shr.tar/tree/master/Simpsons%20Hit%26Run/game/libs/sdks/XBox/Bink)
-
-And for Bink 1.5k (2002-09-09) SDK from (PC) [shr.tar](https://github.com/RolphWoggom/shr.tar) and [Simpsons](https://github.com/FlexodMR/Simpsons)
-
-[win32/Bink](https://github.com/RolphWoggom/shr.tar/tree/master/Simpsons%20Hit%26Run/game/libs/sdks/win32/Bink)
-
-And for Bink 1.1d SDK (Xbox) from [xbox_leak_may_2020](https://github.com/xerohour/xbox_leak_may_2020)
-
-[Bink](https://github.com/xerohour/xbox_leak_may_2020/tree/master/xbox_leak_may_2020/xbox%20trunk/xbox/private/ui/Xdemo/XDemos/XDemos/Bink)
-
-And for Bink 1.5v SDK from [Far-Cry-1-Source-Full](https://github.com/StrongPC123/Far-Cry-1-Source-Full) and [FarCry](https://github.com/n1f7/FarCry)
-
-[BinkSDK](https://github.com/StrongPC123/Far-Cry-1-Source-Full/tree/main/BinkSDK)
-
-And for Bink 1.0q SDK from [madebr/OniFoxed](https://github.com/madebr/OniFoxed) and [hogsy/OniFoxed](https://github.com/hogsy/OniFoxed)
-
-[BinkHeaders](https://github.com/madebr/OniFoxed/tree/main/BungieFrameWork/BFW_Source/BFW_Bink/BinkHeaders)
-
 | Version | Source | Files |
 | --- | --- | --- |
-| 1.0t (2000-09-09) | [EDuke4_20011026](https://github.com/ProjectNukem/EDuke4_20011026) | [BINK.H](https://github.com/ProjectNukem/EDuke4_20011026/blob/main/Duke4/Engine/Inc/BINK.H) [binkw32.lib](https://github.com/ProjectNukem/EDuke4_20011026/blob/main/Duke4/Engine/Lib/binkw32.lib) [rad.h](https://github.com/ProjectNukem/EDuke4_20011026/blob/main/Duke4/Engine/Inc/rad.h) |
+| 0.9h (1999-09-02) | [RetailGameSourceCode/Monopoly](https://github.com/RetailGameSourceCode/Monopoly) | [Bink](https://github.com/RetailGameSourceCode/Monopoly/tree/master/Source/Bink) |
+| 1.0t (2000-09-09) | [ProjectNukem/EDuke4_20011026](https://github.com/ProjectNukem/EDuke4_20011026) | [BINK.H](https://github.com/ProjectNukem/EDuke4_20011026/blob/main/Duke4/Engine/Inc/BINK.H) [binkw32.lib](https://github.com/ProjectNukem/EDuke4_20011026/blob/main/Duke4/Engine/Lib/binkw32.lib) [rad.h](https://github.com/ProjectNukem/EDuke4_20011026/blob/main/Duke4/Engine/Inc/rad.h) |
+| 1.0q (2000-07-10) | [madebr/OniFoxed](https://github.com/madebr/OniFoxed) [hogsy/OniFoxed](https://github.com/hogsy/OniFoxed) | [BinkHeaders](https://github.com/madebr/OniFoxed/tree/main/BungieFrameWork/BFW_Source/BFW_Bink/BinkHeaders) |
+| 1.1d (2001-08-21) | [xerohour/xbox_leak_may_2020](https://github.com/xerohour/xbox_leak_may_2020) | [Bink](https://github.com/xerohour/xbox_leak_may_2020/tree/master/xbox_leak_may_2020/xbox%20trunk/xbox/private/ui/Xdemo/XDemos/XDemos/Bink) |
+| 1.5g (2002-05-15) (Xbox) | [historicalsource/kelly-slaters-pro-surfer](https://github.com/historicalsource/kelly-slaters-pro-surfer) | [BINK.H](https://github.com/historicalsource/kelly-slaters-pro-surfer/blob/main/NVL/XBOX/BINK.H) [RAD.H](https://github.com/historicalsource/kelly-slaters-pro-surfer/blob/main/NVL/XBOX/RAD.H) [radbase.h](https://github.com/historicalsource/kelly-slaters-pro-surfer/blob/main/NVL/XBOX/radbase.h) |
+| 1.5g (2002-05-15) | [IlyaBisec/HoAE_Evolution_Engine](https://github.com/IlyaBisec/HoAE_Evolution_Engine) | [Bink](https://github.com/IlyaBisec/HoAE_Evolution_Engine/blob/unchanged_neo/COSSACKS2/Bink) |
+| 1.5k (2002-09-09) | [RolphWoggom/shr.tar](https://github.com/RolphWoggom/shr.tar) [Simpsons](https://github.com/FlexodMR/Simpsons) | [win32/Bink](https://github.com/RolphWoggom/shr.tar/tree/master/Simpsons%20Hit%26Run/game/libs/sdks/win32/Bink) |
+| 1.5L (2002-09-25) (GC) | [RolphWoggom/shr.tar](https://github.com/RolphWoggom/shr.tar) [Simpsons](https://github.com/FlexodMR/Simpsons) | [GameCube/Bink](https://github.com/RolphWoggom/shr.tar/blob/master/Simpsons%20Hit%26Run/game/libs/sdks/GameCube/Bink) |
+| 1.5s (2003-01-14) (Xbox) | [RolphWoggom/shr.tar](https://github.com/RolphWoggom/shr.tar) [Simpsons](https://github.com/FlexodMR/Simpsons) | [XBox/Bink](https://github.com/RolphWoggom/shr.tar/tree/master/Simpsons%20Hit%26Run/game/libs/sdks/XBox/Bink) |
+| 1.5v (2003-04-12) | [StrongPC123/Far-Cry-1-Source-Full](https://github.com/StrongPC123/Far-Cry-1-Source-Full) [FarCry](https://github.com/n1f7/FarCry) | [BinkSDK](https://github.com/StrongPC123/Far-Cry-1-Source-Full/tree/main/BinkSDK) |
 | 1.5y (2003-09-23) | [seilweiss/incredibles](https://github.com/seilweiss/incredibles) | [bink](https://github.com/seilweiss/incredibles/tree/main/include/bink) |
 | 1.6b (2003-12-09) | [Hyski/PoL1.62.002](https://github.com/Hyski/PoL1.62.002) | [bink](https://github.com/Hyski/PoL1.62.002/tree/master/src/external/bink) |
 | 1.6c (2004-01-20) | [KD-lab-Open-Source/qdEngine](https://github.com/KD-lab-Open-Source/qdEngine) | [bink.h](https://github.com/KD-lab-Open-Source/qdEngine/blob/main/src/XLibs/Heap/bink.h) [binkw32.lib](https://github.com/KD-lab-Open-Source/qdEngine/blob/main/src/XLibs/Heap/VC7.1/binkw32.lib) [radbase.h](https://github.com/KD-lab-Open-Source/qdEngine/blob/main/src/XLibs/Heap/radbase.h) |
