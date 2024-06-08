@@ -48,45 +48,22 @@ And for Bink 1.9c (2008-01-15) from [CSBTE](https://github.com/yanzipei/CSBTE) a
 [bink](https://github.com/yanzipei/CSBTE/tree/master/Library/bink)  
 [binkw32.dll](https://github.com/yanzipei/CSBTE/blob/master/Compiled/cstrike/cl_dlls/binkw32.dll)  
 
-And for Bink 1.5J (2002-06-24) from [ub-source113](https://subversion.assembla.com/svn/ub-source113) (username: admin, password: admin)
-
-[bink.h](https://subversion.assembla.com/svn/ub-source113/Utils/bink.h)  
-[binkw32.lib](https://subversion.assembla.com/svn/ub-source113/binkw32.lib)  
-
-And for Bink 1.0p (2000-06-26) from [Jedi-Academy](https://github.com/grayj/Jedi-Academy) and [jedi-outcast](https://github.com/ioquake/jedi-outcast)
-
-[bink.h](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/bink.h)  
-[binkw32.lib](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/binkw32.lib)  
-[rad.h](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/rad.h)  
-
-And for Bink 1.5y (2003-09-23) SDK and tools
-
-[betaarchive.com](https://www.betaarchive.com/forum/viewtopic.php?t=23025)  
-[archive.org](https://archive.org/details/radtools-1.5y-2003)   
-[BinkSDK](https://github.com/davidyj/starhome/tree/master/trunk/code/server/sdk/External/BinkSDK)  
-
-And for Bink 0.8e (1999-04-02) SDK from [aliens-vs-predator](https://github.com/miohtama/aliens-vs-predator)
-
-[bink.c](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/bink.c)  
-[bink.h](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/bink.h)  
-[binkw32.dll](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/binkw32.dll)  
-[binkw32.lib](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/binkw32.lib)  
-[bink_Rad.h](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/bink_Rad.h)  
-[RAD.H](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/RAD.H)  
-
 | Version | Source | Files |
 | --- | --- | --- |
+| 0.8e (1999-04-02) | [miohtama/aliens-vs-predator](https://github.com/miohtama/aliens-vs-predator) | [bink.c](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/bink.c) [bink.h](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/bink.h) [binkw32.dll](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/binkw32.dll) [binkw32.lib](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/binkw32.lib) [bink_Rad.h](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/bink_Rad.h) [RAD.H](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/RAD.H) |
 | 0.9h (1999-09-02) | [RetailGameSourceCode/Monopoly](https://github.com/RetailGameSourceCode/Monopoly) | [Bink](https://github.com/RetailGameSourceCode/Monopoly/tree/master/Source/Bink) |
-| 1.0t (2000-09-09) | [ProjectNukem/EDuke4_20011026](https://github.com/ProjectNukem/EDuke4_20011026) | [BINK.H](https://github.com/ProjectNukem/EDuke4_20011026/blob/main/Duke4/Engine/Inc/BINK.H) [binkw32.lib](https://github.com/ProjectNukem/EDuke4_20011026/blob/main/Duke4/Engine/Lib/binkw32.lib) [rad.h](https://github.com/ProjectNukem/EDuke4_20011026/blob/main/Duke4/Engine/Inc/rad.h) |
+| 1.0p (2000-06-26) | [grayj/Jedi-Academy](https://github.com/grayj/Jedi-Academy) [ioquake/jedi-outcast](https://github.com/ioquake/jedi-outcast) | [bink.h](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/bink.h) [binkw32.lib](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/binkw32.lib) [rad.h](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/rad.h) |
 | 1.0q (2000-07-10) | [madebr/OniFoxed](https://github.com/madebr/OniFoxed) [hogsy/OniFoxed](https://github.com/hogsy/OniFoxed) | [BinkHeaders](https://github.com/madebr/OniFoxed/tree/main/BungieFrameWork/BFW_Source/BFW_Bink/BinkHeaders) |
+| 1.0t (2000-09-09) | [ProjectNukem/EDuke4_20011026](https://github.com/ProjectNukem/EDuke4_20011026) | [BINK.H](https://github.com/ProjectNukem/EDuke4_20011026/blob/main/Duke4/Engine/Inc/BINK.H) [binkw32.lib](https://github.com/ProjectNukem/EDuke4_20011026/blob/main/Duke4/Engine/Lib/binkw32.lib) [rad.h](https://github.com/ProjectNukem/EDuke4_20011026/blob/main/Duke4/Engine/Inc/rad.h) |
 | 1.1d (2001-08-21) | [xerohour/xbox_leak_may_2020](https://github.com/xerohour/xbox_leak_may_2020) | [Bink](https://github.com/xerohour/xbox_leak_may_2020/tree/master/xbox_leak_may_2020/xbox%20trunk/xbox/private/ui/Xdemo/XDemos/XDemos/Bink) |
 | 1.5g (2002-05-15) (Xbox) | [historicalsource/kelly-slaters-pro-surfer](https://github.com/historicalsource/kelly-slaters-pro-surfer) | [BINK.H](https://github.com/historicalsource/kelly-slaters-pro-surfer/blob/main/NVL/XBOX/BINK.H) [RAD.H](https://github.com/historicalsource/kelly-slaters-pro-surfer/blob/main/NVL/XBOX/RAD.H) [radbase.h](https://github.com/historicalsource/kelly-slaters-pro-surfer/blob/main/NVL/XBOX/radbase.h) |
 | 1.5g (2002-05-15) | [IlyaBisec/HoAE_Evolution_Engine](https://github.com/IlyaBisec/HoAE_Evolution_Engine) | [Bink](https://github.com/IlyaBisec/HoAE_Evolution_Engine/blob/unchanged_neo/COSSACKS2/Bink) |
+| 1.5J (2002-06-24) | https://subversion.assembla.com/svn/ub-source113 (username: admin, password: admin) | [bink.h](https://subversion.assembla.com/svn/ub-source113/Utils/bink.h) [binkw32.lib](https://subversion.assembla.com/svn/ub-source113/binkw32.lib) |
 | 1.5k (2002-09-09) | [RolphWoggom/shr.tar](https://github.com/RolphWoggom/shr.tar) [Simpsons](https://github.com/FlexodMR/Simpsons) | [win32/Bink](https://github.com/RolphWoggom/shr.tar/tree/master/Simpsons%20Hit%26Run/game/libs/sdks/win32/Bink) |
 | 1.5L (2002-09-25) (GC) | [RolphWoggom/shr.tar](https://github.com/RolphWoggom/shr.tar) [Simpsons](https://github.com/FlexodMR/Simpsons) | [GameCube/Bink](https://github.com/RolphWoggom/shr.tar/blob/master/Simpsons%20Hit%26Run/game/libs/sdks/GameCube/Bink) |
 | 1.5s (2003-01-14) (Xbox) | [RolphWoggom/shr.tar](https://github.com/RolphWoggom/shr.tar) [Simpsons](https://github.com/FlexodMR/Simpsons) | [XBox/Bink](https://github.com/RolphWoggom/shr.tar/tree/master/Simpsons%20Hit%26Run/game/libs/sdks/XBox/Bink) |
 | 1.5v (2003-04-12) | [StrongPC123/Far-Cry-1-Source-Full](https://github.com/StrongPC123/Far-Cry-1-Source-Full) [FarCry](https://github.com/n1f7/FarCry) | [BinkSDK](https://github.com/StrongPC123/Far-Cry-1-Source-Full/tree/main/BinkSDK) |
-| 1.5y (2003-09-23) | [seilweiss/incredibles](https://github.com/seilweiss/incredibles) | [bink](https://github.com/seilweiss/incredibles/tree/main/include/bink) |
+| 1.5y (2003-09-23) | [seilweiss/incredibles](https://github.com/seilweiss/incredibles) [davidyj/starhome](https://github.com/davidyj/starhome) [betaarchive.com](https://www.betaarchive.com/forum/viewtopic.php?t=23025) [archive.org](https://archive.org/details/radtools-1.5y-2003) | [bink](https://github.com/seilweiss/incredibles/tree/main/include/bink) [BinkSDK](https://github.com/davidyj/starhome/tree/master/trunk/code/server/sdk/External/BinkSDK) [betaarchive.com](https://www.betaarchive.com/forum/viewtopic.php?t=23025) [archive.org](https://archive.org/details/radtools-1.5y-2003) |
 | 1.6b (2003-12-09) | [Hyski/PoL1.62.002](https://github.com/Hyski/PoL1.62.002) | [bink](https://github.com/Hyski/PoL1.62.002/tree/master/src/external/bink) |
 | 1.6c (2004-01-20) | [KD-lab-Open-Source/qdEngine](https://github.com/KD-lab-Open-Source/qdEngine) | [bink.h](https://github.com/KD-lab-Open-Source/qdEngine/blob/main/src/XLibs/Heap/bink.h) [binkw32.lib](https://github.com/KD-lab-Open-Source/qdEngine/blob/main/src/XLibs/Heap/VC7.1/binkw32.lib) [radbase.h](https://github.com/KD-lab-Open-Source/qdEngine/blob/main/src/XLibs/Heap/radbase.h) |
 | 1.9i (2008-10-31) (Xbox) | [Hengle/misc_microsoft_gamedev_source_code](https://github.com/Hengle/misc_microsoft_gamedev_source_code) | [Bink/xbox](https://github.com/Hengle/misc_microsoft_gamedev_source_code/tree/master/misc_microsoft_gamedev_source_code/misc_microsoft_gamedev_source_code/extlib/Bink/xbox) |
