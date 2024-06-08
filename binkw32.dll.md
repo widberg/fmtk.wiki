@@ -39,6 +39,11 @@ And for Bink 1.9c (2008-01-15) from [CSBTE](https://github.com/yanzipei/CSBTE) a
 [bink](https://github.com/yanzipei/CSBTE/tree/master/Library/bink)  
 [binkw32.dll](https://github.com/yanzipei/CSBTE/blob/master/Compiled/cstrike/cl_dlls/binkw32.dll)  
 
+And for Bink 1.5J (2002-06-24) from [ub-source113](https://subversion.assembla.com/svn/ub-source113) (username: admin, password: admin)
+
+[bink.h](https://subversion.assembla.com/svn/ub-source113/Utils/bink.h)  
+[binkw32.lib](https://subversion.assembla.com/svn/ub-source113/binkw32.lib)  
+
 And for Bink 1.0p (2000-06-26) from [Jedi-Academy](https://github.com/grayj/Jedi-Academy) and [jedi-outcast](https://github.com/ioquake/jedi-outcast)
 
 [bink.h](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/bink.h)  
