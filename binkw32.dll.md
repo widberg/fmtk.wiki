@@ -103,3 +103,15 @@ And for Bink 1.1d SDK (Xbox) from [xbox_leak_may_2020](https://github.com/xeroho
 And for Bink 1.5v SDK from [Far-Cry-1-Source-Full](https://github.com/StrongPC123/Far-Cry-1-Source-Full) and [FarCry](https://github.com/n1f7/FarCry)
 
 [BinkSDK](https://github.com/StrongPC123/Far-Cry-1-Source-Full/tree/main/BinkSDK)
+
+And for Bink 1.0q SDK from [madebr/OniFoxed](https://github.com/madebr/OniFoxed) and [hogsy/OniFoxed](https://github.com/hogsy/OniFoxed)
+
+[BinkHeaders](https://github.com/madebr/OniFoxed/tree/main/BungieFrameWork/BFW_Source/BFW_Bink/BinkHeaders)
+
+| Version | Source | Files |
+| --- | --- | --- |
+| 1.0t (2000-09-09) | [EDuke4_20011026](https://github.com/ProjectNukem/EDuke4_20011026) | [BINK.H](https://github.com/ProjectNukem/EDuke4_20011026/blob/main/Duke4/Engine/Inc/BINK.H) [binkw32.lib](https://github.com/ProjectNukem/EDuke4_20011026/blob/main/Duke4/Engine/Lib/binkw32.lib) [rad.h](https://github.com/ProjectNukem/EDuke4_20011026/blob/main/Duke4/Engine/Inc/rad.h) |
+| 1.5y (2003-09-23) | [seilweiss/incredibles](https://github.com/seilweiss/incredibles) | [bink](https://github.com/seilweiss/incredibles/tree/main/include/bink) |
+| 1.6b (2003-12-09) | [Hyski/PoL1.62.002](https://github.com/Hyski/PoL1.62.002) | [bink](https://github.com/Hyski/PoL1.62.002/tree/master/src/external/bink) |
+| 1.6c (2004-01-20) | [KD-lab-Open-Source/qdEngine](https://github.com/KD-lab-Open-Source/qdEngine) | [bink.h](https://github.com/KD-lab-Open-Source/qdEngine/blob/main/src/XLibs/Heap/bink.h) [binkw32.lib](https://github.com/KD-lab-Open-Source/qdEngine/blob/main/src/XLibs/Heap/VC7.1/binkw32.lib) [radbase.h](https://github.com/KD-lab-Open-Source/qdEngine/blob/main/src/XLibs/Heap/radbase.h) |
+| 1.9i (2008-10-31) (Xbox) | [Hengle/misc_microsoft_gamedev_source_code](https://github.com/Hengle/misc_microsoft_gamedev_source_code) | [Bink/xbox](https://github.com/Hengle/misc_microsoft_gamedev_source_code/tree/master/misc_microsoft_gamedev_source_code/misc_microsoft_gamedev_source_code/extlib/Bink/xbox) |
