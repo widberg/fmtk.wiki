@@ -12,7 +12,7 @@ D:\SteamLibrary\steamapps\common\FUEL>sha1sum binkw32.dll
 D:\SteamLibrary\steamapps\common\FUEL>sha256sum binkw32.dll
 2f33fe1c63f7fadb70a9fb090ea99188a7d85fe4c0d48e9f3493dc84a3caf18f *binkw32.dll
 
-D:\SteamLibrary\steamapps\common\FUEL> sigcheck -nobanner -a .\binkw32.dll
+D:\SteamLibrary\steamapps\common\FUEL> sigcheck -nobanner -a binkw32.dll
 D:\SteamLibrary\steamapps\common\FUEL\binkw32.dll:
         Verified:       Unsigned
         Link date:      6:44 PM 3/1/2007
