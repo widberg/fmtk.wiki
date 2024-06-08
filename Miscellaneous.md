@@ -18,6 +18,7 @@ Notes about the purpose of files, directories, and registry keys used by the gam
 [IntelLaptopGamingF.dll](IntelLaptopGamingF.dll)  
 [VehiclesParam.tsc](VehiclesParam.tsc)  
 [DX9Redist](DX9Redist)  
+[binkw32.dll](binkw32.dll)  
 
 ### Reference Tables
 
