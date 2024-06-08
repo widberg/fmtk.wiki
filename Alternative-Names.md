@@ -53,7 +53,7 @@ d:\work\OffRoad\OffRoadM.pdb
 
 ## Possible Series of Events
 
-Prominent Zouna Underground community member TwoSpacesSG has theorized a series of events that could have led to this name being used at some point during development. This is pure speculation on his part, but it is fun to imagine things so I'll include it here.
+Infamous Zouna Underground community member TwoSpacesSG has theorized a series of events that could have led to this name being used at some point during development. This is pure speculation on his part, but it is fun to imagine things so I'll include it here.
 
 * On the Polish presentation, the two companies present were EA and Ubisoft
 * EA has bought the rights to Acclaim's Burnout series, so I wonder if they've also done the same with Acclaim's ATV Quad Power Racing series, and ATV Outlawed was their attempted continuation
@@ -61,5 +61,7 @@ Prominent Zouna Underground community member TwoSpacesSG has theorized a series 
 * Acclaim cancels ATV 3 due to bankruptcy
 * EA buys the rights to the Acclaim ATV series
 * EA and Asobo by some combination of events reach an agreement to make ATV 3 (Outlawed) again out of their Grand Raid Offroad game
-* For some reason it is cancelled
-* Asobo goes to publishers once more, finds Codemasters and reach an agreement to make it their new IP called FUEL (which did not see continuation)
+* For some reason it is canceled
+* Asobo goes to publishers once more, finds Codemasters, and reaches an agreement to make it their new IP called FUEL (which did not see continuation)
+
+The connection to Acclaim is further corroborated by the presence of the [In-Game Advertisement](IgaCells.tsc) system.
