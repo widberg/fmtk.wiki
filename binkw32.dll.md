@@ -21,3 +21,9 @@ D:\SteamLibrary\steamapps\common\FUEL\binkw32.dll:
         Comments:       Thank you for using Bink and Smacker!
         Entropy:        6.778
 ```
+
+Some stuff for Bink 1.0p from [Jedi-Academy](https://github.com/grayj/Jedi-Academy)
+
+[bink.h](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/bink.h)  
+[binkw32.lib](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/binkw32.lib)  
+[rad.h](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/rad.h)  
