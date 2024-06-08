@@ -33,6 +33,11 @@ And for Bink 1.8w (2007-07-13) from [SourceEngine2007](https://github.com/VSES/S
 [binkw32.lib](https://github.com/VSES/SourceEngine2007/blob/master/src_main/lib/common/binkw32.lib)  
 [radbase.h](https://github.com/VSES/SourceEngine2007/blob/master/src_main/common/bink/radbase.h)  
 
+And for Bink 1.9c () from [CSBTE](https://github.com/yanzipei/CSBTE)
+
+[bink](https://github.com/yanzipei/CSBTE/tree/master/Library/bink)  
+[binkw32.dll](https://github.com/yanzipei/CSBTE/blob/master/Compiled/cstrike/cl_dlls/binkw32.dll)  
+
 And for Bink 1.0p (2000-06-26) from [Jedi-Academy](https://github.com/grayj/Jedi-Academy) and [jedi-outcast](https://github.com/ioquake/jedi-outcast)
 
 [bink.h](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/bink.h)  
