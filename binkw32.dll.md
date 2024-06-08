@@ -31,7 +31,9 @@ D:\SteamLibrary\steamapps\common\FUEL\binkw32.dll:
         Entropy:        6.778
 ```
 
-I cannot find the Bink 1.8s SDK anywhere but I found some stuff for other versions, 1.8r (2006-10-04) being the closest match.
+Other games that use Bink 1.8s include [Painkiller: Overdose](https://www.pcgamingwiki.com/wiki/Painkiller:_Overdose) and [Ratatouille](https://www.pcgamingwiki.com/wiki/Ratatouille).
+
+I cannot find the Bink 1.8s SDK anywhere but I found some stuff for other versions, 1.8r (2006-10-04) being the closest match. Also [vogonsorg/radgametools](https://github.com/vogonsorg/radgametools) contains a ton of `binkw32.dll`s.
 
 | Version | Source | Files |
 | --- | --- | --- |
