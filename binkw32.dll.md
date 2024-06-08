@@ -45,7 +45,11 @@ And for Bink 1.0p (2000-06-26) from [Jedi-Academy](https://github.com/grayj/Jedi
 [binkw32.lib](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/binkw32.lib)  
 [rad.h](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/rad.h)  
 
-And for Bink 1.5y (2003-09-23) SDK and tools from [betaarchive.com](https://www.betaarchive.com/forum/viewtopic.php?t=23025) and [archive.org](https://archive.org/details/radtools-1.5y-2003) respectively.
+And for Bink 1.5y (2003-09-23) SDK and tools
+
+[betaarchive.com](https://www.betaarchive.com/forum/viewtopic.php?t=23025)  
+[archive.org](https://archive.org/details/radtools-1.5y-2003)   
+[BinkSDK](https://github.com/davidyj/starhome/tree/master/trunk/code/server/sdk/External/BinkSDK)  
 
 And for Bink 0.8e (1999-04-02) SDK from [aliens-vs-predator](https://github.com/miohtama/aliens-vs-predator)
 
@@ -55,3 +59,7 @@ And for Bink 0.8e (1999-04-02) SDK from [aliens-vs-predator](https://github.com/
 [binkw32.lib](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/binkw32.lib)  
 [bink_Rad.h](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/bink_Rad.h)  
 [RAD.H](https://github.com/miohtama/aliens-vs-predator/blob/master/source/AvP_vc/3dc/win95/RAD.H)  
+
+And for Bink 0.9h (1999-09-02) SDK from [Monopoly](https://github.com/RetailGameSourceCode/Monopoly)
+
+[Bink](https://github.com/RetailGameSourceCode/Monopoly/tree/master/Source/Bink)
