@@ -1,0 +1,23 @@
+The `binkw32.dll` that comes with the Steam version of FUEL is from Bink 1.8s and the binary version is 1.8.19.0.
+
+[Bink Development History](https://www.radgametools.com/bnkhist.htm#:~:text=Changes%20from%201.8r%20to%201.8s%20(01%2D25%2D2007))
+
+```plaintext
+D:\SteamLibrary\steamapps\common\FUEL> sigcheck -nobanner -a .\binkw32.dll
+D:\SteamLibrary\steamapps\common\FUEL\binkw32.dll:
+        Verified:       Unsigned
+        Link date:      6:44 PM 3/1/2007
+        Publisher:      n/a
+        Company:        RAD Game Tools, Inc.
+        Description:    RAD Video Tools
+        Product:        Bink and Smacker
+        Prod version:   1.8s
+        File version:   1.8s
+        MachineType:    32-bit
+        Binary Version: 1.8.19.0
+        Original Name:  n/a
+        Internal Name:  n/a
+        Copyright:      Copyright (C) 1994-2007, RAD Game Tools, Inc.
+        Comments:       Thank you for using Bink and Smacker!
+        Entropy:        6.778
+```
