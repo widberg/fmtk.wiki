@@ -26,7 +26,7 @@ I cannot seem to find the Bink 1.8s SDK anywhere but I did find some stuff for B
 
 [BinkSDK](https://github.com/osfarrapos/spree/tree/master/project2/Library/BinkSDK)
 
-And for Bink 1.0p (2000-06-26) from [Jedi-Academy](https://github.com/grayj/Jedi-Academy)
+And for Bink 1.0p (2000-06-26) from [Jedi-Academy](https://github.com/grayj/Jedi-Academy) and [jedi-outcast](https://github.com/ioquake/jedi-outcast)
 
 [bink.h](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/bink.h)  
 [binkw32.lib](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/binkw32.lib)  
