@@ -31,7 +31,7 @@ D:\SteamLibrary\steamapps\common\FUEL\binkw32.dll:
         Entropy:        6.778
 ```
 
-I cannot seem to find the Bink 1.8s SDK anywhere but I did find some stuff for Bink 1.8r (2006-10-04) from [spree](https://github.com/osfarrapos/spree)
+I cannot seem to find the Bink 1.8s SDK anywhere but I did find some stuff for Bink 1.8r (2006-10-04) from [spree](https://github.com/osfarrapos/spree) and [CoD4x_Client_new](https://github.com/callofduty4x/CoD4x_Client_new)
 
 [BinkSDK](https://github.com/osfarrapos/spree/tree/master/project2/Library/BinkSDK)
 
@@ -84,11 +84,11 @@ And for Bink 1.5g (2002-05-15) SDK from (Xbox) [kelly-slaters-pro-surfer](https:
 [RAD.H](https://github.com/historicalsource/kelly-slaters-pro-surfer/blob/main/NVL/XBOX/RAD.H)  
 [radbase.h](https://github.com/historicalsource/kelly-slaters-pro-surfer/blob/main/NVL/XBOX/radbase.h)  
 
-And for Bink 1.5L (2002-09-25) SDK from (GameCube) [shr.tar](https://github.com/RolphWoggom/shr.tar)
+And for Bink 1.5L (2002-09-25) SDK from (GameCube) [shr.tar](https://github.com/RolphWoggom/shr.tar) and [Simpsons](https://github.com/FlexodMR/Simpsons)
 
 [GameCube/Bink](https://github.com/RolphWoggom/shr.tar/blob/master/Simpsons%20Hit%26Run/game/libs/sdks/GameCube/Bink)
 
-And for Bink 1.5s (2003-01-14) SDK from (Xbox) [shr.tar](https://github.com/RolphWoggom/shr.tar)
+And for Bink 1.5s (2003-01-14) SDK from (Xbox) [shr.tar](https://github.com/RolphWoggom/shr.tar) and [Simpsons](https://github.com/FlexodMR/Simpsons)
 
 [XBox/Bink](https://github.com/RolphWoggom/shr.tar/tree/master/Simpsons%20Hit%26Run/game/libs/sdks/XBox/Bink)
 
@@ -99,3 +99,7 @@ And for Bink 1.5k (2002-09-09) SDK from (PC) [shr.tar](https://github.com/RolphW
 And for Bink 1.1d SDK (Xbox) from [xbox_leak_may_2020](https://github.com/xerohour/xbox_leak_may_2020)
 
 [Bink](https://github.com/xerohour/xbox_leak_may_2020/tree/master/xbox_leak_may_2020/xbox%20trunk/xbox/private/ui/Xdemo/XDemos/XDemos/Bink)
+
+And for Bink 1.5v SDK from [Far-Cry-1-Source-Full](https://github.com/StrongPC123/Far-Cry-1-Source-Full) and [FarCry](https://github.com/n1f7/FarCry)
+
+[BinkSDK](https://github.com/StrongPC123/Far-Cry-1-Source-Full/tree/main/BinkSDK)
