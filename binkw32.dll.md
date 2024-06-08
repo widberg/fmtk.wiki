@@ -22,7 +22,7 @@ D:\SteamLibrary\steamapps\common\FUEL\binkw32.dll:
         Entropy:        6.778
 ```
 
-I cannot seem to find the Bink 1.8s SDK anywhere but I did find some stuff for Bink 1.0p from [Jedi-Academy](https://github.com/grayj/Jedi-Academy)
+I cannot seem to find the Bink 1.8s SDK anywhere but I did find some stuff for Bink 1.0p (2000-06-26) from [Jedi-Academy](https://github.com/grayj/Jedi-Academy)
 
 [bink.h](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/bink.h)  
 [binkw32.lib](https://github.com/grayj/Jedi-Academy/blob/master/code/win32/binkw32.lib)  
