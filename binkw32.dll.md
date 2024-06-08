@@ -33,7 +33,7 @@ And for Bink 1.8w (2007-07-13) from [SourceEngine2007](https://github.com/VSES/S
 [binkw32.lib](https://github.com/VSES/SourceEngine2007/blob/master/src_main/lib/common/binkw32.lib)  
 [radbase.h](https://github.com/VSES/SourceEngine2007/blob/master/src_main/common/bink/radbase.h)  
 
-And for Bink 1.9c () from [CSBTE](https://github.com/yanzipei/CSBTE)
+And for Bink 1.9c (2008-01-15) from [CSBTE](https://github.com/yanzipei/CSBTE)
 
 [bink](https://github.com/yanzipei/CSBTE/tree/master/Library/bink)  
 [binkw32.dll](https://github.com/yanzipei/CSBTE/blob/master/Compiled/cstrike/cl_dlls/binkw32.dll)  
