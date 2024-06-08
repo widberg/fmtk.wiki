@@ -77,3 +77,25 @@ And for Bink 0.8e (1999-04-02) SDK from [aliens-vs-predator](https://github.com/
 And for Bink 0.9h (1999-09-02) SDK from [Monopoly](https://github.com/RetailGameSourceCode/Monopoly)
 
 [Bink](https://github.com/RetailGameSourceCode/Monopoly/tree/master/Source/Bink)
+
+And for Bink 1.5g (2002-05-15) SDK from (Xbox) [kelly-slaters-pro-surfer](https://github.com/historicalsource/kelly-slaters-pro-surfer) and (PC) [HoAE_Evolution_Engine](https://github.com/IlyaBisec/HoAE_Evolution_Engine/blob/unchanged_neo/COSSACKS2/Bink/)
+
+[BINK.H](https://github.com/historicalsource/kelly-slaters-pro-surfer/blob/main/NVL/XBOX/BINK.H)  
+[RAD.H](https://github.com/historicalsource/kelly-slaters-pro-surfer/blob/main/NVL/XBOX/RAD.H)  
+[radbase.h](https://github.com/historicalsource/kelly-slaters-pro-surfer/blob/main/NVL/XBOX/radbase.h)  
+
+And for Bink 1.5L (2002-09-25) SDK from (GameCube) [shr.tar](https://github.com/RolphWoggom/shr.tar)
+
+[GameCube/Bink](https://github.com/RolphWoggom/shr.tar/blob/master/Simpsons%20Hit%26Run/game/libs/sdks/GameCube/Bink)
+
+And for Bink 1.5s (2003-01-14) SDK from (Xbox) [shr.tar](https://github.com/RolphWoggom/shr.tar)
+
+[XBox/Bink](https://github.com/RolphWoggom/shr.tar/tree/master/Simpsons%20Hit%26Run/game/libs/sdks/XBox/Bink)
+
+And for Bink 1.5k (2002-09-09) SDK from (PC) [shr.tar](https://github.com/RolphWoggom/shr.tar) and [Simpsons](https://github.com/FlexodMR/Simpsons)
+
+[win32/Bink](https://github.com/RolphWoggom/shr.tar/tree/master/Simpsons%20Hit%26Run/game/libs/sdks/win32/Bink)
+
+And for Bink 1.1d SDK (Xbox) from [xbox_leak_may_2020](https://github.com/xerohour/xbox_leak_may_2020)
+
+[Bink](https://github.com/xerohour/xbox_leak_may_2020/tree/master/xbox_leak_may_2020/xbox%20trunk/xbox/private/ui/Xdemo/XDemos/XDemos/Bink)
