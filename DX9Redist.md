@@ -14,7 +14,7 @@ The Steam release of FUEL has a directory `DX9Redist` with several redistributab
 
 Given that the majority of the files came from August 2008 and that was one of the newest releases while the game was being finished, the game was likely linked against the import libraries from this version of the SDK.
 
-What follows is a list of files in SDK releases with hashes matching those in `DX9Redist`. Missing files do not match. Each version contains files with the same names as ones from the previous version; however, some do not match despite having the same name. While April 2007 has the same `OCT2006_d3dx9_31_x86.cab` as October 2006, August 2008 does not have a match for either `OCT2006_d3dx9_31_x86.cab` or `APR2007_xinput_x86.cab`.
+What follows is a list of files in SDK releases with hashes matching those in `DX9Redist`. The links go to [archive.org](https://archive.org/) copies of the SDK installer for that version. If a file is missing, it is not a match for the one in `DX9Redist`. Each version contains files with the same names as ones from the previous version i.e. April 2007 contains files from October 2006 and all other earlier releases; however, some do not match despite having the same name. While April 2007 has the same `OCT2006_d3dx9_31_x86.cab` as October 2006, August 2008 does not have a match for either `OCT2006_d3dx9_31_x86.cab` or `APR2007_xinput_x86.cab`.
 
 [October 2006](https://archive.org/details/dxsdk_oct2006)
 
