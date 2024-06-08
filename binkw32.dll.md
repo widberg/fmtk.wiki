@@ -31,22 +31,7 @@ D:\SteamLibrary\steamapps\common\FUEL\binkw32.dll:
         Entropy:        6.778
 ```
 
-I cannot seem to find the Bink 1.8s SDK anywhere but I did find some stuff for Bink 1.8r (2006-10-04) from [spree](https://github.com/osfarrapos/spree) and [CoD4x_Client_new](https://github.com/callofduty4x/CoD4x_Client_new)
-
-[BinkSDK](https://github.com/osfarrapos/spree/tree/master/project2/Library/BinkSDK)
-
-And for Bink 1.8w (2007-07-13) from [SourceEngine2007](https://github.com/VSES/SourceEngine2007)
-
-[bink.h](https://github.com/VSES/SourceEngine2007/blob/master/src_main/common/bink/bink.h)  
-[binkw32.dll](https://github.com/VSES/SourceEngine2007/blob/master/game/bin/binkw32.dll)  
-[binkw32.lib](https://github.com/VSES/SourceEngine2007/blob/master/src_main/lib/common/binkw32.lib)  
-[radbase.h](https://github.com/VSES/SourceEngine2007/blob/master/src_main/common/bink/radbase.h)  
-
-And for Bink 1.9c (2008-01-15) from [CSBTE](https://github.com/yanzipei/CSBTE) and [realistic_ai_mod](https://github.com/fromasmtodisasm/realistic_ai_mod)
-
-[BinkSDK](https://github.com/fromasmtodisasm/realistic_ai_mod/tree/master/Bin32/Sources/CryGame%20C%2B%2B/Solution1/BinkSDK)  
-[bink](https://github.com/yanzipei/CSBTE/tree/master/Library/bink)  
-[binkw32.dll](https://github.com/yanzipei/CSBTE/blob/master/Compiled/cstrike/cl_dlls/binkw32.dll)  
+I cannot find the Bink 1.8s SDK anywhere but I found some stuff for other versions, 1.8r (2006-10-04) being the closest match.
 
 | Version | Source | Files |
 | --- | --- | --- |
@@ -66,4 +51,7 @@ And for Bink 1.9c (2008-01-15) from [CSBTE](https://github.com/yanzipei/CSBTE) a
 | 1.5y (2003-09-23) | [seilweiss/incredibles](https://github.com/seilweiss/incredibles) [davidyj/starhome](https://github.com/davidyj/starhome) [betaarchive.com](https://www.betaarchive.com/forum/viewtopic.php?t=23025) [archive.org](https://archive.org/details/radtools-1.5y-2003) | [bink](https://github.com/seilweiss/incredibles/tree/main/include/bink) [BinkSDK](https://github.com/davidyj/starhome/tree/master/trunk/code/server/sdk/External/BinkSDK) [betaarchive.com](https://www.betaarchive.com/forum/viewtopic.php?t=23025) [archive.org](https://archive.org/details/radtools-1.5y-2003) |
 | 1.6b (2003-12-09) | [Hyski/PoL1.62.002](https://github.com/Hyski/PoL1.62.002) | [bink](https://github.com/Hyski/PoL1.62.002/tree/master/src/external/bink) |
 | 1.6c (2004-01-20) | [KD-lab-Open-Source/qdEngine](https://github.com/KD-lab-Open-Source/qdEngine) | [bink.h](https://github.com/KD-lab-Open-Source/qdEngine/blob/main/src/XLibs/Heap/bink.h) [binkw32.lib](https://github.com/KD-lab-Open-Source/qdEngine/blob/main/src/XLibs/Heap/VC7.1/binkw32.lib) [radbase.h](https://github.com/KD-lab-Open-Source/qdEngine/blob/main/src/XLibs/Heap/radbase.h) |
+| 1.8r (2006-10-04) | [osfarrapos/spree](https://github.com/osfarrapos/spree) [callofduty4x/CoD4x_Client_new](https://github.com/callofduty4x/CoD4x_Client_new) | [BinkSDK](https://github.com/osfarrapos/spree/tree/master/project2/Library/BinkSDK) [bink.h](https://github.com/callofduty4x/CoD4x_Client_new/blob/main/src/gfx_d3d/bink.h) [binkw32.dll](https://github.com/callofduty4x/CoD4x_Client_new/blob/main/bin/binkw32.dll) [radbase.h](https://github.com/callofduty4x/CoD4x_Client_new/blob/main/src/gfx_d3d/radbase.h) |
+| 1.8w (2007-07-13) | [VSES/SourceEngine2007](https://github.com/VSES/SourceEngine2007) | [bink.h](https://github.com/VSES/SourceEngine2007/blob/master/src_main/common/bink/bink.h) [binkw32.dll](https://github.com/VSES/SourceEngine2007/blob/master/game/bin/binkw32.dll) [binkw32.lib](https://github.com/VSES/SourceEngine2007/blob/master/src_main/lib/common/binkw32.lib) [radbase.h](https://github.com/VSES/SourceEngine2007/blob/master/src_main/common/bink/radbase.h) |
+| 1.9c (2008-01-15) | [yanzipei/CSBTE](https://github.com/yanzipei/CSBTE) [fromasmtodisasm/realistic_ai_mod](https://github.com/fromasmtodisasm/realistic_ai_mod) | [BinkSDK](https://github.com/fromasmtodisasm/realistic_ai_mod/tree/master/Bin32/Sources/CryGame%20C%2B%2B/Solution1/BinkSDK) [bink](https://github.com/yanzipei/CSBTE/tree/master/Library/bink) [binkw32.dll](https://github.com/yanzipei/CSBTE/blob/master/Compiled/cstrike/cl_dlls/binkw32.dll) |
 | 1.9i (2008-10-31) (Xbox) | [Hengle/misc_microsoft_gamedev_source_code](https://github.com/Hengle/misc_microsoft_gamedev_source_code) | [Bink/xbox](https://github.com/Hengle/misc_microsoft_gamedev_source_code/tree/master/misc_microsoft_gamedev_source_code/misc_microsoft_gamedev_source_code/extlib/Bink/xbox) |
