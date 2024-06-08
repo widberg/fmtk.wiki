@@ -61,4 +61,4 @@ I cannot find the Bink 1.8s SDK anywhere but I found some stuff for other versio
 
 Files I can't download because I'm not Chinese: https://www.programmerall.com/article/9401563813/ (https://pan.baidu.com/s/1nv5Pm2H Key: 5sx9), https://www.ymcn.org/280985.html
 
-N.B. I tripped and learned too much while assembling this page. See [IgaCells.tsc](IgaCells.tsc).
+P.S. I tripped and learned too much while assembling this page. See [IgaCells.tsc](IgaCells.tsc).
