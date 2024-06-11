@@ -4,14 +4,14 @@ Things that can be unlocked using Bonus Codes in game are added using the `AddPi
 
 There are three pilot liveries unlocked using Bonus Codes.
 
-* 48992519: Camo (Helmet)
-* 20061977: Road Addict (Jacket)
-* 91031985: Speed Angel (Pants)
+* 48992519: Camo Army Helmet
+* 20061977: Road Addict Jacket
+* 91031985: Speed Angel Shorts
 
 There are two vehicle liveries unlocked using Bonus Codes.
 
-* 17121973: Flash Mudhog
-* 18021974: Moto Sludgeray
+* 17121973: LIGHTNING BOLT for Mudhog
+* 18021974: BUTTERFLY for Sludgeray
 
 And one vehicle
 
@@ -25,4 +25,4 @@ AddVehicleLivery MESH_ID_SUV_OFF_2 2 "YellowStone" 3174 CHEAT NONE
 AddVehicleLivery MESH_ID_SUV_OFF_2 3 "Islands" 3175 CHEAT NONE
 ```
 
-The code for the Warrior vehicle was an in-box GameStop exclusive. I am not sure where the other 5 codes came from. All 6 codes appear in the Xbox 360 section of [Tips And Tricks - Volume 17 Issue 5 - Video Game Codebook July 2010](https://archive.org/details/tips-and-tricks-volume-17-issue-5-video-game-codebook-july-2010/page/n50/mode/1up#:~:text=FUEL,the%20Warrior%20vehicle).
+The code for the Warrior vehicle was an in-box GameStop exclusive. I am not sure where the other 5 codes came from. All 6 codes appear in the [PS3](https://archive.org/details/tips-and-tricks-volume-17-issue-5-video-game-codebook-july-2010/page/n55/mode/1up#:~:text=FUEL,the%20Warrior%20vehicle) and [Xbox 360](https://archive.org/details/tips-and-tricks-volume-17-issue-5-video-game-codebook-july-2010/page/n50/mode/1up#:~:text=FUEL,the%20Warrior%20vehicle) sections of [Tips And Tricks - Volume 17 Issue 5 - Video Game Codebook July 2010](https://archive.org/details/tips-and-tricks-volume-17-issue-5-video-game-codebook-july-2010).
