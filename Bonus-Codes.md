@@ -15,7 +15,7 @@ There are two vehicle liveries unlocked using Bonus Codes.
 
 And one vehicle
 
-* 18041851: Warrior (GameStop exclusive)
+* 18041851: Warrior
 
 This vehicle has three liveries which are all marked `"CHEAT"` but do not have a code associated with them, so they are unlocked by default.
 
