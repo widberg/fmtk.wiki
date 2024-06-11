@@ -24,3 +24,5 @@ AddVehicleLivery MESH_ID_SUV_OFF_2 1 "YellowStone" 3173 CHEAT NONE
 AddVehicleLivery MESH_ID_SUV_OFF_2 2 "YellowStone" 3174 CHEAT NONE
 AddVehicleLivery MESH_ID_SUV_OFF_2 3 "Islands" 3175 CHEAT NONE
 ```
+
+The code for the Warrior vehicle was an in-box GameStop exclusive. All 6 codes appear in the Xbox360 section of [Tips And Tricks - Volume 17 Issue 5 - Video Game Codebook July 2010](https://archive.org/details/tips-and-tricks-volume-17-issue-5-video-game-codebook-july-2010/page/n50/mode/1up#:~:text=FUEL,the%20Warrior%20vehicle).
