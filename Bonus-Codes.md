@@ -1,0 +1,26 @@
+Bonus Codes can be entered in the "Bonus Codes" menu under the "Options" tab in the pause menu. They are comprised entirely of eight digits `0` through `9` and entered using a single row of digits in increasing value followed by an "Accept" button, the "Accept" button and `0` wrap around to each other in both directions; this method of inputting an eight digit number is insanity provoking and has been described as "fuckass" by many.
+
+Things that can be unlocked using Bonus Codes in game are added using the `AddPilotLivery`, `AddVehicleLivery`, and `AddVehicleUnlock` with the bonus code as the last a, argument `NONE` if it is unlocked in some other way. The second to last argument of `AddVehicleLivery` will be `"CHEAT"` for Bonus Code related items.
+
+There are three pilot liveries unlocked using Bonus Codes.
+
+* 48992519: Camo (Helmet)
+* 20061977: Road Addict (Jacket)
+* 91031985: Speed Angel (Pants)
+
+There are two vehicle liveries unlocked using Bonus Codes.
+
+* 17121973: Flash Mudhog
+* 18021974: Moto Sludgeray
+
+And one vehicle
+
+* 18041851: Warrior (GameStop exclusive)
+
+This vehicle has three liveries which are all marked `"CHEAT"` but do not have a code associated with them, so they are unlocked by default.
+
+```plaintext
+AddVehicleLivery MESH_ID_SUV_OFF_2 1 "YellowStone" 3173 CHEAT NONE
+AddVehicleLivery MESH_ID_SUV_OFF_2 2 "YellowStone" 3174 CHEAT NONE
+AddVehicleLivery MESH_ID_SUV_OFF_2 3 "Islands" 3175 CHEAT NONE
+```
