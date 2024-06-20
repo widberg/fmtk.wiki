@@ -7,6 +7,6 @@ You can help by...
 * [Adding a new feature](https://github.com/widberg/fmtk/pulls)
 * [Adding information to the docs](https://fmtk.rtfd.io/)
 * [Adding DirectX 9 support to RenderDoc](https://github.com/baldurk/renderdoc)
-* Reverse engineer the network protocol
+* [Reverse engineer the network protocol](Networking)
 * [Contribute to XLiveLessNess](XLive#xlivelessness)
 * Add fallback objects for each class to load when an object of that class is not found akin to the pink/black checkerboard or red error model from Source Engine
