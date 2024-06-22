@@ -19,6 +19,7 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) - Detect file types and what tools were used to build them
 * [Hobbits](https://github.com/Mahlet-Inc/hobbits) - Scriptable hex editor and data visualizer
 * [Sandboxie Plus](https://sandboxie-plus.com/) - Run sketchy shit safely
+* [Beyond Compare](https://www.scootersoftware.com/) - Compare lots of files. It's good to see what changed on discs between regions/versions.
 
 ## Tools for PC games
 
