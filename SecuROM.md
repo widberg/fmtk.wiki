@@ -1,5 +1,7 @@
 FUEL uses SecuROM DRM.
 
+## Active Security Checks
+
 FUEL verifies that the game was launched using `SecuLauncher.exe` by checking for a memory-mapped file that `SecuLauncher.exe` creates before launching the `FUEL.exe` process.
 
 Upon launching, the game attempts to [`OpenFileMappingW`](https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-openfilemappingw) the file `-=[SMS_%s_SMS]=-` where `%s` is replaced with the game executable name `FUEL.exe` to yield the final name `-=[SMS_FUEL.exe_SMS]=-`. It will then [`MapViewOfFile`](https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-mapviewoffile) and read `0x4C` bytes from this memory mapped file into the beginning of a buffer containing a struct. The members of this struct are later used as arguments to [`SendMessageA`](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-sendmessagea) in several places. This behavior is known as a "spot check." The [Tron: Evolution Mod Documentation on SecuROM](https://tem.nekz.me/reversed/securom.html#spot-check) has more information about spot checks.
@@ -20,6 +22,50 @@ In this buffer, the `DWORD` at offset `0x4` represents a `hWnd`, the `DWORD` at 
 Patching this check out of the game will trigger Games for Windows Live's integrity check and exit the game with an error message. This can be circumvented by also patching the integrity check out of `xlive.dll`, see the [XLive entry](XLive).
 
 It is surprisingly easy to launch the game without `SecuLauncher.exe` by returning from the function in the game that does this memory-mapped file check with a value of 1. One might expect more stringent copy protection that is less easily defeated. It's odd how the game is seemingly doing everything except actually running the spot checks.
+
+## Anti-Disassembly
+
+An anti-disassembly byte pattern appears after the prologue and before the epilogue of some functions called early in the game from `WinMain`. This pattern is `{ 0x4D, 0x61, 0x30, 0x57, 0x79, 0x47, 0x31, 0x6B, 0x6D, 0x22, 0x09, 0x00, 0x00, 0x00 }` which disassembles to
+
+```asm
+dec     ebp
+popa
+xor     [edi+79h], dl
+inc     edi
+xor     [ebx+6Dh], ebp
+and     [ecx], ecx
+db    0
+db    0
+db    0
+```
+
+This junk code is meant to throw off liner disassembler state tracking by messing with the base pointer, changing register states, doing weird memory access, and including an invalid instruction. Before the pattern, there is always a jump instruction that lands directly after the pattern, so the junk never runs. I assume SecuROM provides a macro to use in "important" functions to provide an extra layer of protection against linear disassembly. I am not certain that this comes from SecuROM, but it is DRM related so I'll include it here.
+
+I have created an equivalent macro
+
+```c
+#define INSERT_JUNK                           \
+    __asm {_emit 0xEB} /*jmp $+0x10*/         \
+    __asm {_emit 0x0E}                        \
+    __asm {_emit 0x4D} /*dec ebp*/            \
+    __asm {_emit 0x61} /*popa*/               \
+    __asm {_emit 0x30} /*xor [edi+79h], dl*/  \
+    __asm {_emit 0x57}                        \
+    __asm {_emit 0x79}                        \
+    __asm {_emit 0x47} /*inc edi*/            \
+    __asm {_emit 0x31} /*xor [ebx+6Dh], ebp*/ \
+    __asm {_emit 0x6B}                        \
+    __asm {_emit 0x6D}                        \
+    __asm {_emit 0x22} /*and cl, [ecx]*/      \
+    __asm {_emit 0x09}                        \
+    __asm {_emit 0x00} /*db 0*/               \
+    __asm {_emit 0x00} /*db 0*/               \
+    __asm {_emit 0x00} /*db 0*/
+```
+
+and put together a [playground on godbolt.org](https://godbolt.org/z/Pns1P89xe) to experiment.
+
+## SecuROM Version
 
 [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) claims "Protector: SecuROM(pre-8.03.03)[-]" on `SecuLauncher.exe`. The [PE/SecuROM.2.sg signature file](https://github.com/horsicq/Detect-It-Easy/blob/master/db/PE/SecuROM.2.sg) says that this version is attributed to PE's with a `.securom` section. Some strings that could hint at the version number are "securom_v7_01datasecu", "securom_v7_01rkeysecu", "UserData\securom_v7_01.tmp", "UserData\securom_v7_01.dat", "UserData\securom_v7_01.bak", "E:\vfdev-SecuROM-DRM_7_40\SecuROM_DRM\Wrapper\wrapper.pdb", and "SecuROM User Access Service (V7)". So it's clearly SecuROM 7.xx, where xx is either 01 or 40, I'm leaning 40 because of the pdb path.
 
