@@ -40,14 +40,14 @@ db    0
 db    0
 ```
 
-Where `x` is `0x21` for the prologue junk and `0x22` for the epilogue junk and `y` is unique per file, `0` through `9` inclusive are used in the game although `8` is missing the epilogue junk and `6` is missing completely. This variance makes it slightly harder to search for the pattern in the disassembly.
+Where `x` is `0x21` for the prologue junk and `0x22` for the epilogue junk and `y` is unique per function, `0` through `9` inclusive are used in the game although `8` is missing the epilogue junk and `6` is missing completely. This variance makes it slightly harder to search for the pattern in the disassembly.
 
 This junk code is meant to throw off liner disassembler state tracking by messing with the base pointer, changing register states, doing weird memory access, and including invalid instructions. Before the pattern, there is always a jump instruction that lands directly after the pattern, so the junk never runs. I assume SecuROM provides a macro to use in "important" functions to provide an extra layer of protection against linear disassembly. I am not certain that this comes from SecuROM, but it is DRM related so I'll include it here.
 
 I have created an equivalent macro
 
 ```c
-#define INSERT_JUNK                           \
+#define INSERT_JUNK(x, y)                     \
     __asm {_emit 0xEB} /*jmp $+0x10*/         \
     __asm {_emit 0x0E}                        \
     __asm {_emit 0x4D} /*dec ebp*/            \
@@ -64,9 +64,11 @@ I have created an equivalent macro
     __asm {_emit 0x00} /*db 0*/               \
     __asm {_emit 0x00} /*db 0*/               \
     __asm {_emit 0x00} /*db 0*/
+#define INSERT_JUNK_PROLOGUE(y) INSERT_JUNK(0x21, y)
+#define INSERT_JUNK_EPILOGUE(y) INSERT_JUNK(0x22, y)
 ```
 
-and put together a [playground on godbolt.org](https://godbolt.org/z/eKc1TY4hM) to experiment. And an [IDA Python script](https://gist.github.com/widberg/23d692b65845f49d54ae254db78e48ff#file-ida_find_anti_disassembly-py) to locate, comment, and log all occurrences of this pattern.
+and put together a [playground on godbolt.org](https://godbolt.org/z/rbzK1jnxv) to experiment. And an [IDA Python script](https://gist.github.com/widberg/23d692b65845f49d54ae254db78e48ff#file-ida_find_anti_disassembly-py) to locate, comment, and log all occurrences of this pattern.
 
 ## SecuROM Version
 
