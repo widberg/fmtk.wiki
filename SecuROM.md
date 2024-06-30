@@ -25,7 +25,7 @@ It is surprisingly easy to launch the game without `SecuLauncher.exe` by returni
 
 ## Anti-Disassembly
 
-An anti-disassembly byte pattern appears after the prologue and before the epilogue of some functions called early in the game from `WinMain`. This pattern is `{ 0x4D, 0x61, 0x30, 0x57, 0x79, 0x47, 0x31, 0x6B, 0x6D, 0x22, 0x09, 0x00, 0x00, 0x00 }` which disassembles to
+An anti-disassembly byte pattern appears after the prologue and before the epilogue of some functions called early in the game from `WinMain`. This pattern is `{ 0x4D, 0x61, 0x30, 0x57, 0x79, 0x47, 0x31, 0x6B, 0x6D, x, y, 0x00, 0x00, 0x00 }` which disassembles to
 
 ```asm
 dec     ebp
@@ -33,13 +33,16 @@ popa
 xor     [edi+79h], dl
 inc     edi
 xor     [ebx+6Dh], ebp
-and     [ecx], ecx
+db    x
+db    y
 db    0
 db    0
 db    0
 ```
 
-This junk code is meant to throw off liner disassembler state tracking by messing with the base pointer, changing register states, doing weird memory access, and including an invalid instruction. Before the pattern, there is always a jump instruction that lands directly after the pattern, so the junk never runs. I assume SecuROM provides a macro to use in "important" functions to provide an extra layer of protection against linear disassembly. I am not certain that this comes from SecuROM, but it is DRM related so I'll include it here.
+Where `x` is `0x21` for the prologue junk and `0x22` for the epilogue junk and `y` is unique per file, `0` through `9` inclusive are used in the game although `8` is missing the epilogue junk and `6` is missing completely.
+
+This junk code is meant to throw off liner disassembler state tracking by messing with the base pointer, changing register states, doing weird memory access, and including invalid instructions. Before the pattern, there is always a jump instruction that lands directly after the pattern, so the junk never runs. I assume SecuROM provides a macro to use in "important" functions to provide an extra layer of protection against linear disassembly. I am not certain that this comes from SecuROM, but it is DRM related so I'll include it here.
 
 I have created an equivalent macro
 
@@ -56,14 +59,14 @@ I have created an equivalent macro
     __asm {_emit 0x31} /*xor [ebx+6Dh], ebp*/ \
     __asm {_emit 0x6B}                        \
     __asm {_emit 0x6D}                        \
-    __asm {_emit 0x22} /*and cl, [ecx]*/      \
-    __asm {_emit 0x09}                        \
+    __asm {_emit x}    /*db x*/               \
+    __asm {_emit y}    /*db y*/               \
     __asm {_emit 0x00} /*db 0*/               \
     __asm {_emit 0x00} /*db 0*/               \
     __asm {_emit 0x00} /*db 0*/
 ```
 
-and put together a [playground on godbolt.org](https://godbolt.org/z/Pns1P89xe) to experiment.
+and put together a [playground on godbolt.org](https://godbolt.org/z/eKc1TY4hM) to experiment.
 
 ## SecuROM Version
 
