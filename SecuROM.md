@@ -42,7 +42,7 @@ db    0
 
 Where `x` is `0x21` for the prologue junk and `0x22` for the epilogue junk and `y` is unique per function, `0` through `9` inclusive are used in the game although `8` is missing the epilogue junk and `6` is missing completely. This variance makes it slightly harder to search for the pattern in the disassembly.
 
-This junk code is meant to throw off liner disassembler state tracking by messing with the base pointer, changing register states, doing weird memory access, and including invalid instructions. Before the pattern, there is always a jump instruction that lands directly after the pattern, so the junk never runs. I assume SecuROM provides a macro to use in "important" functions to provide an extra layer of protection against linear disassembly. I am not certain that this comes from SecuROM, but it is DRM related so I'll include it here.
+This junk code is meant to throw off liner disassembler state tracking by messing with the base pointer, changing register states, doing weird memory access, and including invalid instructions. Before the pattern, there is always a jump instruction that lands directly after the pattern, so the junk never runs. I assume SecuROM provides a macro to use in "important" functions to provide an extra layer of protection against linear disassembly. I am not certain that this comes from SecuROM, but it is DRM related so I'll include it here. A point in favor of this being from SecuROM is that earlier games like Ratatouille and WALL-E do not include this pattern.
 
 I have created an equivalent macro
 
