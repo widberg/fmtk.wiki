@@ -70,7 +70,7 @@ I have created an equivalent macro
 #define INSERT_JUNK_EPILOGUE(y) INSERT_JUNK(0x22, y)
 ```
 
-and put together a [playground on godbolt.org](https://godbolt.org/z/rbzK1jnxv) to experiment. And an [IDA Python script](https://gist.github.com/widberg/23d692b65845f49d54ae254db78e48ff#file-ida_find_anti_disassembly-py) to locate, comment, and log all occurrences of this pattern.
+and put together a [playground on godbolt.org](https://godbolt.org/z/rbzK1jnxv) to experiment. And an [IDA Python script](https://gist.github.com/widberg/23d692b65845f49d54ae254db78e48ff#file-ida_find_anti_disassembly-py) to locate, comment, and log all occurrences of this pattern. You can read more about anti-disassembly in [the Anti-Disassembly chapter of Practical Malware Analysis](https://www.kea.nu/files/textbooks/humblesec/practicalmalwareanalysis.pdf#page=360).
 
 ## SecuROM Version
 
