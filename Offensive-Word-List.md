@@ -5,7 +5,7 @@ As previously noted, the length of strings in this list is exactly 3 characters.
 The words in this list are generally slurs, drug names, sex-related, religiously offensive, or otherwise unpleasant. The complete list is included in the collapsed section below, along with the original list from Ratatouille. Most of the words in this list are unequivocally offensive and are right to be banned. Following the last entry in the list is the string `END` which is used as a [sentinel value](https://en.wikipedia.org/wiki/Sentinel_value) to determine if the end of the list was reached, and is not itself a banned word.
 
 <details>
-  <summary>Offense Word List - FUEL - WALL-E</summary>
+  <summary>Offense Word List - FUEL, WALL-E, Up</summary>
 
 ```plaintext
 ALA
