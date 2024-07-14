@@ -10,11 +10,11 @@ Along with the C runtime library from VS2005, several static libraries are linke
 
 ## 3. Apply Symbol Names
 
-Using the techniques described on the [Binary Similarity](Binary-Similarity) page one can apply some "better than nothing" symbols to the executable which makes it easier to work with. In the case of FUEL, the game was compiled with RTTI enabled therefore some class names are available. This can be used to build inheritance trees and namespace functions.
+Using the techniques described on the [Binary Similarity](Binary-Similarity) page one can apply some "better than nothing" symbols to the executable which makes it easier to work with. In the case of FUEL, the game was compiled with RTTI enabled therefore some class names are available. This can be used to build inheritance trees and namespace functions. The `__FILE__` macro strings found in the binary mentioned in the [Binary Information](Binary-Information) page can also be used to derive names.
 
 ## 4. Delink Executable
 
-The Ghidra extension [boricj/ghidra-delinker-extension](https://github.com/boricj/ghidra-delinker-extension) can be used to export relocatable COFF object files from an executable, allowing one to rebuild the game without having to have previously decompiled every function upfront. There are also [other projects](https://github.com/boricj/ghidra-delinker-extension/discussions/7) that serve a similar purpose.
+The Ghidra extension [boricj/ghidra-delinker-extension](https://github.com/boricj/ghidra-delinker-extension) can be used to export relocatable COFF object files from an executable, allowing one to rebuild the game without having to have previously decompiled every function upfront. There are also [other projects](https://github.com/boricj/ghidra-delinker-extension/discussions/7) that serve a similar purpose. Some heuristics, like padding and optimization analysis, can be used to roughly determine the original object file boundaries. In conjunction with the `__FILE__` macro strings, this can help in naming the object files and the source files they are derived from.
 
 ## 5. Prioritize Functions to be Decompiled to Source
 
