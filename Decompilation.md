@@ -1,38 +1,38 @@
 This page describes a potential series of steps to complete in a decompilation effort of FUEL.
 
-1. Identify Toolchain
+## 1. Identify Toolchain
 
 As stated in the [Binary Information](Binary-Information) page, VC80 from [Microsoft Visual Studio 2005 Professional Edition](https://archive.org/details/en_vs_2005_pro_dvd_202207) was used to compile and link the game.
 
-2. Identify Statically Linked Libraries
+## 2. Identify Statically Linked Libraries
 
 Along with the C runtime library from VS2005, several static libraries are linked into the game including [DirectX 9](DX9Redist) and [Bink](binkw32.dll) load libraries. Load libraries for a DLL can be generated using [this method](https://stackoverflow.com/a/16127548/3997768) if the original `.lib` cannot be located.
 
-3. Apply Symbol Names
+## 3. Apply Symbol Names
 
 Using the techniques described on the [Binary Similarity](Binary-Similarity) page one can apply some "better than nothing" symbols to the executable which makes it easier to work with. In the case of FUEL, the game was compiled with RTTI enabled therefore some class names are available. This can be used to build inheritance trees and namespace functions.
 
-4. Delink Executable
+## 4. Delink Executable
 
 The Ghidra extension [boricj/ghidra-delinker-extension](https://github.com/boricj/ghidra-delinker-extension) can be used to export relocatable COFF object files from an executable, allowing one to rebuild the game without having to have previously decompiled every function upfront. There are also [other projects](https://github.com/boricj/ghidra-delinker-extension/discussions/7) that serve a similar purpose.
 
-5. Prioritize Functions to be Decompiled to Source
+## 5. Prioritize Functions to be Decompiled to Source
 
-Using [DynamoRIO's `drcov` tool](https://dynamorio.org/page_drcov.html) one can trace the execution of part of the game to identify which functions are involved. I have a janky way to process the output of `drcov` into a list of unique functions in the order of first appearance in the trace.
+FUEL is too big to decompile in full as you will soon see. But we can leverage the delinked object files to rebuild the game while only decompiling a small subset of the functions. How do we decide which functions to start with? How about the functions run during a particular part of the game, for example, startup? Using [DynamoRIO's `drcov` tool](https://dynamorio.org/page_drcov.html) one can trace the execution of part of the game to identify which functions are involved. I have a janky way of processing the output of `drcov` into a list of unique functions in the order of first appearance in the trace.
 
 First, if the trace is from version 3 you must convert it to version 2 using [drcov-3-to-2.py](https://gist.github.com/wumb0/de671cc5051353fd32af4aecc811a282#file-drcov-3-to-2-py). Then you must convert the trace into a list of basic block start addresses using [drcov.py](https://gist.github.com/widberg/e94e646957a8f32cb40bd72c16a5859c#file-drcov-py) and piping the output into a file. Finally, you must change the hardcoded paths and run [idalistfunctionsfrombb.py](https://gist.github.com/widberg/e94e646957a8f32cb40bd72c16a5859c#file-idalistfunctionsfrombb-py) or write an equivalent script for your preferred SRE tool. At the end of this process, you will have [funcs.txt](https://gist.github.com/widberg/e94e646957a8f32cb40bd72c16a5859c#file-funcs-txt). This is a mess but it took minutes to setup rather than hours and I don't plan on doing it often.
 
 For FUEL a capture that starts the game and exits from the main menu contains `6895` unique non-library function start addresses in the main executable. The first and last couple of functions are global static constructors and destructors. For comparison, the popular [Lego Island decompilation project](https://github.com/isledecomp/isle) contains `4422` functions across the main executable and game DLL without limiting the list to only functions that are run in a trace. If we expand our consideration in the same way, FUEL has approximately `20000` functions.
 
-6. Automate as Much of the Decompilation Process as Possible
+## 6. Automate as Much of the Decompilation Process as Possible
 
-Something like [simonlindholm/decomp-permuter](https://github.com/simonlindholm/decomp-permuter) can be used to permute Pseudo C code exported from IDA's Hex-Rays Decompiler to compile to machine code that better matches the original disassembly. An upgrade to decomp-permuter to support x86_32 and COFF or a new tool based on Clang's AST could work here. The Clang solution could be better suited for C++. I must mention [marxin/cvise](https://github.com/marxin/cvise) here as it solves a similar problem using Clang. This is by far the most ambitious item on this list.
+Something like [simonlindholm/decomp-permuter](https://github.com/simonlindholm/decomp-permuter) can be used to permute Pseudo C code exported from IDA's Hex-Rays Decompiler to compile to machine code that better matches the original disassembly. An upgrade to decomp-permuter to support x86_32 and COFF or a new tool based on Clang's AST could work here. The Clang solution could be better suited for C++. I must mention [marxin/cvise](https://github.com/marxin/cvise) here as it solves a similar problem using Clang. This is by far the most ambitious item on this list and all but required to be solved to finish a decompilation of a modern game in a reasonable amount of time.
 
-7. Hand Decompile Remaining Functions
+## 7. Hand Decompile Remaining Functions
 
 The [decomp.me](https://decomp.me/) platform allows one to compare the results of compiling the C code for a function to the original disassembly in an easy-to-use interface similar to [Compiler Explorer](https://godbolt.org). It does not yet have the necessary compiler or presets for any Zouna games but it is open source and easy to contribute additions.
 
-As part of other efforts existing source available code that has found its way into the game has been identified. This can aid in establishing code style guidelines and having a "known good" base for matching disassembly. The following pages describe the nature of the discovered code.
+As part of other efforts existing [source-available code](https://en.wikipedia.org/wiki/Source-available_software) that has found its way into the game has been identified. This can aid in establishing code style guidelines and having a "known good" base for matching disassembly. The following pages describe the nature of the discovered code.
 
 * `ZOUNA.rar` (ask in the Discord)
 * [microsoft/MixedRealityToolkit/SpatialUnderstanding/Src/Engine](https://github.com/microsoft/MixedRealityToolkit/tree/main/SpatialUnderstanding/Src/Engine)
