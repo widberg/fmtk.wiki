@@ -36,7 +36,7 @@ The [decomp.me](https://decomp.me/) platform allows one to compare the results o
 
 As part of other efforts existing [source-available code](https://en.wikipedia.org/wiki/Source-available_software) that has found its way into the game has been identified. This can aid in establishing code style guidelines and having a "known good" base for matching disassembly. The following pages describe the nature of the discovered code.
 
-* `ZOUNA.rar` ([[DAT-o-MATIC](https://datomatic.no-intro.org/index.php?page=show_record&s=193&n=0022)](https://datomatic.no-intro.org/index.php?page=show_record&s=193&n=0022))
+* `ZOUNA.rar` ([DAT-o-MATIC](https://datomatic.no-intro.org/index.php?page=show_record&s=193&n=0022))
 * [microsoft/MixedRealityToolkit/SpatialUnderstanding/Src/Engine](https://github.com/microsoft/MixedRealityToolkit/tree/main/SpatialUnderstanding/Src/Engine)
 * [Networking](Networking)
 * [Asobo LZ Compression](Asobo-LZ-Compression)
