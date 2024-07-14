@@ -96,3 +96,4 @@ Guides and lists related to reverse engineering and more advanced computer use.
 [Reverse Engineering Tools](Reverse-Engineering-Tools)  
 [Windows Device Interface Path](https://github.com/widberg/fmtk/wiki/Windows-Device-Interface-Path)  
 [Analyzing Disassembled and Decompiled Linear Algebra Functions](https://github.com/widberg/fmtk/wiki/Analyzing-Disassembled-and-Decompiled-Linear-Algebra-Functions)  
+[Decompilation](Decompilation)  
