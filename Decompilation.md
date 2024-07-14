@@ -1,4 +1,4 @@
-This page describes a potential series of steps to complete in a decompilation effort of FUEL.
+This page describes a potential series of steps to complete in a decompilation effort of FUEL. A FUEL decompilation effort should be considered the first step toward a larger Zouna decompilation project.
 
 ## 1. Identify Toolchain
 
