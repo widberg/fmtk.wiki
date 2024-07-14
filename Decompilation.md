@@ -36,9 +36,13 @@ The [decomp.me](https://decomp.me/) platform allows one to compare the results o
 
 As part of other efforts existing [source-available code](https://en.wikipedia.org/wiki/Source-available_software) that has found its way into the game has been identified. This can aid in establishing code style guidelines and having a "known good" base for matching disassembly. The following pages describe the nature of the discovered code.
 
-* `ZOUNA.rar` (ask in the Discord)
+* `ZOUNA.rar` ([[DAT-o-MATIC](https://datomatic.no-intro.org/index.php?page=show_record&s=193&n=0022)](https://datomatic.no-intro.org/index.php?page=show_record&s=193&n=0022))
 * [microsoft/MixedRealityToolkit/SpatialUnderstanding/Src/Engine](https://github.com/microsoft/MixedRealityToolkit/tree/main/SpatialUnderstanding/Src/Engine)
 * [Networking](Networking)
 * [Asobo LZ Compression](Asobo-LZ-Compression)
 * [Asobo Arithmetic Coding Compression](Asobo-Arithmetic-Coding-Compression)
 * [Asobo CRC32](Asobo-CRC32)
+
+## A Note About Exact Match Decompilation
+
+In the absence of some complex [formal methods](https://en.wikipedia.org/wiki/Formal_methods) technique, perhaps based on [angr](https://angr.io/) or [LLVM's alive2](https://github.com/AliveToolkit/alive2), the only real way to statically guarantee that two non-trivial sets of assembly are functionally equivalent is for them to be identical. This is why this page and many existing decompilation efforts focus so heavily on matching the original disassembly where applicable. That said, non-matching functions can still be built, relinked, and tested dynamically, i.e. running the game and checking the behavior. While not rigorous this should be good enough for most purposes.
