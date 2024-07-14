@@ -6,7 +6,7 @@ As stated in the [Binary Information](Binary-Information) page, VC80 from [Micro
 
 ## 2. Identify Statically Linked Libraries
 
-Along with the C runtime library from VS2005, several static libraries are linked into the game including [DirectX 9](DX9Redist) and [Bink](binkw32.dll) load libraries. Load libraries for a DLL can be generated using [this method](https://stackoverflow.com/a/16127548/3997768) if the original `.lib` cannot be located.
+Along with the C runtime library from VS2005, several static libraries are linked into the game including [DirectX 9](DX9Redist) and [Bink](binkw32.dll) load libraries. Load libraries for a DLL can be generated using [this method](https://stackoverflow.com/a/16127548/3997768) if the original `.lib` cannot be located. Once the library functions have been identified, they can be excluded from the decompilation effort.
 
 ## 3. Apply Symbol Names
 
