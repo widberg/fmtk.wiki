@@ -37,7 +37,7 @@ X(FUN_008e4690)
 
 ### 4.2 Resources
 
-[Resource Hacker](https://www.angusj.com/resourcehacker/) can be used to export a `.rc` [resource script](https://en.wikibooks.org/wiki/Windows_Programming/Resource_Script_Reference). This can be compiled into a `.RES` with `rc.exe` and linked. If resources are missing then the game may not function properly. You must add `#include <Windows.h>` to the top of the file created by Resource Hacker since it uses some macros from there when generating its output. Also, you will likely need to remove or replace the `RT_MANIFEST` type resource to make [Windows side-by-side](https://en.wikipedia.org/wiki/Side-by-side_assembly) happy.
+[Resource Hacker](https://www.angusj.com/resourcehacker/) can be used to export a `.rc` [resource script](https://en.wikibooks.org/wiki/Windows_Programming/Resource_Script_Reference) from the executable. This can be compiled into a `.RES` with `rc.exe` and relinked. If resources are missing then the game may not function properly. You must add `#include <Windows.h>` to the top of the file created by Resource Hacker since it uses some macros from there when generating its output. Also, you will likely need to remove or replace the `RT_MANIFEST` type resource to make [Windows side-by-side](https://en.wikipedia.org/wiki/Side-by-side_assembly) happy.
 
 ## 5. Prioritize Functions to be Decompiled to Source
 
