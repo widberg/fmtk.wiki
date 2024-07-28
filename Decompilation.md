@@ -6,7 +6,22 @@ As stated in the [Binary Information](Binary-Information) page, VC80 from [Micro
 
 ## 2. Identify Statically Linked Libraries
 
-Along with the C runtime library from VS2005, several static libraries are linked into the game including [DirectX 9](DX9Redist) and [Bink](binkw32.dll) load libraries. Load libraries for a DLL can be generated using [this method](https://stackoverflow.com/a/16127548/3997768) if the original `.lib` cannot be located. Once the library functions have been identified, they can be excluded from the decompilation effort.
+Along with the C runtime library from VS2005, several static libraries are linked into the game including [DirectX 9](DX9Redist) and [Bink](binkw32.dll) load libraries. Once the library functions have been identified, they can be excluded from the decompilation effort.
+
+### 2.1 Generating Load Libraries
+
+Load libraries for a DLL can be generated if the original `.lib` cannot be located, for example with `xlive.dll`. First, run `dumpbin /EXPORTS xlive.dll > xlive.exports`. From there, you can use the function names and ordinals in the exports file to create a `.def` file:
+
+```plaintext
+LIBRARY XLIVE
+EXPORTS
+	XWSAStartup @1 NONAME
+	XWSACleanup @2 NONAME
+	XSocketCreate @3 NONAME
+	XSocketClose @4 NONAME
+```
+
+The `LIBRARY` directive decades the base name of the `.dll` to import. The `NONAME` annotation means that the load library will import by ordinal rather than by symbol name, you will still use the symbol name in your code to link. You can also exclude the annotation and import by name. The [Module-Definition (.Def) Files](https://learn.microsoft.com/en-us/cpp/build/reference/module-definition-dot-def-files?view=msvc-170) has more information about what is possible here, in general, I try to match the way the original executable imports library functions.
 
 ## 3. Apply Symbol Names
 
