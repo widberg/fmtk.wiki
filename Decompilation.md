@@ -32,7 +32,7 @@ As described in [CRT initialization](https://learn.microsoft.com/en-us/cpp/c-run
 	__declspec(allocate(".CRT$XCU")) void (*__xc_u_##x)(void) = x;
 
 X(FUN_008e4690)
-/ * etc... */
+/* etc... */
 ```
 
 ### 4.2 Resources
