@@ -18,7 +18,26 @@ The Ghidra extension [boricj/ghidra-delinker-extension](https://github.com/boric
 
 Some considerations for delinking were found in [boricj/ghidra-delinker-extension#6](https://github.com/boricj/ghidra-delinker-extension/issues/6) by me. There is a bug in Ghidras "x86 Constant Reference Analyzer" being tracked [here](https://github.com/NationalSecurityAgency/ghidra/issues/6695), so you should disable that analyzer. Ghidra doesn't always place labels at the start of strings if only substrings are referenced but the delinker will try to find the symbol for the start of the string, so check the log output and add these symbols before rerunning the delinker. Ghidra will add lots of XRefs to things that look like addresses but are not, in particular, `0x007fffff`, so delete these references before rerunning the delinker. Not all of x86_32's addressing modes are supported by the delinker and Ghidra doesn't have a convenient way to generically mask off the address portions of operands, so wait until the missing modes are added to the delinker. Relocations with addends are broken in the COFF exporter, wait for it to be fixed.
 
-A quick smoke test for how well the delinker worked is to relink with a different base address and run the executable.
+A quick smoke test for how well the delinker worked is to relink with a different base address and run the executable. This catches some obvious crashes but hard to debug infinite loops and other control flow deviations may remain.
+
+### 4.1 Global Initializers
+
+As described in [CRT initialization](https://learn.microsoft.com/en-us/cpp/c-runtime-library/crt-initialization?view=msvc-170), one can relink the global initalizers with Microsoft `link.exe` specific tricks. The following C file, when compiled, produces an object file with a list of global initializers in the `.CRT$XCU` section. When linked, MSVCRT will incorporate these into the list of functions called in `__cinit`.
+
+```c
+#pragma section(".CRT$XCU", read)
+
+#define X(x) \
+	extern void x(void); \
+	__declspec(allocate(".CRT$XCU")) void (*__xc_u_##x)(void) = x;
+
+X(FUN_008e4690)
+/ * etc... */
+```
+
+### 4.2 Resources
+
+[Resource Hacker](https://www.angusj.com/resourcehacker/) can be used to export a `.rc` [resource script](https://en.wikibooks.org/wiki/Windows_Programming/Resource_Script_Reference). This can be compiled into a `.RES` with `rc.exe` and linked. If resources are missing then the game may not function properly. You must add `#include <Windows.h>` to the top of the file created by Resource Hacker since it uses some macros from there when generating its output. Also, you will likely need to remove or replace the `RT_MANIFEST` type resource to make [Windows side-by-side](https://en.wikipedia.org/wiki/Side-by-side_assembly) happy.
 
 ## 5. Prioritize Functions to be Decompiled to Source
 
