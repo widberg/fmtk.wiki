@@ -50,7 +50,11 @@ X(FUN_008e4690)
 /* etc... */
 ```
 
-### 4.2 Resources
+### 4.2 TLS Callbacks, Structured Exception Handling, and C++ Exceptions
+
+Some other CRT structures that may need to be reconstructed are [TLS Callbacks](https://unprotect.it/technique/tls-callback/), [Structured Exception Handling](https://learn.microsoft.com/en-us/cpp/cpp/structured-exception-handling-c-cpp?view=msvc-170), and [C++ Exceptions](https://learn.microsoft.com/en-us/cpp/c-runtime-library/except-handler3?view=msvc-170). From what I can tell FUEL uses C++ Exceptions exactly once in the `MemoryManager_Z` class.
+
+### 4.3 Resources
 
 [Resource Hacker](https://www.angusj.com/resourcehacker/) can be used to export a `.rc` [resource script](https://en.wikibooks.org/wiki/Windows_Programming/Resource_Script_Reference) from the executable. This can be compiled into a `.RES` with `rc.exe` and relinked. If resources are missing then the game may not function properly. You must add `#include <Windows.h>` to the top of the file created by Resource Hacker since it uses some macros from there when generating its output. Also, you will likely need to remove or replace the `RT_MANIFEST` type resource to make [Windows side-by-side](https://en.wikipedia.org/wiki/Side-by-side_assembly) happy.
 
