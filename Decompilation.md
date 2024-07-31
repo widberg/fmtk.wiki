@@ -52,7 +52,7 @@ X(FUN_008e4690)
 
 ### 4.2 TLS Callbacks, Structured Exception Handling, and C++ Exceptions
 
-Some other CRT structures that may need to be reconstructed are [TLS Callbacks](https://unprotect.it/technique/tls-callback/), [Structured Exception Handling](https://learn.microsoft.com/en-us/cpp/cpp/structured-exception-handling-c-cpp?view=msvc-170), and [C++ Exceptions](https://learn.microsoft.com/en-us/cpp/c-runtime-library/except-handler3?view=msvc-170). From what I can tell FUEL uses C++ Exceptions exactly once in the `MemoryManager_Z` class.
+Some other CRT structures that may need to be reconstructed are [TLS Callbacks](https://unprotect.it/technique/tls-callback/), [Structured Exception Handling](https://learn.microsoft.com/en-us/cpp/cpp/structured-exception-handling-c-cpp?view=msvc-170), and [C++ Exceptions](https://learn.microsoft.com/en-us/cpp/c-runtime-library/except-handler3?view=msvc-170). From what I can tell FUEL uses SEH exactly once in the `MemoryManager_Z` class.
 
 ### 4.3 Resources
 
