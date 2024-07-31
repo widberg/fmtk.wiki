@@ -21,7 +21,7 @@ EXPORTS
 	XSocketClose @4 NONAME
 ```
 
-The `LIBRARY` directive decades the base name of the `.dll` to import. The `NONAME` annotation means that the load library will import by ordinal rather than by symbol name, you will still use the symbol name in your code to link. You can also exclude the annotation and import by name. The [Module-Definition (.Def) Files](https://learn.microsoft.com/en-us/cpp/build/reference/module-definition-dot-def-files?view=msvc-170) has more information about what is possible here, in general, I try to match the way the original executable imports library functions.
+The `LIBRARY` directive declares the base name of the `.dll` to import. The `NONAME` annotation means that the load library will import by ordinal rather than by symbol name, you will still use the symbol name in your code to link. You can also exclude the annotation and import by name. The [Module-Definition (.Def) Files](https://learn.microsoft.com/en-us/cpp/build/reference/module-definition-dot-def-files?view=msvc-170) has more information about what is possible here, in general, I try to match the way the original executable imports library functions.
 
 ## 3. Apply Symbol Names
 
