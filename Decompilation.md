@@ -4,6 +4,10 @@ This page describes a potential series of steps to complete in a decompilation e
 
 As stated in the [Binary Information](Binary-Information) page, VC80 from [Microsoft Visual Studio 2005 Professional Edition](https://archive.org/details/en_vs_2005_pro_dvd_202207) was used to compile and link the game. I have created a portable version of this toolchain available at [widberg/msvc8.0](https://github.com/widberg/msvc8.0). [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) is your friend here.
 
+### 1.1 Identify Compiler Arguments
+
+If you are trying to produce a matching decompilation it is not enough to just identify the toolchain, you will also need to determine the configuration, usually in the form of compiler command-line arguments. The optimization level can be determined by compiling sample programs and comparing assembly. Usually at lower optimization levels the function prologue and epilogues will be longer. FUEL uses `/O2` to optimize for speed. FUEL disables [buffer security checks](https://learn.microsoft.com/en-us/cpp/build/reference/gs-buffer-security-check?view=msvc-170) using `/GS-`, lack of stack cookies is evidence of this.
+
 ## 2. Identify Statically Linked Libraries
 
 Along with the C runtime library from VS2005, several static libraries are linked into the game including [DirectX 9](DX9Redist) and [Bink](binkw32.dll) load libraries. Once the library functions have been identified, they can be excluded from the decompilation effort.
