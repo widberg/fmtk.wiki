@@ -1,5 +1,9 @@
 This page describes a potential series of steps to complete in a decompilation effort of FUEL. A FUEL decompilation effort should be considered the first step toward a larger Zouna decompilation project.
 
+## 0. Acquire the Binary
+
+Before you can do anything you need a copy of the main executable and any dynamic libraries it was shipped with. Someone (not me) uploaded the [American FUEL PC ISO to archive.org](https://archive.org/details/fuel-2009-video-game). The DRM is still intact so you will not be able to play the game unless you legally own it, but you can still mess around with decompiling it.
+
 ## 1. Identify Toolchain
 
 As stated in the [Binary Information](Binary-Information) page, VC80 from [Microsoft Visual Studio 2005 Professional Edition](https://archive.org/details/en_vs_2005_pro_dvd_202207) was used to compile and link the game. I have created a portable version of this toolchain available at [widberg/msvc8.0](https://github.com/widberg/msvc8.0). [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) is your friend here.
