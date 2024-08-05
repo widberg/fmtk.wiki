@@ -4,7 +4,7 @@ This page describes a potential series of steps to complete in a decompilation e
 
 As stated in the [Binary Information](Binary-Information) page, VC80 from [Microsoft Visual Studio 2005 Professional Edition](https://archive.org/details/en_vs_2005_pro_dvd_202207) was used to compile and link the game. I have created a portable version of this toolchain available at [widberg/msvc8.0](https://github.com/widberg/msvc8.0). [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) is your friend here.
 
-### 1.1 Identify Compiler Arguments
+### 1.1. Identify Compiler Arguments
 
 If you are trying to produce a matching decompilation it is not enough to just identify the toolchain, you will also need to determine the configuration, usually in the form of compiler command-line arguments. The optimization level can be determined by compiling sample programs and comparing assembly. Usually at lower optimization levels the function prologue and epilogues will be longer. FUEL uses `/O2` to optimize for speed. FUEL disables [buffer security checks](https://learn.microsoft.com/en-us/cpp/build/reference/gs-buffer-security-check?view=msvc-170) using `/GS-`, lack of stack cookies is evidence of this.
 
@@ -12,7 +12,7 @@ If you are trying to produce a matching decompilation it is not enough to just i
 
 Along with the C runtime library from VS2005, several static libraries are linked into the game including [DirectX 9](DX9Redist) and [Bink](binkw32.dll) load libraries. Once the library functions have been identified, they can be excluded from the decompilation effort.
 
-### 2.1 Generating Load Libraries
+### 2.1. Generating Load Libraries
 
 Load libraries for a DLL can be generated if the original `.lib` cannot be located, for example with `xlive.dll`. First, run `dumpbin /EXPORTS xlive.dll > xlive.exports`. From there, you can use the function names and ordinals in the exports file to create a `.def` file:
 
@@ -39,7 +39,7 @@ Some considerations for delinking were found in [boricj/ghidra-delinker-extensio
 
 A quick smoke test for how well the delinker worked is to relink with a different base address and run the executable. This catches some obvious crashes but hard to debug infinite loops and other control flow deviations may remain.
 
-### 4.1 Global Initializers
+### 4.1. Global Initializers
 
 As described in [CRT initialization](https://learn.microsoft.com/en-us/cpp/c-runtime-library/crt-initialization?view=msvc-170), one can relink the global initalizers with Microsoft `link.exe` specific tricks. The following C file, when compiled, produces an object file with a list of global initializers in the `.CRT$XCU` section. When linked, MSVCRT will incorporate these into the list of functions called in `__cinit`.
 
@@ -54,11 +54,11 @@ X(FUN_008e4690)
 /* etc... */
 ```
 
-### 4.2 TLS Callbacks, Structured Exception Handling, and C++ Exceptions
+### 4.2. TLS Callbacks, Structured Exception Handling, and C++ Exceptions
 
 Some other CRT structures that may need to be reconstructed are [TLS Callbacks](https://unprotect.it/technique/tls-callback/), [Structured Exception Handling](https://learn.microsoft.com/en-us/cpp/cpp/structured-exception-handling-c-cpp?view=msvc-170), and [C++ Exceptions](https://learn.microsoft.com/en-us/cpp/c-runtime-library/except-handler3?view=msvc-170). From what I can tell FUEL uses SEH exactly once in the `MemoryManager_Z` class.
 
-### 4.3 Resources
+### 4.3. Resources
 
 [Resource Hacker](https://www.angusj.com/resourcehacker/) can be used to export a `.rc` [resource script](https://en.wikibooks.org/wiki/Windows_Programming/Resource_Script_Reference) from the executable. This can be compiled into a `.RES` with `rc.exe` and relinked. If resources are missing then the game may not function properly. You must add `#include <Windows.h>` to the top of the file created by Resource Hacker since it uses some macros from there when generating its output. Also, you will likely need to remove or replace the `RT_MANIFEST` type resource to make [Windows side-by-side](https://en.wikipedia.org/wiki/Side-by-side_assembly) happy.
 
@@ -76,15 +76,17 @@ A capture that starts the game, completes a race, and exits contains `7997` uniq
 
 Something like [simonlindholm/decomp-permuter](https://github.com/simonlindholm/decomp-permuter) can be used to permute pseudo C code exported from IDA's Hex-Rays Decompiler to compile to machine code that better matches the original disassembly. An upgrade to decomp-permuter to support x86_32 and COFF or a new tool based on Clang's AST could work here. The Clang solution could be better suited for C++. I must mention [CVise](https://github.com/marxin/cvise) and [CSmith](https://github.com/csmith-project/csmith) here as they solve similar problems using Clang. This is by far the most ambitious item on this list and all but required to be solved to finish a decompilation of a modern game in a reasonable amount of time.
 
-### 6.1 Pie in the Sky
+### 6.1. Pie in the Sky
 
 If you really want to earn your PhD you can develop a genetic algorithm using something like [NEAT](https://nn.cs.utexas.edu/downloads/papers/stanley.ec02.pdf) (most famously used in [SethBling's MarI/O](https://www.youtube.com/watch?v=qv6UVOQ0F44)) that could "learn the compiler". I'm not sure how well this would work but I am interested in seeing how an alternative decompiler architecture based on generating and mutating source code and compiling it to compare to the target disassembly would work. This is in complete opposition to the current strategy that all decompilers use, lifting to an intermediate-level representation and generating pseudo-C code that is not guaranteed to compile let alone to the same machine code as was lifted. The current strategy is of course much faster than running a machine-learning model and perfect recompilation is unnecessary for pretty much everyone so it makes sense that nobody does it the way I am suggesting. If you are less ambitious a hybrid model could also work where you take the pseudo C output of a standard decompiler architecture and mutate it as described in the previous paragraph without as much randomness using machine learning. I'm not sure what I'm saying at this point but I feel like there is something interesting here.
 
 ## 7. Hand Decompile Remaining Functions
 
-The [decomp.me](https://decomp.me/) platform allows one to compare the results of compiling the C code for a function to the original disassembly in an easy-to-use interface similar to [Compiler Explorer](https://godbolt.org). It does not yet have the necessary compiler or presets for any Zouna games but it is open source and easy to contribute additions.
+The [decomp.me](https://decomp.me/) platform allows one to compare the results of compiling the C code for a function to the original disassembly in an easy-to-use interface similar to [Compiler Explorer](https://godbolt.org). It has support for VC80 x86 and a preset for FUEL.
 
-As part of other efforts existing [source-available code](https://en.wikipedia.org/wiki/Source-available_software) that has found its way into the game has been identified. This can aid in establishing code style guidelines and having a "known good" base for matching disassembly. The following pages describe the nature of the discovered code.
+### 7.1. Prior Work
+
+As part of other efforts, existing [source-available code](https://en.wikipedia.org/wiki/Source-available_software) that has found its way into the game has been identified. This can aid in establishing code style guidelines and having a "known good" base for matching disassembly. The following pages describe the nature of the discovered code.
 
 * `ZOUNA.rar` ([DAT-o-MATIC](https://datomatic.no-intro.org/index.php?page=show_record&s=193&n=0022))
 * [microsoft/MixedRealityToolkit/SpatialUnderstanding/Src/Engine](https://github.com/microsoft/MixedRealityToolkit/tree/main/SpatialUnderstanding/Src/Engine)
@@ -93,6 +95,6 @@ As part of other efforts existing [source-available code](https://en.wikipedia.o
 * [Asobo Arithmetic Coding Compression](Asobo-Arithmetic-Coding-Compression)
 * [Asobo CRC32](Asobo-CRC32)
 
-## A Note About Exact Match Decompilation
+## Appendix A. A Note About Exact Match Decompilation
 
 In the absence of some complex [formal methods](https://en.wikipedia.org/wiki/Formal_methods) technique, perhaps based on [angr](https://angr.io/)'s constraint solving capabilities or [LLVM's alive2](https://github.com/AliveToolkit/alive2), the only real way to statically guarantee that two sets of assembly with non-trivial differences are functionally equivalent is for them to be identical. This is why this page and many existing decompilation efforts focus so heavily on matching the original disassembly where applicable. There is also an element of "because we can" at play in some projects where matching the original is more of a point of pride than something practical. The idea is that it is not a true decompilation if it doesn't match and therefore doesn't count. That said, non-matching functions can still be built, relinked, and tested dynamically, i.e. running the game and checking the behavior. While not rigorous this should be good enough for most purposes. It is possible to have a successful decompilation project where the goal is not 100% matching disassembly, for example, the [GTA 3/GTA VC decompilation project](https://github.com/halpz/re3).
