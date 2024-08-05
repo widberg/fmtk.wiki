@@ -33,7 +33,7 @@ Often times binaries will have [source-available code](https://en.wikipedia.org/
 
 ## 3. Apply Symbol Names
 
-Using the techniques described on the [Binary Similarity](Binary-Similarity) page one can apply some "better than nothing" symbols to the executable which makes it easier to work with. In the case of FUEL, the game was compiled with RTTI enabled therefore some class names are available. This can be used to build inheritance trees and namespace functions. The `__FILE__` macro strings found in the binary mentioned in the [Binary Information](Binary-Information) page can also be used to derive names.
+Using the techniques described on the [Binary Similarity](Binary-Similarity) page, one can apply some "better than nothing" symbols to the executable which makes it easier to work with. In the case of FUEL, the game was compiled with RTTI enabled therefore some class names are available. This can be used to build inheritance trees and namespace functions. The `__FILE__` macro strings found in the binary mentioned in the [Binary Information](Binary-Information) page can also be used to derive names.
 
 ## 4. Delink Executable
 
