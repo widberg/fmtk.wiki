@@ -99,6 +99,6 @@ As part of other efforts, existing [source-available code](https://en.wikipedia.
 * [Asobo Arithmetic Coding Compression](Asobo-Arithmetic-Coding-Compression)
 * [Asobo CRC32](Asobo-CRC32)
 
-## Appendix A. A Note About Exact Match Decompilation
+### 7.2. A Note About Exact Match Decompilation
 
 In the absence of some complex [formal methods](https://en.wikipedia.org/wiki/Formal_methods) technique, perhaps based on [angr](https://angr.io/)'s constraint solving capabilities or [LLVM's alive2](https://github.com/AliveToolkit/alive2), the only real way to statically guarantee that two sets of assembly with non-trivial differences are functionally equivalent is for them to be identical. This is why this page and many existing decompilation efforts focus so heavily on matching the original disassembly where applicable. There is also an element of "because we can" at play in some projects where matching the original is more of a point of pride than something practical. The idea is that it is not a true decompilation if it doesn't match and therefore doesn't count. That said, non-matching functions can still be built, relinked, and tested dynamically, i.e. running the game and checking the behavior. While not rigorous this should be good enough for most purposes. It is possible to have a successful decompilation project where the goal is not 100% matching disassembly, for example, the [GTA 3/GTA VC decompilation project](https://github.com/halpz/re3).
