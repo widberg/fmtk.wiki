@@ -2,7 +2,7 @@ This page describes a potential series of steps to complete in a decompilation e
 
 ## 0. Acquire the Binary
 
-Before you can do anything you need a copy of the main executable and any dynamic libraries it was shipped with. Someone (not me) uploaded the [American FUEL PC ISO to archive.org](https://archive.org/details/fuel-2009-video-game). The DRM is still intact so you will not be able to play the game unless you legally own it, but you can still mess around with decompiling it.
+Before you can do anything you need a copy of the main executable and any dynamic libraries it was shipped with.
 
 ## 1. Identify Toolchain
 
