@@ -27,7 +27,7 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [x64dbg](https://x64dbg.com/#start) - x86/x64 debugger
 * [apitrace](https://apitrace.github.io/) - Trace graphics API calls
 * [Ninja Ripper](https://gamebanana.com/tools/5638) - Extract mesh and texture data from a running game
-* [Dependency Walker](http://www.dependencywalker.com/) - View a tree of dll imports
+* [Dependencies](https://github.com/lucasg/Dependencies) - View a tree of dll imports; better version of [Dependency Walker](http://www.dependencywalker.com/)
 * [Process Monitor](https://docs.microsoft.com/en-us/sysinternals/downloads/procmon) - Trace Windows API calls
 * [ScyllaHide](https://github.com/x64dbg/ScyllaHide) - Evade anti-debug
 * [Frida](https://github.com/frida/frida) - Scriptable debugger and instrumentation
