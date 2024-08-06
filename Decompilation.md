@@ -2,7 +2,7 @@ This page describes a potential series of steps to complete in a decompilation e
 
 ## 0. Acquire the Binary
 
-Before you can do anything you need a copy of the main executable and any dynamic libraries it was shipped with.
+Before you can do anything you need a copy of the main executable and any dynamic libraries it was shipped with. You can find the loaded modules and their paths on the file system by running under a debugger like [x32dbg/x64dbg](https://github.com/x64dbg/x64dbg). This can also be done statically using [Dependencies](https://github.com/lucasg/Dependencies).
 
 ## 1. Identify Toolchain
 
