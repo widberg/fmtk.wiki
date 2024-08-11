@@ -10,7 +10,7 @@ As stated in the [Binary Information](Binary-Information) page, VC80 from [Micro
 
 ### 1.1. Identify Compiler Arguments
 
-If you are trying to produce a matching decompilation it is not enough to just identify the toolchain, you will also need to determine the configuration, usually in the form of compiler command-line arguments. The optimization level can be determined by compiling sample programs and comparing assembly. Usually at lower optimization levels the function prologue and epilogues will be longer. FUEL uses `/O2` to optimize for speed. FUEL disables [buffer security checks](https://learn.microsoft.com/en-us/cpp/build/reference/gs-buffer-security-check?view=msvc-170) using `/GS-`, lack of stack cookies is evidence of this.
+If you are trying to produce a matching decompilation it is not enough to just identify the toolchain, you will also need to determine the configuration, usually in the form of compiler command-line arguments. The optimization level can be determined by compiling sample programs and comparing assembly. Usually at lower optimization levels the function prologue and epilogues will be longer. FUEL uses `/O2` to optimize for speed. FUEL disables [buffer security checks](https://learn.microsoft.com/en-us/cpp/build/reference/gs-buffer-security-check?view=msvc-170) using `/GS-`, lack of stack cookies is evidence of this. The `/fp:fast` flag is used to enable fast [floating point behavior](https://learn.microsoft.com/en-us/cpp/build/reference/fp-specify-floating-point-behavior?view=msvc-170).
 
 ## 2. Identify Statically Linked Libraries
 
