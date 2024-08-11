@@ -25,7 +25,7 @@ AddVehicleLivery MESH_ID_SUV_OFF_2 2 "YellowStone" 3174 CHEAT NONE
 AddVehicleLivery MESH_ID_SUV_OFF_2 3 "Islands" 3175 CHEAT NONE
 ```
 
-The code for the Warrior vehicle was an in-box GameStop exclusive. I am not sure where the other 5 codes came from. All 6 codes appear in the [PS3](https://archive.org/details/tips-and-tricks-volume-17-issue-5-video-game-codebook-july-2010/page/n55/mode/1up#:~:text=FUEL,the%20Warrior%20vehicle) and [Xbox 360](https://archive.org/details/tips-and-tricks-volume-17-issue-5-video-game-codebook-july-2010/page/n50/mode/1up#:~:text=FUEL,the%20Warrior%20vehicle) sections of [Tips And Tricks - Volume 17 Issue 5 - Video Game Codebook July 2010](https://archive.org/details/tips-and-tricks-volume-17-issue-5-video-game-codebook-july-2010).
+The code for the Warrior vehicle was available in-box for copies sold at GameStop and EB GAMES. I am not sure where the other 5 codes came from. All 6 codes appear in the [PS3](https://archive.org/details/tips-and-tricks-volume-17-issue-5-video-game-codebook-july-2010/page/n55/mode/1up#:~:text=FUEL,the%20Warrior%20vehicle) and [Xbox 360](https://archive.org/details/tips-and-tricks-volume-17-issue-5-video-game-codebook-july-2010/page/n50/mode/1up#:~:text=FUEL,the%20Warrior%20vehicle) sections of [Tips And Tricks - Volume 17 Issue 5 - Video Game Codebook July 2010](https://archive.org/details/tips-and-tricks-volume-17-issue-5-video-game-codebook-july-2010).
 
 Box cover for Xbox 360 release at GameStop
 
@@ -34,3 +34,13 @@ Box cover for Xbox 360 release at GameStop
 Insert card with Bonus Code on it
 
 ![image](https://github.com/widberg/fmtk/assets/6676723/73d37e9f-4328-4c49-9c94-0d1a34d83bb8)
+
+Box cover for PC release at EB Games
+
+![image](https://github.com/user-attachments/assets/90fb7ddb-12db-4530-bd2c-ac90f0997e90)
+[source](https://archive.org/details/Codemasters_Fuel_Windows_Multilingual/A_Codemasters%20Fuel%20Windows%20-%20Cover.jpg)
+
+Insert card with Bonus Code on it
+
+![image](https://github.com/user-attachments/assets/0ddd0668-bd68-467b-a4e7-0c4cd0689d94)
+[source](https://archive.org/details/Codemasters_Fuel_Windows_Multilingual/Codemasters%20Fuel%20Windows%20-%20Serial%20number.jpg)
