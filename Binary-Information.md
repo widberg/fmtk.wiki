@@ -3,7 +3,7 @@
 Timestamp `2009-05-29 08:40:37`  
 PDB Path `d:\work\OffRoad\OffRoadM.pdb`
 
-Version
+#### Version
 
 ```plaintext
 VS_VERSION_INFO.StringFileInfo.000904b0.Comments:FUEL
@@ -18,7 +18,7 @@ VS_VERSION_INFO.StringFileInfo.000904b0.ProductVersion:1, 0, 0, 1
 VS_VERSION_INFO.VarFileInfo.Translation:04b00009
 ```
 
-Manifest
+#### Manifest
 
 ```xml
 <assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
@@ -34,7 +34,7 @@ Manifest
 </assembly>
 ```
 
-Sections
+#### Sections
 
 ```plaintext
         00000000    00001000    00000000    00001000        Header
@@ -52,7 +52,9 @@ Sections
                 006d4000    00001510        Overlay
 ```
 
-[richprint](https://github.com/dishather/richprint)
+#### RichHeader
+
+Dumped with [richprint](https://github.com/dishather/richprint). Contains a list of Microsoft tools used to build the binary. Largely [Visual Studio 2005](https://archive.org/details/en_vs_2005_pro_dvd_202207).
 
 ```plaintext
 D:\programming\widberg\richprint>richprint.exe D:\SteamLibrary\steamapps\common\FUEL\FUEL.exe
@@ -78,7 +80,9 @@ Target machine: x32
 
 ### Matched Patterns
 
-IDA claims that there are a lot of library functions from `Microsoft VisualC 2-14/net runtime`. `"Microsoft Visual C++ Runtime Library", 73744` can be found in the code. The CRT included with [Visual Studio 2005](https://archive.org/details/en_vs_2005_pro_dvd_202207) matches the statically linked functions. [Detect-It-Easy](https://github.com/horsicq/Detect-It-Easy) gives the following.
+IDA claims that there are a lot of library functions from `Microsoft VisualC 2-14/net runtime`. `"Microsoft Visual C++ Runtime Library", 73744` can be found in the code. The CRT included with [Visual Studio 2005](https://archive.org/details/en_vs_2005_pro_dvd_202207) matches the statically linked functions.
+
+#### [Detect-It-Easy](https://github.com/horsicq/Detect-It-Easy)
 
 ```plaintext
 PE32
@@ -94,7 +98,7 @@ PE32
         Certificate: WinAuth(2.0)[PKCS #7]
 ```
 
-[Signsrch](http://aluigi.altervista.org/mytoolz.htm#signsrch) with my extended [signsrch.sig](https://gist.github.com/widberg/e362bb3897396d83c4440bdfbaddfd01#file-signsrch-sig)
+#### [Signsrch](http://aluigi.altervista.org/mytoolz.htm#signsrch) with my extended [signsrch.sig](https://gist.github.com/widberg/e362bb3897396d83c4440bdfbaddfd01#file-signsrch-sig)
 
 ```plaintext
 D:\SteamLibrary\steamapps\common\FUEL>signsrch -e FUEL.exe
@@ -139,7 +143,7 @@ web:    aluigi.org
 
 ### Digital Signature
 
-[SignTool](https://learn.microsoft.com/en-us/windows/win32/seccrypto/signtool)
+#### [SignTool](https://learn.microsoft.com/en-us/windows/win32/seccrypto/signtool)
 
 ```plaintext
 D:\SteamLibrary\steamapps\common\FUEL>SignTool verify /pa /v FUEL.exe
