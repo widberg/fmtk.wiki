@@ -1,7 +1,34 @@
 ### Metadata
 
-Timestamp `2009-05-29 08:40:37`  
-PDB Path `d:\work\OffRoad\OffRoadM.pdb`
+Timestamp `2009-05-29 08:40:37`
+
+#### PDB Path
+
+`d:\work\OffRoad\OffRoadM.pdb`
+
+```plaintext
+D:\SteamLibrary\steamapps\common\FUEL>dumpbin /PDBPATH:VERBOSE FUEL.exe
+Microsoft (R) COFF/PE Dumper Version 8.00.50727.762
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+
+Dump of file FUEL.exe
+
+File Type: EXECUTABLE IMAGE
+  PDB file 'D:\SteamLibrary\steamapps\common\FUEL\OffRoadM.pdb' checked.  (File not found)
+  PDB file 'd:\work\OffRoad\OffRoadM.pdb' checked.  (File not found)
+  PDB file 'C:\Windows\symbols\exe\OffRoadM.pdb' checked.  (File not found)
+  PDB file 'C:\Windows\exe\OffRoadM.pdb' checked.  (File not found)
+  PDB file 'C:\Windows\OffRoadM.pdb' checked.  (File not found)
+
+  Summary
+
+       89000 .data
+      10E000 .rdata
+       41000 .reloc
+       65000 .rsrc
+      4E8000 .text
+```
 
 #### Version
 
