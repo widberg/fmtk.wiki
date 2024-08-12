@@ -43,6 +43,7 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [Offbreak](https://aluigi.altervista.org/mytoolz.htm#offbreak) - Tool for debugging file access
 * [Steamless](https://github.com/atom0s/Steamless) - Steamless is a DRM remover of the SteamStub variants
 * [ReClass.NET](https://github.com/ReClassNET/ReClass.NET) - Formatted memory viewer
+* [richprint](https://github.com/dishather/richprint) - View PE RichHeader which contains a list of Microsoft tools used to build the binary
 
 ## Tools for GameCube games
 
