@@ -37,19 +37,19 @@ VS_VERSION_INFO.VarFileInfo.Translation:04b00009
 #### Sections
 
 ```plaintext
-        00000000    00001000    00000000    00001000        Header
-0    .text    00001000    004e7e45    00001000    004e8000    RE    (Compiler) Code Section
-        Entry point    004b476a    00000000    004b476a    00000000        
-1    .rdata    004e9000    0010d598    004e9000    0010e000    R    (Compiler) Read-only initialized Data Section  (MS and Borland)
-        IAT    004e9000    0000061c    004e9000    0000061c        
-        Debug    004e9990    0000001c    004e9990    0000001c        
-        Import    005f4b14    000001b8    005f4b14    000001b8        
-2    .data    005f7000    00088cdc    005f7000    00037000    RW    (Compiler) Data Section
-3    .rsrc    00680000    00064cd8    0062e000    00065000    R    (Compiler) Resource section
-        Resources    00680000    00064cd8    0062e000    00064cd8        
-4    .reloc    006e5000    000403fe    00693000    00041000    R    (Compiler) Relocations Section
-        Relocs    006e5000    0003ee20    00693000    0003ee20        
-                006d4000    00001510        Overlay
+                    00000000    00001000    00000000    00001000    Header
+0    .text          00001000    004e7e45    00001000    004e8000    RE    (Compiler) Code Section
+        Entry point 004b476a    00000000    004b476a    00000000        
+1    .rdata         004e9000    0010d598    004e9000    0010e000    R    (Compiler) Read-only initialized Data Section  (MS and Borland)
+        IAT         004e9000    0000061c    004e9000    0000061c        
+        Debug       004e9990    0000001c    004e9990    0000001c        
+        Import      005f4b14    000001b8    005f4b14    000001b8        
+2    .data          005f7000    00088cdc    005f7000    00037000    RW    (Compiler) Data Section
+3    .rsrc          00680000    00064cd8    0062e000    00065000    R    (Compiler) Resource section
+        Resources   00680000    00064cd8    0062e000    00064cd8        
+4    .reloc         006e5000    000403fe    00693000    00041000    R    (Compiler) Relocations Section
+        Relocs      006e5000    0003ee20    00693000    0003ee20        
+                    006d4000    00001510                            Overlay
 ```
 
 #### RichHeader
