@@ -52,6 +52,30 @@ Sections
                 006d4000    00001510        Overlay
 ```
 
+[richprint](https://github.com/dishather/richprint)
+
+```plaintext
+D:\programming\widberg\richprint>richprint.exe D:\SteamLibrary\steamapps\common\FUEL\FUEL.exe
+Processing D:\SteamLibrary\steamapps\common\FUEL\FUEL.exe
+Target machine: x32
+@comp.id   id version count   description
+007ec497   7e  50327     5 [AOb] VS2005 (8.0)
+007dc627   7d  50727    45 [ASM] VS2005 build 50727
+006dc627   6d  50727   170 [ C ] VS2005 build 50727
+005d0c05   5d   3077     3 [IMP] VS2003 (.NET) build 3077
+0093521e   93  21022     4 [IMP] VS2008 build 21022
+006ec627   6e  50727    60 [C++] VS2005 build 50727
+007bc627   7b  50727     4 [IMP] VS2005 build 50727
+005f0fc3   5f   4035     4 [ C ] Windows Server 2003 SP1 DDK build 4035 (*)
+005d0fc3   5d   4035    28 [IMP] Windows Server 2003 SP1 DDK build 4035 (*)
+005d0883   5d   2179     2 [IMP] VS2003 (7.10)
+00010000    1      0   368 [---] Unmarked objects
+0072c627   72  50727  1017 [LT+] VS2005 (8.0)
+007cc627   7c  50727     1 [RES] VS2005 build 50727
+00000000    0      0     7 [---] Unmarked objects (old)
+0078c627   78  50727     1 [LNK] VS2005 build 50727
+```
+
 ### Matched Patterns
 
 IDA claims that there are a lot of library functions from `Microsoft VisualC 2-14/net runtime`. `"Microsoft Visual C++ Runtime Library", 73744` can be found in the code. The CRT included with [Visual Studio 2005](https://archive.org/details/en_vs_2005_pro_dvd_202207) matches the statically linked functions. [Detect-It-Easy](https://github.com/horsicq/Detect-It-Easy) gives the following.
