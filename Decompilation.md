@@ -102,6 +102,7 @@ As part of other efforts, existing [source-available code](https://en.wikipedia.
 * [Asobo LZ Compression](Asobo-LZ-Compression)
 * [Asobo Arithmetic Coding Compression](Asobo-Arithmetic-Coding-Compression)
 * [Asobo CRC32](Asobo-CRC32)
+* [StackWalk](StackWalk)
 * [0x5abe/zouna-templates-docs/code](https://github.com/0x5abe/zouna-templates-docs/tree/master/code)
 
 ### 7.2. A Note About Exact Match Decompilation
