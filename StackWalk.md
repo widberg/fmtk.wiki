@@ -1,0 +1,1 @@
+Code from [this codeguru forum post](https://forums.codeguru.com/showthread.php?48003-Using-StackWalk&p=126321#post126321) made it into the game. The strings can be searched and found.
