@@ -52,21 +52,14 @@ A quick smoke test for how well the delinker worked is to relink with a differen
 As described in [CRT initialization](https://learn.microsoft.com/en-us/cpp/c-runtime-library/crt-initialization?view=msvc-170), one can relink the global initalizers with Microsoft `link.exe` specific tricks. The following C file, when compiled, produces an object file with a list of global initializers in the `.CRT$XCU` section. Maintaining the order of the entries is important. When linked, MSVCRT will incorporate these into the list of functions called in `__cinit`.
 
 ```c
-#define XXX         \
-    X(FUN_008e4690) \
-    X(FUN_008e46a0) \
-    /* etc... */
-
-#define X(name) extern void name(void);
-XXX
-#undef X
-
 #pragma section(".CRT$XCU", read)
-__declspec(allocate(".CRT$XCU")) void (*__xc_u_0[])(void) = {
-#define X(name) name,
-    XXX
-#undef X
-};
+
+#define X(x) \
+    extern void x(void); \
+    __declspec(allocate(".CRT$XCU")) void (*__xc_u_0_##x)(void) = x;
+
+X(FUN_008e4690)
+/* etc... */
 ```
 
 ### 4.2. TLS Callbacks, Structured Exception Handling, and C++ Exceptions
