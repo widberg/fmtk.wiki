@@ -68,7 +68,7 @@ Some other CRT structures that may need to be reconstructed are [TLS Callbacks](
 
 ### 4.3. Resources
 
-[Resource Hacker](https://www.angusj.com/resourcehacker/) can be used to export a `.rc` [resource script](https://en.wikibooks.org/wiki/Windows_Programming/Resource_Script_Reference) from the executable. This can be compiled into a `.RES` with `rc.exe` and relinked. If resources are missing then the game may not function properly. You must add `#include <Windows.h>` to the top of the file created by Resource Hacker since it uses some macros from there when generating its output. Also, you will likely need to remove or replace the `RT_MANIFEST` type resource to make [Windows side-by-side](https://en.wikipedia.org/wiki/Side-by-side_assembly) happy.
+[Resource Hacker](https://www.angusj.com/resourcehacker/) can be used to export a `.rc` [resource script](https://en.wikibooks.org/wiki/Windows_Programming/Resource_Script_Reference) from the executable. This can be compiled into a `.RES` with `rc.exe` and relinked. If resources are missing then the game may not function properly. You must add `#include <Windows.h>` to the top of the file created by Resource Hacker since it uses some macros from there when generating its output. Also, you will likely need to remove or replace the `RT_MANIFEST` type resource to make [Windows side-by-side](https://en.wikipedia.org/wiki/Side-by-side_assembly) happy and avoid `The application has failed to start because the side by side configuration is incorrect.` messages.
 
 ## 5. Prioritize Functions to be Decompiled to Source
 
