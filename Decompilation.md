@@ -18,7 +18,7 @@ Along with the C runtime library from VS2005, several static libraries are linke
 
 ### 2.1. Generating Load Libraries
 
-Load libraries for a DLL can be generated if the original `.lib` cannot be located, for example with `xlive.dll`. First, run `dumpbin /EXPORTS xlive.dll > xlive.exports`. From there, you can use the function names and ordinals in the exports file to create a `.def` file:
+An import library for a DLL can be generated following [these steps](https://stackoverflow.com/a/9946390) if the original `.lib` cannot be located, for example with `xlive.dll`. First, run `dumpbin /EXPORTS xlive.dll > xlive.exports`. From there, you can use the function names and ordinals in the exports file to create a `.def` file:
 
 ```plaintext
 LIBRARY XLIVE
@@ -29,7 +29,9 @@ EXPORTS
 	XSocketClose @4 NONAME
 ```
 
-The `LIBRARY` directive declares the base name of the `.dll` to import. The `NONAME` annotation means that the load library will import by ordinal rather than by symbol name, you will still use the symbol name in your code to link. You can also exclude the annotation and import by name. The [Module-Definition (.Def) Files](https://learn.microsoft.com/en-us/cpp/build/reference/module-definition-dot-def-files?view=msvc-170) has more information about what is possible here, in general, I try to match the way the original executable imports library functions.
+The `LIBRARY` directive declares the base name of the `.dll` to import. The `NONAME` annotation means that the load library will import by ordinal rather than by symbol name, you will still use the symbol name in your code to link. You can also exclude the annotation and import by name. Since the original `xlive.lib` that FUEL was linked against used the `NONAME` annotation and `xlive.dll` does not export by symbol, only the ordinals would be available if not for [xlivelessness/xlive_exports.def](https://gitlab.com/GlitchyScripts/xlivelessness/-/blob/master/xlivelessness/xlive_exports.def) or another source of leaked symbol names. You can always give the imports names yourself, just make sure to be consistent. The [Module-Definition (.Def) Files](https://learn.microsoft.com/en-us/cpp/build/reference/module-definition-dot-def-files?view=msvc-170) has more information about what is possible here, in general, I try to match the way the original executable imports library functions.
+
+This `.def` file can then be turned into an import library using the command `lib "/MACHINE:X86" "/DEF:xlive.def" "/OUT:xlive.lib"`. Linking this `.lib` into an executable will cause the imports to be added to that exectuable's Import Directory Table, ILT, and IAT. A more advanced and unnecessary understanding of PE imports can be obtained in [0xRick's "A dive into the PE file format - PE file structure - Part 5: PE Imports (Import Directory Table, ILT, IAT)" blog post](https://0xrick.github.io/win-internals/pe6/).
 
 ### 2.2. Adopted Source-Available Code
 
