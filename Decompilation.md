@@ -6,7 +6,7 @@ Before you can do anything you need a copy of the main executable and any dynami
 
 ## 1. Identify Toolchain
 
-As stated in the [Binary Information](Binary-Information) page, VC80 from [Microsoft Visual Studio 2005 Professional Edition](https://archive.org/details/en_vs_2005_pro_dvd_202207) was used to compile and link the game. I have created a portable version of this toolchain available at [widberg/msvc8.0](https://github.com/widberg/msvc8.0). [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) is your friend here.
+As stated in the [Binary Information](Binary-Information) page, VC80 from [Microsoft Visual Studio 2005 Professional Edition](https://archive.org/details/en_vs_2005_pro_dvd_202207) was used to compile and link the game. I have created a portable version of this toolchain available at [widberg/msvc8.0](https://github.com/widberg/msvc8.0). [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) and [richprint](https://github.com/dishather/richprint) are your friends here.
 
 ### 1.1. Identify Compiler Arguments
 
