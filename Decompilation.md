@@ -82,7 +82,7 @@ A capture that starts the game, completes a race, and exits contains `7997` uniq
 
 ## 6. Automate as Much of the Decompilation Process as Possible
 
-Something like [simonlindholm/decomp-permuter](https://github.com/simonlindholm/decomp-permuter) can be used to permute pseudo C code exported from IDA's Hex-Rays Decompiler to compile to machine code that better matches the original disassembly. An upgrade to decomp-permuter to support x86_32 and COFF or a new tool based on Clang's AST could work here. The Clang solution could be better suited for C++. I must mention [CVise](https://github.com/marxin/cvise) and [CSmith](https://github.com/csmith-project/csmith) here as they solve similar problems using Clang. This is by far the most ambitious item on this list and all but required to be solved to finish a decompilation of a modern game in a reasonable amount of time.
+Something like [simonlindholm/decomp-permuter](https://github.com/simonlindholm/decomp-permuter) can be used to permute pseudo C code exported from IDA's Hex-Rays Decompiler to compile to machine code that better matches the original disassembly. An upgrade to decomp-permuter to support x86_32 and COFF or a new tool based on Clang's AST could work here. The Clang solution could be better suited for C++ and [trailofbits/pasta](https://github.com/trailofbits/pasta) provides Python bindings. I must mention [CVise](https://github.com/marxin/cvise) and [CSmith](https://github.com/csmith-project/csmith) here as they solve similar problems using Clang. This is by far the most ambitious item on this list and all but required to be solved to finish a decompilation of a modern game in a reasonable amount of time.
 
 ### 6.1. Pie in the Sky
 
