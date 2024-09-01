@@ -22,7 +22,7 @@ This page also claims "Playable on: Xbox One, Xbox Series X|S" and "Capabilities
 
 ## FUEL.exe.cfg
 
-This is a configuration file used by GFWL to retrieve information about the game.
+This is a configuration file used by GFWL to retrieve information about the game. It is also referenced in [FUEL.exe.cat and FUEL.exe.cdf](FUEL.exe.cat-and-FUEL.exe.cdf).
 
 US
 
