@@ -17,4 +17,4 @@ FUEL.exe.cfg=FUEL.exe.cfg
 
 The last line refers to [`FUEL.exe.cfg`, the Games for Windows Live configuration file](https://github.com/widberg/fmtk/wiki/XLive#fuelexecfg).
 
-`FUEL.exe`'s catalog file dumped with [dumpmscat from Samba](https://gitlab.com/samba-team/samba/-/tree/master/lib/mscat):
+Allegedly `FUEL.exe`'s catalog file can be dumped with [dumpmscat from Samba](https://gitlab.com/samba-team/samba/-/tree/master/lib/mscat) or [parsemscat](https://github.com/gd/parsemscat) but neither of these tools seem to work.
