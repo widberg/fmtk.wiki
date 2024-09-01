@@ -59,6 +59,6 @@ I cannot find the Bink 1.8s SDK anywhere but I found some stuff for other versio
 | 1.9c (2008-01-15) | [yanzipei/CSBTE](https://github.com/yanzipei/CSBTE) [fromasmtodisasm/realistic_ai_mod](https://github.com/fromasmtodisasm/realistic_ai_mod) | [BinkSDK](https://github.com/fromasmtodisasm/realistic_ai_mod/tree/master/Bin32/Sources/CryGame%20C%2B%2B/Solution1/BinkSDK) [bink](https://github.com/yanzipei/CSBTE/tree/master/Library/bink) [binkw32.dll](https://github.com/yanzipei/CSBTE/blob/master/Compiled/cstrike/cl_dlls/binkw32.dll) |
 | 1.9i (2008-10-31) (Xbox) | [Hengle/misc_microsoft_gamedev_source_code](https://github.com/Hengle/misc_microsoft_gamedev_source_code) | [Bink/xbox](https://github.com/Hengle/misc_microsoft_gamedev_source_code/tree/master/misc_microsoft_gamedev_source_code/misc_microsoft_gamedev_source_code/extlib/Bink/xbox) |
 
-Files I can't download because I'm not Chinese: https://www.programmerall.com/article/9401563813/ (https://pan.baidu.com/s/1nv5Pm2H Key: 5sx9), https://www.ymcn.org/280985.html
+Files I can't download because I'm not Chinese: https://www.programmerall.com/article/9401563813/ (https://pan.baidu.com/s/1nv5Pm2H Key: 5sx9), https://www.ymcn.org/280985.html (Genuine Bink 1.9c SDK installer)
 
 P.S. I tripped and learned too much while assembling this page. See [IgaCells.tsc](IgaCells.tsc).
