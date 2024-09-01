@@ -19,6 +19,7 @@ Notes about the purpose of files, directories, and registry keys used by the gam
 [VehiclesParam.tsc](VehiclesParam.tsc)  
 [DX9Redist](DX9Redist)  
 [binkw32.dll](binkw32.dll)  
+[FUEL.exe.cat and FUEL.exe.cdf](https://github.com/widberg/fmtk/wiki/FUEL.exe.cat-and-FUEL.exe.cdf)  
 
 ### Reference Tables
 
