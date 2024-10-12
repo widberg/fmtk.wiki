@@ -151,13 +151,11 @@ Originally a [DLL replacement for GTA IV](https://gtaforums.com/topic/388658-rel
 * [Discord](https://discord.gg/9fhY3ucmAf)
 * [Previously on GitHub - Archived](https://github.com/GlitchyScripts/xlivelessness)
 
-It is not yet possible to play FUEL multiplayer with another person using XLiveLessNess. While you will connect to the hub and the game will display as online, it is not possible to connect to another player in freeride or career races. Even if both players appear as connected to the hub, a session created by one player will never be found by the other. The closed XLiveLessNess issue [Add direct IP joining / invitations](https://gitlab.com/GlitchyScripts/xlivelessness/-/issues/9) improved things here, but FUEL multiplayer still does not work. The continuing issues with multiplayer are likely due to the large number of [networking-related TODOs](#exports). See also: [Networking](Networking)
+It is possible to play FUEL multiplayer with another person using XLiveLessNess. Lobby search works and direct IP connect allows you to mimic invitations.
 
-A FUEL module in the [XLLN-Modules repository](https://gitlab.com/GlitchyScripts/xlln-modules) fixes a crash and adds quality-of-life improvements. The module fixes a crash when `xlive_xhv_engine_enabled` is disabled and contains some quality-of-life improvements such as allowing you to launch the game without the SecuROM launcher and allowing multiple instances of the game to run at once.
+A FUEL module in the [XLLN-Modules repository](https://gitlab.com/GlitchyScripts/xlln-modules) fixes a crash and adds quality-of-life improvements. The module fixes a crash when `xlive_xhv_engine_enabled` is disabled and contains some quality-of-life improvements such as allowing you to launch the game without the SecuROM launcher and allowing multiple instances of the game to run at once. Right now, it also patches over some achievements and leaderboard code in the game to prevent a crash, but I am working to implement those properly.
 
-For `xlive_user_auto_login_p1...` in the configuration file to work you also need to enable `xlive_auto_login_on_xliveinitialize` if you don't want a prompt asking you to log in on startup.
-
-XLiveLessNess is the most complete project in the "replace xlive.dll" market and will be the first thing I reach for when I decide to get FUEL working without GFWL, whenever that may be.
+XLiveLessNess is the most complete project in the "replace xlive.dll" market and I am working to improve it in areas that benefit FUEL.
 
 ## [Age of Empires Online xlive bypass with online multiplayer](https://github.com/ellepereira/aoeo)
 
