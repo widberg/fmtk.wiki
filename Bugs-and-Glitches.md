@@ -101,3 +101,7 @@ Every time you crash into something with the Firefly, the front bumper is left b
 ## AutoSave Spinner Draws Over Mouse
 
 During the opening sequence the spinner on the autosave warning screen will draw over the mouse cursor.
+
+## Crash deep in `SpecialEffectsManager_G::~SpecialEffectsManager_G` on exit
+
+After finishing a race with a tornado and returning to freeride, if you exit the game normally, it may crash several calls deep in the `SpecialEffectsManager_G` destructor.
