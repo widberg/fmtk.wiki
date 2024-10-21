@@ -1,4 +1,4 @@
-[XLive](XLive) is used for matchmaking and facilitating peer-to-peer communication. Since the online functionality is peer-to-peer, the "server" is included in the game binary. FUEL uses port `1000` over [UDP](https://en.wikipedia.org/wiki/User_Datagram_Protocol). The string `"RaceNetV0.041"` can be found in the game and is transmitted.
+[XLive](XLive) is used for matchmaking and facilitating peer-to-peer communication. Since the online functionality is peer-to-peer, the "server" is included in the game binary. FUEL uses port `1000` over [UDP](https://en.wikipedia.org/wiki/User_Datagram_Protocol), Games for Windows Live uses separate ports listed on the [portforward.com GFWL page](https://portforward.com/games-for-windows-live/). When using the official GFWL version, if available, UPnP is used and port forwarding is unnecessary. The string `"RaceNetV0.041"` can be found in the game and is transmitted.
 
 A Wireshark dissector for FUEL's protocol can be found in the [widberg/racenet-dissector repository](https://github.com/widberg/racenet-dissector).
 
