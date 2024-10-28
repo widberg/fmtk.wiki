@@ -16,6 +16,7 @@ See the [Engine History page](Engine-History) and [Zouna BigFile Format Timeline
   - [duck_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-duck_big_file-hexpat)
 * SpongeBob SquarePants: Revenge of the Flying Dutchman - BigSky
   - Only PS2/GCN use Zouna
+  - Playstation 2 Prototype version has debug symbols
   - GameCube version has some C++ headers with enums
   - GameCube and PlayStation 2 versions have names
   - [Chum World](https://github.com/Jellonator/chum-world)
@@ -68,7 +69,7 @@ See the [Engine History page](Engine-History) and [Zouna BigFile Format Timeline
 
 * Ratatouille - Asobo
   - Only PC/Mac/Xbox/PS2/GCN/Wii use Zouna
-  - GameCube version has debug symbols
+  - GameCube/Wii version has debug symbols
   - GameCube prototype available
     - [ratprotoext](https://github.com/SamuraiOndo/ratprotoext) - Prototype DGC extractor
     - [garfield_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-garfield_big_file-hexpat)
@@ -78,7 +79,7 @@ See the [Engine History page](Engine-History) and [Zouna BigFile Format Timeline
 * The Ugly Duckling and Me - Black Sheep
   - [atk](https://github.com/widberg/atk)
   - [csc.1sc](https://gist.github.com/widberg/28b754af89eb7e24ed152c588c2985b4#file-csc-1sc) - `.csc` 010 Editor decryptor/encryptor script
-* En Taxi avec Oui-Oui - Black Sheep
+* En Taxi avec Oui-Oui (Noddy Taxi) - Black Sheep
   - [csc.1sc](https://gist.github.com/widberg/28b754af89eb7e24ed152c588c2985b4#file-csc-1sc) - `.csc` 010 Editor decryptor/encryptor script
 
 ## 2008
