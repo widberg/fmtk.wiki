@@ -20,6 +20,7 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [Hobbits](https://github.com/Mahlet-Inc/hobbits) - Scriptable hex editor and data visualizer
 * [Sandboxie Plus](https://sandboxie-plus.com/) - Run sketchy shit safely
 * [Beyond Compare](https://www.scootersoftware.com/) - Compare lots of files. It's good to see what changed on discs between regions/versions.
+* [binwalk](https://github.com/ReFirmLabs/binwalk)
 
 ## Tools for PC games
 
