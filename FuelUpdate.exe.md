@@ -1,4 +1,4 @@
-The file `FuelUpdate.exe` does not actually come with the game, it is included in updates downloaded by GFWL. If there is an update available, the game is given a path to the directory containing the update files downloaded by GFWL, one of which being `FuelUpdate.exe`.
+The file `FuelUpdate.exe` does not actually come with the game, it is included in updates downloaded by GFWL (See also: [XLive](XLive)). If there is an update available, the game is given a path to the directory containing the update files downloaded by GFWL, one of which being `FuelUpdate.exe`.
 
 Upon exiting the game, if `XLiveGetUpdateInformation` `@5022` returns a positive value, the game attempts to update itself. This is done by launching a new process that takes the currently running game process handle as a command-line parameter. This process is launched using [`ShellExecuteW`](https://learn.microsoft.com/en-us/windows/win32/api/shellapi/nf-shellapi-shellexecutew) with the `L"open"` verb.
 
