@@ -1,6 +1,6 @@
 See the [Tron: Evolution Mod Documentation on XLive](https://tem.nekz.me/reversed/xlive.html) and the [PCGamingWiki Games for Windows - LIVE entry](https://www.pcgamingwiki.com/wiki/Games_for_Windows_-_LIVE) for more information.
 
-The game can also handle updates using GFWL via [FuelUpdate.exe](FuelUpdate.exe). For information about FUEL's achievements, see the [Achievements entry](Achievements). A cool table of the state of all the GFWL games can be found in the ["I compiled a full guide on GFWL" /r/GFWLive post by /u/crvyln](https://www.reddit.com/r/GFWLive/comments/16oy5nh/i_compiled_a_full_guide_on_gfwl/). A complete list of [XLive Exports (Ordinal <-> Symbol Name)](https://gitlab.com/GlitchyScripts/xlivelessness/-/blob/master/xlivelessness/xlive_exports.def).
+The game can also handle updates using GFWL via [FuelUpdate.exe](FuelUpdate.exe). For information about FUEL's achievements, see the [Achievements entry](Achievements). The [SPAFILE](SPAFILE) entry contains information about FUEL's SPAFILE. A cool table of the state of all the GFWL games can be found in the ["I compiled a full guide on GFWL" /r/GFWLive post by /u/crvyln](https://www.reddit.com/r/GFWLive/comments/16oy5nh/i_compiled_a_full_guide_on_gfwl/). A complete list of [XLive Exports (Ordinal <-> Symbol Name)](https://gitlab.com/GlitchyScripts/xlivelessness/-/blob/master/xlivelessness/xlive_exports.def).
 
 The title ID for FUEL on GFWL is `434d082f` and on Xbox 360 it is `434d080d`; since we are modding the PC game, we only care about the former.
 
