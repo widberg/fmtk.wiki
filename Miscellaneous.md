@@ -42,6 +42,7 @@ More general resources related to the game and its history.
 [SecuROM](SecuROM)  
 [XLive](XLive)  
 [Achievements](Achievements)  
+[SPAFILE](SPAFILE)  
 [Networking](Networking)  
 [SQL](SQL)  
 [Alternative Names](Alternative-Names)  
