@@ -38,6 +38,14 @@ The debug symbols file name is `OffRoadM.pdb`, found using either `dumpbin /PDBP
 d:\work\OffRoad\OffRoadM.pdb
 ```
 
+### SPAFILE
+
+The game's [SPAFILE](SPAFILE) contains an embedded `.xlast` XML file which refers to the game as `Offroad`.
+
+```xml
+<GameConfigProject clsid="{77E1A64F-5837-489B-AF8E-E4BA0FDACE7D}" name="Offroad" titleName="FUEL™" multiplayer="false" projectVersion="1.00.0229.0" titleId="0x434D082F" titleType="1" schemaVersion="1.05.0000.0">
+```
+
 # ATV Outlawed
 
 * [Techshare - Advergames i gry w marketingu #19 - Game Examples](https://www.slideshare.net/nobagames/techshare-v1-4460222#19)
