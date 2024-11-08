@@ -46,6 +46,7 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [ReClass.NET](https://github.com/ReClassNET/ReClass.NET) - Formatted memory viewer
 * [richprint](https://github.com/dishather/richprint) - View PE RichHeader which contains a list of Microsoft tools used to build the binary
 * [PEAnatomist](https://rammerlabs.alidml.ru/en/peanatomist.html) - View PE/COFF file data
+* [objconv](https://www.agner.org/optimize/#objconv) - COFF/PE, OMF, ELF and Mach-O manipulator
 
 ## Tools for Mac games
 
