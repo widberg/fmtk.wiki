@@ -89,7 +89,7 @@ A more complicated and worse option I considered was invoking the `#define MARKF
 
 Although it may not be immediately obvious, using the compiler to emit this information is superior to parsing the code for comments. First, you eliminate any source of bugs due to the difference in implementation between the compiler building the code and whatever parser you write to digest the comments. You also get the C preprocessor integration for free; if the section of code that invokes the macro is in an inactive `#if` block, the comment will not be emitted. No questioning if your parser is using the same set of definitions as the compiler. Second, the name mangling itself requires information about the visibility of member functions, sizes of types, etc and requires running an entire C/C++ frontend on the source for context. The compiler does this anyway, we might as well use that result.
 
-### 4.5 Virtual Function Tables and Runtime Type Information
+### 4.6 Virtual Function Tables and Runtime Type Information
 
 The easiest way to handle tables and RTTI is to cut it out of the executable and recreate it in an external object file all at once. Applying `__declspec(dllexport)` to the class declarations in the source files will ensure that they are not optimized out. The [dump_vtables.py](https://gist.github.com/widberg/f38af740a6a81380d753ac67b8597fa5#file-dump_vtables-py) Ghidra script can be used to dump vtables and RTTI to a C++ header file. If the extension ever supports `COMDAT`, this process may be easier.
 
