@@ -45,3 +45,7 @@ The edit history for the wiki can be found on the [History page](_history).
 ## Is there a style guide for the wiki?
 
 The style guide for the wiki can be found on the [Style Guide page](Style-Guide).
+
+## Where else is there information on FUEL?
+
+Links to external wikis can be found on the [External Wikis page](https://github.com/widberg/fmtk/wiki/External-Wikis)
