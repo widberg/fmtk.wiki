@@ -5,3 +5,6 @@ List of other FUEL wikis and pages
 * [The Cutting Room Floor Wiki FUEL Entry](https://tcrf.net/FUEL_(PlayStation_3,_Xbox_360,_Windows))
 * [GameFAQs FUEL Page](https://gamefaqs.gamespot.com/pc/952475-fuel)
 * [Wikipedia FUEL Entry](https://en.wikipedia.org/wiki/Fuel_(video_game))
+* Hidden Palace Prototype Entries
+  - [Fuel (Apr 1, 2009 prototype)](https://hiddenpalace.org/Fuel_(Apr_1,_2009_prototype))
+  - [Fuel (May 1, 2009 prototype)](https://hiddenpalace.org/Fuel_(May_1,_2009_prototype))
