@@ -127,6 +127,7 @@ As part of other efforts, existing [source-available code](https://en.wikipedia.
 * [Asobo LZ Compression](Asobo-LZ-Compression)
 * [Asobo Arithmetic Coding Compression](Asobo-Arithmetic-Coding-Compression)
 * [Asobo CRC32](Asobo-CRC32)
+* [Parental Controls VerifyAccess Procedure](Parental-Controls#fuels-verifyaccess-procedure)
 * [0x5abe/zouna-templates-docs/code](https://github.com/0x5abe/zouna-templates-docs/tree/master/code)
 * StackWalk from this [codeguru forum post](https://forums.codeguru.com/showthread.php?48003-Using-StackWalk&p=126321#post126321) ([archive.org](https://web.archive.org/web/20240830021220/https://forums.codeguru.com/showthread.php?48003-Using-StackWalk&p=126321)) is in FUEL. The strings can be searched and found.
 * `SolveQuadric`, `SolveCubic`, `SolveQuartic`, and `inttor` from [the Graphics Gems series of books](https://github.com/erich666/GraphicsGems/blob/master/gems/Roots3And4.c) are in ZOUNA.rar and WALL-E with the same debug symbols.
