@@ -16,7 +16,7 @@ The bug is caused by a change from the default value of the system timer resolut
 
 ## Weird Driver Model Pose On Spawn
 
-Sometimes when the driver respawns after a crash, the mount points will be in the right place but the other parts of the mesh will be in weird positions. This bug appears to go away when the fps is locked to 60.
+Sometimes when the driver respawns after a crash, the mount points will be in the right place but the other parts of the mesh will be in weird positions. This bug appears to go away when the fps is locked to 60. If you alt-tab at the right time while loading, the guy wont respawn on the bike but you can still drive it.
 
 ## Alt-Tab Unload Behavior
 
@@ -104,4 +104,8 @@ During the opening sequence the spinner on the autosave warning screen will draw
 
 ## Crash deep in `SpecialEffectsManager_G::~SpecialEffectsManager_G` on exit
 
-After finishing a race with a tornado and returning to freeride, if you exit the game normally, it may crash several calls deep in the `SpecialEffectsManager_G` destructor.
+After finishing a race with a tornado and returning to freeride, if you exit the game normally, it may crash several calls deep in the `SpecialEffectsManager_G` destructor. https://github.com/widberg/FUELDecompilation/issues/1
+
+## Helicopter Name Not Translated
+
+The hardcoded string "helo" is used as the name of the helicopter in the race ranking. Should probably be translated.
