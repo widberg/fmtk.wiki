@@ -130,9 +130,13 @@ As part of other efforts, existing [source-available code](https://en.wikipedia.
 * [Parental Controls VerifyAccess Procedure](Parental-Controls#fuels-verifyaccess-procedure)
 * [0x5abe/zouna-templates-docs/code](https://github.com/0x5abe/zouna-templates-docs/tree/master/code)
 * StackWalk from this [codeguru forum post](https://forums.codeguru.com/showthread.php?48003-Using-StackWalk&p=126321#post126321) ([archive.org](https://web.archive.org/web/20240830021220/https://forums.codeguru.com/showthread.php?48003-Using-StackWalk&p=126321)) is in FUEL. The strings can be searched and found.
-* `SolveQuadric`, `SolveCubic`, `SolveQuartic`, and `inttor` from [the Graphics Gems series of books](https://github.com/erich666/GraphicsGems/blob/master/gems/Roots3And4.c) are in ZOUNA.rar and WALL-E with the same debug symbols.
-* The original [TinyXML](https://sourceforge.net/projects/tinyxml/) library is used in WALL-E to parse `.ini` files. This was identified using debug symbols as well. This was not used in FUEL.
-* `dMULTIPLY[012]_33[13]` style functions from [Bullet Physics](https://github.com/bulletphysics/bullet3/blob/master/src/BulletCollision/CollisionDispatch/btBoxBoxDetector.cpp) are in WALL-E with the same debug symbols. The original Bullet Physics was open source at the time of WALL-E's release but the functions may come from somewhere else since they are very standard.
+* `SolveQuadric`, `SolveCubic`, `SolveQuartic`, and `inttor` from [the Graphics Gems series of books](https://github.com/erich666/GraphicsGems/blob/master/gems/Roots3And4.c) are in ZOUNA.rar and WALL-E with the same debug symbols.<sup>†</sup>
+* The original [TinyXML](https://sourceforge.net/projects/tinyxml/) library is used in WALL-E to parse `.ini` files. This was identified using debug symbols as well. This was not used in FUEL.<sup>†</sup>
+* `dMULTIPLY[012]_33[13]` style functions from [Bullet Physics](https://github.com/bulletphysics/bullet3/blob/master/src/BulletCollision/CollisionDispatch/btBoxBoxDetector.cpp) (Which are credited to [OpenDynamicsEngine](https://github.com/thomasmarsh/ODE/blob/bcfb66cd5e18e32e27cfaae3651ead930bbcda13/ode/src/odemath.h#L88) but more variations are implemented) are in WALL-E with the same debug symbols. The original Bullet Physics was open source at the time of WALL-E's release but the functions may come from somewhere else since they are very standard.<sup>†</sup>
+* `cullPoints`, `dLineClosestApproach`, the FastBox routines, `_cldTestEdge` and `_cldTestFace` in WALL-E also appear to be from a period correct [OpenDynamicsEngine](https://github.com/thomasmarsh/ODE).<sup>†</sup>
+* Wall-E Mac uses the HID_Utils sample code/library from Apple which can be found in Apple's ADC Reference library, but Wall-E couldn't have ever used any version from the ADC. Instead, it most likely used the version found on the original author of HID_Utils George Warner's [MobileMe/.Mac website](http://homepage.mac.com/geowar1) which was accessed around late 2006/early 2007. Rat probably has this library/sample code included too.<sup>†</sup>
+
+<sup>†</sup>Thank you to b4n4n4 from the Discord for WALL-E research
 
 ### 7.2. A Note About Exact Match Decompilation
 
