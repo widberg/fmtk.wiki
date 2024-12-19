@@ -67,6 +67,7 @@ More general resources related to the game and its history.
 [Bonus Codes](Bonus-Codes)  
 [Art Station](Art-Station)  
 [Box Art](Box-Art)  
+[SteamGridDB](SteamGridDB)  
 
 ### Zouna Resources
 
