@@ -183,3 +183,6 @@ See the [Engine History page](Engine-History) and [Zouna BigFile Format Timeline
   - [Trailer](https://www.youtube.com/watch?v=6aEdToNfYU8)
 * Shaun White 3 - Ubisoft Montreal
   - Canceled Wii U game
+* Pif et la course mystérieuse - Black Sheep
+  - Canceled PC/PS2 game
+  - [Wilfreed Trottet](https://web.archive.org/web/20141105120043/http://www.wilfreed.com/download/WilfreedTrottet_CV.pdf)
