@@ -1,1 +1,1 @@
-https://www.steamgriddb.com/game/1410
+The Steam version of FUEL has no grid art in the library. Fans have created images you can use to make the game look better next to all the other games you own with nice library art. [FUEL's SteamGridDB page](https://www.steamgriddb.com/game/1410) is where to find and post these images.
