@@ -176,6 +176,8 @@ See the [Engine History page](Engine-History) and [Zouna BigFile Format Timeline
 ## Lost or Cancelled Games That Are Confirmed to Use Zouna
 * Totem - Kalisto
   - [The Story of Totem: How a Cancelled Dreamcast Game Became Flight Simulator 2020](https://www.youtube.com/watch?v=OhZpn6ui2c4)
+  - [Sega Dreamcast Info - Totem and Alpha](https://www.sega-dreamcast-info-games-preservation.com/en/totem-alpha-dreamcast-unreleased-game-kalisto)
+  - [Anton Desmazeau - Video Games](http://antonweb.free.fr/games.htm)
 * Fury of the Furries 3D - Kalisto
   - [Unseen64: Fury of the Furries 3D [PS2 – Cancelled]](https://www.unseen64.net/2020/11/09/fury-furries-3d-ps2-cancelled/)
 * Silent Chaos - Kalisto
