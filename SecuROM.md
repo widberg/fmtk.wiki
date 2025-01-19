@@ -74,7 +74,32 @@ and put together a [playground on godbolt.org](https://godbolt.org/z/rbzK1jnxv) 
 
 ## SecuROM Version
 
-[Detect It Easy](https://github.com/horsicq/Detect-It-Easy) claims "Protector: SecuROM(pre-8.03.03)[-]" on `SecuLauncher.exe`. The [PE/SecuROM.2.sg signature file](https://github.com/horsicq/Detect-It-Easy/blob/master/db/PE/SecuROM.2.sg) says that this version is attributed to PE's with a `.securom` section. Some strings that could hint at the version number are "securom_v7_01datasecu", "securom_v7_01rkeysecu", "UserData\securom_v7_01.tmp", "UserData\securom_v7_01.dat", "UserData\securom_v7_01.bak", "E:\vfdev-SecuROM-DRM_7_40\SecuROM_DRM\Wrapper\wrapper.pdb", and "SecuROM User Access Service (V7)". So it's clearly SecuROM 7.xx, where xx is either 01 or 40, I'm leaning 40 because of the pdb path.
+[Detect It Easy](https://github.com/horsicq/Detect-It-Easy) claims "Protector: SecuROM(pre-8.03.03)[-]" on `SecuLauncher.exe`. The [PE/SecuROM.2.sg signature file](https://github.com/horsicq/Detect-It-Easy/blob/master/db/PE/SecuROM.2.sg) says that this version is attributed to PE's with a `.securom` section. Some strings that could hint at the version number are "securom_v7_01datasecu", "securom_v7_01rkeysecu", "UserData\securom_v7_01.tmp", "UserData\securom_v7_01.dat", "UserData\securom_v7_01.bak", "E:\vfdev-SecuROM-DRM_7_40\SecuROM_DRM\Wrapper\wrapper.pdb", and "SecuROM User Access Service (V7)".
+
+[PROTECTiON iD](https://web.archive.org/web/20180909104700/https://pid.wiretarget.com/?f=ProtectionId.690.December.2017.rar) and [MPF](https://github.com/SabreTools/MPF) claim version 07.40.0005 for the EU file and 07.40.0006 for the Russian for the `SecuLauncher.exe` on disc. 
+For the updated `SecuLauncher.exe` from the [support FAQ](https://support.securom.com/pop_fuel.html) PROTECTiON iD claims version 07.41.0004 for the EU file and 07.40.0006 for the Russian file. This means the updated Russian file did not have its version bumped.
+
+### EU Disc
+
+![image](https://github.com/user-attachments/assets/225d3631-bafb-4df9-80f2-556c88598b30)
+
+![image](https://github.com/user-attachments/assets/cb6e0022-0fec-4c7f-aa12-11a2f7b931c7)
+
+### RU Disc
+
+![image](https://github.com/user-attachments/assets/8cbe1475-c96f-489a-ab44-a15ccd87d647)
+
+![image](https://github.com/user-attachments/assets/f4b3a97f-b54a-4f26-8e48-df4921cec4c3)
+
+### EU Updated
+
+![image](https://github.com/user-attachments/assets/2746bbf7-4081-4acb-bf80-4ebc87122173)
+
+### RU Updated
+
+![image](https://github.com/user-attachments/assets/8cbe1475-c96f-489a-ab44-a15ccd87d647)
+
+## Other Resources
 
 [SecuROM 7.xx complete crack manual](https://download.csdn.net/download/yangcheng2503/3998201)
 
