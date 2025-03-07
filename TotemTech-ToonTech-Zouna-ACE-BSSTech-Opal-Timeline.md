@@ -8,6 +8,12 @@ A few years later, Kalisto Entertainment shut down, and several of the Zouna-bas
 
 It can be argued that Asobo Studio's games are the most memorable of these to many people, with part of what brings the interest being that Asobo has made various sorts of games with Zouna, ranging from movie licensed games, to the ambitious and experimental driving game FUEL, and more recently the Plague Tale series and the newest entries in the Microsoft Flight Simulator series. Others have expressed interest in BigSky Interactive's Nickelodeon licensed games or Ubisoft Montreal's now shut-down multiplayer game The Mighty Quest for Epic Loot.
 
+## Further Information
+
+* [Hacker News: speps - "Regarding A Plague Tale..."](https://news.ycombinator.com/item?id=22966499)
+* [Nicolas Bécavin - CV (Wayback Machine)](https://web.archive.org/web/20231002190703/https://nbecavin.pagesperso-orange.fr/CV/CvFr.html)
+* [Muad Dib - Productions](http://www.muad.com/arrakeen.mult/production_uk.html)
+
 # Timeline
 
 Not every platform for every game uses Zouna but at least one platform for each game does.
@@ -161,11 +167,11 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
 ## 2016
 
 * Young Conker - Asobo
-  - PC version has names and layouts
-  - PC version has pp001.tsc and Curves.tsc source spreadsheets
+  - HoloLens (Microsoft Store) version has names and layouts
+  - HoloLens (Microsoft Store) version has pp001.tsc and Curves.tsc source spreadsheets
 * Fragments - Asobo
-  - PC version has names and layouts
-  - PC version has pp001.tsc and Curves.tsc source spreadsheets
+  - HoloLens (Microsoft Store) version has names and layouts
+  - HoloLens (Microsoft Store) version has pp001.tsc and Curves.tsc source spreadsheets
 
 ## 2019
 
@@ -184,6 +190,11 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
 * A Plague Tale: Requiem - Asobo
   - [APT_DPC_Tool](https://github.com/amrshaheen61/APT_DPC_Tool) - A Plague Tale: Innocence/Requiem DPC tool
 
+## 2024
+
+* Microsoft Flight Simulator 2024 - Asobo
+  - [FSDeveloper Forum](https://fsdeveloper.com/forum/)
+
 ## Lost or Cancelled Games That Are Confirmed to Use Zouna
 * Totem - Kalisto
   - [The Story of Totem: How a Cancelled Dreamcast Game Became Flight Simulator 2020](https://www.youtube.com/watch?v=OhZpn6ui2c4)
@@ -200,5 +211,5 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
 * Shaun White 3 - Ubisoft Montreal
   - Canceled Wii U game
 * The Last Frontier - Asobo
+  - MMO launched by Asobo around 2015. According to anecdotal evidence, it used Zouna. The installer and any files are lost.
   - [Official Website (Wayback Machine)](https://web.archive.org/web/20150622223548/http://exidiumcorp.com:80/)
-  - MMO launched by Asobo around 2015. According to anecdotal evidence, it used Zouna. The installer or any files are lost.
