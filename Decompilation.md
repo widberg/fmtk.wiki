@@ -95,7 +95,22 @@ The easiest way to handle tables and RTTI is to cut it out of the executable and
 
 ### 4.7 Floating-Point Considerations
 
-If you are delinking the MSVCRT, relinking it and there are any x87 floating-point operations in the game code, you should ensure that the symbol `__fltused` is needed and the object file defining it is linked into the executable. This can be done with the `/INCLUDE:__fltused` option for `link.exe`. This ensures that the [x87 rounding mode is set properly upon initialization](https://reviews.llvm.org/D56548).
+If you are relinking the MSVCRT and there are any x87 floating-point operations in the game code, you should ensure that the symbol `__fltused` is needed and the object file defining it is linked into the executable. This can be done with the `/INCLUDE:__fltused` option for `link.exe`. This ensures that the [x87 rounding mode is set properly upon initialization](https://reviews.llvm.org/D56548).
+
+Floating-point literals in source code are defined in object files as `COMDAT` in `.rdata` with the symbol names being in the style of `printf("__real@%0*x", sizeof(f) * 2, *(_Generic((X), double: unsigned long long*, float: unsigned long*))&f);`. Floating-point literal constants can be easily identified by checking cross-references to code units in the `.rdata` section from floating-point instructions. As far as I have seen all the floating-point literal constants tend to be grouped together so it is not hard to delink them all and then provide a function in source code that forces the compiler to emit them.
+
+```c
+float _define_floats(unsigned long i) {
+    switch (i) {
+    case 0: return 190.87;
+    case 1: return 0.34;
+    ...
+    default: return 0;
+    }
+}
+```
+
+The function itself will not be included in the linked executable because it is not needed by anything, but all of the floats that it defines will still end up in `COMDAT` and be included for the game to use. This makes floats an easy win for data decompilation.
 
 ### 4.8 An Alternative to Delinking
 
