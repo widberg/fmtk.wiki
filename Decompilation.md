@@ -110,7 +110,7 @@ float _define_floats(unsigned long i) {
 }
 ```
 
-The function itself will not be included in the linked executable because it is not needed by anything, but all of the floats that it defines will still end up in `COMDAT` and be included for the game to use. This makes floats an easy win for data decompilation.
+The function itself will not be included in the linked executable because it is not needed by anything, but all of the floats that it defines will still end up in `COMDAT` and be included for the game to use. This makes floats an easy win for data decompilation. Remember to be very attentive with the rounding or you will end up with many linker errors.
 
 ### 4.8 An Alternative to Delinking
 
