@@ -102,10 +102,19 @@ Floating-point literals in source code are defined in object files as `COMDAT` i
 ```c
 float _define_floats(unsigned long i) {
     switch (i) {
-    case 0: return 190.87;
-    case 1: return 0.34;
+    case 0: return 190.87f;
+    case 1: return 0.34f;
     ...
-    default: return 0;
+    default: return 0.0f;
+    }
+}
+
+double _define_doubles(unsigned long i) {
+    switch (i) {
+    case 0: return 84.0;
+    case 1: return 1.3333;
+    ...
+    default: return 0.0;
     }
 }
 ```
