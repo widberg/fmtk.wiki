@@ -123,7 +123,7 @@ The function itself will not be included in the linked executable because it is 
 
 ### 4.8 String Literals
 
-String literals are very similar to floating-point literals in that they end up in `COMDAT` and the `switch-case` trick can be used to force them to be defined. The symbol name mangling rules are slightly more complicated than for floats. The Clang source code has an [easy-to-follow routine for mangling string literal symbols](https://github.com/llvm/llvm-project/blob/ae985267d0a107119038e1a1e62b3aed6523f28c/clang/lib/AST/MicrosoftMangle.cpp#L4196).
+String literals are very similar to floating-point literals in that they end up as `COMDAT` in `.rdata` and the `switch-case` trick can be used to force them to be defined. The symbol name mangling rules are slightly more complicated than for floats. The Clang source code has an [easy-to-follow routine for mangling string literal symbols](https://github.com/llvm/llvm-project/blob/ae985267d0a107119038e1a1e62b3aed6523f28c/clang/lib/AST/MicrosoftMangle.cpp#L4196).
 
 ### 4.9 An Alternative to Delinking
 
