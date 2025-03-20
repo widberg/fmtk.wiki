@@ -100,7 +100,7 @@ Every time you crash into something with the Firefly, the front bumper is left b
 
 ## AutoSave Spinner Draws Over Mouse
 
-During the opening sequence the spinner on the autosave warning screen will draw over the mouse cursor.
+During the opening sequence the spinner on the autosave warning screen will draw over the mouse cursor. Also the stars and fuel count in the pause menu draw over mouse.
 
 ## Crash deep in `SpecialEffectsManager_G::~SpecialEffectsManager_G` on exit
 
