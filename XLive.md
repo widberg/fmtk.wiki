@@ -83,7 +83,7 @@ FUEL uses the following exported functions from `xlive.dll`. The "XLiveLessNess 
 | 62 | XNetInAddrToString | ✔️ |  |
 | 63 | XNetUnregisterInAddr | ❌ (`UnregisterSecureAddr`) | High |
 | 65 | XNetConnect | ❌ | High |
-| 66 | XNetGetConnectStatus | ❌ | High |
+| 66 | XNetGetConnectStatus | ✔️ |  |
 | 651 | XNotifyGetNext | ✔️ |  |
 | 652 | XNotifyPositionUI | ✔️ |  |
 | 1082 | XGetOverlappedExtendedError | ✔️ |  |
@@ -112,8 +112,8 @@ FUEL uses the following exported functions from `xlive.dll`. The "XLiveLessNess 
 | 5265 | XUserCheckPrivilege | ✔️ |  |
 | 5270 | XNotifyCreateListener | ✔️ |  |
 | 5276 | XUserSetProperty | ✔️ |  |
-| 5278 | XUserWriteAchievements | ❌ | Low |
-| 5280 | XUserCreateAchievementEnumerator | ✔️ (Close to serving real achievement data) |  |
+| 5278 | XUserWriteAchievements | ✔️ |  |
+| 5280 | XUserCreateAchievementEnumerator | ✔️ |  |
 | 5284 | XUserCreateStatsEnumeratorByRank | ✔️ |  |
 | 5286 | XUserCreateStatsEnumeratorByXuid | ✔️ |  |
 | 5291 | XUserResetStatsViewAllUsers | ✔️ |  |
@@ -130,17 +130,17 @@ FUEL uses the following exported functions from `xlive.dll`. The "XLiveLessNess 
 | 5317 | XSessionWriteStats | ❌ | Low |
 | 5318 | XSessionStart | ✔️ |  |
 | 5321 | XSessionSearch | ✔️ (search criteria not handled but we do not need it) |  |
-| 5326 | XSessionJoinRemote | ✔️ (always says "Not enough slots" but this is likely due to a problem somewhere else) |  |
-| 5327 | XSessionJoinLocal | ✔️ (always says "Not enough slots" but this is likely due to a problem somewhere else) |  |
+| 5326 | XSessionJoinRemote | ✔️ |  |
+| 5327 | XSessionJoinLocal | ✔️ |  |
 | 5329 | XSessionFlushStats | ❌ | Low |
-| 5330 | XSessionDelete | ❌ | Medium |
+| 5330 | XSessionDelete | ✔️ |  |
 | 5331 | XUserReadProfileSettings | ✔️ |  |
-| 5332 | XSessionEnd | ❌ | Medium |
-| 5336 | XSessionLeaveRemote | ❌ | Medium |
+| 5332 | XSessionEnd | ✔️ |  |
+| 5336 | XSessionLeaveRemote | ✔️ |  |
 
 ## [XLiveLess](https://gtaforums.com/topic/388658-relgtaiv-xliveless/)
 
-Originally a [DLL replacement for GTA IV](https://gtaforums.com/topic/388658-relgtaiv-xliveless/), XLiveLess has grown to become a staple in the Games For Windows Live space. Most GFWL games have a modification of this to patch out the GFWL requirement due to the service being awful, and [FUEL is no exception](https://steamcommunity.com/sharedfiles/filedetails/?id=268031297) ([PCGamingWiki Fuel GFWL Fix (XliveLess)](https://community.pcgamingwiki.com/files/file/2392-fuel-gfwl-fix-xliveless/)). Both the original XLiveLess and the one for FUEL do the bare minimum to stub out the xlive.dll exports meaning that basically none of the original GFWL functionality will work. However, there are projects which aim to maintain online functionality in addition to the expected XLiveLess features.
+Originally a [DLL replacement for GTA IV](https://gtaforums.com/topic/388658-relgtaiv-xliveless/), XLiveLess has grown to become a staple in the Games For Windows Live space. Most GFWL games have a modification of this to patch out the GFWL requirement due to the service being awful, and [FUEL is no exception](https://steamcommunity.com/sharedfiles/filedetails/?id=268031297) ([PCGamingWiki Fuel GFWL Fix (XliveLess)](https://community.pcgamingwiki.com/files/file/2392-fuel-gfwl-fix-xliveless/)). Both the original XLiveLess and the one for FUEL do the bare minimum to stub out the xlive.dll exports, meaning that basically none of the original GFWL functionality will work. However, there are projects which aim to maintain online functionality in addition to the expected XLiveLess features.
 
 ## [XLiveLessNess](https://gitlab.com/GlitchyScripts/xlivelessness)
 
@@ -153,7 +153,7 @@ Originally a [DLL replacement for GTA IV](https://gtaforums.com/topic/388658-rel
 
 It is possible to play FUEL multiplayer with another person using XLiveLessNess. Lobby search works and direct IP connect allows you to mimic invitations.
 
-A FUEL module in the [XLLN-Modules repository](https://gitlab.com/GlitchyScripts/xlln-modules) fixes a crash and adds quality-of-life improvements. The module fixes a crash when `xlive_xhv_engine_enabled` is disabled and contains some quality-of-life improvements such as allowing you to launch the game without the SecuROM launcher and allowing multiple instances of the game to run at once. Right now, it also patches over some achievements and leaderboard code in the game to prevent a crash, but I am working to implement those properly.
+A FUEL module in the [XLLN-Modules repository](https://gitlab.com/GlitchyScripts/xlln-modules) fixes a crash and adds quality-of-life improvements. The module fixes a crash when `xlive_xhv_engine_enabled` is disabled and contains some quality-of-life improvements, such as allowing you to launch the game without the SecuROM launcher and have multiple instances running at once.
 
 XLiveLessNess is the most complete project in the "replace xlive.dll" market and I am working to improve it in areas that benefit FUEL.
 
