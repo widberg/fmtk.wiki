@@ -155,7 +155,7 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
 ## 2014
 
 * Monopoly Plus/Monopoly Deal/Monopoly for Nintendo Switch - Asobo
-  - PC, XBox 360, and Switch versions have names and layouts
+  - PC, XBox 360, PS4, and Switch versions have names and layouts
   - XBox 360 version has pp001.tsc source spreadsheet
   - Prototype build (XBox 360) is available
 
