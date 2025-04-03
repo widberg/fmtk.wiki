@@ -42,12 +42,15 @@ Questions I still want answers to:
 * Stages 7, 8, and 9 call ResourceObject_Z virtual methods
 * Is it constructing the classes in place in this buffer? (no, this pointer isn't in the buffer)
 * Always divisible by 2048
+* Try this: for each compressed object if decompressing the object from the start of the block would overwrite any part of the compressed object then consider how much additional padded space is needed before the object to prevent this, keep the largest required padding for all objects. then for even and odd store the max sum of this offset and the size of the final block with everything compressed. finally, for each block the working buffer should be the max sum for its parity minus the size of that final block with everything compressed.
+  - Why might this work: the large values in blocks with no compression indicate that there is a shared value between blocks with the same parity and another block in the same parity would cause the uncompressed block to have a large offset due to it being placed at the end of the big buffer caused by the compressed one. The ground truth value belongs to the parity, not the block.
 
 # Block Sector
 
 * How is the number of blocks determined?
   - All of the objects may safely be placed into a single block or moved between any number of blocks. ✔️
   - Seem to be split to have a similar size so that loading doesn't stall too long on a single block
+    * Almost certainly this is true. and sadly it is likely due to profiled load times splitting into x millisecond chunks and completely deterministic and unrecoverable.
 * How is the order of blocks determined?
   - The blocks may occur in any order so long as blockWorkingBufferCapacityEven and blockWorkingBufferCapacityOdd are appropriate. ✔️
   - Maybe related to the lexicographical order of the path strings before hashing?
@@ -55,7 +58,7 @@ Questions I still want answers to:
 * How is the order of objects in a block determined?
   - The objects may occur in any order so long as the block offset is appropriate. ✔️
   - Maybe related to the lexicographical order of the path strings before hashing?
-  - Maybe ordered to reduce the block offset?
+  - Maybe ordered to reduce the block offset? (too much work)
   - Maybe ordered by dependency excluding duplicates?
   - Maybe an unordered_map-like container was used and it’s effectively random?
   - Maybe ordered by the hash value signed/unsigned/string? NO.
