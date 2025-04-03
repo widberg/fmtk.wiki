@@ -38,13 +38,14 @@ Questions I still want answers to:
 * Might be where the lookup table for objects in the dpc winds up
 * This may be 0 and contain compressed objects if the compressed data is sufficiently far enough in the block that the space before it is enough to decompress
 * If there is at least one compressed objects then this may be equal to `calculatePaddedSize(largestCompressedObject.objectHeader.decompressedSize - (&largestCompressedObject.data - &block))`
-* following the previous rule the game will load without crashing although the original value is usually larger
+* Following the previous rule the game will load without crashing although the original value is usually larger
 * It is possible that some classes may use this buffer while loading (probably not)
 * Stages 7, 8, and 9 call ResourceObject_Z virtual methods
 * Is it constructing the classes in place in this buffer? (no, this pointer isn't in the buffer)
 * Always divisible by 2048
 * Try this: for each compressed object if decompressing the object from the start of the block would overwrite any part of the compressed object then consider how much additional padded space is needed before the object to prevent this, keep the largest required padding for all objects. then for even and odd store the max sum of this offset and the size of the final block with everything compressed. finally, for each block the working buffer should be the max sum for its parity minus the size of that final block with everything compressed.
   - Why might this work: the large values in blocks with no compression indicate that there is a shared value between blocks with the same parity and another block in the same parity would cause the uncompressed block to have a large offset due to it being placed at the end of the big buffer caused by the compressed one. The ground truth value belongs to the parity, not the block.
+* Don't forget about the pool's offset `calculatePaddedSize(max(poolObjects.decompressedSize)) >> 11` instead of all the complicated checks I said for the overwrite stuff it could just be all objects regardless of compression.
 
 # Block Sector
 
