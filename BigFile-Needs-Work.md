@@ -52,7 +52,7 @@ Questions I still want answers to:
 * How is the number of blocks determined?
   - All of the objects may safely be placed into a single block or moved between any number of blocks. ✔️
   - Seem to be split to have a similar size so that loading doesn't stall too long on a single block
-    * Almost certainly this is true. and sadly it is likely due to profiled load times splitting into x millisecond chunks and completely deterministic and unrecoverable.
+    * Almost certainly this is true. and sadly it is likely due to profiled load times splitting into x millisecond chunks and completely deterministic and unrecoverable. If the console bigfiles have vastly different blocks from the PC version and each other then this is probably true, if not then it could go either way.
 * How is the order of blocks determined?
   - The blocks may occur in any order so long as blockWorkingBufferCapacityEven and blockWorkingBufferCapacityOdd are appropriate. ✔️
   - Maybe related to the lexicographical order of the path strings before hashing?
