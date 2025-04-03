@@ -22,7 +22,7 @@ An ImHex pattern for the BigFile format can be found in the [ImZouna repository]
 
 ## BigFile Tool
 
-I have created a tool to work with BigFiles: https://github.com/widberg/dpc.
+I have created a tool to work with BigFiles: https://github.com/widberg/bff.
 
 ## BigFile Associated File Types
 
