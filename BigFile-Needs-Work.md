@@ -76,6 +76,7 @@ Questions I still want answers to:
   - Type?
   - Is it mandatory or an optimization? It is an optional optimization.
   - Other DPCs share the object? NO.
+  - Handpicked based on whether its going to be loaded lazily based on dev knowledge? (KISS)
 * Why are there duplicate objects in the pool?
   - Something to do with the references needing continuous intervals ✅
   - Locality on disk for console BigFiles
