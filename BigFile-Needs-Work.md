@@ -5,8 +5,9 @@ Questions I still want answers to:
 * When does an object get compressed?
   - Size?
   - Type?
-  - Ratio? - anything bellow or equal to 20%/25% is not compressed floor the ratio before the comparison ✅
+  - Ratio? - anything below or equal to 20%/25% is not compressed, floor the ratio before the comparison ✅
   - The first object in a block is rarely compressed. Is this to minimize the offset? probably not
+  - Probably a combination of size and ratio if anything. all objects of size > x with ratio > y. unlikely it is complicated.
 
 # Header
 
