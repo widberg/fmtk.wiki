@@ -224,4 +224,4 @@ Status meanings in order of increasing completeness:
 * Solvedish: The format can be read and written and the field names and purposes are somewhat known.
 * **Solved**✔️: The format can be read and written and the field names and purposes are mostly known.
 * **Tooled**🎉: Tooling exists to edit the format in a reasonable way.
-  - For simple formats, this could mean a [dpc tool](https://github.com/widberg/dpc) JSON file, or for more complex formats, a Blender addon
+  - For simple formats, this could mean a [bff](https://github.com/widberg/bff) export, or for more complex formats, a Blender addon
