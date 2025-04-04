@@ -18,6 +18,8 @@ Questions I still want answers to:
 * These fields are copied to the internal DPC header representation but those copies do not *appear* to be used
 * Always equal to each other
 * Equals 0 when there is no pool manifest
+* Number of [unique] objects in the pool.
+* Check if its proportional to pool size
 
 ## BlockDescription
 
