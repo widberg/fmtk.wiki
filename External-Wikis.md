@@ -8,3 +8,4 @@ List of other FUEL wikis and pages
 * Hidden Palace Prototype Entries
   - [Fuel (Apr 1, 2009 prototype)](https://hiddenpalace.org/Fuel_(Apr_1,_2009_prototype))
   - [Fuel (May 1, 2009 prototype)](https://hiddenpalace.org/Fuel_(May_1,_2009_prototype))
+* [MobyGames FUEL Page](https://www.mobygames.com/game/41124/fuel/)
