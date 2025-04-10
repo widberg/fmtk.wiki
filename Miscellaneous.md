@@ -68,6 +68,7 @@ More general resources related to the game and its history.
 [Art Station](Art-Station)  
 [Box Art](Box-Art)  
 [SteamGridDB](SteamGridDB)  
+[External Wikis](https://github.com/widberg/fmtk/wiki/External-Wikis)  
 
 ### Zouna Resources
 
