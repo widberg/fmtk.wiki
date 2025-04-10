@@ -1,10 +1,10 @@
-This page contains a list of known games that use the Zouna game engine in chronological order, put together using original research by Zouna Underground community members combined with correspondence with developers from community members and various people.
+This page contains a list of known games that use the Zouna game engine in chronological order. It was put together using original research by [Zouna Underground Discord](https://discord.gg/CQgMNbYeUR) community members.
 
 # Brief History
 
-Zouna, also known as TotemTech (the name of the entire software suite), ToonTech (nickname given to the engine by BigSky Interactive), Asobo Conception Engine (the name of Asobo Studio's version of the engine used mainly in marketing around the late 2000s, but is also used as the official name of the engine as of the 2020s), BSSTech (the name of Black Sheep Studio's version of the engine), or Opal (the name of Ubisoft Montreal's version of the engine) is a game engine that was originally developed by Kalisto Entertainment for the cancelled Sega Dreamcast and later PlayStation 2 game Totem. After the game's cancellation, the engine was deemed quality enough to be reused for other projects.
+Zouna, also known as TotemTech (the name of the entire software suite), ToonTech (nickname given to the engine by BigSky Interactive), Asobo Conception Engine (the name of Asobo Studio's version of the engine used mainly in marketing around the late 2000s, but is also used as the official name of the engine as of the 2020s), BSSTech (the name of Black Sheep Studio's version of the engine), or Opal (the name of Ubisoft Montreal's version of the engine) is a game engine that Kalisto Entertainment originally developed for the cancelled Sega Dreamcast and later PlayStation 2 game Totem. After the game's cancellation, the engine was deemed quality enough to be reused for other projects.
 
-A few years later, Kalisto Entertainment shut down, and several of the Zouna-based projects ended up being finished in 2002 and 2003 by other game companies, with direct involvement of former Kalisto developers. Afterwards however, several game companies ended up keeping Zouna for further game developments. These companies were: Asobo Studio (which still uses Zouna to this day), Black Sheep Studio (which stopped using Zouna in favor of Unity and Unreal in the 2010s), and Ubisoft Montreal (which sporadically used it for a few game releases).
+A few years later, Kalisto Entertainment shut down, and several of the Zouna-based projects ended up being finished in 2002 and 2003 by other game companies, with direct involvement of former Kalisto developers. Afterwards, however, several game companies ended up keeping Zouna for further game development. These companies were: Asobo Studio (which still uses Zouna to this day), Black Sheep Studio (which stopped using Zouna in favor of Unity and Unreal in the 2010s), and Ubisoft Montreal (which sporadically used it for a few game releases).
 
 It can be argued that Asobo Studio's games are the most memorable of these to many people, with part of what brings the interest being that Asobo has made various sorts of games with Zouna, ranging from movie licensed games, to the ambitious and experimental driving game FUEL, and more recently the Plague Tale series and the newest entries in the Microsoft Flight Simulator series. Others have expressed interest in BigSky Interactive's Nickelodeon licensed games or Ubisoft Montreal's now shut-down multiplayer game The Mighty Quest for Epic Loot.
 
@@ -16,9 +16,9 @@ It can be argued that Asobo Studio's games are the most memorable of these to ma
 
 # Timeline
 
-Not every platform for every game uses Zouna but at least one platform for each game does.
+Not every platform for every game uses Zouna, but at least one platform for each game does.
 
-See the [Reverse Engineering Tools page](Reverse-Engineering-Tools) for a list of tools for PC, GameCube, Wii, PlayStation, PlayStation 2, PlayStation 3, PlayStation Portable, and XBox 360 games.
+See the [Reverse Engineering Tools page](Reverse-Engineering-Tools) for a list of tools for PC, GameCube, Wii, PlayStation, PlayStation 2, PlayStation 3, PlayStation Portable, and Xbox 360 games.
 
 See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for a visual representation.
 
@@ -26,7 +26,7 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
 
 * Jimmy Neutron: Boy Genius - BigSky
   - Only PS2/GCN use Zouna
-  - Playstation 2 version has debug symbols
+  - PlayStation 2 version has debug symbols
   - GameCube version has some C++ headers with enums
   - GameCube and PlayStation 2 versions have names
   - Prototype build (PS2) is available
@@ -34,7 +34,7 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
   - [duck_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-duck_big_file-hexpat)
 * SpongeBob SquarePants: Revenge of the Flying Dutchman - BigSky
   - Only PS2/GCN use Zouna
-  - Playstation 2 Prototype version has debug symbols
+  - PlayStation 2 Prototype version has debug symbols
   - GameCube version has some C++ headers with enums
   - GameCube and PlayStation 2 versions have names
   - [Chum World](https://github.com/Jellonator/chum-world)
@@ -125,7 +125,7 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
 ## 2009
 
 * FUEL - Asobo
-  - Press Release XBox 360 build exists
+  - Press Release Xbox 360 build exists
   - [April 1, 2009 XBox 360 prototype is available](https://archive.org/details/FuelApr12009prototype)
   - [fmtk](https://github.com/widberg/fmtk)
   - [atk](https://github.com/widberg/atk)
@@ -155,9 +155,9 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
 ## 2014
 
 * Monopoly Plus/Monopoly Deal/Monopoly for Nintendo Switch - Asobo
-  - PC, XBox 360, PS4, and Switch versions have names and layouts
-  - XBox 360 version has pp001.tsc source spreadsheet
-  - Prototype build (XBox 360) is available
+  - PC, Xbox 360, PS4, and Switch versions have names and layouts
+  - Xbox 360 version has pp001.tsc source spreadsheet
+  - Prototype build (Xbox 360) is available
 
 ## 2015
 
