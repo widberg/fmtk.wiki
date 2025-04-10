@@ -18,7 +18,7 @@ It can be argued that Asobo Studio's games are the most memorable of these to ma
 
 Not every platform for every game uses Zouna, but at least one platform for each game does.
 
-See the [Reverse Engineering Tools page](Reverse-Engineering-Tools) for a list of tools for PC, GameCube, Wii, PlayStation, PlayStation 2, PlayStation 3, PlayStation Portable, and Xbox 360 games.
+Instead of putting [bff](https://github.com/widberg/bff) as a bullet point under every game, I will mention here that it works with file formats from every game. See the [Reverse Engineering Tools page](Reverse-Engineering-Tools) for a list of tools for PC, GameCube, Wii, PlayStation, PlayStation 2, PlayStation 3, PlayStation Portable, and Xbox 360 games.
 
 See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for a visual representation.
 
@@ -93,7 +93,6 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
     - [garfield_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-garfield_big_file-hexpat)
   - [QuickBMS](https://aluigi.altervista.org/quickbms.htm#others) - Asobo Ratatouille
   - [atk](https://github.com/widberg/atk)
-  - [dpc](https://github.com/widberg/dpc)
 * The Ugly Duckling and Me - Black Sheep
   - [atk](https://github.com/widberg/atk)
   - [csc.1sc](https://gist.github.com/widberg/28b754af89eb7e24ed152c588c2985b4#file-csc-1sc) - `.csc` 010 Editor decryptor/encryptor script
@@ -108,7 +107,6 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
   - PSP version has names and layouts
   - UK PC version has TrText source spreadsheet
   - [atk](https://github.com/widberg/atk)
-  - [dpc](https://github.com/widberg/dpc)
 * The Magic Roundabout - Black Sheep
   - PC version has names
   - [atk](https://github.com/widberg/atk)
@@ -129,18 +127,15 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
   - [April 1, 2009 XBox 360 prototype is available](https://archive.org/details/FuelApr12009prototype)
   - [fmtk](https://github.com/widberg/fmtk)
   - [atk](https://github.com/widberg/atk)
-  - [dpc](https://github.com/widberg/dpc)
 * Up - Asobo
   - Only PC/Mac/PS2/PSP use Zouna
   - [atk](https://github.com/widberg/atk)
-  - [dpc](https://github.com/widberg/dpc)
 * Shaun White Snowboarding: World Stage - Ubisoft Montreal
 
 ## 2010
 
 * Toy Story 3 - Asobo
   - Only PS2/PSP use Zouna
-  - [dpc](https://github.com/widberg/dpc)
 * Racket Sports/Racquet Sports/Racket Sports Party - Asobo
 * Happy Neuron Academy - Black Sheep
   - [csc.1sc](https://gist.github.com/widberg/28b754af89eb7e24ed152c588c2985b4#file-csc-1sc) - `.csc` 010 Editor decryptor/encryptor script
