@@ -1,103 +1,57 @@
 [Chum World WORLD](https://github.com/Jellonator/chum-world/wiki/WORLD)  
-[ImZouna World_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/World_Z.hexpat)
+[ImZouna World_Z](https://github.com/widberg/ImZouna/blob/master/patterns/fuel/World_Z.hexpat)  
+[zouna-templates-docs Rat PC World_Z](https://github.com/0x5abe/zouna-templates-docs/blob/master/templates/Rat/PC/World_Z.bt)
 
 ```cpp
-struct World_Z : ResourceObject_Z {
-    // thiscall 007AAD40
-    crc32_t nodeCRC32;
-    crc32_t warpCRC32;
-    crc32_t gameObjCRC32;
-    crc32_t unused14;
-    crc32_t genWorldCRC32;
-    crc32_t nodeCRC32;
-    PascalArray<std::uint32_t> unused17s;
-    PascalArray<std::uint8_t> unuseds;
-    // thiscall 00643740
-    Mat4f unknown0;
-    PascalArray<std::int32_t> indices0;
-        // can be -1
-    PascalArray<struct Unknown2 {
-        std::uint32_t placeholder0;
-            // 0xFFFFFFFF
-        std::uint32_t placeholder1;
-            // 0xFFFFFFFF
-        std::uint32_t index;
-            // starting at 1
-        std::uint32_t placeholder2;
-            // 0xFFFFFFFF
-        std::uint32_t unknown4;
-            // UUID?
-            // Increments by 1
-            // Starts at a very large number
-        std::uint32_t zero;
-    }> unknown2s;
-    // thiscall 00643740
-    Mat4f unknown3s;
-    PascalArray<std::int32_t> indices1;
-        // can be -1
-    PascalArray<Unknown2> unknown5s;
-    // end thiscalls
-    PascalArray<crc32_t> unused6s;
-    PascalArray<crc32_t> unused7s;
-    PascalArray<crc32_t> unused8s;
-    PascalArray<crc32_t> unused9s;
-    PascalArray<crc32_t> unused10s;
-    PascalArray<crc32_t> splineGraphCRC32s;
-    PascalArray<crc32_t> unused12s;
-    PascalArray<crc32_t> materialAnimCRC32;
+struct SeadEntry_Z {
+    /// 0xFFFFFFFF
+    u32 NextObjectOfThisEntry;
+    /// 0xFFFFFFFF
+    u32 PrevObjectOfThisEntry;
+    /// starting at 1
+    u32 NextEntryOfThisObject;
+    /// 0xFFFFFFFF
+    u32 placeholder2;
+    u32 GridId;
+    Name_Z nodeCrc32;
 };
-```
 
-```cpp
-//------------------------------------------------
-//--- 010 Editor v11.0.1 Binary Template
-//------------------------------------------------
+struct SeadHandle_Z {
+    Vec2f PMin;
+    Vec2f PMax;
+    Vec2f InvDiag;
+    u32 sizeX;
+    u32 sizeY;
+    float e;
+    float f;
+    float a;
+    float b;
+    u32 c;
+    u32 d;
+    u32 firstFree;
+    u32 freeCount;
+    DynArray_Z<u32> grid;
+    DynArray_Z<SeadEntry_Z> seadEntries;
+};
 
-struct World_Z
-{
-    uint32 unknown11;
-    uint32 unknown12;
-    uint32 unknown13;
-    uint32 unknown14;
-    uint32 unknown15;
-    uint32 unknown16;
-    uint32 unknown17count;
-    uint32 unknown17s[unknown17count];
-    uint32 unknownCount;
-    byte unknowns[unknownCount];
-    float unknown0[16];
-    uint32 unknown1Count;
-    uint32 unknown1s[unknown1Count];
-    uint32 unknow2Count;
-    struct Unknown2
-    {
-        uint32 unknown0;
-        uint32 unknown1;
-        uint32 unknown2;
-        uint32 unknown3;
-        uint32 unknown4;
-        uint32 unknown5;
-    } unknown2s[unknow2Count];
-    float unknown3s[16];
-    uint32 unknown4Count;
-    uint32 unknown4s[unknown4Count];
-    uint32 unknown5Count;
-    Unknown2 unknown5s[unknown5Count];
-    uint32 unknown6Count;
-    uint32 unknown6s[unknown6Count];
-    uint32 unknown7Count;
-    uint32 unknown7s[unknown7Count];
-    uint32 unknown8Count;
-    uint32 unknown8s[unknown8Count];
-    uint32 unknown9Count;
-    uint32 unknown9s[unknown9Count];
-    uint32 unknown10Count;
-    uint32 unknown10s[unknown10Count];
-    uint32 unknown11Count;
-    uint32 unknown11s[unknown11Count];
-    uint32 unknown12Count;
-    uint32 unknown12s[unknown12Count];
-    uint32 unknown13Count;
-    uint32 unknown13s[unknown13Count];
-} world;
+struct World_Z : ResourceObject_Z {
+    Name_Z node_name0;
+    Name_Z warp_name;
+    Name_Z gameObj_name;
+    Name_Z unused14;
+    Name_Z gen_world_name;
+    Name_Z node_name1;
+    DynArray_Z<u32> unused17s;
+    DynArray_Z<u8> unuseds;
+    SeadHandle_Z display;
+    SeadHandle_Z collision;
+    DynArray_Z<Name_Z> unused6s;
+    DynArray_Z<Name_Z> unused7s;
+    DynArray_Z<Name_Z> unused8s;
+    DynArray_Z<Name_Z> unused9s;
+    DynArray_Z<Name_Z> unused10s;
+    DynArray_Z<Name_Z> spline_graph_names;
+    DynArray_Z<Name_Z> unused12s;
+    DynArray_Z<Name_Z> material_anim_name;
+};
 ```
