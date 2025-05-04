@@ -49,3 +49,7 @@ The style guide for the wiki can be found on the [Style Guide page](Style-Guide)
 ## Where else is there information on FUEL?
 
 Links to external wikis can be found on the [External Wikis page](https://github.com/widberg/fmtk/wiki/External-Wikis)
+
+## Can you help me buy/dump a Zouna game/artifact?
+
+Yes! If you have found a yet-to-be-dumped Zouna game or artifact, ask in Discord, and I can help you purchase and dump it. Over the years, I have helped facilitate the purchase, shipping, and dumping of several games. The pot of money I have budgeted for this is jokingly referred to as the "Zouna Fund."
