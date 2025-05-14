@@ -108,7 +108,8 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
   - UK PC version has TrText source spreadsheet
   - [atk](https://github.com/widberg/atk)
 * The Magic Roundabout - Black Sheep
-  - PC version has names
+  - PC version has names on the disc but the installer doesn't copy them
+  - Wii version has debug symbols
   - [atk](https://github.com/widberg/atk)
   - [csc.1sc](https://gist.github.com/widberg/28b754af89eb7e24ed152c588c2985b4#file-csc-1sc) - `.csc` 010 Editor decryptor/encryptor script
 * Shaun White Snowboarding/Shaun White Snowboarding: Road Trip - Ubisoft Montreal
@@ -119,6 +120,7 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
 * Warning: Code De La Route - Black Sheep
   - Only Wii uses Zouna
   - Has names
+  - Has debug symbols
 
 ## 2009
 
