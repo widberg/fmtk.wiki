@@ -26,7 +26,7 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
 
 * Jimmy Neutron: Boy Genius - BigSky
   - Only PS2/GCN use Zouna
-  - PlayStation 2 version has debug symbols
+  - PlayStation 2 version has debug symbols and structures with file names in DWARF
   - GameCube version has some C++ headers with enums
   - GameCube and PlayStation 2 versions have names
   - Prototype build (PS2) is available
