@@ -22,6 +22,7 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [Beyond Compare](https://www.scootersoftware.com/) - Compare lots of files. It's good to see what changed on discs between regions/versions
 * [binwalk](https://github.com/ReFirmLabs/binwalk) - Find common file types in large files
 * [Useful Forks](https://useful-forks.github.io/) - Find forks of GitHub projects that have had work done on them
+* [decomp-toolkit](https://github.com/encounter/decomp-toolkit) - General-purpose decompilation tools mostly for Nintendo consoles
 
 ## Tools for PC games
 
@@ -45,9 +46,9 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [Offbreak](https://aluigi.altervista.org/mytoolz.htm#offbreak) - Tool for debugging file access
 * [Steamless](https://github.com/atom0s/Steamless) - Steamless is a DRM remover of the SteamStub variants
 * [ReClass.NET](https://github.com/ReClassNET/ReClass.NET) - Formatted memory viewer
-* [richprint](https://github.com/dishather/richprint) - View PE RichHeader which contains a list of Microsoft tools used to build the binary
+* [richprint](https://github.com/dishather/richprint) - View PE RichHeader, which contains a list of Microsoft tools used to build the binary
 * [PEAnatomist](https://rammerlabs.alidml.ru/en/peanatomist.html) - View PE/COFF file data
-* [objconv](https://www.agner.org/optimize/#objconv) - COFF/PE, OMF, ELF and Mach-O manipulator
+* [objconv](https://www.agner.org/optimize/#objconv) - COFF/PE, OMF, ELF, and Mach-O manipulator
 * [pdbdownload](https://github.com/p0dalirius/pdbdownload) - Download PDB files from the Microsoft Symbol Server easily
 
 ## Tools for Mac games
