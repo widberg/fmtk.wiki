@@ -6,7 +6,6 @@ You can help by...
 * [Investigating the save game format](Asobo-Save-Game-File-Format-Specification)
 * [Adding a new feature](https://github.com/widberg/fmtk/pulls)
 * [Adding information to the docs](https://fmtk.rtfd.io/)
-* [Make d912pxy work with FUEL](https://github.com/megai2/d912pxy)
 * [Adding DirectX 9 support to RenderDoc](https://github.com/baldurk/renderdoc/issues/1939#issuecomment-804729439)
 * [Reverse engineer the network protocol](Networking)
 * [Contribute to XLiveLessNess](XLive#xlivelessness)
