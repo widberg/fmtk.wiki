@@ -18,7 +18,7 @@ It can be argued that Asobo Studio's games are the most memorable of these to ma
 
 Not every platform for every game uses Zouna, but at least one platform for each game does.
 
-Instead of putting [bff](https://github.com/widberg/bff) as a bullet point under every game, I will mention here that it works with file formats from every game. See the [Reverse Engineering Tools page](Reverse-Engineering-Tools) for a list of tools for PC, GameCube, Wii, PlayStation, PlayStation 2, PlayStation 3, PlayStation Portable, and Xbox 360 games.
+Instead of putting [bff](https://github.com/widberg/bff) as a bullet point under every game, I will mention here that it works with file formats from every game. Also, instead of linking to every piece of documentation or file format pattern, I will say that [ImZouna](https://github.com/widberg/ImZouna), [the Chum World wiki](https://github.com/Jellonator/chum-world/wiki), and [zouna-templates-docs](https://github.com/SabeMP/zouna-templates-docs) have many formats documented for many games. See the [Reverse Engineering Tools page](Reverse-Engineering-Tools) for a list of tools for PC, GameCube, Wii, PlayStation, PlayStation 2, PlayStation 3, PlayStation Portable, and Xbox 360 games.
 
 See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for a visual representation.
 
@@ -31,24 +31,20 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
   - GameCube and PlayStation 2 versions have names
   - Prototype build (PS2) is available
   - [Chum World](https://github.com/Jellonator/chum-world)
-  - [duck_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-duck_big_file-hexpat)
 * SpongeBob SquarePants: Revenge of the Flying Dutchman - BigSky
   - Only PS2/GCN use Zouna
   - PlayStation 2 Prototype version has debug symbols
   - GameCube version has some C++ headers with enums
   - GameCube and PlayStation 2 versions have names
   - [Chum World](https://github.com/Jellonator/chum-world)
-  - [duck_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-duck_big_file-hexpat)
 * Spirits & Spells (Castleween) (Mahou no Pumpkin) - Wanadoo
   - Only PS2/GCN use Zouna
   - PS2/GCN versions have names
-  - [duck_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-duck_big_file-hexpat)
 
 ## 2003
 
 * Super Farm - Asobo
   - PC (Microsoft Store) version has names and layouts
-  - [duck_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-duck_big_file-hexpat)
 
 ## 2004
 
@@ -56,18 +52,15 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
   - Only PS2/PC use Zouna
   - [atk](https://github.com/widberg/atk)
   - [DuckHax-CLI](https://github.com/chebureki/DuckHax-CLI)
-  - [duck_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-duck_big_file-hexpat)
 * The Mummy: The Animated Series - Asobo
   - [atk](https://github.com/widberg/atk)
   - [DuckHax-CLI](https://github.com/chebureki/DuckHax-CLI)
-  - [garfield_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-garfield_big_file-hexpat)
 
 ## 2005
 
 * CT Special Forces: Fire for Effect (Special Forces: Nemesis Strike) - Asobo
   - [atk](https://github.com/widberg/atk)
   - [ratprotoext](https://github.com/SamuraiOndo/ratprotoext) - Prototype DGC extractor
-  - [garfield_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-garfield_big_file-hexpat)
 
 ## 2006
 
@@ -77,7 +70,6 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
   - PC version has pp001.tsc source spreadsheet
   - [atk](https://github.com/widberg/atk)
   - [ratprotoext](https://github.com/SamuraiOndo/ratprotoext) - Prototype DGC extractor
-  - [garfield_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-garfield_big_file-hexpat)
 * Championsheep Rally - Black Sheep
   - [Championsheep Rally v1.0 SHEEP EDITOR v0.01](https://www.gamecopyworld.com/games/pc_championsheep_rally.shtml#Championsheep%20Rally%20v1.0%20SHEEP%20EDITOR%20v0.01) (use an ad blocker)
   - [atk](https://github.com/widberg/atk)
@@ -90,7 +82,6 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
   - GameCube/Wii version has debug symbols
   - GameCube prototype available
     - [ratprotoext](https://github.com/SamuraiOndo/ratprotoext) - Prototype DGC extractor
-    - [garfield_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-garfield_big_file-hexpat)
   - [QuickBMS](https://aluigi.altervista.org/quickbms.htm#others) - Asobo Ratatouille
   - [atk](https://github.com/widberg/atk)
 * The Ugly Duckling and Me - Black Sheep
@@ -147,7 +138,6 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
 * Kinect Rush: A Disney-Pixar Adventure - Asobo
   - PC version has names and layouts
   - PC version has pp001.tsc and Curves.tsc source spreadsheets
-  - [rush_big_file.hexpat](https://gist.github.com/widberg/b6a854e74c0a980d3f50cc939cccf838#file-rush_big_file-hexpat)
 
 ## 2014
 
