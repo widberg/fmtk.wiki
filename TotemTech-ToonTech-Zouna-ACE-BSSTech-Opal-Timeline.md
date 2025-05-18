@@ -212,3 +212,5 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
 * The Last Frontier - Asobo
   - MMO launched by Asobo around 2015. According to anecdotal evidence, it used Zouna. The installer and any files are lost.
   - [Official Website (Wayback Machine)](https://web.archive.org/web/20150622223548/http://exidiumcorp.com:80/)
+* Far Cry - Ubisoft Montreal
+  - The PSP version was going to use Zouna before it was canceled 3 months in, and the team moved on to Shaun White.
