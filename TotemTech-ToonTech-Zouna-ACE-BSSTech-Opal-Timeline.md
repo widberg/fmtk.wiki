@@ -168,6 +168,7 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
   - [A Plague Tale: Innocence Tool](https://web.archive.org/web/20231012082244/https://forum.xentax.com/viewtopic.php?t=20481) - source code lost :(
   - [atk](https://github.com/widberg/atk)
   - [APT_DPC_Tool](https://github.com/amrshaheen61/APT_DPC_Tool) - A Plague Tale: Innocence/Requiem DPC tool
+  - [Wwise-Unpacker-Revamped](https://codeberg.org/VIPLightning/Wwise-Unpacker-Revamped)
 
 ## 2020
 
@@ -178,6 +179,7 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
 
 * A Plague Tale: Requiem - Asobo
   - [APT_DPC_Tool](https://github.com/amrshaheen61/APT_DPC_Tool) - A Plague Tale: Innocence/Requiem DPC tool
+  - [Wwise-Unpacker-Revamped](https://codeberg.org/VIPLightning/Wwise-Unpacker-Revamped)
 
 ## 2024
 
