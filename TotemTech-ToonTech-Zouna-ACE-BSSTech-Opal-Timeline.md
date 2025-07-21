@@ -169,6 +169,8 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
   - [atk](https://github.com/widberg/atk)
   - [APT_DPC_Tool](https://github.com/amrshaheen61/APT_DPC_Tool) - A Plague Tale: Innocence/Requiem DPC tool
   - [Wwise-Unpacker-Revamped](https://codeberg.org/VIPLightning/Wwise-Unpacker-Revamped)
+  - [WWISER UTILS](https://github.com/bnnm/wwiser-utils)
+  - [MHWS Sound Tool](https://github.com/MrIkso/mhws-sound-tool)
 
 ## 2020
 
@@ -180,6 +182,8 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
 * A Plague Tale: Requiem - Asobo
   - [APT_DPC_Tool](https://github.com/amrshaheen61/APT_DPC_Tool) - A Plague Tale: Innocence/Requiem DPC tool
   - [Wwise-Unpacker-Revamped](https://codeberg.org/VIPLightning/Wwise-Unpacker-Revamped)
+  - [WWISER UTILS](https://github.com/bnnm/wwiser-utils)
+  - [MHWS Sound Tool](https://github.com/MrIkso/mhws-sound-tool)
 
 ## 2024
 
