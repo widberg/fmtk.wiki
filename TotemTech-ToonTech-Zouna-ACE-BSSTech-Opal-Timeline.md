@@ -171,6 +171,7 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
   - [Wwise-Unpacker-Revamped](https://codeberg.org/VIPLightning/Wwise-Unpacker-Revamped)
   - [WWISER UTILS](https://github.com/bnnm/wwiser-utils)
   - [MHWS Sound Tool](https://github.com/MrIkso/mhws-sound-tool)
+  - [W.A.F-A-Plague-Tale](https://github.com/Sycorax456/W.A.F-A-Plague-Tale)
 
 ## 2020
 
@@ -184,6 +185,7 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
   - [Wwise-Unpacker-Revamped](https://codeberg.org/VIPLightning/Wwise-Unpacker-Revamped)
   - [WWISER UTILS](https://github.com/bnnm/wwiser-utils)
   - [MHWS Sound Tool](https://github.com/MrIkso/mhws-sound-tool)
+  - [W.A.F-A-Plague-Tale](https://github.com/Sycorax456/W.A.F-A-Plague-Tale)
 
 ## 2024
 
