@@ -44,7 +44,7 @@ Bear with me, this gets complicated. As the shaders are loaded, they get inserte
 
 Now, what is a shader instantiation? A shader instantiation is a vertex declaration, see below, and an array of up to `3` vertex shader, pixel shader pairs. So, in addition to the path we should consider an index in this array.
 
-A JSON file containing a synthesized (pointers resolved and useless info stripped) version of this in memory tree can be found at [synthesized_shader_tree.json](https://gist.github.com/widberg/f427cb69271e80e2571ae1706610f874#file-synthesized_shader_tree-json). It was sorted with `jq "to_entries | sort_by(.key | fromjson) | from_entries"`. This contains all paths, filenames, shader names, vertex declarations, and shader definitions. Fair warning there are `17093` unique paths, so this file is huge. The scripts and pattern I used to generate this can be found at [dump_shader_pointers.js/shader_tree.hexpat/synthesize_shader_tree.py](https://gist.github.com/widberg/92d4f2e70b2b6ee5c67cde813efd3913).
+A JSON file containing a synthesized (pointers resolved and useless info stripped) version of this in memory tree can be found at [synthesized_shader_tree.json](https://gist.github.com/widberg/f427cb69271e80e2571ae1706610f874#file-synthesized_shader_tree-json). It can be sorted with `jq "to_entries | sort_by(.key | fromjson) | from_entries"`. This contains all paths, filenames, shader names, vertex declarations, and shader definitions. Fair warning there are `17093` unique paths, so this file is huge. The scripts and pattern I used to generate this can be found at [dump_shader_pointers.js/shader_tree.hexpat/synthesize_shader_tree.py](https://gist.github.com/widberg/92d4f2e70b2b6ee5c67cde813efd3913).
 
 ## Vertex Declarations
 
