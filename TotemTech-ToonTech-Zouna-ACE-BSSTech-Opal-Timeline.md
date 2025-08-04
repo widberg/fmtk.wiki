@@ -116,7 +116,7 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
 ## 2009
 
 * FUEL - Asobo
-  - Press Release Xbox 360 build exists
+  - Press Release Xbox 360 build exists and has a .xdb but it only has system symbols
   - [April 1, 2009 XBox 360 prototype is available](https://archive.org/details/FuelApr12009prototype)
   - [fmtk](https://github.com/widberg/fmtk)
   - [atk](https://github.com/widberg/atk)
