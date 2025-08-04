@@ -142,6 +142,7 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
 ## 2014
 
 * Monopoly Plus/Monopoly Deal/Monopoly for Nintendo Switch - Asobo
+  - Steam version has Monopoly.map with symbols
   - PC, Xbox 360, PS4, and Switch versions have names and layouts
   - Xbox 360 version has pp001.tsc source spreadsheet
   - Prototype build (Xbox 360) is available
