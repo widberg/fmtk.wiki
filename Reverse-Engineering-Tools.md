@@ -79,6 +79,7 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [Xbox 360 Image Browser](https://digiex.net/threads/xbox-360-image-browser-2-9-0-350-xiso-browser-and-extractor.3136/) - Extract and create Xbox 360 disk images
 * [extract-xiso](https://github.com/XboxDev/extract-xiso) - Extract and create Xbox disk images
 * [XEXLoaderWV](https://github.com/zeroKilo/XEXLoaderWV) - Ghidra plugin for working with Xbox executables
+* [XEXTool](https://digiex.net/threads/xextool-6-3-download.9523/) - Tool for printing data about a .xex file
 
 ## Databases
 
