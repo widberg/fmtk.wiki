@@ -145,7 +145,7 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
   - Steam version has Monopoly.map with symbols
   - PC, Xbox 360, PS4, and Switch versions have names and layouts
   - Xbox 360 version has pp001.tsc source spreadsheet
-  - Prototype build (Xbox 360) is available
+  - Prototype build (Xbox 360) is available and has a .xdb but it only has system symbols
 
 ## 2015
 
