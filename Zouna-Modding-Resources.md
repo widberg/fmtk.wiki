@@ -27,6 +27,7 @@ The following projects may be useful in and of themselves or the source code may
 
 My projects:
 
+* [bff](https://github.com/widberg/bff) - Zouna Swiss Army Knife
 * [dpc](https://github.com/widberg/dpc) - Tar analogous utility to work with the DPC file format
 * [fuel-brute](https://github.com/widberg/fuel-brute) - CRC32 Brute Force Solver For FUEL
 * [fuel-map](https://github.com/widberg/fuel-map) - It's just information about the map
