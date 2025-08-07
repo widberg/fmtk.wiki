@@ -18,7 +18,7 @@ It can be argued that Asobo Studio's games are the most memorable of these to ma
 
 Not every platform for every game uses Zouna, but at least one platform for each game does.
 
-Instead of putting [bff](https://github.com/widberg/bff) as a bullet point under every game, I will mention here that it works with file formats from every game. Also, instead of linking to every piece of documentation or file format pattern, I will say that [ImZouna](https://github.com/widberg/ImZouna), [the Chum World wiki](https://github.com/Jellonator/chum-world/wiki), and [zouna-templates-docs](https://github.com/SabeMP/zouna-templates-docs) have many formats documented for many games. See the [Reverse Engineering Tools page](Reverse-Engineering-Tools) for a list of tools for PC, GameCube, Wii, PlayStation, PlayStation 2, PlayStation 3, PlayStation Portable, and Xbox 360 games.
+Instead of putting [bff](https://github.com/widberg/bff) as a bullet point under every game, I will mention here that it works with file formats from every game. Also, instead of linking to every piece of documentation or file format pattern, I will say that [ImZouna](https://github.com/widberg/ImZouna), [the Chum World wiki](https://github.com/Jellonator/chum-world/wiki), and [zouna-templates-docs](https://github.com/0x5abe/zouna-templates-docs) have many formats documented for many games. See the [Reverse Engineering Tools page](Reverse-Engineering-Tools) for a list of tools for PC, GameCube, Wii, PlayStation, PlayStation 2, PlayStation 3, PlayStation Portable, and Xbox 360 games.
 
 See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for a visual representation.
 

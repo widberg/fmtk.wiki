@@ -158,7 +158,7 @@ if __name__ == '__main__':
 
 # CRC-64
 
-More recent games, such as the Plague Tale games, use a 64-bit CRC algorithm. The following is an excerpt from [zouna-templates-docs/code/crc64.cpp](https://github.com/SabeMP/zouna-templates-docs/blob/master/code/crc64.cpp).
+More recent games, such as the Plague Tale games, use a 64-bit CRC algorithm. The following is an excerpt from [zouna-templates-docs/code/crc64.cpp](https://github.com/0x5abe/zouna-templates-docs/blob/master/code/crc64.cpp).
 
 ```cpp
 #define CRC32_TABLE_SIZE (256)

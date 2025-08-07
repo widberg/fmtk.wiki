@@ -4,7 +4,7 @@ The same warning about accuracy from the [Asobo BigFile Format Specification](As
 
 # Older Versions
 
-While there are some noticeable differences, [ImZouna](https://github.com/widberg/ImZouna), [the Chum World wiki](https://github.com/Jellonator/chum-world/wiki), and [zouna-templates-docs](https://github.com/SabeMP/zouna-templates-docs) are incredibly useful. A number of the file formats are exactly the same and the remaining ones only require minor modifications in most cases.
+While there are some noticeable differences, [ImZouna](https://github.com/widberg/ImZouna), [the Chum World wiki](https://github.com/Jellonator/chum-world/wiki), and [zouna-templates-docs](https://github.com/0x5abe/zouna-templates-docs) are incredibly useful. A number of the file formats are exactly the same and the remaining ones only require minor modifications in most cases.
 
 # Shared Structure Definitions
 
