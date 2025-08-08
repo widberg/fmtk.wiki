@@ -72,6 +72,38 @@ I have created an equivalent macro
 
 and put together a [playground on godbolt.org](https://godbolt.org/z/rbzK1jnxv) to experiment. And an [IDA Python script](https://gist.github.com/widberg/23d692b65845f49d54ae254db78e48ff#file-ida_find_anti_disassembly-py) to locate, comment, and log all occurrences of this pattern. You can read more about anti-disassembly in [the Anti-Disassembly chapter of Practical Malware Analysis](https://www.kea.nu/files/textbooks/humblesec/practicalmalwareanalysis.pdf#page=360).
 
+## `SecuLauncher.exe.ini`
+
+The GFWL download of FUEL has a file `SecuLauncher.exe.ini` with the content
+
+```ini
+[EN-US]
+LANGUAGE=0x9
+LANGUAGE_SUBIDS=0x1
+TITLEID=434D082F
+TITLE_NAME=Fuel
+[DEFAULT]
+LANGUAGE=0xC
+LANGUAGE_SUBIDS=0x1
+TITLEID=434D082F
+TITLE_NAME=Fuel
+[DE-DE]
+LANGUAGE=0x7
+LANGUAGE_SUBIDS=0x1
+TITLEID=434D082F
+TITLE_NAME=Fuel
+[IT-IT]
+LANGUAGE=0x10
+LANGUAGE_SUBIDS=0x1
+TITLEID=434D082F
+TITLE_NAME=Fuel
+[ES-ES]
+LANGUAGE=0xA
+LANGUAGE_SUBIDS=0x1
+TITLEID=434D082F
+TITLE_NAME=Fuel
+```
+
 ## SecuROM Version
 
 [Detect It Easy](https://github.com/horsicq/Detect-It-Easy) claims "Protector: SecuROM(pre-8.03.03)[-]" on `SecuLauncher.exe`. The [PE/SecuROM.2.sg signature file](https://github.com/horsicq/Detect-It-Easy/blob/master/db/PE/SecuROM.2.sg) says that this version is attributed to PE's with a `.securom` section. Some strings that could hint at the version number are "securom_v7_01datasecu", "securom_v7_01rkeysecu", "UserData\securom_v7_01.tmp", "UserData\securom_v7_01.dat", "UserData\securom_v7_01.bak", "E:\vfdev-SecuROM-DRM_7_40\SecuROM_DRM\Wrapper\wrapper.pdb", and "SecuROM User Access Service (V7)".
