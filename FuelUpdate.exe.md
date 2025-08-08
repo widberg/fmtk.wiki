@@ -7,3 +7,7 @@ The exact function call is `ShellExecuteW(NULL, L"open", File, Parameters, NULL,
 Presumably, the `/p` option is short for "process" given that it accepts a process handle as a value. The `/r` could be for "run", meaning that `FuelUpdate.exe` would run the game after updating it since it takes the command to launch the game as a value.
 
 In summary, at the time `ShellExecuteW` is called, the value of `File` may look like `C:\Users\widberg\AppData\Local\Microsoft\XLive\Updates\FuelUpdate.exe` and the value of `Parameters` may look like `/p deadbeef /r D:\SteamLibrary\steamapps\common\FUEL\SecuLauncher.exe -W` if the game was launched in windowed mode originally. The ["Backing up patch update installers" section of the "Games for Windows - LIVE" entry on PCGamingWiki](https://www.pcgamingwiki.com/wiki/Games_for_Windows_-_LIVE) has more information about where updates are stored.
+
+## The Cold Hard Truth
+
+All this "if there's an update" talk ends up being wasted breath because there isn't an update and there never will be. Updates usually come from URLs like `http://download.xbox.com/content/434d082f/tu10000084_10000184.cab` where `434d082f` is the `titleid`s, `tu` stands for "title update", and the `10000084`s are `titleversion`s. No combination of FUEL's `titleid` and known `titleversion`s ever returns a status code other than `404`. The same result happens when using `https://download-ssl.xbox.com/` or `/content/gfwl/`.
