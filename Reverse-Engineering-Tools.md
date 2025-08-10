@@ -73,7 +73,8 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 
 * [7zip](https://www.7-zip.org/) or any tool capable of opening ISO files - Extract and create PlayStation disk images
 * [ghidra_psx_ldr](https://github.com/lab313ru/ghidra_psx_ldr) - Ghidra plugin for working with PlayStation executables
-* [ps2iconsys](https://github.com/ticky/ps2iconsys) - Extract COPYICON.ICO, LISTICON.ICO, and DELICON.ICO files for memory cards
+* [ps2iconsys](https://github.com/ticky/ps2iconsys) - Extract COPYICON.ICO, LISTICON.ICO, and DELICON.ICO files for PS2 memory cards
+* [ps2mc-browser](https://github.com/caol64/ps2mc-browser) - Browse PS2 memory cards
 
 ## Tools for XBox 360 games
 
