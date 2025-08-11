@@ -7,6 +7,7 @@ You can help by...
 * [Adding a new feature](https://github.com/widberg/fmtk/pulls)
 * [Adding information to the docs](https://fmtk.rtfd.io/)
 * [Adding DirectX 9 support to RenderDoc](https://github.com/baldurk/renderdoc/issues/1939#issuecomment-804729439)
+  - [widberg/renderdoc-d3d9](https://github.com/widberg/renderdoc-d3d9)
 * [Add support for FUEL to Nucleus Co-Op](https://nucleus-coop.github.io/)
 * [Reverse engineer the network protocol](Networking)
 * [Contribute to XLiveLessNess](XLive#xlivelessness)
