@@ -69,7 +69,7 @@ More general resources related to the game and its history.
 [Box Art](Box-Art)  
 [SteamGridDB](SteamGridDB)  
 [External Wikis](External-Wikis)  
-[FUEL: REFUELED](FUEL:-REFUELED)  
+[FUEL: REFUELED](./FUEL:-REFUELED)  
 
 ### Zouna Resources
 
