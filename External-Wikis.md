@@ -11,3 +11,4 @@ List of other FUEL wikis and pages
 * MobyGames Entries
   - [FUEL](https://www.mobygames.com/game/41124/fuel/)
   - [Racing Mega Pack](https://www.mobygames.com/game/225468/racing-mega-pack/)
+* [FUEL ModDB Page](https://www.moddb.com/games/fuel)
