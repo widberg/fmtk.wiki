@@ -1,6 +1,6 @@
 ## Audio Popping
 
-Regardless of the SFX Volume and Music Volume settings there will be some short audio pops that play at full volume sporadically while driving. These sounds originate from the Sound Manager; patching out the Sound Manager update function makes them, and every other sound, stop playing. The game thinks it is playing these sounds at the correct volume as the `DisplaySoundInfo` command shows the user selected volume for all of the sounds it displays. It is likely that they are being configured using a different interface than the rest of the sounds; one that does not set the Direct Sound buffer volume to be the same as the game's internal sound structure volume in the Sound Manager's update function. They are created and played with the same interface as the rest of the sounds so the bug must originate in proximity to creation when the game's internal sound structure is configured. Hooking the `IDirectSound::CreateSoundBuffer` method and setting the volume to `DSBVOLUME_MIN` before handing the buffer handle back to the game successfully eliminates the popping. This is proof that the game is never setting the volume of these buffers.
+Regardless of the SFX Volume and Music Volume settings, there will be some short audio pops that play at full volume sporadically while driving. These sounds originate from the Sound Manager; patching out the Sound Manager update function makes them, and every other sound, stop playing. The game thinks it is playing these sounds at the correct volume as the `DisplaySoundInfo` command shows the user-selected volume for all of the sounds it displays. It is likely that they are being configured using a different interface than the rest of the sounds; one that does not set the Direct Sound buffer volume to be the same as the game's internal sound structure volume in the Sound Manager's update function. They are created and played with the same interface as the rest of the sounds, so the bug must originate in proximity to creation when the game's internal sound structure is configured. Hooking the `IDirectSound::CreateSoundBuffer` method and setting the volume to `DSBVOLUME_MIN` before handing the buffer handle back to the game successfully eliminates the popping. This is proof that the game is never setting the volume of these buffers.
 
 ## No VSync
 
@@ -16,15 +16,19 @@ The bug is caused by a change from the default value of the system timer resolut
 
 ## Weird Driver Model Pose On Spawn
 
-Sometimes when the driver respawns after a crash, the mount points will be in the right place but the other parts of the mesh will be in weird positions. This bug appears to go away when the fps is locked to 60. If you alt-tab at the right time while loading, the guy wont respawn on the bike but you can still drive it.
+Sometimes when the driver respawns after a crash, the mount points will be in the right place but the other parts of the mesh will be in weird positions. This bug appears to go away when the fps is locked to 60. If you Alt-Tab at the right time while loading, the guy wont respawn on the bike but you can still drive it.
 
 ## Alt-Tab Unload Behavior
 
-When alt-tabing out of the game in full screen mode, all world objects will unload and slowly load back in when the window gains focus. This has the side effect of disabling collision with most things while the game is minimized.
+When alt-tabbing out of the game in full-screen mode, all world objects will unload and slowly load back in when the window gains focus. This has the side effect of disabling collision with most things while the game is minimized.
 
 ## Alt-Tab Soft Lock
 
-If you alt-tab fast enough the screen will go black and lock until the process is killed.
+If you Alt-Tab fast enough, the screen will go black and lock until the process is killed.
+
+## Alt-Tab During Shaders Compiling
+
+If you alt-tab while the compiling shaders screen is up, the game might crash or freeze. This might be a special case of the previous bug.
 
 ## Camp Menu Text Replacement When Exiting With GFWL
 
@@ -74,10 +78,6 @@ Sometimes when returning from Alt-Tab certain models like trees will be visible 
 
 There's a bush that has collision but no model.
 
-## Render Order
-
-Sometimes water will render over leaves or far smoke renders over near smoke.
-
 ## Bad Bridge Collision
 
 Sometimes trucks will drive through the bridges if you aren't close enough for collision to be enabled.
@@ -90,17 +90,21 @@ Sometimes when running under a debugger, the flattened terrain will render but n
 
 When hitting the 2 A-frame fences that line some dirt roads a third one will pop in. This only happens for the fences placed on a certain road type, like the ones at (6148.37, -21667.72) and (6267.63, -23439.29). The same fence can spawn on a different road type, like at (5303.70, -26513.78), too but this bug doesn't happen for those fences. It kind of looks like they're spaced as if there should be 3 of the fences with the ones that break into 3. Maybe it's more about the type of fence prefab that gets placed than the road.
 
+## Render Order
+
+Sometimes water will render over leaves, or far smoke renders over near smoke. Seems to be a problem with sorting the transparent meshes.
+
 ## Ghost Window Shutter
 
-The shutters on one of the house models are 1-sided and transparent stuff renders over them from one direction.
+The shutters on one of the house models are 1-sided, and transparent stuff renders over them from one direction. Probably marked transparent by accident, and this is a special case of the previous bug.
 
 ## Firefly Bumper Duplication
 
-Every time you crash into something with the Firefly, the front bumper is left behind, even if it has already fallen off.
+Every time you crash into something with the Firefly, the front bumper is left behind, even if it has already fallen off. If you crash just right, then it might leave behind >20 bumpers at once.
 
 ## AutoSave Spinner Draws Over Mouse
 
-During the opening sequence the spinner on the autosave warning screen will draw over the mouse cursor. Also the stars and fuel count in the pause menu draw over mouse.
+During the opening sequence, the spinner on the autosave warning screen will draw over the mouse cursor. Also, the stars and fuel count in the pause menu draw over the mouse cursor.
 
 ## Crash deep in `SpecialEffectsManager_G::~SpecialEffectsManager_G` on exit
 
@@ -108,4 +112,8 @@ After finishing a race with a tornado and returning to freeride, if you exit the
 
 ## Helicopter Name Not Translated
 
-The hardcoded string "helo" is used as the name of the helicopter in the race ranking. Should probably be translated.
+The hardcoded string "helo" is used as the name of the helicopter in the race ranking. It should probably be translated.
+
+## Sitting in Place for a Long Time
+
+If you get unlucky, the game might crash from sitting in place for a long time due to how the respawn location list works. See also: [Respawn Behavior](Respawn-Behavior).
