@@ -48,7 +48,7 @@ Sometimes the FUEL Barrels will disappear while on screen.
 
 ## Memory Leaks
 
-Performance decreases dramatically as the game runs and memory usage increases.
+Performance decreases dramatically as the game runs and memory usage increases. I'm not too sure about this. When running with dmalloc on the decomp it didn't report anything, so maybe the game is just holding on to resources for longer than it needs to, and it's not a proper memory leak. More research to be done for sure.
 
 ## Collision Crash
 
