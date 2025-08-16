@@ -117,3 +117,11 @@ The hardcoded string "helo" is used as the name of the helicopter in the race ra
 ## Sitting in Place for a Long Time
 
 If you get unlucky, the game might crash from sitting in place for a long time due to how the respawn location list works. See also: [Respawn Behavior](Respawn-Behavior).
+
+## Day Night Stutter
+
+The game freezes up for a second or two when switching to the nighttime shaders.
+
+## Binary_Z Stutter
+
+The game can occasionally get stuck in the loop at `0x0069C597` in Binary_Z. `edx` will have a crazy high number in it like `0x80000000`, possibly indicating a signedness bug. This manifests as a few seconds of the game being frozen, I often worry that this is a case of the collision crash bug which also freezes before crashing, but the game unfreezes, and I stop worrying.
