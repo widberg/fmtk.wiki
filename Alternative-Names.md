@@ -6,6 +6,7 @@ FUEL has had two known alternative names during development.
 * [Grand Raid Offroad Trailer 2](https://www.youtube.com/watch?v=G4qokrFPerg)
 * [Grand Raid Offroad (Fuel) [X360/PS3/PC - Tech Demo]](https://www.unseen64.net/2009/11/23/grand-raid-offroad-xbox-360-ps3-pc-cancelled/)
 * [What happened to... Grand Raid Offroad (2005) - Every PC Rally Game](https://www.youtube.com/watch?v=Z46SQV4nbtc)
+* [GameMag.ru: Grand Raid Offroad (X360/PC) production frozen](https://gamemag.ru/news/18948/grand-raid-offroad-x360pc-zamorozhen)
 
 ## Strings
 
