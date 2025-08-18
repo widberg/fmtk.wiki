@@ -53,7 +53,8 @@ The game's [SPAFILE](SPAFILE) contains an embedded `.xlast` XML file which refer
   - PS3, Xbox 360, Wii, DS, and PC are listed as platforms
   - A target age range of 18-34 years old
   - "Static & Dynamic - Global" advertisements in-game
-  - The game in the screenshot looks closer to FUEL upon release than Grand Raid Offroad in development indicating that this name was used between Grand Raid Offroad and FUEL
+  - The game in the screenshot looks closer to FUEL upon release than Grand Raid Offroad in development, indicating that this name was used between Grand Raid Offroad and FUEL
+  - ![image32](https://github.com/user-attachments/assets/96a92047-5cf1-435f-8189-77259cef17a9)
 * [SQL](SQL)
   - A reference to the name in the game's executable
 * [setup.cfg](setup.cfg#bitmap)
