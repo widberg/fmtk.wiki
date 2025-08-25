@@ -52,7 +52,7 @@ Performance decreases dramatically as the game runs and memory usage increases. 
 
 ## Collision Crash
 
-The game will crash during a physics collision very rarely. Although if you play for a long enough time it will happen eventually. It can also happen only 1-2 hours into playing. The address of EIP that raises the out-of-bounds memory access looks like a float value. Maybe they are dereferencing a float. This most commonly happens when checking if it's ok to save the respawn location at `0x00527D64`. When it crashes there, the pointer value is always `0x3f800000` aka `1.0f`, that gets set at `0x00807DCF`. But it can also happen at `0x004063b9` in the CameraMove_G class. See also: [Respawn Behavior](Respawn-Behavior).
+The game will crash during a physics collision very rarely. Although if you play for a long enough time it will happen eventually. It can also happen only 1-2 hours into playing. The address of EIP that raises the out-of-bounds memory access looks like a float value. Maybe they are dereferencing a float. This most commonly happens when checking if it's ok to save the respawn location at `0x00527D64`. When it crashes there, the pointer value is always `0x3f800000` aka `1.0f`, that gets set at `0x00807DCF`. But it can also happen at `0x004063b9` in the CameraMove_G class. Patching the float assignment to nops seems to fix the crash. See also: [Respawn Behavior](Respawn-Behavior).
 
 ## Tree Missing Face
 
