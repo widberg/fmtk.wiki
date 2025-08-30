@@ -108,7 +108,7 @@ During the opening sequence, the spinner on the autosave warning screen will dra
 
 ## Crash deep in `SpecialEffectsManager_G::~SpecialEffectsManager_G` on exit
 
-After finishing a race with a tornado and returning to freeride, if you exit the game normally, it may crash several calls deep in the `SpecialEffectsManager_G` destructor. https://github.com/widberg/FUELDecompilation/issues/1
+After finishing a race with a tornado and returning to freeride, if you exit the game normally, it may crash several calls deep in the `SpecialEffectsManager_G` destructor. See also: https://github.com/widberg/FUELDecompilation/issues/1
 
 ## Helicopter Name Not Translated
 
@@ -125,3 +125,7 @@ The game freezes up for a second or two when switching to the nighttime shaders.
 ## Binary_Z Stutter
 
 The game can occasionally get stuck in the loop at `0x0069C597` in Binary_Z. `edx` will have a crazy high number in it like `0x80000000`, possibly indicating a signedness bug. This manifests as a few seconds of the game being frozen, I often worry that this is a case of the collision crash bug which also freezes before crashing, but the game unfreezes, and I stop worrying.
+
+## Crazy Rendering Bugs
+
+Not sure how to reproduce all cases of this reliably, but after playing for ~2 hours, a weird green strap texture may appear in the bottom left of the screen. Also, trees and other meshes may flicker when close by and viewed at certain angles, and large white triangles may stick out of the vehicle. On rare occasions, the skybox will become subject to this glitch and look very strange. See also: https://github.com/widberg/FUELDecompilation/issues/2
