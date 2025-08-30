@@ -112,7 +112,7 @@ After finishing a race with a tornado and returning to freeride, if you exit the
 
 ## Helicopter Name Not Translated
 
-The hardcoded string "helo" is used as the name of the helicopter in the race ranking. It should probably be translated.
+The hardcoded string "heloico" is used as the name of the helicopter in the race ranking. It should probably be translated.
 
 ## Sitting in Place for a Long Time
 
