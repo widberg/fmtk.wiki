@@ -2,6 +2,14 @@
 
 Read the [How to Use the Command Line](How-to-Use-the-Command-Line) entry.
 
+## I Found A Bug, What Do I Do?
+
+Check if it is a known bug being tracked on the [Bugs and Glitches page](https://github.com/widberg/fmtk/wiki/Bugs-and-Glitches); if not, open an issue or join the Discord.
+
+## Is There A Discord?
+
+[Yes.](https://discord.gg/CQgMNbYeUR)
+
 ## How Can I Help?
 
 Read the [How To Help](How-To-Help) entry.
