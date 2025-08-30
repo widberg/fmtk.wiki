@@ -129,3 +129,11 @@ The game can occasionally get stuck in the loop at `0x0069C597` in Binary_Z. `ed
 ## Crazy Rendering Bugs
 
 Not sure how to reproduce all cases of this reliably, but after playing for ~2 hours, a weird green strap texture may appear in the bottom left of the screen. Also, trees and other meshes may flicker when close by and viewed at certain angles, and large white triangles may stick out of the vehicle. On rare occasions, the skybox will become subject to this glitch and look very strange. See also: https://github.com/widberg/FUELDecompilation/issues/2
+
+# Bugs in 3rd Party Tools Interacting With FUEL
+
+Not bugs in FUEL, but if I don't write them down somewhere, I'll forget. And maybe it's kind of FUEL's fault, who knows?
+
+## RenderDoc
+
+When using RenderDoc with DXVK, since it doesn't support D3D9, and doing a frame capture of FUEL anywhere but the loading screens, it will fail with the message `Capture failed: Encountered an out of memory error: Couldn't allocate readback memory`. It was suggested to disable `GPUReadbackDeviceLocal` in `UI Settings window → Core → Config Editor` `Vulkan → GPUReadbackDeviceLocal` here https://github.com/baldurk/renderdoc/issues/2060#issuecomment-697911665. This made the capture slower, and it still failed for me. There was also a reported `VK_ERROR_OUT_OF_DEVICE_MEMORY` here https://github.com/baldurk/renderdoc/issues/2157 where baldurk responded with the classic "don't use RenderDoc for games you didn't create". RenderDoc with DXVK works with other Zouna games, and it's very useful. I would like it to work with FUEL. It seems like the root of this is a DXVK problem. I'll wait it out and hope the next time I feel like I need to use RenderDoc for something, this was fixed in a newer version; if not, maybe I'll look into it more.
