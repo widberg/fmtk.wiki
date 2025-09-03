@@ -28,24 +28,31 @@ The Icon in the Menu:
 
 # Vehicle
 
-Need to increment the third argument to `load_vehicle_internal_names_from_trtext@00469DB0` for it to show up in the real menu. Game will crash at `00479910` if there are no liveries and you try to select the empty box in the liveries menu. the game seems fine with skipping the function if that member is null. Even if you add liveries in the tscs they will not have an icon, it uses some default white fuel drum. These icons are in DATA/SHARED.DPC and have names like LIVERY_%s_%d or something. The icon is overlaid on the fuel drum and does not contain it in the texture. Sidenote: you can allow the dacmocles outside of its normal race by patching a jump from `004791A1` to `0047914B`.
+Need to increment the third argument to `load_vehicle_internal_names_from_trtext@00469DB0` for it to show up in the real menu. Game will crash at `00479910` if there are no liveries and you try to select the empty box in the liveries menu. the game seems fine with skipping the function if that member is null. Sidenote: you can allow the dacmocles outside of its normal race by patching a jump from `004791A1` to `0047914B`.
 
 ```text
+// trtext/tt01.pc
 // Text
 // Insert it into the vehicle menu list
 TT 3476 "MESH_ID_MUSCLE_ROAD_7"
 TT 3477 "VEH_FLOTTE_BIGTRUCK_1 # Block-Out # Block-Out"
 TT 15087 "DeLorean"
 
+// clone.tsc
 // Class
 cloneclass	MUSCLE_ROAD_7_DYN			IT_Dyn_Vehicle_G
 cloneclass	MUSCLE_ROAD_7_SKEL			BaseAgent_G
 
+// Either patch the exe or add this to GameTsc/Story/VehLib.tsc
+BSource GameTsc\Story\DeloreanLib.tsc
+
+// GameTsc/Story/DeloreanLib.tsc
 OpenBFS		DELOREAN
 LoadObjectLib				GAMEOBJ\VEH_DELOREAN_1
 LoadMaterialLib			CHARACTERS\LIVERY_LIBS\VEH_DELOREAN_1
 CloseBF
 
+// VehiclesDef.tsc
 // Info
 AddVehicleInfo MESH_ID_MUSCLE_ROAD_7 MUSCLE ROAD 7 VEH_MUSCLE_ROAD_2 16109 1 MUSCLE
 AddVehicleParams MESH_ID_MUSCLE_ROAD_7 MUSCLE_ROAD_2_DYN MUSCLE_ROAD_2_SKEL IT_PILOT_SKIN NAME_NULL NAME_NULL NAME_NULL
@@ -63,25 +70,38 @@ AddVehicleColor MESH_ID_MUSCLE_ROAD_7 R0G25B0
 AddVehicleColor MESH_ID_MUSCLE_ROAD_7 R75G70B10
 AddVehicleColor MESH_ID_MUSCLE_ROAD_7 R28G20B10
 
+// Param/VehiclesParam.tsc
 // Parameters
 VehiclePP 0 "MESH_ID_MUSCLE_ROAD_7"
 <cut for brevity>
 EndOfVehiclePP
 
+// GameTsc/Story/hubinfos.tsc
 // Liveries
 AddVehicleLivery MESH_ID_MUSCLE_ROAD_7 1 "Mount Rainier" 3110 ALWAYS NONE
 AddVehicleLivery MESH_ID_MUSCLE_ROAD_7 2 "Mount Rainier" 3111 POI NONE -2474 -39309
 AddVehicleLivery MESH_ID_MUSCLE_ROAD_7 3 "Salt Lake" 3112 POI NONE 61522 -63165
-AddPointOfInterestFlush
 
+// GameTsc/Story/VehiclesUnlock.tsc
 // Unlock
 UnlockNeed VEHICLE MESH_ID_MUSCLE_ROAD_7 ALWAYS
 ```
 
-* Meshes
-* Menu Icon
-* User Defines
-* Liveries
+### Meshes
+
+
+
+### Menu Icon
+
+
+
+### User Defines
+
+
+
+### Liveries
+
+Even if you add liveries in the tscs they will not have an icon, it uses some default white fuel drum. These icons are in DATA/SHARED.DPC and have names like LIVERY_%s_%d or something. The icon is overlaid on the fuel drum and does not contain it in the texture.
 
 # Menu Icons
 
