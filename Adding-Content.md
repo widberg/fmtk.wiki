@@ -35,11 +35,11 @@ Need to increment the third argument to `load_vehicle_internal_names_from_trtext
 // Insert it into the vehicle menu list
 TT 3476 "MESH_ID_MUSCLE_ROAD_7"
 TT 3477 "VEH_FLOTTE_BIGTRUCK_1 # Block-Out # Block-Out"
-TT 15087"DeLorean"
+TT 15087 "DeLorean"
 
 // Class
-//cloneclass	MUSCLE_ROAD_7_DYN			IT_Dyn_Vehicle_G
-//cloneclass	MUSCLE_ROAD_7_SKEL			BaseAgent_G
+cloneclass	MUSCLE_ROAD_7_DYN			IT_Dyn_Vehicle_G
+cloneclass	MUSCLE_ROAD_7_SKEL			BaseAgent_G
 
 OpenBFS		DELOREAN
 LoadObjectLib				GAMEOBJ\VEH_DELOREAN_1
