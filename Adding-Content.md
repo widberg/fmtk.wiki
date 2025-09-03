@@ -93,4 +93,4 @@ UnlockNeed VEHICLE MESH_ID_MUSCLE_ROAD_7 ALWAYS
 
 # Races
 
-See https://fmtk.readthedocs.io/en/latest/fuelcustommissions.html for race-related commands. The WORLD/USA1_CR1_57AD4EF1.DPC style bigfiles are loaded by world refs in WORLD/USA1.DPC that have an init script like `"OpenBF WORLD\\USA1_CR1_57AD4EF1;LoadWorldRef DB:>LEVELS>HUBS>QUARTIER_1>3DNODEGEOMETRY>CR1.TWORLDREF;CloseBF"` in them.
+See https://fmtk.readthedocs.io/en/latest/fuelcustommissions.html for race-related commands. The WORLD/USA1_CR1_57AD4EF1.DPC style bigfiles are loaded by world refs in WORLD/USA1.DPC that have an init script like `"OpenBF WORLD\\USA1_CR1_57AD4EF1;LoadWorldRef DB:>LEVELS>HUBS>QUARTIER_1>3DNODEGEOMETRY>CR1.TWORLDREF;CloseBF"` in them. The `57AD4EF1` is the hex crc32 of the world ref containing that init script.
