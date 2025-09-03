@@ -28,7 +28,7 @@ The Icon in the Menu:
 
 # Vehicle
 
-Need to increment the third argument to `load_vehicle_internal_names_from_trtext@00469DB0` for it to show up in the real menu.
+Need to increment the third argument to `load_vehicle_internal_names_from_trtext@00469DB0` for it to show up in the real menu. Game will crash at `00479910` if there are no liveries and you try to select the empty box in the liveries menu.
 
 ```text
 // Text
