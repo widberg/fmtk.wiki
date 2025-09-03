@@ -134,6 +134,10 @@ Not sure how to reproduce all cases of this reliably, but after playing for ~2 h
 
 Really jittery frames while the game is loading, but then it settles down, and the game runs fine once you make it to the main menu. This is caused by running the game with a relative path `"../../FUEL.exe" -W` for example. When you do this, the game will have to recalculate the absolute path to every file it tries to load, and there are a lot of shader cache files it has to load when starting up. The solution is to either run the game directly from the `FUEL` directory using `"FUEL.exe" -W` so it will get the absolute path to itself using `GetModuleFileName` or similar, I haven't actually checked. Or the even more recommended fix, use the absolute path when launching the game, `"D:\SteamLibrary\steamapps\common\FUEL\FUEL.exe" -W`. This last method is required for older games like Ratatouille; they will crash otherwise. WALL-E more closely mirrors FUEL's laggy startup behavior.
 
+## Salt Flats Billboards
+
+2 of the billboards in the salt flats camp have a weird second billboard in front of them that is only visible from one side.
+
 # Bugs in 3rd Party Tools Interacting With FUEL
 
 Not bugs in FUEL, but if I don't write them down somewhere, I'll forget. And maybe it's kind of FUEL's fault, who knows?
