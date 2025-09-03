@@ -28,7 +28,7 @@ The Icon in the Menu:
 
 # Vehicle
 
-Need to increment the third argument to `load_vehicle_internal_names_from_trtext@00469DB0` for it to show up in the real menu. Game will crash at `00479910` if there are no liveries and you try to select the empty box in the liveries menu. Sidenote: you can allow the dacmocles outside of its normal race by patching a jump from `004791A1` to `0047914B`.
+Need to increment the third argument to `load_vehicle_internal_names_from_trtext@00469DB0` for it to show up in the real menu. Game will crash at `00479910` if there are no liveries and you try to select the empty box in the liveries menu. Even if there are liveries added in the tscs they wont have the right icons and selecting one will crash the game. clearly something is tied to the vehicle name. Sidenote: you can allow the dacmocles outside of its normal race by patching a jump from `004791A1` to `0047914B`.
 
 ```text
 // Text
