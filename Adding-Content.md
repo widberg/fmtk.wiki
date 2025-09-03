@@ -28,7 +28,7 @@ The Icon in the Menu:
 
 # Vehicle
 
-Need to increment the third argument to `load_vehicle_internal_names_from_trtext@00469DB0` for it to show up in the real menu. Game will crash at `00479910` if there are no liveries and you try to select the empty box in the liveries menu. the game seems fine with skipping the function if that member is null. Sidenote: you can allow the dacmocles outside of its normal race by patching a jump from `004791A1` to `0047914B`.
+Need to increment the third argument to `load_vehicle_internal_names_from_trtext@00469DB0` for it to show up in the real menu. Game will crash at `00479910` if there are no liveries and you try to select the empty box in the liveries menu. the game seems fine with skipping the function if that member is null. Even if you add liveries in the tscs they will not have an icon, it uses some default white fuel drum. The name of those assets must be tied to the name of the vehicle I think. Sidenote: you can allow the dacmocles outside of its normal race by patching a jump from `004791A1` to `0047914B`.
 
 ```text
 // Text
