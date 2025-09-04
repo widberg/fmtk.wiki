@@ -93,7 +93,7 @@ UnlockNeed VEHICLE MESH_ID_MUSCLE_ROAD_7 ALWAYS
 
 ### Menu Icon
 
-The vehicle picture used in the garage is derived from the `VEH_MUSCLE_ROAD_2` in `AddVehicleInfo MESH_ID_MUSCLE_ROAD_7 MUSCLE ROAD 7 VEH_MUSCLE_ROAD_2 15087 2 MUSCLE`. These icons are in DATA/SHARED.DPC.
+The vehicle picture used in the garage is derived from the `VEH_MUSCLE_ROAD_2` in `AddVehicleInfo MESH_ID_MUSCLE_ROAD_7 MUSCLE ROAD 7 VEH_MUSCLE_ROAD_2 15087 2 MUSCLE`. These icons are in DATA/SHARED.DPC. `VEH_MUSCLE_ROAD_2` is a link name for a material anim in DATA/SHARED.DPC, and that material anim has a material and that material has a diffuse bitmap.
 
 ### User Defines
 
@@ -101,7 +101,7 @@ The vehicle picture used in the garage is derived from the `VEH_MUSCLE_ROAD_2` i
 
 ### Liveries
 
-Even if you add liveries in the tscs they will not have an icon, it uses some default white fuel drum. These icons are in DATA/SHARED.DPC and have names like LIVERY_%s_%d or something. The icon is overlaid on the fuel drum and does not contain it in the texture.
+Even if you add liveries in the tscs they will not have an icon, it uses some default white fuel drum. These icons are in DATA/SHARED.DPC and have names like LIVERY_%s_%d or something. I'm guessing the mechanics of how it arrives at the texture is similar to in the menu icon case. The icon is overlaid on the fuel drum and does not contain the drum in the texture.
 
 ### Paintwork
 
