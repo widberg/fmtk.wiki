@@ -30,6 +30,17 @@ The Icon in the Menu:
 
 Need to increment the third argument to `load_vehicle_internal_names_from_trtext@00469DB0` for it to show up in the real menu. Game will crash at `00479910` if there are no liveries and you try to select the empty box in the liveries menu. the game seems fine with skipping the function if that member is null. Sidenote: you can allow the dacmocles outside of its normal race by patching a jump from `004791A1` to `0047914B`.
 
+```plaintext
+VEH_MUSCLE_ROAD_7
+MESH_ID_MUSCLE_ROAD_7
+DB:>CHARACTERS>LIVERY_LIBS>MUSCLE_ROAD_7.TOTEMBITMAP
+DB:>GAMEOBJ>MUSCLE_ROAD_7.TGAMEOBJ
+DB:>GAMEOBJ>MUSCLE_ROAD_7_DYN.TLOD
+DB:>GAMEOBJ>MUSCLE_ROAD_7_SKEL.TLOD
+```
+
+also the userdefines have all sorts of `"V:LINKR \"LeftHand\" \"MUSCLE_ROAD_6_STEER_LOD1\" LOD1\n\rV:LINKR \"LeftHand\" \"MUSCLE_ROAD_6_STEER_LOD2\" LOD2"` in them.
+
 ```text
 // trtext/tt01.pc
 // Text
