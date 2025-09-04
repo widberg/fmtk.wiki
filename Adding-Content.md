@@ -107,6 +107,10 @@ Even if you add liveries in the tscs they will not have an icon, it uses some de
 
 Pretty much the same story as liveries.
 
+### Parameters
+
+See the [VehicleParam.tsc page on Read The Docs](https://fmtk.readthedocs.io/en/latest/fuelvehicleparam.html). Setting vp45 (num wheels) to a number less than the actual number of wheels reveals something interesting. All the wheels are still rendered but the car physically sags as if the missing wheels are not there. Also, only the first x many wheels you specify will spin when driving.
+
 # Menu Icons
 
 
