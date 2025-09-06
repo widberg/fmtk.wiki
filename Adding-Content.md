@@ -122,6 +122,10 @@ Pretty much the same story as liveries.
 
 See the [VehicleParam.tsc page on Read The Docs](https://fmtk.readthedocs.io/en/latest/fuelvehicleparam.html). Setting vp45 (num wheels) to a number less than the actual number of wheels reveals something interesting. All the wheels are still rendered but the car physically sags as if the missing wheels are not there. Also, only the first x many wheels you specify will spin when driving.
 
+### Miscellaneous Notes
+
+The Trident is interesting because it has flaps that move when you steer and fans that spin. It would be nice to know how that works.
+
 # Menu Icons
 
 
