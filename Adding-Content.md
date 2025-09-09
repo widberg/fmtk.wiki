@@ -137,3 +137,32 @@ The Trident is interesting because it has flaps that move when you steer and fan
 # Races
 
 See https://fmtk.readthedocs.io/en/latest/fuelcustommissions.html for race-related commands. The WORLD/USA1_CR1_57AD4EF1.DPC style bigfiles are loaded by world refs in WORLD/USA1.DPC that have an init script like `"OpenBF WORLD\\USA1_CR1_57AD4EF1;LoadWorldRef DB:>LEVELS>HUBS>QUARTIER_1>3DNODEGEOMETRY>CR1.TWORLDREF;CloseBF"` in them. The `57AD4EF1` is the hex crc32 of the world ref containing that init script.
+
+# Out-of-Area
+
+## Fade the zone change hud for out of bounds
+
+```plaintext
+000A561F:C6->90
+000A5620:44->90
+000A5621:24->90
+000A5622:13->90
+000A5623:01->90
+```
+
+## Allow saving respawn position in out of bounds
+
+```plaintext
+001281E6:74->EB
+```
+
+## Don't change the hue or kill the player in out of bounds
+
+```plaintext
+0012B4B0:D9->C3
+0012B4B1:05->90
+0012B4B2:C0->90
+0012B4B3:BF->90
+0012B4B4:9D->90
+0012B4B5:00->90
+```
