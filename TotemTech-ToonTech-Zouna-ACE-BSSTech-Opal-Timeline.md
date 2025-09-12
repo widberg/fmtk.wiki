@@ -213,3 +213,5 @@ See also the [Zouna BigFile Format Timeline](Zouna-BigFile-Format-Timeline) for 
   - [Official Website (Wayback Machine)](https://web.archive.org/web/20150622223548/http://exidiumcorp.com:80/)
 * Far Cry - Ubisoft Montreal
   - The PSP version was going to use Zouna before it was canceled 3 months in, and the team moved on to Shaun White.
+* POST - Asobo
+  - Canceled FUEL sequel mentioned in The Heart of A Plague Tale: A Visual Making-Of
