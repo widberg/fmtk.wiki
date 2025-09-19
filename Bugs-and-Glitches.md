@@ -128,7 +128,11 @@ The game can occasionally get stuck in the loop at `0x0069C597` in Binary_Z. `ed
 
 Ok, another stupid piece of shit. It seems to be related to my game param file edit making the F14 planes fly way faster, lower to the ground, and more frequently. The `0x80000000` seems to be related to this https://www.vogons.org/viewtopic.php?t=78127. It happens when the game tries to get the height of the terrain at a point in one of the F14 methods. For some reason it happens way more often in fmtk. If you keep restarting the game while spawing at pinwheels it is bound to happen before you even make it to the menu. The game will hang between the auto save TRC menu and the main menu. Would like to know what the exact problem is and why it happens more in fmtk. does it happen in fmtk without the modifications? just the decomp?
 
-Somehow the x and z components of the quat being passed in to the function at `0x00445500` are `-nan`. Still not sure why this is more likely in fmtk. /fp:fast or something? but returning 0 if the coords are invalid works fine.
+Somehow the x and z components of the quat being passed in to the function at `0x00445500` are `-nan`. Still not sure why this is more likely in fmtk. /fp:fast or something? but returning 0 if the coords are invalid works fine. This is all related to the planes trying to figure out how high the terrain is below them so they can fly above it, although they love flying through terrain which is kind of its own bug.
+
+Ok, some more clarity, some of the members of F14Move_G are not initialized by the constructor. When running the game in a debugger, the msvcrt will use the debug heap and [initialize these to `0xBAADF00D`](https://stackoverflow.com/a/353606/3997768), which as a float is `-0.00132703932467848062515`, see https://float.exposed/0xbaadf00d, which is a valid float and very close to 0. In practice, this means that you should never see a plane when running in a debugger because of how the math works out. When not using the debug heap, you get whatever garbage was on the heap before you, which happens to be some pretty reasonable numbers most of the time the game starts so there's no issue. But sometimes its `NaN` and since `NaN` is viral, everything after that goes wrong until `FISTP` stores the `0x80000000` and has the function increment from that to the target value which takes ages. This happens more with FMTK just because of the different heap and allocation patterns. It is easily fixed by initializing these Vec3fs to 0s and 1s to make the math work.
+
+I'm not sure that's the whole issue though. The F14 bug only explains why the game might freeze up while loading, since the game constructs one F14 at startup and reuses it. I have also found the game spinning in here for a second or two after extended play, which indicates other calls to the function have similar `FISTP` issues. It might be best to check if the arguments are `0x80000000` rather than play whack-a-mole at every call site.
 
 ## Crazy Rendering Bugs
 
@@ -141,6 +145,10 @@ Really jittery frames while the game is loading, but then it settles down, and t
 ## Salt Flats Billboards
 
 2 of the billboards in the salt flats camp have a weird second billboard in front of them that is only visible from one side.
+
+## Rainer Peak Scrap
+
+The pile of fallen metal in the center of the frozen spiral has some cross beams that are only visible from the inside. These should be double-sided.
 
 # Bugs in 3rd Party Tools Interacting With FUEL
 
