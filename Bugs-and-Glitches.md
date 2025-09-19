@@ -128,7 +128,7 @@ The game can occasionally get stuck in the loop at `0x0069C597` in Binary_Z. `ed
 
 Ok, another stupid piece of shit. It seems to be related to my game param file edit making the F14 planes fly way faster, lower to the ground, and more frequently. The `0x80000000` seems to be related to this https://www.vogons.org/viewtopic.php?t=78127. It happens when the game tries to get the height of the terrain at a point in one of the F14 methods. For some reason it happens way more often in fmtk. If you keep restarting the game while spawing at pinwheels it is bound to happen before you even make it to the menu. The game will hang between the auto save TRC menu and the main menu. Would like to know what the exact problem is and why it happens more in fmtk. does it happen in fmtk without the modifications? just the decomp?
 
-Somehow the x and z components of the quat being passed in to the function at `0x00445500` are `-nan`. Still not sure why this is more likely in fmtk. but returning 0 if the coords are invalid works fine.
+Somehow the x and z components of the quat being passed in to the function at `0x00445500` are `-nan`. Still not sure why this is more likely in fmtk. /fp:fast or something? but returning 0 if the coords are invalid works fine.
 
 ## Crazy Rendering Bugs
 
