@@ -128,6 +128,8 @@ The game can occasionally get stuck in the loop at `0x0069C597` in Binary_Z. `ed
 
 Ok, another stupid piece of shit. It seems to be related to my game param file edit making the F14 planes fly way faster, lower to the ground, and more frequently. The `0x80000000` seems to be related to this https://www.vogons.org/viewtopic.php?t=78127. It happens when the game tries to get the height of the terrain at a point in one of the F14 methods. For some reason it happens way more often in fmtk. If you keep restarting the game while spawing at pinwheels it is bound to happen before you even make it to the menu. The game will hang between the auto save TRC menu and the main menu. Would like to know what the exact problem is and why it happens more in fmtk. does it happen in fmtk without the modifications? just the decomp?
 
+Somehow the x and z components of the quat being passed in to the function at `0x00445500` are `-nan`. Still not sure why this is more likely in fmtk. but returning 0 if the coords are invalid works fine.
+
 ## Crazy Rendering Bugs
 
 Not sure how to reproduce all cases of this reliably, but after playing for ~2 hours, a weird green strap texture may appear in the bottom left of the screen. Also, trees and other meshes may flicker when close by and viewed at certain angles, and large white triangles may stick out of the vehicle. On rare occasions, the skybox will become subject to this glitch and look very strange. See also: https://github.com/widberg/FUELDecompilation/issues/2
