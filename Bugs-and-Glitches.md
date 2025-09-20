@@ -68,7 +68,7 @@ If a respawn point is recorded on a steep slope and you are oriented perpendicul
 
 ## Flickering
 
-I don't think this is related to fps. Looks like really fast scanlines. Most noticeable in snowy areas.
+I don't think this is related to fps. Looks like really fast scanlines. Most noticeable in snowy areas. Messing with the time of day and weather seems to let you trigger this. Setting the framerate with RTSS doesn't have an effect maybe? hard to tell.
 
 ## Transparent Terrain
 
