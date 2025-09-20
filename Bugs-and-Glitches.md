@@ -134,6 +134,21 @@ Ok, some more clarity, some of the members of F14Move_G are not initialized by t
 
 I'm not sure that's the whole issue though. The F14 bug only explains why the game might freeze up while loading, since the game constructs one F14 at startup and reuses it. I have also found the game spinning in here for a second or two after extended play, which indicates other calls to the function have similar `FISTP` issues. It might be best to check if the arguments are `0x80000000` rather than play whack-a-mole at every call site.
 
+```javascript
+const BINARY_FUNC = ptr('0x0069C560');
+
+Interceptor.attach(BINARY_FUNC, {
+  onEnter: function(args) {
+    var a2 = args[1];
+    var low = a2.add(0x50).readUInt();
+    if (low == 0x80000000) {
+      console.log('BINARY_FUNC called from:\n' +
+        Thread.backtrace(this.context, Backtracer.ACCURATE))
+    }
+  }
+});
+```
+
 ## Crazy Rendering Bugs
 
 Not sure how to reproduce all cases of this reliably, but after playing for ~2 hours, a weird green strap texture may appear in the bottom left of the screen. Also, trees and other meshes may flicker when close by and viewed at certain angles, and large white triangles may stick out of the vehicle. On rare occasions, the skybox will become subject to this glitch and look very strange. See also: https://github.com/widberg/FUELDecompilation/issues/2
