@@ -70,6 +70,8 @@ If a respawn point is recorded on a steep slope and you are oriented perpendicul
 
 I don't think this is related to fps. Looks like really fast scanlines. Most noticeable in snowy areas. Messing with the time of day and weather seems to let you trigger this. Setting the framerate with RTSS doesn't have an effect maybe? hard to tell. Literally only the snow flickers. If its raining or something then it goes away. but if its slighly overcase it happens regardless of time of day. moving the camera makes it a lot worse. makes me want to vomit. Go to an area covered in snow like near mount rainier camp, turn on Special Effects -> Weather -> Toggle Weather Edit. Turn clouds up to 1.0 and everything else to 0.0, set time to 13.00 or therabouts, it will happen when you move the camera. happens even with shadow maps disabled. Seems to have something to do with the clouds scattering shaders. it should be happening everywhere but the snow is just really reflective and you need the right cloud cover so it isnt very likely to happen, maybe only storm clouds like when there is lightning. when you move in debug cam only translatons make it flicker not rotations. so it has to do with the camera position. and if you go back to the same place it will be on the same stage of flicker. moving slowly it flickers slowly. if you stay in one place and it keeps flickering its because the clouds are moving.
 
+This is probably more pronounced with the snow because it is so shiny. The shadow flickering might also be related to this.
+
 ## Transparent Terrain
 
 Sometimes when returning from Alt-Tab certain models like trees will be visible through the terrain.
