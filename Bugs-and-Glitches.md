@@ -169,6 +169,10 @@ Really jittery frames while the game is loading, but then it settles down, and t
 
 The pile of fallen metal in the center of the frozen spiral has some cross beams that are only visible from the inside. These should be double-sided.
 
+## The Ashtray Door
+
+The door on the satellite tower in the ashtray is only visible from one side. Also, the open bit you can see the back of the door through is still colidable, but it looks like you should be able to drive in it.
+
 # Bugs in 3rd Party Tools Interacting With FUEL
 
 Not bugs in FUEL, but if I don't write them down somewhere, I'll forget. And maybe it's kind of FUEL's fault, who knows?
