@@ -69,6 +69,7 @@ More general resources related to the game and its history.
 [Art Station](Art-Station)  
 [Box Art](Box-Art)  
 [SteamGridDB](SteamGridDB)  
+[FUEL (2006)](FUEL-(2006))  
 [External Wikis](External-Wikis)  
 [FUEL: REFUELED](./FUEL:-REFUELED)  
 
