@@ -53,7 +53,7 @@ The game's [SPAFILE](SPAFILE) contains an embedded `.xlast` XML file which refer
   - A Polish slideshow about advertisements in games with a screenshot labeled "ATV Outlawed" originally embedded in [Techshare - Advergames i gry w marketingu](https://web.archive.org/web/20100728001512/http://www.nobagames.com:80/aktualnosci/techshare-advergames-i-gry-w-marketingu.html)
   - PS3, Xbox 360, Wii, DS, and PC are listed as platforms
   - A target age range of 18-34 years old
-  - "Static & Dynamic - Global" advertisements in-game; a reference to FUEL's [In-Game Advertisement](https://github.com/widberg/fmtk/wiki/IgaCells.tsc) system.
+  - "Static & Dynamic - Global" advertisements in-game; a reference to FUEL's [IgaCells.tsc](https://github.com/widberg/fmtk/wiki/IgaCells.tsc) In-Game Advertisement system.
   - The game in the screenshot looks closer to FUEL upon release than Grand Raid Offroad in development, indicating that this name was used between Grand Raid Offroad and FUEL
   - ![image32](https://github.com/user-attachments/assets/96a92047-5cf1-435f-8189-77259cef17a9)
 * [SQL](SQL)
