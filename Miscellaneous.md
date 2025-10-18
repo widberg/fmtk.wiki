@@ -46,6 +46,7 @@ More general resources related to the game and its history.
 [Networking](Networking)  
 [SQL](SQL)  
 [Alternative Names](Alternative-Names)  
+[Camp Photo Discrepancies](Camp-Photo-Discrepancies)  
 [Bugs and Glitches](Bugs-and-Glitches)  
 [Adding Content](Adding-Content)  
 [Hidden Missions](Hidden-Missions)  
