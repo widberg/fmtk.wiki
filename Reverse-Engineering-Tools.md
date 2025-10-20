@@ -52,6 +52,7 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [PEAnatomist](https://rammerlabs.alidml.ru/en/peanatomist.html) - View PE/COFF file data
 * [objconv](https://www.agner.org/optimize/#objconv) - COFF/PE, OMF, ELF, and Mach-O manipulator
 * [pdbdownload](https://github.com/p0dalirius/pdbdownload) - Download PDB files from the Microsoft Symbol Server easily
+* [Curtain](https://github.com/DaZombieKiller/Curtain/) - RTTI dumper
 
 ## Tools for Mac games
 
