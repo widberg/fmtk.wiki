@@ -185,6 +185,23 @@ When using RenderDoc with DXVK, since it doesn't support D3D9 (see note at the e
 
 Enabling Large Address Aware for FUEL fixes this. You can run `editbin /LARGEADDRESSAWARE FUEL.exe` to edit the FUEL executable, enabling the LAA flag. On 64-bit Windows, this increases the available address space from 2GB to 4GB, which is enough for RenderDoc to do its job. I have started enabling LAA in FMTK.
 
-### Something else
+### The Other Fix
 
-Capture callstacks doesn't seem to work?
+If you're using RenderDoc with FMTK because I told you to, and "Collect Callstacks" is not working, you need to make a tweak. FMTK depends on `dbghelp.dll` to collect callstacks for crash reporting. RenderDoc hates this. You can apply the following diff and rebuild RenderDoc to keep it from being overly cautious.
+```diff
+diff --git a/renderdoc/os/win32/win32_callstack.cpp b/renderdoc/os/win32/win32_callstack.cpp
+index ef0fc7bde..af99d9d99 100644
+--- a/renderdoc/os/win32/win32_callstack.cpp
++++ b/renderdoc/os/win32/win32_callstack.cpp
+@@ -480,7 +480,8 @@ static bool InitDbgHelp()
+   HMODULE module = NULL;
+
+   // can't reliably co-exist with dbghelp already being used in the process
+-  if(GetModuleHandleA("dbghelp.dll") != NULL)
++  // if(GetModuleHandleA("dbghelp.dll") != NULL)
++  if(false)
+   {
+     RDCLOG(
+         "dbghelp.dll is already loaded, can't guarantee thread-safety against application use. "
+```
+Although ironically, RenderDoc captures with callstacks in them are quite large, so you'll have to use the x64 version of `qrenderdoc` to open them to avoid an out-of-memory error.
