@@ -184,3 +184,7 @@ When using RenderDoc with DXVK, since it doesn't support D3D9 (see note at the e
 ### The Fix
 
 Enabling Large Address Aware for FUEL fixes this. You can run `editbin /LARGEADDRESSAWARE FUEL.exe` to edit the FUEL executable, enabling the LAA flag. On 64-bit Windows, this increases the available address space from 2GB to 4GB, which is enough for RenderDoc to do its job. I have started enabling LAA in FMTK.
+
+### Something else
+
+Capture callstacks doesn't seem to work?
