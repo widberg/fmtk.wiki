@@ -1,10 +1,10 @@
-The way respawning works in FUEL is that as you are playing the game saves a list of your current positions so when you die or reset it can place you nearby; however, there are some interesting quirks in how this was implemented that lead to weird behavior in specific instances.
+The way respawning works in FUEL is that as you are playing, the game saves a list of your current positions, so when you die or reset, it can place you nearby; however, there are some interesting quirks in how this was implemented that lead to weird behavior in specific instances. Ways one can die are discussed on the [Death page](Death).
 
 ## On Save
 
-Once every second the game will try to save the player's position three times, first with the player's current position and then again with the position `5` and `10` units away from the current position in the direction of the forward vector.
+Once every second, the game will try to save the player's position three times, first with the player's current position and then again with the position `5` and `10` units away from the current position in the direction of the forward vector.
 
-If you are greater than or equal to `10` units from the last saved respawn and your current position is "good" for a saved respawn, then the position will be saved. The position will also be saved if the list is empty regardless of the checks, so if you somehow manage to end up underwater with an empty list then the current position will be saved underwater and you will end up in a respawn loop. A position is good if it is in bounds and on the ground (terrain and structures count, but the Trident on water does not) among other things. If the condition below is true, then the position is immediately discarded.
+If you are greater than or equal to `10` units from the last saved respawn and your current position is "good" for a saved respawn, then the position will be saved. The position will also be saved if the list is empty, regardless of the checks, so if you somehow manage to end up underwater with an empty list, then the current position will be saved underwater, and you will end up in a respawn loop. A position is good if it is in bounds and on the ground (terrain and structures count, but the Trident on water does not), among other things. If the condition below is true, then the position is immediately discarded.
 
 ```cpp
 is_out_of_area(vehicle->pos_x, vehicle->pos_z)// Out-of-area
