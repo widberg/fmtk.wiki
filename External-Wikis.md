@@ -13,3 +13,5 @@ List of other FUEL wikis and pages
   - [Racing Mega Pack](https://www.mobygames.com/game/225468/racing-mega-pack/)
 * [IGDB FUEL Entry](https://www.igdb.com/games/fuel)
 * [FUEL ModDB Page](https://www.moddb.com/games/fuel)
+* [FUEL WSGF Page](https://www.wsgf.org/dr/fuel)
+  - [Fuel 2009 Manual PLP Instructions, fixes - imusrt's blog](https://www.wsgf.org/blog/imusrt/2015/12/23/fuel-2009-manual-plp-instructions-fixes)
