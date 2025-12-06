@@ -173,9 +173,9 @@ The pile of fallen metal in the center of the frozen spiral has some cross beams
 
 The door on the satellite tower in the ashtray is only visible from one side. Also, the open bit you can see the back of the door through is still colidable, but it looks like you should be able to drive in it.
 
-## GenWorld Freeze
+## Sleepy Freeze
 
-Sometimes the game freezes up in the loop with the sleep call at `0x0077BA4F`. Started happening to me on Windows 11. It can also be a black screen.
+Sometimes the game freezes up at the sleep call at `0x0077BA4F`. Started happening to me on Windows 11. It can also be a black screen. Honestly, it looks like the only thing any thread is doing is calling sleep when this happens. Maybe related to Alt-Tab or the window losing focus.
 
 # Bugs in 3rd Party Tools Interacting With FUEL
 
