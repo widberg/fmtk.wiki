@@ -2,11 +2,11 @@ This wiki page about shopping may seem out of place among the other, more clearl
 
 ## Second-Hand Websites
 
-Keep in mind that a lot of these websites will show you different products for sale depending on what country they think you are in, so consider changing the TLD, using a VPN, or otherwise looking for the version of the site you think you'd have the best luck on. If you can't VPN into the exact country, usually a neighboring country is fine; sometimes just being on the same continent is enough. In extreme cases, consider using a country that has a positive political relationship with the desired country.
+Keep in mind that a lot of these websites will show you different products for sale depending on what country they think you are in, so consider changing the TLD, using a VPN, or otherwise looking for the version of the site you think you'd have the best luck on. If you can't VPN into the exact country, usually a neighboring country is fine; sometimes just being on the same continent is enough. In extreme cases, consider using a country that has a positive political relationship with the desired country. Even if a seller says they won't ship to you, they can usually be convinced by money if you message them. If they are likely to have a first language that isn't English, you might want to machine translate the message and send that along with the original in English incase the machine translation is rought but they speak English.
 
 ### [eBay](https://www.ebay.com/)
 
-eBay should be familiar to most Americans. Even if a seller says they won't ship to you, they can usually be convinced by money if you message them.
+eBay should be familiar to most Americans.
 
 ### [Rakuten](https://www.rakuten.com/)
 
@@ -38,7 +38,11 @@ Good for Japan. [ZenMarket](https://zenmarket.jp/en/) has a built-in Yahoo! Auct
 
 ## Proxy Shipping
 
-A lot of second-hand websites won't ship directly to your home country. The solution to this is to have them ship it to someone in a country where they offer shipping, and then have that person ship it to you via international mail. This process is called proxy shipping, and the middleman is called the proxy. Many more formal proxy shipping companies allow you to purchase popular products directly on their website. However, if a product is not listed, you can usually send them a link to the product on another website. You will probably have to find a solution that works for you, depending on the source and destination countries, as well as the website on which the product is sold. Keep in mind that the proxy doesn't need to be located in the exact country where the product is sold. Often, countries in the EU will offer shipping to each other but not to the United States of America. So even if a product is sold on Vinted.fr, a Dutch proxy may be able to help.
+A lot of second-hand websites won't ship directly to your home country. The solution to this is to have them ship it to someone in a country where they offer shipping, and then have that person ship it to you via international mail. This process is called proxy shipping, and the middleman is called the proxy. Many more formal proxy shipping companies allow you to purchase popular products directly on their website. However, if a product is not listed, you can usually send them a link to the product on another website. You will probably have to find a solution that works for you, depending on the source and destination countries, as well as the website on which the product is sold.
+
+Keep in mind that the proxy doesn't need to be located in the exact country where the product is sold. Often, countries in the EU will offer shipping to each other but not to the United States of America. So even if a product is sold on Vinted.fr, a Dutch proxy may be able to help.
+
+This service can be expensive because the proxy is: 1) doing a currency exchange, 2) coordinating with the seller of the product to purchase it, 3) paying for the product and the cost of shipping to their (ware)house, 4) using up space in their (ware)house to store the product before it is shipped to you, 5) shipping the product internationally to you, 6) paying any taxes or tarrifs associated with international shipping. There often isn't a way around using a proxy if you aren't able to message the seller directly and work something out, so the high price can be worth it.
 
 ### [r/internationalshopper](https://www.reddit.com/r/internationalshopper/)
 
@@ -46,7 +50,7 @@ You can make a post asking if anyone can help you with shipping. Make sure to me
 
 #### [u/robinrobot](https://www.reddit.com/user/robinrobot/)
 
-u/robinrobot helped me ship some games from France to the United States of America. He is located in the Netherlands but can access Vinted.fr and other European websites.
+u/robinrobot helped me ship some games from France to the United States of America. He is located in the Netherlands but can access Vinted.fr and other European websites. He can be trusted with relatively large dollar value orders and offers extremely reasonable rates compared to more formal proxies.
 
 ### [HARUMIO](https://www.harum.io/)
 
