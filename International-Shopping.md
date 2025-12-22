@@ -26,7 +26,7 @@ Russian eBay.
 
 ### [OLX.ua](https://www.olx.ua/uk/)
 
-Russian eBay.
+Ukrainian eBay.
 
 ### [Retrobroker](https://retrobroker.com/en)
 
