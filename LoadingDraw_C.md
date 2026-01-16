@@ -22,7 +22,7 @@ And you can see the bug where the throbber is drawn over the cursor. The backgro
 
 ### Decoding
 
-The RLE-encoded data for the splash image can be found at `0x0099673C` and is `0x9E48` bytes. The throbber is at `0x009A0584` and is `0xFCC` bytes. The bytes can be extracted from the executable using ImHex, and the decoded ARGB data can be viewed with Kuriimu2 Raw Image Viewer. A Python decoding script, input, and output files can be found in [LoadingDraw_C.zip](https://github.com/user-attachments/files/24676704/LoadingDraw_C.zip) if you are interested. The function that does the decoding is included below.
+The RLE-encoded data for the splash image can be found at `0x0099673C` and is `0x9E48` bytes. The throbber is at `0x009A0584` and is `0xFCC` bytes. The bytes can be extracted from the executable using ImHex, and the decoded ARGB data can be viewed with Kuriimu2 Raw Image Viewer. A Python decoding script, input, and output files can be found in [LoadingDraw_C.zip](https://github.com/user-attachments/files/24676704/LoadingDraw_C.zip) if you are interested. The function that does the decoding and a Python script for decoding files are included below.
 
 ```c
 void __usercall read_data_as_bitmap_data(void *output@<ecx>, int output_size_in_ints@<eax>, unsigned __int8 *input_cursor@<edx>, int bpp)
