@@ -4,7 +4,7 @@ The [SPAFILE](https://free60.org/System-Software/Formats/SPA/) is a resource in 
 
 ### `GameConfigProject`
 
-The XML tag `GameConfigProject ` in the embedded `434D082F.original.xlast` file has some interesting information.
+The XML tag `GameConfigProject` in the embedded `434D082F.original.xlast` file has some interesting information.
 
 ```xml
 <GameConfigProject clsid="{77E1A64F-5837-489B-AF8E-E4BA0FDACE7D}" name="Offroad" titleName="FUEL™" multiplayer="false" projectVersion="1.00.0229.0" titleId="0x434D082F" titleType="1" schemaVersion="1.05.0000.0">
@@ -24,3 +24,18 @@ The text `Offroad` refers to the game's development name [Grand Raid Offroad](Al
 	<Translation locale="ru-RU">In an alternate present, vast swathes of America have become no-go areas as the devastating effects of global warming ravage the continent. Floods, storms, bush-fires, tornados and hurricanes have driven people from towns and cities into safe zones as extreme weather wreaks havoc, creating thousands of square miles of dangerous uninhabitable areas. People turn to renewable energy in the face of the destruction caused by global warming. But these danger zones become a playground for a new breed of racer. With a stockpile of fuel to be burned, adrenaline junkies head into the wilderness to compete against each other in spectacular races against themselves and the elements.</Translation>
 </LocalizedString>
 ```
+
+### `Images`
+
+The XML tag `Images` contains paths from the development machine used to compile the SPAFILE.
+
+```xml
+<Images clsid="{5B5F14C2-99F6-409A-BE85-15137524035C}">
+	<Image id="1" friendlyName="CAREER_B">
+		<Path>U:\Docs\Licences_Projets\ATV_OUTLAWED\PRODUCTION\CONSTRUCTEURS\TROPHEES\ICONES_X36\career_b.png</Path>
+	</Image>
+	...
+</Images>
+```
+
+The text `ATV_OUTLAWED` refers to the game's development name [ATV Outlawed](Alternative-Names#atv-outlawed).
