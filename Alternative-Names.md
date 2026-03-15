@@ -10,7 +10,7 @@ FUEL has had two known alternative names during development.
 
 ## Strings
 
-Several strings mention the "offroad" name in the executable
+Several strings mention the "Offroad" name in the executable
 
 ### Source Code File Paths
 
@@ -60,6 +60,8 @@ The game's [SPAFILE](SPAFILE) contains an embedded `.xlast` XML file which refer
   - A reference to the name in the game's executable
 * [setup.cfg](setup.cfg#bitmap)
   - A reference to the name in `GameSetup.exe`'s `setup.cfg` file
+* [SPAFILE](SPAFILE#images)
+  - A reference to the name in the game's SPAFILE
 
 ## Possible Series of Events
 
