@@ -1,4 +1,4 @@
-The Steam version of FUEL has bad or missing grid art in the library for most slots. Fans have created images you can use to make the game look better next to all the other games you own, with nice library art. [FUEL's SteamGridDB page](https://www.steamgriddb.com/game/1410) is where to find and post these images. I put my favorites into [a collection](https://www.steamgriddb.com/collection/15991). I like to center the logo over the background.
+The Steam version of FUEL has bad or missing grid art in the library for most slots. Fans have created images you can use to make the game look better next to all the other games you own, with nice library art. [FUEL's SteamGridDB page](https://www.steamgriddb.com/game/1410) is where to find and post these images. I put my favorites into [a collection](https://www.steamgriddb.com/collection/15991). I like to center the logo over the background. Also check out [SteamEdit](https://steamedit.tg-software.com/). That might be useful when instructing people on how they can add an FMTK launch option to FUEL on Steam.
 
 ### Official Grid
 
