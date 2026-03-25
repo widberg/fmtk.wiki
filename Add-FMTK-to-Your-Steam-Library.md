@@ -1,3 +1,5 @@
+This page describes several methods of adding FMTK to your Steam library, in increasing order of effort. Relatedly, if you want to upgrade the art on FUEL's library page, check out the [SteamGridDB page](SteamGridDB).
+
 ## As a Non-Steam Game
 
 If you want FMTK to show up as a separate game from FUEL in your Steam library, then in the lower left of the "Library" tab, click "Add a Game", "Add a Non-Steam Game...", "Browse...", find and select the FMTK executable. If you want to run it in windowed mode, you can right-click FMTK in Steam, click "Properties...", "General", then under "Launch Options", add `-W` to the launch options modification box.
