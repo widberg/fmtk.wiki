@@ -179,6 +179,10 @@ The door on the satellite tower in the ashtray is only visible from one side. Al
 
 Sometimes the game freezes up at the sleep call at `0x0077BA4F`. Started happening to me on Windows 11. It can also be a black screen. Honestly, it looks like the only thing any thread is doing is calling sleep when this happens. Maybe related to Alt-Tab or the window losing focus.
 
+## Hot GenWorld_Z Function
+
+Not a bug really, but [Luke Stackwalker](https://lukestackwalker.sourceforge.net/) revealed that WorldGenAutoMesh GenWorld_Z::BaseObject_vftable_3 is an extremely hot function. While fixing bugs, profile and optimize the hot functions.
+
 # Bugs in 3rd Party Tools Interacting With FUEL
 
 Not bugs in FUEL, but if I don't write them down somewhere, I'll forget. And maybe it's kind of FUEL's fault, who knows?
