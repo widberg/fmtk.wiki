@@ -98,6 +98,7 @@ Notes about the FMTK project.
 
 [Logo Lore](Logo-Lore)  
 [How To Help](How-To-Help)  
+[Add FMTK to Your Steam Library](Add-FMTK-to-Your-Steam-Library)  
 
 ### General Resources
 
