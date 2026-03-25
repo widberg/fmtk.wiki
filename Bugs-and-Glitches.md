@@ -151,6 +151,8 @@ Interceptor.attach(BINARY_FUNC, {
 });
 ```
 
+While cleaning up my old notes, I came across a theory that "The lag may be from tricks. Like the game is trying to figure out how far above the ground you're going to be, so it knows whether there's enough time for you to do a trick (driver swinging his legs around)." It's worth investigating whether stutter and lag persist after fixing the aforementioned issues.
+
 ## Crazy Rendering Bugs
 
 Not sure how to reproduce all cases of this reliably, but after playing for ~2 hours, a weird green strap texture may appear in the bottom left of the screen. Also, trees and other meshes may flicker when close by and viewed at certain angles, and large white triangles may stick out of the vehicle. On rare occasions, the skybox will become subject to this glitch and look very strange. See also: https://github.com/widberg/FUELDecompilation/issues/2
