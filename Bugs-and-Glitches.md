@@ -72,6 +72,8 @@ I don't think this is related to fps. Looks like really fast scanlines. Most not
 
 This is probably more pronounced with the snow because it is so shiny. The shadow flickering might also be related to this.
 
+Challenge gate near Rainier Peak camp, time 16.00, clouds 1.00 everything else 0. move the debug camera position.
+
 ## Transparent Terrain
 
 Sometimes when returning from Alt-Tab certain models like trees will be visible through the terrain.
