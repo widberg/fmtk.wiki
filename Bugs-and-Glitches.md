@@ -74,7 +74,7 @@ This is probably more pronounced with the snow because it is so shiny. The shado
 
 Challenge gate near Rainier Peak camp, time 16.00, clouds 1.00 everything else 0. move the debug camera position.
 
-Look up at the sun. The sun flickers too. When you move the debug cam the clouds rotate but when you rotate the debug cam the clouds stay still. seems very related. Almost like there is one sample for cloud coverage and it should be averaged across multiple samples or temporally to smooth the flicker.
+Look up at the sun. The sun flickers too. When you move the debug cam the clouds rotate but when you rotate the debug cam the clouds stay still. seems very related. Almost like there is one sample for cloud coverage and it should be averaged across multiple samples or temporally to smooth the flicker.c Flying up into the air seems to mitigate it.
 
 ## Transparent Terrain
 
