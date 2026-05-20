@@ -53,7 +53,7 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [objconv](https://www.agner.org/optimize/#objconv) - COFF/PE, OMF, ELF, and Mach-O manipulator
 * [pdbdownload](https://github.com/p0dalirius/pdbdownload) - Download PDB files from the Microsoft Symbol Server easily
 * [Curtain](https://github.com/DaZombieKiller/Curtain/) - RTTI dumper
-* [https://www.cxkes.me/](cxkes.me) - GFWL/Xbox Live XUID Lookup
+* [cxkes.me](https://www.cxkes.me/) - GFWL/Xbox Live XUID Lookup
 
 ## Tools for Mac games
 
@@ -85,7 +85,7 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [extract-xiso](https://github.com/XboxDev/extract-xiso) - Extract and create Xbox disk images
 * [XEXLoaderWV](https://github.com/zeroKilo/XEXLoaderWV) - Ghidra plugin for working with Xbox executables
 * [XEXTool](https://digiex.net/threads/xextool-6-3-download.9523/) - Tool for printing data about a .xex file
-* [https://www.cxkes.me/](cxkes.me) - GFWL/Xbox Live XUID Lookup
+* [cxkes.me](https://www.cxkes.me/) - GFWL/Xbox Live XUID Lookup
 
 ## Databases
 
