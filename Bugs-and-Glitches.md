@@ -187,10 +187,6 @@ Sometimes the game freezes up at the sleep call at `0x0077BA4F`. Started happeni
 
 Not a bug really, but [Luke Stackwalker](https://lukestackwalker.sourceforge.net/) revealed that WorldGenAutoMesh GenWorld_Z::BaseObject_vftable_3 is an extremely hot function. While fixing bugs, profile and optimize the hot functions.
 
-## Crazy Low FPS But Only When Unpaused
-
-Just now, for the first time, I am getting like 1 fps when unpaused, but in the pause menu, I can see the water and stuff moving at full framerate. I suspect this is input-related, as in the previously mentioned Direct Input bug entry. I recently got a Steam Controller, and I think that might have something to do with it. No combination of drive, windowed, dxvk, fmtk, or anything has fixed it. What is this, and why have I never seen it before? Every other game I've tried runs fine (even Ratatouille), so I doubt my recent computer modifications are related (foreshadowing?). I'll have to fix it if I want to play FUEL again. I'm hopeful that a restart will fix it. If this is the last sentence of the paragraph, then assume it fixed itself overnight, and I have forgotten about this.
-
 # Bugs in 3rd Party Tools Interacting With FUEL
 
 Not bugs in FUEL, but if I don't write them down somewhere, I'll forget. And maybe it's kind of FUEL's fault, who knows?
@@ -223,3 +219,11 @@ index ef0fc7bde..af99d9d99 100644
          "dbghelp.dll is already loaded, can't guarantee thread-safety against application use. "
 ```
 Although ironically, RenderDoc captures with callstacks in them are quite large, so you'll have to use the x64 version of `qrenderdoc` to open them to avoid an out-of-memory error.
+
+## Voice Meeter
+
+This section was originally called "Crazy Low FPS But Only When Unpaused" and listed along with the other bugs. Ignore the next paragraph, I was completely wrong. It has nothing to do with the Steam Controller or Direct Input. The paragraph after has the real explanation. I don't feel like striking through the whole wrong paragraph.
+
+Just now, for the first time, I am getting like 1 fps when unpaused, but in the pause menu, I can see the water and stuff moving at full framerate. I suspect this is input-related, as in the previously mentioned Direct Input bug entry. I recently got a Steam Controller, and I think that might have something to do with it. No combination of drive, windowed, dxvk, fmtk, or anything has fixed it. What is this, and why have I never seen it before? Every other game I've tried runs fine (even Ratatouille), so I doubt my recent computer modifications are related (foreshadowing?). I'll have to fix it if I want to play FUEL again. I'm hopeful that a restart will fix it. If this is the last sentence of the section, then assume it fixed itself overnight, and I have forgotten about this.
+
+It was actually Voice Meeter. Somehow, FUEL was getting set to use my audio interface for sound output directly instead of Voicemeeter Input. This must have caused them to fight over it, and FUEL was losing that fight handily. Switching FUEL to Voicemeeter Input fixed it instantly. I discovered this by killing other programs one by one, and when I killed Voice Meeter, FUEL started working again. The reason it switched devices must have been because I moved USB cables around after fixing my computer (foreshadowed).
