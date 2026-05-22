@@ -187,6 +187,10 @@ Sometimes the game freezes up at the sleep call at `0x0077BA4F`. Started happeni
 
 Not a bug really, but [Luke Stackwalker](https://lukestackwalker.sourceforge.net/) revealed that WorldGenAutoMesh GenWorld_Z::BaseObject_vftable_3 is an extremely hot function. While fixing bugs, profile and optimize the hot functions.
 
+## Crazy Low FPS But Only When Unpaused
+
+Just now, for the first time, I am getting like 1 fps when unpaused, but in the pause menu, I can see the water and stuff moving at full framerate. I suspect this is input-related, as in the previously mentioned Direct Input bug entry. I recently got a Steam Controller, and I think that might have something to do with it. No combination of drive, dxvk, fmtk, or anything will fix it. What is this, and why have I never seen it before? Every other game I've tried runs fine, so I doubt my recent computer modifications are related (foreshadowing?). I'll have to fix it if I want to play FUEL again. I'm hopeful that a restart will fix it. If this is the last sentence of the paragraph, then assume it fixed itself overnight, and I have forgotten about this.
+
 # Bugs in 3rd Party Tools Interacting With FUEL
 
 Not bugs in FUEL, but if I don't write them down somewhere, I'll forget. And maybe it's kind of FUEL's fault, who knows?
