@@ -187,6 +187,10 @@ Sometimes the game freezes up at the sleep call at `0x0077BA4F`. Started happeni
 
 Not a bug really, but [Luke Stackwalker](https://lukestackwalker.sourceforge.net/) revealed that WorldGenAutoMesh GenWorld_Z::BaseObject_vftable_3 is an extremely hot function. While fixing bugs, profile and optimize the hot functions.
 
+## Sparkly Water
+
+Not really a bug on its own, but could indicate a latent shader bug. When the camera is underwater, looking up at the sun, there's a ton of sparkly pixels. Only when facing the sun. This isn't visible above water. Probably an artifact of the water reflections.
+
 # Bugs in 3rd Party Tools Interacting With FUEL
 
 Not bugs in FUEL, but if I don't write them down somewhere, I'll forget. And maybe it's kind of FUEL's fault, who knows?
