@@ -10,6 +10,7 @@ You can help by...
   - [widberg/renderdoc-d3d9](https://github.com/widberg/renderdoc-d3d9)
 * [Reverse engineer the network protocol](Networking)
 * [Contribute to XLiveLessNess](XLive#xlivelessness)
+* Decrypt the [dfe file](dfe)
 * ~~Patch [d912pxy](https://github.com/megai2/d912pxy) to work with FUEL~~ Not worth the effort, just use [DXVK](https://github.com/doitsujin/DXVK)
 * Research [signing a Windows EXE file](https://stackoverflow.com/questions/252226/signing-a-windows-exe-file)
 * Add fallback objects for each class to load when an object of that class is not found, akin to the pink/black checkerboard or red error model from Source Engine
