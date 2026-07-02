@@ -23,7 +23,7 @@ Writing the script itself took some doing, thanks to SecuROM virtualizing and ob
 
 The encrypted data of SecuRom is stored in dfe. It is first compressed using zlib, then encrypted using [TEA](https://en.wikipedia.org/wiki/Tiny_Encryption_Algorithm) ([Tencent QQ (腾讯QQ)](https://im.qq.com/index/) uses this algorithm to encrypt local message files), and finally a simple algorithm XOR is used. The dfe in Hanzhiyun contains 194 pieces of data, which totals 16979441 bytes after decompression.
 
-### [Tron: Evolution Mod Documentation SecuROM](https://tem.nekz.me/reversed/securom.html#data-file-encryption-dfe)
+### [Tron: Evolution Mod Documentation on SecuROM](https://tem.nekz.me/reversed/securom.html#data-file-encryption-dfe)
 
 Check what SecuROM does with these files. They could just be useless garbage as they also seem to appear in different games with the exact same size.
 
