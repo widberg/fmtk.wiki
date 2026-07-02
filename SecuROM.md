@@ -1,12 +1,14 @@
 FUEL uses SecuROM DRM.
 
+See also: [dfe](dfe)
+
 ## Active Security Checks
 
 FUEL verifies that the game was launched using `SecuLauncher.exe` by checking for a memory-mapped file that `SecuLauncher.exe` creates before launching the `FUEL.exe` process.
 
-Upon launching, the game attempts to [`OpenFileMappingW`](https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-openfilemappingw) the file `-=[SMS_%s_SMS]=-` where `%s` is replaced with the game executable name `FUEL.exe` to yield the final name `-=[SMS_FUEL.exe_SMS]=-`. It will then [`MapViewOfFile`](https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-mapviewoffile) and read `0x4C` bytes from this memory mapped file into the beginning of a buffer containing a struct. The members of this struct are later used as arguments to [`SendMessageA`](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-sendmessagea) in several places. This behavior is known as a "spot check." The [Tron: Evolution Mod Documentation on SecuROM](https://tem.nekz.me/reversed/securom.html#spot-check) has more information about spot checks.
+Upon launching, the game attempts to [`OpenFileMappingW`](https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-openfilemappingw) the file `-=[SMS_%s_SMS]=-` where `%s` is replaced with the game executable name `FUEL.exe` to yield the final name `-=[SMS_FUEL.exe_SMS]=-`. It will then [`MapViewOfFile`](https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-mapviewoffile) and read `0x4C` bytes from this memory-mapped file into the beginning of a buffer containing a struct. The members of this struct are later used as arguments to [`SendMessageA`](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-sendmessagea) in several places. This behavior is known as a "spot check." The [Tron: Evolution Mod Documentation on SecuROM](https://tem.nekz.me/reversed/securom.html#spot-check) has more information about spot checks.
 
-In this buffer, the `DWORD` at offset `0x4` represents a `hWnd`, the `DWORD` at offset `0x10` represents a `Msg`, and the `DWORD` at offset `0x4C` represents an `lParam`. Notably the `lParam` member is not copied from the memory-mapped file; instead, it is set to `0x0` before the calls to `SendMessageA`. Following the `lParam` member of the buffer, there are two additional members that are not used as arguments to `SendMessageA` but are set before each call to the function. The `DWORD` immediately following the `lParam` member is always set to `100`. Following that is another `DWORD` which is always set to a pointer to a byte allocated on the stack. Neither of these two members are ever accessed outside of this. No other data in the structure is accessed. The return value of `SendMessageA` is always ignored.
+In this buffer, the `DWORD` at offset `0x4` represents an `hWnd`, the `DWORD` at offset `0x10` represents a `Msg`, and the `DWORD` at offset `0x4C` represents an `lParam`. Notably, the `lParam` member is not copied from the memory-mapped file; instead, it is set to `0x0` before the calls to `SendMessageA`. Following the `lParam` member of the buffer, there are two additional members that are not used as arguments to `SendMessageA` but are set before each call to the function. The `DWORD` immediately following the `lParam` member is always set to `100`. Following that is another `DWORD` which is always set to a pointer to a byte allocated on the stack. Neither of these two members is ever accessed outside of this. No other data in the structure is accessed. The return value of `SendMessageA` is always ignored.
 
 | SendMessageA Call Location |
 | --- |
@@ -40,11 +42,11 @@ db    0
 db    0
 ```
 
-Where `x` is `0x21` for the prologue junk and `0x22` for the epilogue junk and `y` is unique per function, `0` through `9` inclusive are used in the game although `8` is missing the epilogue junk and `6` is missing completely. This variance makes it slightly harder to search for the pattern in the disassembly.
+Where `x` is `0x21` for the prologue junk and `0x22` for the epilogue junk, and `y` is unique per function, `0` through `9` inclusive are used in the game, although `8` is missing the epilogue junk, and `6` is missing completely. This variance makes it slightly harder to search for the pattern in the disassembly.
 
-This junk code is meant to throw off liner disassembler state tracking by messing with the base pointer, changing register states, doing weird memory access, and including invalid instructions. Before the pattern, there is always a jump instruction that lands directly after the pattern, so the junk never runs. This trick incurs a minor performance cost due to the extra jump instruction and filling up instruction cache space with junk which is why it is used sparingly in functions that only run once at startup.
+This junk code is meant to throw off linear disassembler state tracking by messing with the base pointer, changing register states, doing weird memory access, and including invalid instructions. Before the pattern, there is always a jump instruction that lands directly after the pattern, so the junk never runs. This trick incurs a minor performance cost due to the extra jump instruction and filling up instruction cache space with junk, which is why it is used sparingly in functions that only run once at startup.
 
-I assume SecuROM provides a macro to use in "important" functions to provide an extra layer of protection against linear disassembly. I am not certain that this comes from SecuROM, but it is DRM related so I'll include it here. A point in favor of this being from SecuROM is that earlier games like Ratatouille and WALL-E do not include this pattern.
+I assume SecuROM provides a macro to use in "important" functions to provide an extra layer of protection against linear disassembly. I am not certain that this comes from SecuROM, but it is DRM-related, so I'll include it here. A point in favor of this being from SecuROM is that earlier games like Ratatouille and WALL-E do not include this pattern.
 
 I have created an equivalent macro
 
@@ -136,5 +138,3 @@ For the updated `SecuLauncher.exe` from the [support FAQ](https://support.securo
 [SecuROM 7.xx complete crack manual](https://download.csdn.net/download/yangcheng2503/3998201)
 
 SecuROM has a support FAQ for FUEL: https://support.securom.com/pop_fuel.html
-
-See also: [dfe](dfe)
