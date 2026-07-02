@@ -37,12 +37,6 @@ An exact release cannot be pinned. The six candidate releases (`1.2.2`, `1.3.0`,
 
 The Half code was compiled from ILM's `half.cpp` source as part of FUEL's own whole-program build (`/GL` plus `/LTCG`), not linked as a prebuilt native object. The evidence is the calling conventions: the Half functions pass arguments in registers that no standard x86 convention uses for parameters.
 
-* The `half(float)` converter (`0x006ce3d0`) takes its output/`this` pointer in `ESI` and returns it in `EAX`, with the float on the stack. Every one of its seven call sites sets the pointer with `lea esi, [...]` right before the `call`.
-* `half::convert(int)` (`0x007cd940`) takes its argument in `EAX`.
-* `printBits(char[35], float)` (`0x007cda40`) takes its `char*` in `EDI`.
-
-`ESI`, `EDI`, and `EAX` are callee-saved or return registers in `cdecl`, `stdcall`, `thiscall`, and `fastcall`; none of those pass parameters there, and the conventions are not even uniform across the group. Bespoke per-function conventions like these are what `/GL` whole-program codegen produces once the linker can see every call site. A separately compiled native `.obj`/`.lib` has to expose a fixed ABI (`thiscall`/`cdecl`/`stdcall`) that LTCG cannot rewrite, so it would show uniform standard conventions instead.
-
 The surviving unreferenced `_toFloat` table is not evidence either way, and in particular does not imply a prebuilt object. MSVC 8.0 (Visual Studio 2005) has no dead-global-data elimination; that is, the `/Gw` feature, which was not added until Visual Studio 2013. Without it, the compiler emits a translation unit's read-only data as a single `.rdata` contribution, and `/OPT:REF` can only keep or drop that contribution whole, never carve one unreferenced array out of it. `_toFloat` shares that contribution with the referenced `_eLut` and the `1e10` constant used by `half::overflow`, so the whole block is retained and the dead table rides along. `/GL`/LTCG optimizes code (which is what produced the custom conventions) but in this era does not strip individual globals, so the two observations do not conflict.
 
 ## Half symbols in `FUEL.exe`
@@ -63,37 +57,6 @@ Call sites of `half::half(float)` (`0x006ce3d0`): `0x006cb4ce`, `0x006cb4e6` (FU
 
 ## What are the half floats for?
 
-FUEL only ever converts float to half, never half back to float on the CPU (that is why `half::_toFloat` has zero xrefs). The reason is that the halfs are packed into GPU vertex buffers, and the Direct3D 9 vertex fetch hardware expands `FLOAT16` attributes to float on its own. The specific use is compressing vertex texture coordinates: position stays `FLOAT3`, but UVs are stored as `D3DDECLTYPE_FLOAT16_2` (a `half2`).
+FUEL only ever converts float to half, never half back to float on the CPU (that is why `half::_toFloat` has zero xrefs). The reason is that the halfs are packed into GPU vertex buffers, and the Direct3D 9 vertex fetch hardware expands `FLOAT16` attributes to float on its own. The specific use is compressing vertex texture coordinates for some of the vertex decls: position stays `FLOAT3`, but UVs are stored as `D3DDECLTYPE_FLOAT16_2` (a `half2`).
 
-### The packing loop
-
-The one real call site of the converter is a vertex-build loop at `0x006cb480` .. `0x006cb514` (calling the converter at `0x006cb4ce` and `0x006cb4e6`). It walks an array of source (authoring) vertices through a `u16` index/remap table (with `0xFFFF` as a "skip" sentinel) and, per vertex, copies the position through at full precision and converts a float UV pair to a `half2`:
-
-Source (authoring) vertex, stride `0x9c` (156 bytes):
-
-| Offset | Type | Field |
-| --- | --- | --- |
-| `0x00` | `float3` | position (copied verbatim) |
-| `0x40` | `float` | u (converted to half) |
-| `0x44` | `float` | v (converted to half) |
-
-Destination (compressed) vertex written by this loop:
-
-| Offset | Type | Field |
-| --- | --- | --- |
-| `0x00` | `float3` | position |
-| `0x0c` | `half2` | texcoord0 (from source `0x40` / `0x44`) |
-
-### The D3D9 vertex formats
-
-The Zouna engine defines a family of vertex formats, each a `<Name>Vertex_Z` class with a `GetDecl()` that returns a `D3DVERTEXELEMENT9[]`: `GlobalMeshVertex_Z`, `GroundVertex_Z`, `GroundElementVertex_Z`, `GroundWaterVertex_Z`, `RotshapeVertex_Z`, `SkyVertex_Z`, `SandStormVertex_Z`, `TornadoVertex_Z`, `TornadoSmokeVertex_Z`, `SpecialEffectsVertex_Z`, `SpecialEffectsVertexStatic_Z`, `SpecialEffectsTrailVertex_Z`, `GraphVertex_Z`. Several of these store texcoords as `FLOAT16_2`. For example, `SkyVertex_Z`, whose declaration is at `VA 0x00a2d470`, is a 24-byte vertex with three half2 texcoords:
-
-| Offset | `D3DDECLTYPE` | Usage |
-| --- | --- | --- |
-| `0x00` | `FLOAT3` | `POSITION0` |
-| `0x0c` | `FLOAT16_2` | `TEXCOORD0` |
-| `0x10` | `FLOAT16_2` | `TEXCOORD1` |
-| `0x14` | `FLOAT16_2` | `TEXCOORD2` |
-| | `D3DDECL_END` | |
-
-The packing loop above emits the position plus one half2 texcoord; formats like `SkyVertex_Z` carry up to three. The exact `Vertex_Z` class that the `0x006cb480` loop builds was not pinned down (it lives in a large, tightly packed `/GL` routine), but the output shape (`float3` position plus `half2` texcoords) and the `FLOAT16_2` declarations establish the use.
+The complete list of vertex decls can be found on the [Shader Information page](Shader-Information), the ones containing `FLOAT16`s are: [SkyVertex_Z](Shader-Information#skyvertex_zgetdecl), [SpecialEffectsVertex_Z](Shader-Information#specialeffectsvertex_zgetdecl), [SpecialEffectsTrailVertex_Z](Shader-Information#specialeffectstrailvertex_zgetdecl), [SpecialEffectsVertexStatic_Z](Shader-Information#specialeffectsvertexstatic_zgetdecl), and [TornadoSmokeVertex_Z](Shader-Information#tornadosmokevertex_zgetdecl). You'll notice these are the more dynamic vertex decls: sky, tornado, and special effects. They are going to be generated at runtime rather than found on disk in a BigFile, which is why the Half code must live in the playable game and couldn't be compiled out with the other authoring tools.
