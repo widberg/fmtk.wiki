@@ -1,14 +1,20 @@
 The `dfe` file found in the root game directory is used by SecuROM, the copy protection the game uses. It is purportedly an encrypted archive of game data that is only accessible upon successfully authenticating ownership of the game.
 
-The game itself does not appear to open the `dfe` file. `SecuLauncher.exe` has a string `%s\data_dfe_%08x%08x%08x%08x` which matches the [Tron: Evolution Mod Documentation on SecuROM's dfe files](https://tem.nekz.me/reversed/securom.html#data-file-encryption-dfe) but no files of this form are ever created. The game will launch and run fine without this file.
+The game itself does not appear to open the `dfe` file. `SecuLauncher.exe` has a string `%s\data_dfe_%08x%08x%08x%08x` which matches the [Tron: Evolution Mod Documentation on SecuROM's dfe files](https://tem.nekz.me/reversed/securom.html#data-file-encryption-dfe) but no files of this form are ever created. The game will launch and run fine without these files or `dfe`.
 
-`SecuLauncher.exe` contains signatures for `zinflate_lengthStarts`, `zinflate_distanceStarts`, and `TEA encryption/decryption`, which matches the claims of [Hanzhiyun's (汉之云的) "CD-free", a victory for pirates?](https://blog.csdn.net/vbvan/article/details/2017780). It has the same decryption algorithm as on the [TEA Wikipedia page](https://en.wikipedia.org/wiki/Tiny_Encryption_Algorithm) including the same constants. The string "inflate 1.2.2 Copyright 1995-2004 Mark Adler" is also in the binary.
+`SecuLauncher.exe` contains signatures for `zinflate_lengthStarts`, `zinflate_distanceStarts`, and `TEA encryption/decryption`, which matches the claims of [Hanzhiyun's (汉之云的) "CD-free", a victory for pirates?](https://blog.csdn.net/vbvan/article/details/2017780). It has the same decryption algorithm as on the [TEA Wikipedia page](https://en.wikipedia.org/wiki/Tiny_Encryption_Algorithm), including the same constants. The string "inflate 1.2.2 Copyright 1995-2004 Mark Adler" is also in the binary.
 
 See also: [SecuROM](SecuROM)
 
-## dfe file resources
+## Decryption
 
-## [Hanzhiyun's (汉之云的) "CD-free", a victory for pirates?](https://blog.csdn.net/vbvan/article/details/2017780)
+A pure Python re-implementation of the `dfe` decryption code found in FUEL's `SecuLauncher.exe` is available as [`dfe_decrypt.py`](https://gist.github.com/widberg/5ee4639d11e3157500406139add0ba65#file-dfe_decrypt-py). It may work with other games, but I would expect that the `derive_dfe_record` function and various seed constants change per game/SecuROM version. I used this script to extract [FUEL's `dfe` contents](https://gist.github.com/widberg/5ee4639d11e3157500406139add0ba65). The contents are 6 TSC files. Some contain references to WALL-E, and some are alternate versions of TSC files found elsewhere in FUEL's game files.
+
+Writing the script itself took some doing, thanks to SecuROM virtualizing and obfuscating key pieces of functionality. I have a ton of notes on this, but it's really noisy right now and probably not worth cleaning up to publish anywhere since a lot has already been written about SecuROM by smarter people than I. If you really have a burning need for more SecuROM knowledge, I could be convinced to make a `securom-research` repository.
+
+## More `dfe` Resources
+
+### [Hanzhiyun's (汉之云的) "CD-free", a victory for pirates?](https://blog.csdn.net/vbvan/article/details/2017780)
 
 [Xuan-Yuan Sword: The Cloud of Han](https://store.steampowered.com/app/1870140/XuanYuan_Sword_The_Cloud_of_Han/)  
 [Xuanyuan Sword: Han Zhiyun](https://zh.wikipedia.org/zh-hans/%E8%BB%92%E8%BD%85%E5%8A%8D%E5%A4%96%E5%82%B3_%E6%BC%A2%E4%B9%8B%E9%9B%B2)  
@@ -37,39 +43,3 @@ Data Files
 SecuROMTM (version 7 or higher) also offers a security feature for data files. DFE (Data File Encryption) gives you the
 opportunity to wrap several data files into one DFE container. These files then can only be accessed if the encrypted
 executable file has been launched successfully. 
-
-## Decryption
-
-WIP Decryption notes. Since the file is never actually opened this is very hard to debug. Finding the keys statically is hard because of all the obfuscation used around the function calls.
-
-```cpp
-int __cdecl xor_decrypt(unsigned int key, unsigned char *c) {
-    *c ^= key + BYTE1(key) + BYTE2(key) + HIBYTE(key);
-    key = __ROR4__(key, *c);
-    key += (((((*c << 24) | *c) << 16) | *c) << 8) | *c;
-    return __ROR4__(key, 1); // return value becomes next key
-}
-
-void tea_decrypt(unsigned int key[4], unsigned int in[2], unsigned int out[2]); // decrypt 8 bytes with TEA
-
-void zinflate_wrapper(unsigned char *c, unsigned int decompressed_size, unsigned int compressed_size);
-
-void decrypt_dfe(unsigned int xor_key, unsigned int tea_key[4], unsigned char *c, unsigned int decompressed_size, unsigned int compressed_size, bool is_compressed) {
-    for (size_t i = 0; i < compressed_size; ++i) {
-        xor_key = xor_decrypt(xor_key, c + i);
-    }
-
-    for (size_t i = 0; i < compressed_size / 8; ++i) {
-        tea_decrypt(tea_key, c + i * 8, c + i * 8); // in and out are always the same for an in-place decryption
-    }
-
-    if (is_compressed) {
-        zinflate_wrapper(c, decompressed_size, compressed_size);
-    }
-}
-```
-
-
-```cpp
-wsprintf(MultiByteStr, "%s\\data_dfe_%08x%08x%08x%08x", DATA_DFE_PATH, dfe_entry_index, checksum, found, dfe_entry_order);
-```
