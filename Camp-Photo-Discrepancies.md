@@ -8,7 +8,7 @@ What is a blank billboard in the released game has something on it in the photo 
 
 ## Drownington Cove
 
-In Drownington Cove, for instance, there is a lot of stuff, and the beacon on the other side of the bridge from where it is in the finished game. Investigating that side of the bridge reveals some cleared and flattened, but unoccupied area, and a road circle where a heliport would normally be in other camps.
+In Drownington Cove, for instance, there is a lot of stuff, and the beacon is on the other side of the bridge from where it is in the finished game. Investigating that side of the bridge reveals some cleared and flattened, but unoccupied area, and a road circle where a heliport would normally be in other camps.
 
 ## The Ashtray
 
