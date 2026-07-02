@@ -38,6 +38,7 @@ Tables of values that are useful to have at hand while reverse engineering the g
 More general resources related to the game and its history.
 
 [Map](Map)  
+[Speed](Speed)  
 [Stunts](Stunts)  
 [SecuROM](SecuROM)  
 [XLive](XLive)  
