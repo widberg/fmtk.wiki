@@ -45,7 +45,7 @@ Addresses are from the USA retail release, as always.
 
 | Symbol | VA | File offset | Section | Notes |
 | --- | --- | --- | --- | --- |
-| `half::_toFloat[1 << 16]` | `0x00955ab0` | `0x00555ab0` | `.rdata` | 262,144 bytes (256 KiB). Zero xrefs, present but never used. |
+| `half::_toFloat[1 << 16]` | `0x00955ab0` | `0x00555ab0` | `.rdata` | 262,144 bytes (256 KiB). Zero Xrefs, present but never used. |
 | `half::_eLut[1 << 9]` | `0x00995ab0` | `0x00595ab0` | `.rdata` | 1,024 bytes. Immediately follows `_toFloat`. Referenced exactly once, from `0x006ce3fe`. |
 | `half::half(float)` | `0x006ce3d0` | `0x002ce3d0` | `.text` | Out-of-line float->half converter. Loads `_eLut` at `0x006ce3fe`, slow-path `call half::convert` at `0x006ce41d`. |
 | `half::convert(int)` | `0x007cd940` | `0x003cd940` | `.text` | Slow path (denormal/overflow/inf/NaN). Contains the signaling-NaN fix. Overflow branch `call half::overflow` at `0x007cd9d1`. Called only from `0x006ce41d`. |
@@ -53,10 +53,10 @@ Addresses are from the USA retail release, as always.
 | `printBits(char[19], half)` | `0x007cd9f0` | `0x003cd9f0` | `.text` | Free function from `half.cpp`. |
 | `printBits(char[35], float)` | `0x007cda40` | `0x003cda40` | `.text` | Free function from `half.cpp`. |
 
-Call sites of `half::half(float)` (`0x006ce3d0`): `0x006cb4ce`, `0x006cb4e6` (FUEL usage), plus adjacent conversion wrappers at `0x006ce36c`, `0x006ce383`, `0x006ce3ad`, `0x006ce5b6`, `0x006ce5ce`. There is no static initializer or self-test among them.
+Call sites of `half::half(float)` (`0x006ce3d0`): `0x006cb4ce`, `0x006cb4e6`, plus adjacent conversion wrappers at `0x006ce36c`, `0x006ce383`, `0x006ce3ad`, `0x006ce5b6`, `0x006ce5ce`. There is no static initializer or self-test among them.
 
 ## What are the half floats for?
 
-FUEL only ever converts float to half, never half back to float on the CPU (that is why `half::_toFloat` has zero xrefs). The reason is that the halfs are packed into GPU vertex buffers, and the Direct3D 9 vertex fetch hardware expands `FLOAT16` attributes to float on its own. The specific use is compressing vertex texture coordinates for some of the vertex decls: position stays `D3DDECLTYPE_FLOAT3`, but UVs are stored as `D3DDECLTYPE_FLOAT16_2` (a `half2`).
+FUEL only ever converts float to half, never half back to float on the CPU (that is why `half::_toFloat` has zero Xrefs). The reason is that the halfs are packed into GPU vertex buffers, and the Direct3D 9 vertex fetch hardware expands `FLOAT16` attributes to float on its own. The specific use is compressing vertex texture coordinates for some of the vertex decls: position stays `D3DDECLTYPE_FLOAT3`, but UVs are stored as `D3DDECLTYPE_FLOAT16_2` (a `half2`).
 
 The complete list of vertex decls can be found on the [Shader Information page](Shader-Information), the ones containing `D3DDECLTYPE_FLOAT16_2`s are: [SkyVertex_Z](Shader-Information#skyvertex_zgetdecl), [SpecialEffectsVertex_Z](Shader-Information#specialeffectsvertex_zgetdecl), [SpecialEffectsTrailVertex_Z](Shader-Information#specialeffectstrailvertex_zgetdecl), [SpecialEffectsVertexStatic_Z](Shader-Information#specialeffectsvertexstatic_zgetdecl), and [TornadoSmokeVertex_Z](Shader-Information#tornadosmokevertex_zgetdecl). You'll notice these are the more dynamic vertex decls: sky, tornado, and special effects. They are going to be generated at runtime rather than found on disk in a BigFile, which is why the Half code must live in the playable game and couldn't be compiled out with the other authoring tools.
