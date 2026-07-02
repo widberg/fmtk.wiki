@@ -138,3 +138,5 @@ For the updated `SecuLauncher.exe` from the [support FAQ](https://support.securo
 [SecuROM 7.xx complete crack manual](https://download.csdn.net/download/yangcheng2503/3998201)
 
 SecuROM has a support FAQ for FUEL: https://support.securom.com/pop_fuel.html
+
+[Tron: Evolution Mod Documentation on SecuROM](https://tem.nekz.me/reversed/securom.html)
