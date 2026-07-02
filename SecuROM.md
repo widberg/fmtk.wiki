@@ -133,9 +133,19 @@ For the updated `SecuLauncher.exe` from the [support FAQ](https://support.securo
 
 ![image](https://github.com/user-attachments/assets/8cbe1475-c96f-489a-ab44-a15ccd87d647)
 
+## `SecuLauncher.exe` Logging
+
+There are hundreds of strings of the form `7001EA88D17D54DA72B16211411726458103EA8D4AF0AA8E4544BA39CFA2066E416C0362B871C758297A4B1E2E0658E133AF5DBEBF99C3C61EB7` or `7001B7A764CF4CC1BA4BB0D12C6EBEAA7C76{%s}F597CCC4EDFA143AE05036E86A9019110D159415E44C8D4F9FB49E7DC6823AA3`, with varying hex values; these are encoded/encrypted log messages. The schema for the messages can be derived from the executable alone, but getting any useful text en masse from them is likely impossible without SecuROM's internal tools. You would have to reverse engineer each message type's meaning from every log site. The presence of these strings corroborates [this Hacker News comment](https://news.ycombinator.com/item?id=39166634). Also of note, the [SecuROM™ Diagnostics Tool & Analysis file instructions](https://support.securom.com/analysis.php) links to an [Analysis file components page](https://support.securom.com/analysis_file.php) which states:
+
+> On the other hand, it contains logging information about SecuROM™'s authentication process. Such information is required to determine the reason for a possible SecuROM™ authentication failure. Disclosing that information would provide hints how to circumvent SecuROM™. Please understand that we CANNOT provide it in clear text for security reasons.
+
+The log messages are interesting but not very useful, so I won't spend any more time on them.
+
 ## Other Resources
 
 [SecuROM 7.xx complete crack manual](https://download.csdn.net/download/yangcheng2503/3998201)
+
+[Breaking SecuROM 7 - A Dissection](https://lostfilearchives.github.io/08/28/Dissection/) and [its Hacker News thead](https://news.ycombinator.com/item?id=39166399)
 
 SecuROM has a support FAQ for FUEL: https://support.securom.com/pop_fuel.html
 
