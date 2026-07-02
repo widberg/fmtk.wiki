@@ -10,6 +10,8 @@ See also: [SecuROM](SecuROM)
 
 A pure Python re-implementation of the `dfe` decryption code found in FUEL's `SecuLauncher.exe` is available as [`dfe_decrypt.py`](https://gist.github.com/widberg/5ee4639d11e3157500406139add0ba65#file-dfe_decrypt-py). It may work with other games, but I would expect that the `derive_dfe_record` function and various seed constants change per game/SecuROM version. I used this script to extract [FUEL's `dfe` contents](https://gist.github.com/widberg/5ee4639d11e3157500406139add0ba65). The contents are 6 TSC files. Some contain references to WALL-E, and some are alternate versions of TSC files found elsewhere in FUEL's game files.
 
+Notably, there is no extra layer of encryption on the `data_dfe_*` files decrypted from `dfe` in FUEL. The [Tron: Evolution Mod SecuROM page's Data File Encryption (DFE) section](https://tem.nekz.me/reversed/securom.html#data-file-encryption-dfe) claims that these `data_dfe_*` files are encrypted. I suspect that either the Tron game has added its own layer of encryption or this is a SecuROM version difference.
+
 Writing the script itself took some doing, thanks to SecuROM virtualizing and obfuscating key pieces of functionality. I have a ton of notes on this, but it's really noisy right now and probably not worth cleaning up to publish anywhere since a lot has already been written about SecuROM by smarter people than I. If you really have a burning need for more SecuROM knowledge, I could be convinced to make a `securom-research` repository.
 
 ## More `dfe` Resources
