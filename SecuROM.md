@@ -1,4 +1,4 @@
-FUEL uses SecuROM DRM.
+[FUEL](https://www.pcgamingwiki.com/wiki/Fuel), [WALL-E](https://www.pcgamingwiki.com/wiki/WALL-E), and [UP](https://www.pcgamingwiki.com/wiki/UP) use SecuROM DRM in at least one release. Earlier games either had no DRM or used [StarForce](https://en.wikipedia.org/wiki/StarForce).
 
 See also: [dfe](dfe)
 
