@@ -41,6 +41,7 @@ More general resources related to the game and its history.
 
 [Map](Map)  
 [Weather](Weather)  
+[Day/Night Cycle](Day-Night-Cycle)  
 [Speed](Speed)  
 [Stunts](Stunts)  
 [SecuROM](SecuROM)  
