@@ -1,4 +1,4 @@
-| Name | Type Internal Name |
+| Pilot Livery Type English Name | Pilot Livery Type Internal Name |
 | --- | --- |
 | BANDANA | HEAD1 |
 | ARMY HELMET | HEAD2 |
@@ -22,7 +22,7 @@
 | PANTS | LEGS2 |
 | SHORTS | LEGS3 |
 
-| Name | Type Internal Name | Livery Index |
+| Pilot Livery English Name | Pilot Livery Type Internal Name | Pilot Livery Livery Index |
 | --- | --- | --- |
 | STRIPED BANDANA | HEAD1 | 1 |
 | URBAN-INDUS BANDANA | HEAD1 | 2 |
