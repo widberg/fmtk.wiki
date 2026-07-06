@@ -10,6 +10,6 @@ The roads are also pre-baked in the [GwRoad_Z](GwRoad_Z) object. This specifies 
 
 The bodies of water are hardcoded into the binary as a center point, height, and distance from the center to the sides of the square.
 
-All of this pre-baked information is taken into account when generating the terrain, roads, and objects you see in the world.
+The weather is derived from terrain data; see the [Weather page](Weather) for more information.
 
-See also: [Weather](Weather)
+All of this pre-baked information is taken into account when generating the terrain, roads, and objects you see in the world.
