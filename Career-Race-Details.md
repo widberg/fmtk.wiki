@@ -1,4 +1,4 @@
-| Name | Internal Name | Camp Internal Name |
+| Career Race English Name | Career Race Internal Name | Camp Internal Name |
 | --- | --- | --- |
 | THE LEAP OF FAITH | CR1-Yell-CP | YellowStone |
 | LAKESIDE RUN | CR2-Yell-CP | YellowStone |
