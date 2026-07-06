@@ -1,4 +1,4 @@
-| Camp English Name | Internal Name |
+| Camp English Name | Camp Internal Name |
 | --- | --- |
 | Offshore Shack | YellowStone |
 | Tsunami Reef | Islands |
