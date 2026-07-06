@@ -1,6 +1,6 @@
-## Day Time Sources
+## Time Progression
 
-Under normal time progression, the formula is `day_time_in_seconds = unpaused_time_ms * 0.001 * pp371 + 28800.0`. `unpaused_time_ms` only ticks up when the game isn't paused. 28800 seconds is 8 hours; they add this offset so you don't spawn in at night every time you open the game. And `pp371` is `PutParameter` 371, it's a timescale, which is 96. This means a full 24 hours of in-game time is 15 minutes of real time. You can tweak pp371 to make days longer or shorter. As a side note, `day_time_in_seconds` seems highly online play related and is stored in big endian for that reason, no idea what's up with that. I get that the host needs to share the day time to keep everyone's world looking the same, but they don't need to do all the weird stuff just for that.
+Under normal time progression, the formula is `day_time_in_seconds = unpaused_time_ms * 0.001 * pp371 + 28800.0`. `unpaused_time_ms` only ticks up when the game isn't paused. 28800 seconds is 8 hours; they add this offset so you don't spawn in at midnight every time you open the game. And `pp371` is `PutParameter` 371, it's a timescale, which is 96. This means a full 24 hours of in-game time is 15 minutes of real time. You can tweak pp371 to make days longer or shorter. As a side note, `day_time_in_seconds` seems highly online play related and is stored in big endian for that reason, no idea what's up with that. I get that the host needs to share the day time to keep everyone's world looking the same, but they don't need to do all the weird stuff just for that.
 
 ## Cycle
 
