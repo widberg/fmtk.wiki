@@ -1,4 +1,4 @@
-| Name | Vehicle Internal Name | Index |
+| Vehicle Livery English Name | Vehicle Internal Name | Vehicle Livery Index |
 | --- | --- | --- |
 | HONEYCOMB | MESH_ID_BIKE_ALL_1 | 1 |
 | CHEVRON STRIPES | MESH_ID_BIKE_ALL_1 | 2 |
