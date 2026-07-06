@@ -1,4 +1,4 @@
-| Class | ID |
+| Vehicle Class String | Vehicle Class ID |
 | --- | --- |
 | BUGGY | 0 |
 | BIKE | 1 |
