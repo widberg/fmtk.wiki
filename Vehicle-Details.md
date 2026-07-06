@@ -1,4 +1,4 @@
-| Name | Internal Name |
+| Vehicle English Name | Vehicle Internal Name |
 | --- | --- |
 | The Bullet | MESH_ID_MUSCLE_ROAD_6 |
 | Sabretooth | MESH_ID_SUV_ALL_1 |
