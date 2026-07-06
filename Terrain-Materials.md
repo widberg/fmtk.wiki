@@ -1,6 +1,6 @@
 There is an unused mapping of indices to strings that look like material names. These could be helpful when reversing some names.
 
-| index | name |
+| Terrain Material Index | Terrain Material String |
 | --- | --- |
 | 0 | Mat_EarthBumpMap |
 | 1 | Mat_EarthBumpMap2 |
