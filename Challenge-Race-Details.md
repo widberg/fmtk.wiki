@@ -1,4 +1,4 @@
-| Name | Internal Name | Camp Internal Name |
+| Challenge Race English Name | Challenge Race Internal Name | Camp Internal Name |
 | --- | --- | --- |
 | SPEED RUN | (3)uphill:0:2km | YellowStone |
 | CHOPPER CHASE | (18)dirt road:0:2km | YellowStone |
