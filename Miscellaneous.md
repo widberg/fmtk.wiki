@@ -57,6 +57,7 @@ More general resources related to the game and its history.
 [Embedded Error Messages](Embedded-Error-Messages)  
 [Parental Controls](Parental-Controls)  
 [Test Vehicles](Test-Vehicles)  
+[Traffic](Traffic)  
 [Respawn Behavior](Respawn-Behavior)  
 [Death](Death)  
 [FUELETICA](FUELETICA)  
