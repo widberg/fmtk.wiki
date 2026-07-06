@@ -169,4 +169,4 @@ See https://fmtk.readthedocs.io/en/latest/fuelcustommissions.html for race-relat
 
 # Traffic Vehicles
 
-The trucks and jeeps that drive around everywhere, not the Bonesaw dopplers or mavericks, are selected in `005C3D70`. Specifically, a random number between 0 and 1 is generated at `005C3E79`, then with a 50/50 probability, either "MESH_ID_FLOTTE_BIGTRUCK_1" or "MESH_ID_FLOTTE_JEEP_1" is selected as the vehicle. These strings are hardcoded in the executable. It is possible to set any vehicle name there, so custom code could be overwritten to add more vehicles with a different probability distribution. The random number comes from GenWorld_Z's random number generator and incorporates the vehicle's position into the seed. That random number generator probably deserves its own page, but for now: `00640700`, `0074E600`.
+See also: [Traffic](Traffic#vehicle-selection-behavior)
