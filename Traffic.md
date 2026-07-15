@@ -4,7 +4,7 @@ Traffic refers generally to the other vehicles you encounter in free ride.
 
 ### `AddHubTrafficVehicle`
 
-The `AddHubTrafficVehicle` command adds a Doppler Truck or Maverick (Bonus Car) to a zone. The arguments specify the name of the hub, the type of traffic (`Radar_VistaPoint`, `Radar_VehicleLivery`, `Radar_Challenge`, or `Vehicle`), the internal name of the vehicle, a bounding box for the path to follow, and the name of the race that unlocks the traffic on the map. The axis-aligned bounding box is given as min and max coordinates, `x0 x1 z0 z1`. It seems like the traffic follows a random closed loop within the bounding box counterclockwise. The command is used in `GameTsc/Story/hubinfos.tsc`.
+The `AddHubTrafficVehicle` command adds a Doppler Truck or Maverick (Bonus Car) to a zone. The arguments specify the name of the hub, the type of traffic (`Radar_VistaPoint`, `Radar_VehicleLivery`, `Radar_Challenge`, or `Vehicle`), the internal name of the vehicle, a bounding box to contain the vehicle's path, and the name of the race that unlocks the traffic on the map. The axis-aligned bounding box is given as min and max coordinates, `x0 x1 z0 z1`. It seems like the traffic follows a random closed loop within the bounding box counterclockwise. The command is used in `GameTsc/Story/hubinfos.tsc`.
 
 ### Doppler Trucks
 
