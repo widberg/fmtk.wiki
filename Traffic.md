@@ -6,6 +6,8 @@ Traffic refers generally to the other vehicles you encounter in free ride.
 
 The `AddHubTrafficVehicle` command adds a Doppler Truck or Maverick (Bonus Car) to a zone. The arguments specify the name of the hub, the type of traffic (`Radar_VistaPoint`, `Radar_VehicleLivery`, `Radar_Challenge`, or `Vehicle`), the internal name of the vehicle, a bounding box to contain the vehicle's path, and the name of the race that unlocks the traffic on the map. The axis-aligned bounding box is given as min and max coordinates, `x0 x1 z0 z1`. It seems like the traffic follows a random closed loop within the bounding box counterclockwise. The command is used in `GameTsc/Story/hubinfos.tsc`.
 
+After you crash into one and it unlocks whatever it is that it unlocks, it will continue to drive along its path, but won't appear on the map or compass anymore. Even after relaunching the game, it will always be there; it doesn't despawn. I guess people had assumed they would disappear after the unlock. You can watch them drive away after crashing into them.
+
 ### Doppler Trucks
 
 When the traffic type is one of the `Radar_*` types, it's a Doppler. The vehicle internal name argument is always `MESH_ID_TRAFFIC_TRUCK`, which has the human-readable English name "Test" and appears as a [Test Vehicle](Test-Vehicles). It looks like a white Bonesaw (`MESH_ID_TRUCK_ALL_1`), but it is a distinct vehicle. Obviously, if you crash into the Doppler, it unlocks the class of thing that it is for on the map.
