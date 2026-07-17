@@ -23,3 +23,4 @@ List of other FUEL wikis and pages
 * [FUEL ModDB Page](https://www.moddb.com/games/fuel)
 * [FUEL WSGF Page](https://www.wsgf.org/dr/fuel)
   - [Fuel 2009 Manual PLP Instructions, fixes - imusrt's blog](https://www.wsgf.org/blog/imusrt/2015/12/23/fuel-2009-manual-plp-instructions-fixes)
+* [FUEL Steam Community](https://steamcommunity.com/app/12800)
