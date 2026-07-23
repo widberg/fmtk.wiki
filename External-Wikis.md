@@ -28,6 +28,7 @@ List of other FUEL wikis and pages
   - [FUEL PC](http://pc.gamespy.com/pc/fuel-codemasters/)
   - [FUEL PlayStation 3](http://ps3.gamespy.com/playstation-3/fuel/)
   - [FUEL Xbox 360](https://xbox360.gamespy.com/xbox-360/fuel/)
+  - [FUEL Cheats](http://cheats.gamespy.com/playstation-3-cheats/fuel/)
 * FUEL IGN Entries
   - [FUEL PC](http://pc.ign.com/objects/142/14275016.html)
   - [FUEL PlayStation 3](http://ps3.ign.com/objects/142/14275017.html)
