@@ -26,6 +26,7 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [find-compressed-data.py](https://gist.github.com/nstarke/f23b018c4e0fd4c8f8ca1cd67dc2b61c#file-find-compressed-data-py) - Tries a bunch of compression algorithms on a file at different offsets
 * [float.exposed](https://float.exposed) - Website that breaks down half, bfloat, float, and double values in an easy-to-view way
 * [Universal Extractor 2 (UniExtract2)](https://github.com/Bioruebe/UniExtract2) - A tool designed to extract files from any extractable archive
+* [somewes Frame Count](https://somewes.com/frame-count/) - Video frame counter/timer
 
 ## Tools for PC games
 
