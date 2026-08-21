@@ -191,6 +191,10 @@ Not a bug really, but [Luke Stackwalker](https://lukestackwalker.sourceforge.net
 
 Not really a bug on its own, but could indicate a latent shader bug. When the camera is underwater, looking up at the sun, there's a ton of sparkly pixels. Only when facing the sun. This isn't visible above water. Probably an artifact of the water reflections.
 
+## Floating Polygon in Big Cleave
+
+If you drive backward around the track, there's a floating polygon only visible from one side to the left of the first wooden bridge before the finish line.
+
 # Bugs in 3rd Party Tools Interacting With FUEL
 
 Not bugs in FUEL, but if I don't write them down somewhere, I'll forget. And maybe it's kind of FUEL's fault, who knows?
