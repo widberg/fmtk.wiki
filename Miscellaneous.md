@@ -28,6 +28,7 @@ Tables of values that are useful to have at hand while reverse engineering the g
 [Camp Details](Camp-Details)  
 [Vehicle Details](Vehicle-Details)  
 [Vehicle Class Details](Vehicle-Class-Details)  
+[Vehicle GPS Type Details](Vehicle-GPS-Type-Details)  
 [Vehicle Livery Details](Vehicle-Livery-Details)  
 [Pilot Livery Details](Pilot-Livery-Details)  
 [Career Race Details](Career-Race-Details)  
