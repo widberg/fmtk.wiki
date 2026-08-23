@@ -112,6 +112,7 @@ Notes about the FMTK project.
 Guides and lists related to reverse engineering and more advanced computer use.
 
 [How to Use the Command Line](How-to-Use-the-Command-Line)  
+[How to Enable Crash Dumps](How-to-Enable-Crash-Dumps)  
 [Reverse Engineering Tools](Reverse-Engineering-Tools)  
 [Windows Device Interface Path](https://github.com/widberg/fmtk/wiki/Windows-Device-Interface-Path)  
 [Analyzing Disassembled and Decompiled Linear Algebra Functions](https://github.com/widberg/fmtk/wiki/Analyzing-Disassembled-and-Decompiled-Linear-Algebra-Functions)  
