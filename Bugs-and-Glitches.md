@@ -195,6 +195,16 @@ Not really a bug on its own, but could indicate a latent shader bug. When the ca
 
 If you drive backward around the track, there's a floating polygon only visible from one side to the left of the first wooden bridge before the finish line.
 
+## WorldRef_Z/LevelManipulator_G/USA1_REGION_HABILLAGE_CR54_94A0D43D Crash
+
+This is one of those... Lock in.
+
+To reproduce it, there are a few things you can try to do, but none of them have a 100% chance of working, so if you can't hit it, try restarting the game or driving around in free ride for a while to mix things up. Some things that are known to cause it (1) alternate between doing the Raid and Blitz challenges in Dustbowl City, pressing Enter and E to return to the camp menu immediately after each challenge; you may only have to do the Blitz, but I hit it after doing the Raid and then Blitz. (2) Alternate between doing the different career races on the second page in Dustbowl City, going into free ride and then picking a different race immediately at the start of each race, should crash upon picking Dustbowl Frenzy, since that race takes place in the camp; probably only need to do Dark Dust and Dustbowl Frenzy, but I got it when Crossroads was in the mix too. (3) Not sure that this one is the same crash, but it looks similar; drive around in free ride near the helipads and dopplers on the east side of Dustbowl City, teleporting between the helipads occasionally, should crash eventually when teleporting to the east-most helipad; happened to someone else when teleporting from the doppler near the helipad to the north.
+
+The crash is an access violation at `0074055E` since esi is 0, and it's zero because of a failed GetPtr handle lookup, and it all comes down to trying to unload the Dark Dust race on teleport, but all of the nodes the WorldRef_Z for that race references have already been unloaded. The Blitz challenge is very close to the Dark Dust race, which is why that reproduction works, but the WorldRef_Z covers a large area, so I think the helipad reproduction could be the same case. So it should be said that teleporting away from Dark Dust is what instigates the crash, not teleporting to the Dustbowl City camp.
+
+A quick fix is to check if esi is zero and skip the block. But a more involved fix would require fixing the larger lifetime issues in LevelManipulator_G that cause it to try to unload an already unloaded WorldRef_Z on teleport. I don't think this crash is isolated to Dark Dust, but it does seem to have the perfect storm to make it way more likely here than in other places. Would be good to do a proper fix.
+
 # Bugs in 3rd Party Tools Interacting With FUEL
 
 Not bugs in FUEL, but if I don't write them down somewhere, I'll forget. And maybe it's kind of FUEL's fault, who knows?
