@@ -205,6 +205,8 @@ The crash is an access violation at `0074055E` since esi is 0, and it's zero bec
 
 A quick fix is to check if esi is zero and skip the block. But a more involved fix would require fixing the larger lifetime issues in LevelManipulator_G that cause it to try to unload an already unloaded WorldRef_Z on teleport. I don't think this crash is isolated to Dark Dust, but it does seem to have the perfect storm to make it way more likely here than in other places. Would be good to do a proper fix.
 
+Update: There is another way to reproduce the same bug far away from Dustbowl City, proving that it is a larger issue. I did the Big Cleave Wild Track challenge, which puts you in range of Down to the Flats in White Flats, then went back to camp and did the Big Cleave Checkpoint challenge, and when I got the the point where it crosses over into Rainier Peak the zone change must've run the same code that teleporting does to check which WorldRef_Zs should be active and it crashed mid race. So same analysis as before except Down to the Flats is the instigator and a zone change triggers it instead of teleporting. The same fix mentioned before should still work to cover this, but it's good to have another case to test. Still not sure how I haven't run into this a million times a year. If playing the races and challenges in the default order causes it, I would have expected it to be a lot more common, but I mostly play free ride.
+
 # Bugs in 3rd Party Tools Interacting With FUEL
 
 Not bugs in FUEL, but if I don't write them down somewhere, I'll forget. And maybe it's kind of FUEL's fault, who knows?
