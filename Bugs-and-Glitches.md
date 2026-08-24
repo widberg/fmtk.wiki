@@ -171,9 +171,9 @@ Really jittery frames while the game is loading, but then it settles down, and t
 
 2 of the billboards in the salt flats camp have a weird second billboard in front of them that is only visible from one side.
 
-## Rainer Peak Scrap
+## Rainier Peak Scrap
 
-The pile of fallen metal in the center of the frozen spiral has some cross beams that are only visible from the inside. These should be double-sided.
+The pile of fallen metal in the center of the frozen spiral has some cross beams that are only visible from the inside. These should be double-sided. BTW, the "scrap" looks exactly like the instrument platform from Arecibo Observatory, and the part you drive on in Frozen Spiral looks like the dish.
 
 ## The Ashtray Door
 
