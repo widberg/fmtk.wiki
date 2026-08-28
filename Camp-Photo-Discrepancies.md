@@ -21,3 +21,9 @@ In Roughwood Hill, the race track looks completely different in the map image. T
 ## Firemoor Fields
 
 The Firemoor Fields image is a different image of the Dead Lady's Lake camp.
+
+## Rainier Peak
+
+It looks like there's a barn, fences, and some other stuff above the bowl. And the camp itself is probably further back and to the left instead of at the bottom of the bowl.
+
+Also, I called it a "bowl," but I should probably have called it a "dish" since it looks like this area was modeled after the Arecibo Observatory, albeit a lot more snowy. The scrap at the center of the dish looks exactly like the instrument platform from Arecibo Observatory, and the part you drive on in Frozen Spiral looks like the main reflector dish. Arecibo also has 3 support towers that look like the ones in game.
