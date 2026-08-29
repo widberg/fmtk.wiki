@@ -24,7 +24,7 @@ List of other FUEL wikis and pages
 * [FUEL WSGF Page](https://www.wsgf.org/dr/fuel)
   - [Fuel 2009 Manual PLP Instructions, fixes - imusrt's blog](https://www.wsgf.org/blog/imusrt/2015/12/23/fuel-2009-manual-plp-instructions-fixes)
 * [FUEL Steam Community](https://steamcommunity.com/app/12800)
-* GameSpy Entries
+* FUEL GameSpy Entries
   - [FUEL PC](http://pc.gamespy.com/pc/fuel-codemasters/)
   - [FUEL PlayStation 3](http://ps3.gamespy.com/playstation-3/fuel/)
   - [FUEL Xbox 360](https://xbox360.gamespy.com/xbox-360/fuel/)
@@ -35,3 +35,8 @@ List of other FUEL wikis and pages
   - [FUEL Xbox 360](http://xbox360.ign.com/objects/142/14275015.html)
   - [FUEL Cheats](http://cheats.ign.com/ob2/068/142/14275016.html)
 * [FUEL GameStats Entry](http://www.gamestats.com/objects/142/14275016/)
+* [FUEL dbox.info Entries](https://dbox.tools/search/?search=FUEL)
+  - [FUEL Xbox One](https://dbox.tools/titles/xboxone/1C122F59/)
+  - [Fuel Xbox 360](https://dbox.tools/titles/xbox360/434D080D/)
+  - [Fuel Demo Xbox 360](https://dbox.tools/titles/xbox360/434D880F/)
+  - [Fuel PC](https://dbox.tools/titles/pc/434D082F/)
