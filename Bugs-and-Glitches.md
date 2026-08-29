@@ -211,6 +211,14 @@ Update: There is another way to reproduce the same bug far away from Dustbowl Ci
 
 If you die, or press F, as you drive into a camp's boundary, you will respawn at your last respawn point and then immediately load into the camp menu, even though you are no longer in the camp boundary after respawn. It probably sets some flag to load into the camp that isn't cleared on death.
 
+## Traffic Trucks Move Weird When Paused
+
+If you pause the game and wait 2-3 seconds when there is a traffic truck pretty far away, it will jump significantly forward when you unpause. It may also move so far that it disappears, but it leaves a shadow behind. It is easier to see the shadow when the game is paused again.
+
+## Event Icons Flash on Compass
+
+When driving towards an event from afar, the icon will flash fully opaque on the compass at the top of the screen for a frame before going transparent and fading in.
+
 # Bugs in 3rd Party Tools Interacting With FUEL
 
 Not bugs in FUEL, but if I don't write them down somewhere, I'll forget. And maybe it's kind of FUEL's fault, who knows?
