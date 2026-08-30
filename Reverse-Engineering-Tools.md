@@ -27,6 +27,7 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [float.exposed](https://float.exposed) - Website that breaks down half, bfloat, float, and double values in an easy-to-view way
 * [Universal Extractor 2 (UniExtract2)](https://github.com/Bioruebe/UniExtract2) - A tool designed to extract files from any extractable archive
 * [somewes Frame Count](https://somewes.com/frame-count/) - Video frame counter/timer
+* [HTTP Downloader](https://github.com/erickutcher/httpdownloader) - Decent download manager
 
 ## Tools for PC games
 
