@@ -1,6 +1,6 @@
 I was originally keeping this information on the [IgaCells.tsc](IgaCells.tsc) page because you can see that what is a blank billboard in the released game has something on it in the photo of the hangar in the map menu. Then I kept adding differences between the camps in the game and map menu until it grew large enough to justify its own page.
 
-There's a weird triple yellow beam thing coming out of all of them. These beacons can be seen in the [FUEL Gameplay Trailer from Codemasters](https://youtu.be/m2zmMy5LUYM?t=18). The other edits, like adding tornadoes, smoke, or weather, are less interesting. Some of the yellow beams appear at different places in these images than where the camps appear in the game, suggesting they may have been moved.
+There's a weird triple yellow beam thing coming out of all of them. These beacons can be seen in the [FUEL Gameplay Trailer from Codemasters](https://youtu.be/m2zmMy5LUYM?t=18). The other edits, like adding tornadoes, smoke, or weather, are less interesting. Some of the yellow beams appear at different places in these images than where the camps appear in the game, suggesting they may have been moved. At the center of the circle roads in each camp is a truck with three spotlights on the back, likely related to the triple yellow beams in the photos and trailer.
 
 ## The Hangar
 
