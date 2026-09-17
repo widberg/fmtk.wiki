@@ -1,3 +1,5 @@
+## Windows
+
 ### Metadata
 
 Timestamp `2009-05-29 08:40:37`
@@ -2082,3 +2084,239 @@ File Type: EXECUTABLE IMAGE
 ```
 
 </details>
+
+## Xbox 360
+
+`xextool.exe -l "Fuel (USA, Europe) (En,Fr,De,Es,It)/default.xex"`
+
+<details>
+
+```console
+XexTool v6.3  -  xorloser 2006-2011 (Build Fri Oct 14 16:31:54 2011)
+Reading and parsing input xex file...
+
+Xex Info
+  Retail
+  Uncompressed
+  Encrypted
+  Title Module
+  XGD2 Only
+  Xbox360 Logo Data Present
+
+Basefile Info
+  Original PE Name:   OffRoad_vc2005.exe
+  Load Address:       82000000
+  Entry Point:        8234F890
+  Image Size:           7A0000
+  Page Size:             10000
+  Checksum:           00000000
+  Filetime:           4A0C5CC0 - Thu May 14 14:02:40 2009
+  Stack Size:           100000
+  Workspace Size:        C0000
+
+Regions
+  All Regions
+
+Allowed Media
+  DVD-XGD2 (Xbox360 Original Disc)
+
+Media Id
+  B3 5B CB B8 10 D9 B8 26 D4 05 3A EA 73 28 12 83
+
+Encryption Key
+  D8 43 35 20 9C 0B 6C 47 6F 4F 19 36 93 34 A4 B4
+
+LAN Key
+  D6 3E 4A F4 C3 9F 60 69 88 5A 0C F0 7E 68 F7 0E
+
+TLS Info
+  Number of Slots:    64
+  Data Size:          0
+  Raw Data Address:   00000000
+  Raw Data Size:      0
+
+Execution Id
+  Media Id:           73281283
+  Title Id:           434D080D  (CM-2061)
+  Savegame Id:        00000000
+  Version:            v0.0.0.2
+  Base Version:       v0.0.0.2
+  Platform:           0
+  Executable Type:    0
+  Disc Number:        1
+  Number of Discs:    1
+
+Game Ratings
+  ESRB:      ESRB_E            02
+  PEGI:      PEGI_7            04
+  PEGI-FI:   PEGI_7            04
+  PEGI-PT:   PEGI_6            03
+  PEGI-BBFC: PEGIBBFC_7        04
+  CERO:      UNRATED           FF
+  USK:       USK_6             02
+  OFLCAU:    OFLC_AU_G         00
+  OFLCNZ:    OFLC_NZ_ALL       00
+  KMRB:      UNRATED           FF
+  BRASIL:    BRAZIL_L          FF
+  FPB:       FPB_10            07
+  Taiwan:    UNRATED           07
+  Singapore: UNRATED           07
+
+Static Libraries
+    0) XAPILIB        v2.0.7978.3
+    1) XBOXKRNL       v2.0.7978.3
+    2) XNET           v2.0.7978.3
+    3) LIBCPMT        v2.0.7978.3
+    4) D3D9           v2.0.7978.3
+    5) D3DX9          v2.0.7978.3
+    6) XGRAPHC        v2.0.7978.3
+    7) XAUDIO2        v2.0.7978.3
+    8) XAPOBA         v2.0.7978.3
+    9) XMCORE         v2.0.7978.3
+   10) XONLINE        v2.0.7978.3
+   11) XHV2           v2.0.7978.3
+   12) XFFB           v2.0.7978.3
+   13) XMP            v2.0.7978.3
+
+Import Libraries
+    0) xam.xex        v2.0.7978.0  (min v2.0.7371.0)
+    1) xboxkrnl.exe   v2.0.7978.0  (min v2.0.7371.0)
+
+Resources
+    0) 82760000 - 8279CF4A : 434D080D
+
+Sections
+    0) 82000000 - 82010000 : Header/Resource
+    1) 82010000 - 82020000 : Header/Resource
+    2) 82020000 - 82030000 : Header/Resource
+    3) 82030000 - 82040000 : Header/Resource
+    4) 82040000 - 82050000 : Header/Resource
+    5) 82050000 - 82060000 : Header/Resource
+    6) 82060000 - 82070000 : Header/Resource
+    7) 82070000 - 82080000 : Header/Resource
+    8) 82080000 - 82090000 : Header/Resource
+    9) 82090000 - 820A0000 : Header/Resource
+   10) 820A0000 - 820B0000 : Header/Resource
+   11) 820B0000 - 820C0000 : Header/Resource
+   12) 820C0000 - 820D0000 : Header/Resource
+   13) 820D0000 - 820E0000 : Header/Resource
+   14) 820E0000 - 820F0000 : Header/Resource
+   15) 820F0000 - 82100000 : Header/Resource
+   16) 82100000 - 82110000 : Code
+   17) 82110000 - 82120000 : Code
+   18) 82120000 - 82130000 : Code
+   19) 82130000 - 82140000 : Code
+   20) 82140000 - 82150000 : Code
+   21) 82150000 - 82160000 : Code
+   22) 82160000 - 82170000 : Code
+   23) 82170000 - 82180000 : Code
+   24) 82180000 - 82190000 : Code
+   25) 82190000 - 821A0000 : Code
+   26) 821A0000 - 821B0000 : Code
+   27) 821B0000 - 821C0000 : Code
+   28) 821C0000 - 821D0000 : Code
+   29) 821D0000 - 821E0000 : Code
+   30) 821E0000 - 821F0000 : Code
+   31) 821F0000 - 82200000 : Code
+   32) 82200000 - 82210000 : Code
+   33) 82210000 - 82220000 : Code
+   34) 82220000 - 82230000 : Code
+   35) 82230000 - 82240000 : Code
+   36) 82240000 - 82250000 : Code
+   37) 82250000 - 82260000 : Code
+   38) 82260000 - 82270000 : Code
+   39) 82270000 - 82280000 : Code
+   40) 82280000 - 82290000 : Code
+   41) 82290000 - 822A0000 : Code
+   42) 822A0000 - 822B0000 : Code
+   43) 822B0000 - 822C0000 : Code
+   44) 822C0000 - 822D0000 : Code
+   45) 822D0000 - 822E0000 : Code
+   46) 822E0000 - 822F0000 : Code
+   47) 822F0000 - 82300000 : Code
+   48) 82300000 - 82310000 : Code
+   49) 82310000 - 82320000 : Code
+   50) 82320000 - 82330000 : Code
+   51) 82330000 - 82340000 : Code
+   52) 82340000 - 82350000 : Code
+   53) 82350000 - 82360000 : Code
+   54) 82360000 - 82370000 : Code
+   55) 82370000 - 82380000 : Code
+   56) 82380000 - 82390000 : Code
+   57) 82390000 - 823A0000 : Code
+   58) 823A0000 - 823B0000 : Code
+   59) 823B0000 - 823C0000 : Code
+   60) 823C0000 - 823D0000 : Code
+   61) 823D0000 - 823E0000 : Code
+   62) 823E0000 - 823F0000 : Code
+   63) 823F0000 - 82400000 : Code
+   64) 82400000 - 82410000 : Code
+   65) 82410000 - 82420000 : Code
+   66) 82420000 - 82430000 : Code
+   67) 82430000 - 82440000 : Code
+   68) 82440000 - 82450000 : Code
+   69) 82450000 - 82460000 : Code
+   70) 82460000 - 82470000 : Code
+   71) 82470000 - 82480000 : Code
+   72) 82480000 - 82490000 : Code
+   73) 82490000 - 824A0000 : Code
+   74) 824A0000 - 824B0000 : Code
+   75) 824B0000 - 824C0000 : Code
+   76) 824C0000 - 824D0000 : Code
+   77) 824D0000 - 824E0000 : Code
+   78) 824E0000 - 824F0000 : Code
+   79) 824F0000 - 82500000 : Code
+   80) 82500000 - 82510000 : Code
+   81) 82510000 - 82520000 : Code
+   82) 82520000 - 82530000 : Code
+   83) 82530000 - 82540000 : Code
+   84) 82540000 - 82550000 : Code
+   85) 82550000 - 82560000 : Code
+   86) 82560000 - 82570000 : Code
+   87) 82570000 - 82580000 : Code
+   88) 82580000 - 82590000 : Code
+   89) 82590000 - 825A0000 : Code
+   90) 825A0000 - 825B0000 : Code
+   91) 825B0000 - 825C0000 : Code
+   92) 825C0000 - 825D0000 : Code
+   93) 825D0000 - 825E0000 : Code
+   94) 825E0000 - 825F0000 : Code
+   95) 825F0000 - 82600000 : Code
+   96) 82600000 - 82610000 : Code
+   97) 82610000 - 82620000 : Code
+   98) 82620000 - 82630000 : Code
+   99) 82630000 - 82640000 : Code
+  100) 82640000 - 82650000 : Code
+  101) 82650000 - 82660000 : Code
+  102) 82660000 - 82670000 : Code
+  103) 82670000 - 82680000 : Code
+  104) 82680000 - 82690000 : Code
+  105) 82690000 - 826A0000 : Data
+  106) 826A0000 - 826B0000 : Data
+  107) 826B0000 - 826C0000 : Data
+  108) 826C0000 - 826D0000 : Data
+  109) 826D0000 - 826E0000 : Data
+  110) 826E0000 - 826F0000 : Data
+  111) 826F0000 - 82700000 : Data
+  112) 82700000 - 82710000 : Data
+  113) 82710000 - 82720000 : Data
+  114) 82720000 - 82730000 : Data
+  115) 82730000 - 82740000 : Data
+  116) 82740000 - 82750000 : Data
+  117) 82750000 - 82760000 : Data
+  118) 82760000 - 82770000 : Header/Resource
+  119) 82770000 - 82780000 : Header/Resource
+  120) 82780000 - 82790000 : Header/Resource
+  121) 82790000 - 827A0000 : Header/Resource
+```
+
+</details>
+
+## PlayStation 3
+
+```console
+GCC: (GNU) 4.1.1 (SDK250, $Rev: 2824 $)
+GCC: (GNU) 4.1.1 (CELL 4.1.2.7, $Rev: 2520 $)
+```
+
+[PS3 Developer Wiki - SCEI PS3 SDK](https://www.psdevwiki.com/ps3/SCEI_PS3_SDK)
