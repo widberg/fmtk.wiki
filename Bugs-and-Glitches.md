@@ -219,6 +219,10 @@ If you pause the game and wait 2-3 seconds when there is a traffic truck pretty 
 
 When driving towards an event from afar, the icon will flash fully opaque on the compass at the top of the screen for a frame before going transparent and fading in.
 
+## Weird Vertex
+
+The medium structure with two similar buildings surrounded by walls on 3 sides has a piece of sheet metal on the ground on the left with one vertex far away from the rest, and it looks weird. Like a 1-tri spike shooting out of it.
+
 # Bugs in 3rd Party Tools Interacting With FUEL
 
 Not bugs in FUEL, but if I don't write them down somewhere, I'll forget. And maybe it's kind of FUEL's fault, who knows?
