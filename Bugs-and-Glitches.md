@@ -74,7 +74,7 @@ This is probably more pronounced with the snow because it is so shiny. The shado
 
 Challenge gate near Rainier Peak camp, time 16.00, clouds 1.00 everything else 0. move the debug camera position.
 
-Look up at the sun. The sun flickers too. When you move the debug cam the clouds rotate but when you rotate the debug cam the clouds stay still. seems very related. Almost like there is one sample for cloud coverage and it should be averaged across multiple samples or temporally to smooth the flicker.c Flying up into the air seems to mitigate it.
+Look up at the sun. The sun flickers too. When you move the debug cam the clouds rotate but when you rotate the debug cam the clouds stay still. seems very related. Almost like there is one sample for cloud coverage and it should be averaged across multiple samples or temporally to smooth the flicker. Flying up into the air seems to mitigate it.
 
 ## Transparent Terrain
 
@@ -90,11 +90,11 @@ Sometimes trucks will drive through the bridges if you aren't close enough for c
 
 ## Flattened Terrain No Collision
 
-Sometimes when running under a debugger, the flattened terrain will render but not be collideable. Instead, you will fall through it/drive over it on the height map terrain. This happens when having a breakpoint on where the vehicle params pointer is copied, and other times too I guess.
+Sometimes when running under a debugger, the flattened terrain will render but not be collidable. Instead, you will fall through it/drive over it on the height map terrain. This happens when having a breakpoint on where the vehicle params pointer is copied, and other times too I guess. If you suspend the visible terrain generation thread and drive far away from anywhere you had been when it was active, you get a much more extreme version of this. But in that case you see the low-fidelity height map terrain and drive on the true high-fidelity terrain. None of this is a bug, really, I don't think. Of course, if you start suspending threads and putting breakpoints on stuff, the game might behave weirdly. However, if you have a lot of stuff running on your computer, the visible terrain generation thread might be suspended for long periods naturally, so in that way maybe you can think of it as a bug. This happens to me occasionally when I'm compiling a big project while playing the game.
 
 ## Ghost A-Frame Fence
 
-When hitting the 2 A-frame fences that line some dirt roads a third one will pop in. This only happens for the fences placed on a certain road type, like the ones at (6148.37, -21667.72) and (6267.63, -23439.29). The same fence can spawn on a different road type, like at (5303.70, -26513.78), too but this bug doesn't happen for those fences. It kind of looks like they're spaced as if there should be 3 of the fences with the ones that break into 3. Maybe it's more about the type of fence prefab that gets placed than the road.
+When hitting the 2 A-frame fences that line some dirt roads, a third one will pop in. This only happens for the fences placed on a certain road type, like the ones at (6148.37, -21667.72) and (6267.63, -23439.29). The same fence can spawn on a different road type, like at (5303.70, -26513.78), too, but this bug doesn't happen for those fences. It kind of looks like they're spaced as if there should be 3 of the fences with the ones that break into 3. Maybe it's more about the type of fence prefab that gets placed than the road.
 
 ## Render Order
 
