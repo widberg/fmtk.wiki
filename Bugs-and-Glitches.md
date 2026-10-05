@@ -227,6 +227,10 @@ The medium structure with two similar buildings surrounded by walls on 3 sides h
 
 At the blockade on the side of the Drownington Cove bridge closest to the mainland, there's a set of barriers ever so slightly under the bridge surface. If you're on the underside of the bridge, you can see them up on the "ceiling".
 
+## Missing Helipad H
+
+Some of the helipads are missing the big white H on the ground. Weird. The east-most one in Pinwheels Ridge, for instance, but that's not the only one.
+
 # Bugs in 3rd Party Tools Interacting With FUEL
 
 Not bugs in FUEL, but if I don't write them down somewhere, I'll forget. And maybe it's kind of FUEL's fault, who knows?
