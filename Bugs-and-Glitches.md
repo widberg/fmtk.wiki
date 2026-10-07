@@ -225,7 +225,7 @@ The medium structure with two similar buildings surrounded by walls on 3 sides h
 
 ## Barriers Y-offset
 
-At the blockade on the side of the Drownington Cove bridge closest to the mainland, there's a set of barriers ever so slightly under the bridge surface. If you're on the underside of the bridge, you can see them up on the "ceiling".
+At the blockade on the side of the Drownington Cove bridge closest to the mainland, there's a set of barriers ever so slightly under the bridge surface. If you're on the underside of the bridge, you can see them up on the "ceiling". There are also some rods from under a ramp sticking down closer to the island side of the same section of bridge. They're ugly, but the ramp is in the right place, so that's probably fine.
 
 ## Missing Helipad H
 
