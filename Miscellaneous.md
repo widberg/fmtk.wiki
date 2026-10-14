@@ -63,6 +63,7 @@ More general resources related to the game and its history.
 [Traffic](Traffic)  
 [Respawn Behavior](Respawn-Behavior)  
 [Death](Death)  
+[Music](Music)  
 [FUELETICA](FUELETICA)  
 [Manuals](Manuals)  
 [InstallShield](InstallShield)  
