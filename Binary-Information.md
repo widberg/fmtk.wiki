@@ -1,4 +1,14 @@
-## Windows
+## Executable Variants
+
+| SHA-256 | File Name | Comment |
+| --- | --- | --- |
+| [`ac1b2077137b7c6299c344111857b032635fe3d4794bc5135dad7c35feeda856`](wurl:ac1b2077137b7c6299c344111857b032635fe3d4794bc5135dad7c35feeda856) | FUEL.exe | Steam, Retail disc everywhere except Russia |
+| [`973e633c90cca3abfdc589f67276db0217f9bf888eb1e79fe911ac70ae029c30`](wurl:973e633c90cca3abfdc589f67276db0217f9bf888eb1e79fe911ac70ae029c30) | FUEL.exe | Steam Demo |
+| [`fe89983efb11a13e5587ec739a840e38b5e4bb0fed9cdf5163cb628dbd69d14c`](wurl:fe89983efb11a13e5587ec739a840e38b5e4bb0fed9cdf5163cb628dbd69d14c) | FUEL.exe | Retail disc Russia |
+| [`d35e45e75ffdf9d519dd8e80ee847c4253c14998ba43dd487f0311daf0eeb6d3`](wurl:d35e45e75ffdf9d519dd8e80ee847c4253c14998ba43dd487f0311daf0eeb6d3) | default.xex | Xbox 360 disc |
+| [`bc47dbf888fe9a41c39b0b1e15f1f960e54250b79f352ca919776cdfa5a6a294`](wurl:bc47dbf888fe9a41c39b0b1e15f1f960e54250b79f352ca919776cdfa5a6a294) | EBOOT.BIN | PlayStation 3 disc |
+
+## Windows (`ac1b207`)
 
 ### Metadata
 
@@ -2085,7 +2095,7 @@ File Type: EXECUTABLE IMAGE
 
 </details>
 
-## Xbox 360
+## Xbox 360 (`d35e45e`)
 
 `xextool.exe -l "Fuel (USA, Europe) (En,Fr,De,Es,It)/default.xex"`
 
@@ -2312,7 +2322,7 @@ Sections
 
 </details>
 
-## PlayStation 3
+## PlayStation 3 (`bc47dbf`)
 
 ```console
 GCC: (GNU) 4.1.1 (SDK250, $Rev: 2824 $)
