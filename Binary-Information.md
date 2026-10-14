@@ -8,7 +8,7 @@
 | [`d35e45e75ffdf9d519dd8e80ee847c4253c14998ba43dd487f0311daf0eeb6d3`](wurl:d35e45e75ffdf9d519dd8e80ee847c4253c14998ba43dd487f0311daf0eeb6d3) | default.xex | Xbox 360 disc |
 | [`bc47dbf888fe9a41c39b0b1e15f1f960e54250b79f352ca919776cdfa5a6a294`](wurl:bc47dbf888fe9a41c39b0b1e15f1f960e54250b79f352ca919776cdfa5a6a294) | EBOOT.BIN | PlayStation 3 disc |
 
-## Windows (`ac1b207`)
+## Windows ([`ac1b207`](wurl:ac1b2077137b7c6299c344111857b032635fe3d4794bc5135dad7c35feeda856))
 
 ### Metadata
 
@@ -2095,7 +2095,7 @@ File Type: EXECUTABLE IMAGE
 
 </details>
 
-## Xbox 360 (`d35e45e`)
+## Xbox 360 ([`d35e45e`](wurl:d35e45e75ffdf9d519dd8e80ee847c4253c14998ba43dd487f0311daf0eeb6d3))
 
 `xextool.exe -l "Fuel (USA, Europe) (En,Fr,De,Es,It)/default.xex"`
 
@@ -2322,7 +2322,7 @@ Sections
 
 </details>
 
-## PlayStation 3 (`bc47dbf`)
+## PlayStation 3 ([`bc47dbf`](wurl:bc47dbf888fe9a41c39b0b1e15f1f960e54250b79f352ca919776cdfa5a6a294))
 
 ```console
 GCC: (GNU) 4.1.1 (SDK250, $Rev: 2824 $)
