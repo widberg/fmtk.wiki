@@ -150,3 +150,5 @@ The log messages are interesting but not very useful, so I won't spend any more 
 SecuROM has a support FAQ for FUEL: https://support.securom.com/pop_fuel.html
 
 [Tron: Evolution Mod Documentation on SecuROM](https://tem.nekz.me/reversed/securom.html)
+
+[Tron: Evolution Mod SecuROM Manual Activation Unlocker](https://github.com/NeKzor/tem/blob/master/unlocker/main.cpp)
