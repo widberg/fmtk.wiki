@@ -4,6 +4,8 @@ The game itself does not appear to open the `dfe` file. `SecuLauncher.exe` has a
 
 `SecuLauncher.exe` contains signatures for `zinflate_lengthStarts`, `zinflate_distanceStarts`, and `TEA encryption/decryption`, which matches the claims of [Hanzhiyun's (汉之云的) "CD-free", a victory for pirates?](https://blog.csdn.net/vbvan/article/details/2017780). It has the same decryption algorithm as on the [TEA Wikipedia page](https://en.wikipedia.org/wiki/Tiny_Encryption_Algorithm), including the same constants. The string "inflate 1.2.2 Copyright 1995-2004 Mark Adler" is also in the binary.
 
+DFA appears to be a different but related format. The [sokie/OpenDFA](https://github.com/sokie/OpenDFA) project is an open-source re-implementation of DFA.dll, compatible with DFA.dll version 2.1.0.3. Might be interesting, if not useful.
+
 See also: [SecuROM](SecuROM)
 
 ## Decryption
