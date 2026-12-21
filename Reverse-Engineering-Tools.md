@@ -28,6 +28,8 @@ This is a list of every free tool I have ever used while reverse engineering Zou
 * [Universal Extractor 2 (UniExtract2)](https://github.com/Bioruebe/UniExtract2) - A tool designed to extract files from any extractable archive
 * [somewes Frame Count](https://somewes.com/frame-count/) - Video frame counter/timer
 * [HTTP Downloader](https://github.com/erickutcher/httpdownloader) - Decent download manager
+* [7zip](https://www.7-zip.org/) - Extractor for many container formats
+  - [Iso7z](https://www.tc4shell.com/en/7zip/iso7z/) - 7-Zip with Iso7z can quickly extract files from a disc image without mounting it
 
 ## Tools for PC games
 
